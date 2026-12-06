@@ -23,6 +23,40 @@ npx expo start --web    # xem nhanh trên trình duyệt
 
 Mọi thư viện trong app đều có sẵn trong Expo Go, nên không cần development build.
 
+## Phát hành (GitHub Releases)
+
+Push một tag là GitHub Actions ([.github/workflows/release.yml](.github/workflows/release.yml)) tự làm hết: build APK, ký bằng khoá release, tạo Release kèm file APK.
+
+```bash
+git tag v1.0.1 && git push origin v1.0.1
+```
+
+Version lấy theo tag: `v1.2.3` → versionName `1.2.3`, versionCode `10203` (script `scripts/set-version.mjs`). Muốn cài đè bản cũ thì tag sau phải lớn hơn tag trước.
+
+### Khoá ký app
+
+- Keystore: `~/.android-keys/toeic-moi-ngay/release.jks` (alias `upload`). Mật khẩu nằm trong `keystore.properties` cùng thư mục. **Không bao giờ commit hai file này.**
+- **Mất keystore hoặc mật khẩu thì không phát hành bản cập nhật được nữa**: người dùng phải gỡ app rồi cài lại, mất tiến độ nếu chưa sao lưu. Hãy cất bản sao ở chỗ an toàn (password manager, USB…).
+- Secrets của GitHub Actions (Settings → Secrets and variables → Actions):
+
+  | Secret | Giá trị |
+  |---|---|
+  | `ANDROID_KEYSTORE_BASE64` | nội dung file `release.jks.base64` |
+  | `ANDROID_STORE_PASSWORD` | `TOEIC_UPLOAD_STORE_PASSWORD` |
+  | `ANDROID_KEY_ALIAS` | `upload` |
+  | `ANDROID_KEY_PASSWORD` | `TOEIC_UPLOAD_KEY_PASSWORD` |
+
+Build APK đã ký ngay trên máy:
+
+```bash
+# Windows (Git Bash): JDK 17 thường + thư mục C++ ngắn
+JAVA17_HOME=C:/Users/<user>/.jdks/temurin-17 TOEIC_CMAKE_STAGING_DIR=D:/c bash scripts/build-android.sh
+# macOS/Linux
+bash scripts/build-android.sh
+```
+
+File ra: `dist/toeic-moi-ngay-<version>.apk`. Config plugin `plugins/withAndroidReleaseSigning.js` tự gắn cấu hình ký vào Gradle mỗi lần prebuild.
+
 ## Build trên máy (không cần tài khoản Expo)
 
 Thư mục `android/` và `ios/` được sinh tự động (đã có trong `.gitignore`). Không sửa tay. Mọi cấu hình nằm trong `app.json`.
