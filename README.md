@@ -35,7 +35,11 @@ Version lấy theo tag: `v1.2.3` → versionName `1.2.3`, versionCode `10203` (s
 
 ### Khoá ký app
 
-- Keystore: `~/.android-keys/toeic-moi-ngay/release.jks` (alias `upload`). Mật khẩu nằm trong `keystore.properties` cùng thư mục. **Không bao giờ commit hai file này.**
+- Mọi thứ nằm trong thư mục `keystore/` của project (đã `.gitignore`, không lên GitHub):
+  - `release.jks`: khoá ký, alias `upload`
+  - `keystore.properties`: mật khẩu
+  - `release.jks.base64`: dán vào secret `ANDROID_KEYSTORE_BASE64`
+- Clone repo sang máy khác thì thư mục này **không có**. Phải tự chép tay nếu muốn build bản đã ký ở máy đó.
 - **Mất keystore hoặc mật khẩu thì không phát hành bản cập nhật được nữa**: người dùng phải gỡ app rồi cài lại, mất tiến độ nếu chưa sao lưu. Hãy cất bản sao ở chỗ an toàn (password manager, USB…).
 - Secrets của GitHub Actions (Settings → Secrets and variables → Actions):
 

@@ -49,3 +49,4 @@ dist/
 # Khoá ký app (giữ ngoài repo)
 keystore.properties
 *.jks.base64
+keystore/

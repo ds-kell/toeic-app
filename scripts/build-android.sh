@@ -5,18 +5,20 @@
 #   ABIS=arm64-v8a scripts/build-android.sh  # chỉ arm64 (nhanh hơn)
 #
 # Biến môi trường:
-#   TOEIC_KEYSTORE_PROPERTIES  file chứa TOEIC_UPLOAD_* (mặc định ~/.android-keys/toeic-moi-ngay/keystore.properties)
+#   TOEIC_KEYSTORE_PROPERTIES  file chứa TOEIC_UPLOAD_* (mặc định keystore/keystore.properties, đã gitignore)
 #   JAVA17_HOME                JDK 17 thường, không dùng GraalVM (mặc định: để Gradle tự tìm)
 #   TOEIC_CMAKE_STAGING_DIR    Windows: thư mục ngắn cho build C++, ví dụ D:/c
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-PROPS="${TOEIC_KEYSTORE_PROPERTIES:-$HOME/.android-keys/toeic-moi-ngay/keystore.properties}"
+PROPS="${TOEIC_KEYSTORE_PROPERTIES:-keystore/keystore.properties}"
 ABIS="${ABIS:-armeabi-v7a,arm64-v8a}"
 ARGS=(assembleRelease --console=plain "-PreactNativeArchitectures=$ABIS")
 
 if [[ -f "$PROPS" ]]; then
   while IFS='=' read -r k v; do
+    # Đường dẫn khoá tương đối → tính từ thư mục chứa file properties
+    if [[ "$k" == TOEIC_UPLOAD_STORE_FILE && "$v" != /* && "$v" != ?:* ]]; then v="$(cd "$(dirname "$PROPS")" && (pwd -W 2>/dev/null || pwd))/$v"; fi  # pwd -W: dạng D:/... cho Java trên Windows
     [[ "$k" =~ ^TOEIC_ ]] && ARGS+=("-P$k=$v")
   done < <(grep -E '^TOEIC_' "$PROPS" | tr -d '\r')
   echo "→ Ký bằng khoá release từ $PROPS"
