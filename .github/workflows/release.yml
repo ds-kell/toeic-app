@@ -28,7 +28,10 @@ jobs:
         with: { node-version: 22, cache: npm }
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: '17' }
-      - uses: android-actions/setup-android@v3
+      # Runner ubuntu đã có sẵn Android SDK (ANDROID_HOME). Không dùng android-actions/setup-android:
+      # bản v3 cố cài gói 'tools' đã bị gỡ khỏi SDK nên lỗi. Gradle tự tải platform/NDK còn thiếu.
+      - name: Android SDK có sẵn
+        run: echo "ANDROID_HOME=$ANDROID_HOME" && ls "$ANDROID_HOME/build-tools"
 
       - name: Kiểm tra secret ký app
         env:
