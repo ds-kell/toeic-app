@@ -23,7 +23,57 @@ npx expo start --web    # xem nhanh trên trình duyệt
 
 Mọi thư viện trong app đều có sẵn trong Expo Go, nên không cần development build.
 
-## Build app thật (Expo Build / EAS)
+## Build trên máy (không cần tài khoản Expo)
+
+Thư mục `android/` và `ios/` được sinh tự động (đã có trong `.gitignore`). Không sửa tay. Mọi cấu hình nằm trong `app.json`.
+
+### Android → file APK (Windows/Mac/Linux)
+
+Cần Android Studio (có SDK) và một **JDK 17 thường** (Temurin/Zulu). React Native bắt buộc Java 17, còn GraalVM bị lỗi `jlink` (`Module jdk.internal.vm.ci not found`) nên không dùng được.
+
+```bash
+npm install
+npx expo prebuild -p android --no-install
+# android/local.properties  →  sdk.dir=C:/Users/<user>/AppData/Local/Android/Sdk   (dùng dấu /)
+cd android
+./gradlew assembleRelease -Porg.gradle.java.installations.auto-detect=false -Porg.gradle.java.installations.paths=<đường-dẫn-JDK-17>
+```
+
+File ra: `android/app/build/outputs/apk/release/app-release.apk`. Bản này ký bằng khóa debug, đủ để cài dùng cá nhân. Lên Google Play thì cần khóa riêng.
+
+Thêm `-PreactNativeArchitectures=arm64-v8a` thì chỉ build cho điện thoại đời mới, nhanh hơn khoảng 4 lần.
+
+**Lỗi `ninja: error: mkdir(...): No such file or directory` trên Windows** nghĩa là đường dẫn vượt 260 ký tự, do CMake 3.22 trong SDK không hỗ trợ đường dẫn dài. Cách xử lý:
+
+1. Đặt project ở thư mục ngắn, ví dụ `D:\tb`. `subst` không giúp được vì Node quy về đường dẫn thật.
+2. Trong `android/app/build.gradle`, ngay dưới `android {`, thêm dòng sau (file này sinh lại mỗi lần prebuild nên phải thêm lại):
+   ```gradle
+   externalNativeBuild { cmake { buildStagingDirectory = file("D:/c") } }
+   ```
+
+`react-native-gesture-handler` đã được loại khỏi autolinking trong `react-native.config.js`. App không dùng thư viện này, còn đường dẫn codegen của nó quá dài.
+
+### iOS (bắt buộc macOS)
+
+Cần Xcode (bản mới nhất từ App Store), Node 20+ và CocoaPods (`sudo gem install cocoapods` hoặc `brew install cocoapods`).
+
+```bash
+git clone https://github.com/ds-kell/toeic-app.git && cd toeic-app
+npm install
+npx expo prebuild -p ios          # sinh ios/ và chạy pod install
+npx expo run:ios                  # chạy thử trên Simulator
+npx expo run:ios --device --configuration Release   # cài lên iPhone đang cắm cáp
+```
+
+Cài lên iPhone thật:
+
+1. Mở `ios/*.xcworkspace` bằng Xcode → chọn target app → **Signing & Capabilities** → bật *Automatically manage signing* → chọn **Team** (đăng nhập Apple ID trong Xcode → Settings → Accounts).
+2. Nếu báo trùng Bundle ID thì đổi `ios.bundleIdentifier` trong `app.json` (ví dụ `com.<tên>.toeic`), rồi chạy `npx expo prebuild -p ios --clean`.
+3. Trên iPhone: bật **Developer Mode** (Cài đặt → Quyền riêng tư & Bảo mật) và tin cậy nhà phát triển (Cài đặt → Cài đặt chung → VPN & Quản lý thiết bị).
+
+Dùng **Apple ID miễn phí** thì app tự hết hạn sau **7 ngày**, phải cắm máy build lại (dữ liệu học vẫn giữ). Có tài khoản Apple Developer (99 USD/năm) thì app dùng được 1 năm, và cài được qua TestFlight.
+
+## Build trên server (Expo Build / EAS)
 
 ```bash
 npx eas-cli@latest login

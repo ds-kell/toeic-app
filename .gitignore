@@ -42,3 +42,6 @@ yarn-error.*
 
 # IDE
 .idea/
+
+# File build đầu ra
+dist/
