@@ -1,0 +1,47 @@
+import { type SQLiteDatabase } from 'expo-sqlite';
+import { TOPICS, WORDS } from '@/data/vocab';
+
+// Đổi tên khi cập nhật assets/dict.db để máy chép lại bản mới
+export const DICT_DB_NAME = 'dict-v1.db';
+
+export type Entry = { id: number; word: string; ipa: string | null; preview?: string | null };
+export type Sense = { pos: string | null; def: string; ex: string | null };
+
+export const TOEIC_BY_WORD = new Map(WORDS.map((w) => [w.word.toLowerCase(), w]));
+export const TOPIC_VI: Record<string, string> = Object.fromEntries(TOPICS.map((t) => [t.id, t.vi]));
+export const POS_VI: Record<string, string> = {
+  n: 'Danh từ',
+  v: 'Động từ',
+  adj: 'Tính từ',
+  adv: 'Trạng từ',
+  prep: 'Giới từ',
+  conj: 'Liên từ',
+  pron: 'Đại từ',
+  idiom: 'Thành ngữ',
+};
+
+export const cleanDef = (d: string) => d.replace(/^[\s,;.]+/, '').trim();
+
+export async function searchDict(db: SQLiteDatabase, term: string, mode: 'en' | 'vi'): Promise<Entry[]> {
+  const q = term.trim();
+  if (!q) return [];
+  if (mode === 'en') {
+    return db.getAllAsync<Entry>(
+      `SELECT e.id, e.word, e.ipa, (SELECT def FROM senses WHERE entry_id = e.id LIMIT 1) AS preview
+       FROM entries e WHERE e.word LIKE ? ORDER BY e.word = ? DESC, length(e.word), e.word LIMIT 50`,
+      `${q}%`,
+      q.toLowerCase(),
+    );
+  }
+  return db.getAllAsync<Entry>(
+    `SELECT e.id, e.word, e.ipa, s.def AS preview FROM senses s JOIN entries e ON e.id = s.entry_id
+     WHERE s.def LIKE ? GROUP BY e.id ORDER BY length(e.word) LIMIT 50`,
+    `%${q}%`,
+  );
+}
+
+export async function getEntry(db: SQLiteDatabase, id: number) {
+  const entry = await db.getFirstAsync<Entry>('SELECT id, word, ipa FROM entries WHERE id = ?', id);
+  const senses = await db.getAllAsync<Sense>('SELECT pos, def, ex FROM senses WHERE entry_id = ?', id);
+  return { entry, senses };
+}

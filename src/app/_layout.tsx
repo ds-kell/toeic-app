@@ -1,0 +1,59 @@
+import { DarkTheme, DefaultTheme, Stack, ThemeProvider } from 'expo-router';
+import * as SplashScreen from 'expo-splash-screen';
+import { StatusBar } from 'expo-status-bar';
+import { useEffect } from 'react';
+import { syncFeedbackSettings } from '@/lib/feedback';
+import { StoreProvider, useStore } from '@/lib/store';
+import { useColors, useIsDark } from '@/theme';
+
+SplashScreen.preventAutoHideAsync().catch(() => {});
+
+function RootStack() {
+  const { ready, state } = useStore();
+  const c = useColors();
+
+  useEffect(() => {
+    syncFeedbackSettings(state.settings);
+  }, [state.settings]);
+
+  useEffect(() => {
+    if (ready) SplashScreen.hideAsync().catch(() => {});
+  }, [ready]);
+
+  if (!ready) return null;
+
+  const learn = { presentation: 'fullScreenModal' as const, headerShown: false, contentStyle: { backgroundColor: c.bg } };
+
+  return (
+    <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: c.bg } }}>
+      <Stack.Protected guard={state.onboarded}>
+        <Stack.Screen name="(tabs)" />
+        <Stack.Screen name="learn/flashcards" options={learn} />
+        <Stack.Screen name="learn/quiz" options={learn} />
+        <Stack.Screen name="learn/vocab" options={learn} />
+        <Stack.Screen name="learn/test" options={{ ...learn, gestureEnabled: false }} />
+      </Stack.Protected>
+      <Stack.Protected guard={!state.onboarded}>
+        <Stack.Screen name="onboarding" />
+      </Stack.Protected>
+    </Stack>
+  );
+}
+
+export default function RootLayout() {
+  const dark = useIsDark();
+  const c = useColors();
+  const base = dark ? DarkTheme : DefaultTheme;
+  const theme = {
+    ...base,
+    colors: { ...base.colors, background: c.bg, card: c.bg, text: c.text, border: c.line, primary: c.primary },
+  };
+  return (
+    <StoreProvider>
+      <ThemeProvider value={theme}>
+        <RootStack />
+        <StatusBar style={dark ? 'light' : 'dark'} />
+      </ThemeProvider>
+    </StoreProvider>
+  );
+}

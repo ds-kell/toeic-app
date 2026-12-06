@@ -1,0 +1,74 @@
+import { router, Stack } from 'expo-router';
+import { View } from 'react-native';
+import { Icon } from '@/components/Icon';
+import { Button, Card, Progress, Screen, SectionTitle, T } from '@/components/ui';
+import { ALL_QUESTIONS, GRAMMAR } from '@/data/grammar';
+import { useStore } from '@/lib/store';
+import { radius, space, useColors } from '@/theme';
+
+export default function GrammarHome() {
+  const c = useColors();
+  const { state } = useStore();
+  const all = Object.values(state.grammar).reduce((a, g) => ({ answered: a.answered + g.answered, correct: a.correct + g.correct }), { answered: 0, correct: 0 });
+  const last = state.tests[state.tests.length - 1];
+  const best = state.tests.reduce((m, t) => Math.max(m, t.correct / t.total), 0);
+  const accColor = (a: number) => (a >= 0.8 ? c.good : a >= 0.5 ? c.warn : c.bad);
+
+  return (
+    <>
+      <Stack.Screen options={{ title: 'Ngữ pháp Part 5' }} />
+      <Screen>
+        <Card tone="warn" style={{ gap: space.md }}>
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: space.md }}>
+            <View style={{ width: 48, height: 48, borderRadius: radius.md, backgroundColor: c.fire, alignItems: 'center', justifyContent: 'center' }}>
+              <Icon name="timer" size={24} color={c.onPrimary} />
+            </View>
+            <View style={{ flex: 1 }}>
+              <T kind="h2">Thi thử Part 5</T>
+              <T kind="sub">30 câu · 15 phút · giống format đề thật</T>
+            </View>
+          </View>
+          {last ? (
+            <T kind="sub">
+              Lần gần nhất: {last.correct}/{last.total} · Cao nhất: {Math.round(best * 100)}%
+            </T>
+          ) : null}
+          <Button title="Bắt đầu thi" icon="play" color={c.fire} onPress={() => router.push('/learn/test')} />
+        </Card>
+
+        <View style={{ flexDirection: 'row', gap: space.md }}>
+          <Button title="10 câu nhanh" icon="bolt" variant="soft" style={{ flex: 1 }} onPress={() => router.push('/learn/quiz?src=mix')} />
+          <Button
+            title={`Câu sai (${state.wrong.length})`}
+            icon="refresh"
+            variant="soft"
+            color={c.bad}
+            style={{ flex: 1 }}
+            disabled={!state.wrong.length}
+            onPress={() => router.push('/learn/quiz?src=wrong')}
+          />
+        </View>
+
+        <SectionTitle>{`${GRAMMAR.length} chủ điểm · ${ALL_QUESTIONS.length} câu${all.answered ? ` · đúng ${Math.round((all.correct / all.answered) * 100)}%` : ''}`}</SectionTitle>
+        {GRAMMAR.map((t) => {
+          const g = state.grammar[t.id];
+          const acc = g?.answered ? g.correct / g.answered : null;
+          return (
+            <Card key={t.id} onPress={() => router.push(`/grammar/${t.id}`)} style={{ gap: space.sm, paddingVertical: space.md }}>
+              <View style={{ flexDirection: 'row', alignItems: 'center', gap: space.sm }}>
+                <T kind="h2" style={{ flex: 1 }}>
+                  {t.name}
+                </T>
+                <T kind="sub" color={acc === null ? c.sub : accColor(acc)} style={{ fontWeight: '700' }}>
+                  {acc === null ? `${t.questions.length} câu` : `${Math.round(acc * 100)}%`}
+                </T>
+                <Icon name="chevron" size={14} color={c.sub} />
+              </View>
+              {acc !== null ? <Progress value={acc} height={5} color={accColor(acc)} /> : null}
+            </Card>
+          );
+        })}
+      </Screen>
+    </>
+  );
+}
