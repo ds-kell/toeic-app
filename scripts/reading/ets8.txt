@@ -1,0 +1,503 @@
+#SOURCE ETS 2026 · Test 8
+#KEY BADACBDADBCBBADACBADCBBCCACCABABDDBCACDADAADCDBACABACCDDBCCBABCBDDABCD
+
+@SET 131-134
+P: Directions to the Carrill Laboratory
+P: Enter through the main door at 3017 Bowman Street and sign in with the [131] guard. Take the elevator to the second floor. [132], you may use the stairs to the left of the elevator. Once you reach the second floor, turn left [133], then continue straight until you reach the double doors. Proceed through the doors and pass the visitors' lounge. [134]
+@131
+O: secure | security | securely | securing
+E: "security guard" = nhân viên bảo vệ (danh từ ghép).
+V: Đi vào cửa chính ở 3017 Bowman Street và ký tên với nhân viên bảo vệ.
+@132
+O: Alternatively | Consequently | Furthermore | Nevertheless
+E: Đưa ra lựa chọn khác (đi thang bộ thay vì thang máy) → Alternatively.
+V: Hoặc bạn có thể đi cầu thang bên trái thang máy.
+@133
+O: temporarily | responsibly | patiently | immediately
+E: "turn left immediately" = rẽ trái ngay khi lên tầng hai.
+V: Khi lên đến tầng hai, rẽ trái ngay, rồi đi thẳng đến cửa đôi.
+@134
+O: The laboratory is the next door on the right. | The visitors' parking area is usually full on weekdays. | The laboratory's speaker series is open to the public. | This year marks the laboratory's thirty-fifth anniversary.
+E: Câu cuối của chỉ dẫn đường → phòng thí nghiệm là cửa tiếp theo bên phải.
+V: Phòng thí nghiệm là cửa kế tiếp bên phải.
+
+@SET 135-138
+P: Mapleglen University — Master of Business Administration
+P: At Mapleglen University, we understand that December is a [135] time of year for undergraduates. That is why we are giving you extra time to submit your application for our Master of Business Administration (MBA) program. We have extended our initial deadline to December 31. [136] for admission to the March semester, please ensure that we receive your official undergraduate transcripts by the same date. Please contact our admissions department at apply@mapleglen.edu if you have any questions [137] the MBA program requirements. [138]
+@135
+O: cold | long | busy | sure
+E: Lý do gia hạn nộp hồ sơ → tháng 12 là thời điểm bận rộn.
+V: Chúng tôi hiểu tháng Mười Hai là thời điểm bận rộn với sinh viên đại học.
+@136
+O: Being considered | To be considered | Having been considered | Considering
+E: Chỉ mục đích "Để được xét tuyển..." → To be considered.
+V: Để được xét tuyển vào học kỳ tháng Ba, hãy đảm bảo chúng tôi nhận được bảng điểm trước ngày đó.
+@137
+O: between | after | except | regarding
+E: "questions regarding the requirements" = câu hỏi về yêu cầu chương trình.
+V: Vui lòng liên hệ phòng tuyển sinh nếu có câu hỏi về yêu cầu của chương trình MBA.
+@138
+O: We look forward to reading your application. | Undergraduate programs frequently require personal statements. | We have added a course in public health. | A record number of prospective students have applied.
+E: Câu kết thông báo mời nộp hồ sơ → mong được đọc hồ sơ của bạn.
+V: Chúng tôi mong được đọc hồ sơ của bạn.
+
+@SET 139-142
+P: To: Senior executive staff · From: Seok Kang · Date: 15 September · Subject: App update · Attachment: App_specs; Press_release
+P: As you all know, to coincide with the upcoming launch of the restaurant's new menu, we have made several changes to our mobile app. [139], we have corrected several issues with the previous version. [140] I am delighted to report that our focus group members gave the redesigned app great reviews. In particular, [141] commented on how simple it is to use the different features. I have attached the app's specifications and a draft of the press release to this e-mail. If you have any questions or suggestions, please let me know by 17 September. The official launch for the app and menu [142] on Thursday, 25 September.
+@139
+O: After all | In any case | On the contrary | Most significantly
+E: Nêu thay đổi quan trọng nhất trong số các thay đổi → Most significantly.
+V: Quan trọng nhất, chúng tôi đã sửa một số lỗi của phiên bản trước.
+@140
+O: I hope to have an update soon concerning the new location. | Among these problems was a tendency for the screen to freeze. | Many restaurant apps now include online ordering. | The new items will be added to the menu next month.
+E: Nối tiếp "corrected several issues" → nêu ví dụ lỗi: màn hình hay bị đơ.
+V: Trong số các lỗi đó có tình trạng màn hình hay bị treo.
+@141
+O: we | you | they | none
+E: "they" thay cho "focus group members" vừa nhắc.
+V: Đặc biệt, họ nhận xét các tính năng rất dễ sử dụng.
+@142
+O: has been announced | will be announced | announcing | announces
+E: Ngày 25/9 là tương lai (e-mail viết 15/9) → will be announced.
+V: Việc ra mắt chính thức ứng dụng và thực đơn sẽ được công bố vào thứ Năm 25/9.
+
+@SET 143-146
+P: Let me disclose up front that I received a free Tipti PX200 digital camera in exchange for this post. [143], I never hesitate to share my candid opinion, even when I receive free cameras and equipment. [144] The Tipti PX200 is intended for video bloggers and online content creators, but it is unsuitable for filmmakers needing a greater range of features. This is an important [145]. If you are looking for a compact camera that makes it [146] to post short videos online, this is an excellent option for the price.
+P: —Sonja Stanberry
+@143
+O: In fact | However | Therefore | To the contrary
+E: Nhận máy miễn phí, "tuy nhiên" vẫn nói thật → However.
+V: Tuy vậy, tôi không bao giờ ngần ngại chia sẻ ý kiến thẳng thắn.
+@144
+O: I am always honest when I review a product. | I am curious about other similarly sized cameras. | Many people take photographs with their phones. | Publishers also regularly offer free books to reviewers.
+E: Nhấn mạnh tính trung thực khi đánh giá, nối với câu trước.
+V: Tôi luôn trung thực khi đánh giá sản phẩm.
+@145
+O: event | policy | credential | distinction
+E: Phân biệt đối tượng (vlogger vs nhà làm phim) → an important distinction.
+V: Đây là một sự phân biệt quan trọng.
+@146
+O: easy | ease | easing | to ease
+E: "make it + adj + to V" → makes it easy to post.
+V: Nếu bạn tìm máy ảnh nhỏ gọn giúp đăng video ngắn dễ dàng, đây là lựa chọn tuyệt vời.
+
+@SET 147-148
+P: To: All Staff · From: Karina Rybak, Marketing Dept. · Date: 2 February · Subject: Information
+P: As some of you know, Sun-Yi Pak is transferring to our Seoul office. Her going-away party will take place at 3:00 P.M. on 21 February in the second-floor conference room. Please reply to this e-mail by 16 February to let me know if you plan to attend. The company will provide pizza and cake, and we want to make sure that there is enough food for everyone. I hope to see you there to celebrate Sun-Yi!
+@147
+Q: What is the purpose of the e-mail?
+O: To ask for help in planning a conference | To introduce a new employee | To invite staff to a social event | To announce the opening of the Seoul office
+E: Mời dự tiệc chia tay Sun-Yi → sự kiện giao lưu.
+V: Mục đích e-mail? → Mời nhân viên dự một buổi giao lưu.
+@148
+Q: According to the e-mail, what should staff members do by February 16?
+O: Make transfer requests | E-mail Ms. Rybak | Sign a card | Submit catering orders
+E: "Please reply to this e-mail by 16 February" → trả lời e-mail cho bà Rybak.
+V: Nhân viên cần làm gì trước 16/2? → Gửi e-mail cho bà Rybak.
+
+@SET 149-150
+P: Johan's Power Washing — Serving the Meadowbrook community for over 25 years!
+P: Power washing beautifies your home and helps maintain the integrity of your structure!
+P: The services we offer include: • Power washing of siding, porches, decks, and more • Gutter cleaning and brightening • Concrete scrubbing and sealing • Window washing
+P: Johan G. Matey · 506-555-0193 · www.johanspowerwashing.ca
+P: Call now for a free estimate or to schedule a cleaning.
+@149
+Q: What is the purpose of the flyer?
+O: To advertise a local business | To announce a community meeting | To request feedback on a company's services | To notify residents about home maintenance regulations
+E: Tờ rơi giới thiệu dịch vụ rửa áp lực ở cộng đồng Meadowbrook → quảng cáo doanh nghiệp địa phương.
+V: Mục đích tờ rơi? → Quảng cáo một doanh nghiệp địa phương.
+@150
+Q: What information is NOT included in the flyer?
+O: A Web address | A list of services | A phone number | A mailing address
+E: Có web, danh sách dịch vụ, số điện thoại; không có địa chỉ gửi thư.
+V: Thông tin nào KHÔNG có? → Địa chỉ gửi thư.
+
+@SET 151-152
+P: Mei Kim (10:02 A.M.): Hi, Stan. Do you have lunch plans?
+P: Stan Snyder (10:05 A.M.): I was just going to grab a sandwich from the company cafe and eat at my desk. Why do you ask?
+P: Mei Kim (10:06 A.M.): How about joining me at the Sunny Owl Restaurant? I'd love to talk to you about the McMillan project before we meet with the client this afternoon.
+P: Stan Snyder (10:09 A.M.): That's a good idea. I have some questions too—about the project's budget. Maybe we should ask Maria Trujillo to join us as well?
+P: Mei Kim (10:10 A.M.): I'll handle it. Shall we meet in the lobby at 11:45?
+P: Stan Snyder (10:11 A.M.): That's perfect. I'll see you then.
+@151
+Q: What is most likely true about Ms. Trujillo?
+O: She is Mr. Snyder's and Ms. Kim's supervisor. | She eats lunch regularly at the company café. | She has information about a project's budget. | She is unable to meet with the client in the afternoon.
+E: Stan có câu hỏi về ngân sách → đề nghị mời Maria → bà nắm thông tin ngân sách.
+V: Điều gì nhiều khả năng đúng về bà Trujillo? → Bà có thông tin về ngân sách dự án.
+@152
+Q: At 10:10 A.M., what does Ms. Kim most likely mean when she writes, "I'll handle it"?
+O: She is on her way to the client's office. | She will invite a colleague to lunch. | She will ask the Sunny Owl Restaurant to deliver some food. | She remembered something she should bring to the client meeting.
+E: Trả lời đề nghị mời Maria Trujillo → bà Kim sẽ mời đồng nghiệp.
+V: "Tôi sẽ lo việc đó" nghĩa là gì? → Bà sẽ mời một đồng nghiệp đi ăn trưa.
+
+@SET 153-154
+P: Welcome to the Westover Zoo!
+P: • Admission tickets are required for all visitors, including infants. Tickets may be printed or presented electronically.
+P: • Your ticket is good only on the date indicated. Exchanges may be requested up to 24 hours before the date on your ticket. For exchanges and other information, visit our Web site, westoverzoo.org.
+P: • Our parking area is free but fills quickly. We encourage visitors to take public transportation. Buses on both the orange and the blue routes stop at the zoo entrance. During the summer months, extra buses run on these routes to accommodate visitors.
+@153
+Q: What is NOT indicated about the Westover Zoo?
+O: Children visiting the zoo are required to have tickets. | The zoo is open only in the summer months. | The zoo has a Web site. | Visitors to the zoo may use paper or electronic tickets.
+E: Chỉ nói mùa hè có thêm xe buýt, không nói chỉ mở cửa mùa hè.
+V: Điều gì KHÔNG được nêu? → Sở thú chỉ mở vào mùa hè.
+@154
+Q: What is mentioned about transportation in the notice?
+O: Visitors must pay an additional fee to park at the zoo. | Visitors may ride public buses for free. | There is limited parking available for visitors. | There is a taxi stand for visitors at the zoo entrance.
+E: "parking area is free but fills quickly" → chỗ đỗ hạn chế.
+V: Thông báo nói gì về đi lại? → Chỗ đỗ xe có hạn.
+
+@SET 155-157
+P: Construction Projects Planned
+P: HILLSDALE (July 7)—To accommodate Hillsdale's ever-growing population, the town council announced on Thursday that two major construction projects are planned.
+P: The first project is the construction of a new commercial area at the south end of town, since the downtown commercial district has no room to expand. [1] One section of the area will be dedicated exclusively to restaurants and small stores, while the other will be reserved for office space. [2]
+P: The second project will build residential housing on a large empty lot at the south end. [3] The new residential area and the new commercial area will be connected by a park with paved pathways.
+P: City planners hope both projects will begin within the next month, with businesses and residents moving in late next year. [4]
+@155
+Q: What is suggested about the town of Hillsdale?
+O: It has no restaurants downtown. | It is bordered by a large park on its south side. | It needs more housing. | It has undergone much construction in recent years.
+E: Dân số ngày càng tăng → xây khu dân cư mới → cần thêm nhà ở.
+V: Điều gì được ngụ ý về Hillsdale? → Thị trấn cần thêm nhà ở.
+@156
+Q: What is indicated about the proposed commercial area?
+O: It will be within walking distance of the new homes. | It will cost less to build than the new residential area. | It will be built after the new housing is finished. | It will be built on land currently used as a park.
+E: Hai khu nối với nhau bằng công viên có lối đi lát → có thể đi bộ.
+V: Điều gì được nêu về khu thương mại? → Nằm trong khoảng cách đi bộ từ khu nhà mới.
+@157
+Q: In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "This area will include apartments as well as single-family homes."
+O: [1] | [2] | [3] | [4]
+E: "This area" có căn hộ và nhà riêng → khu dân cư, ngay sau câu về dự án nhà ở [3].
+V: Câu "Khu này sẽ gồm cả căn hộ lẫn nhà riêng" → vị trí [3].
+
+@SET 158-160
+P: Mirei Hair Care — a Japanese subsidiary of Khalinde Global Cosmetics, Inc.
+P: Investment Options for Mirei Hair Care (Option — Estimated Cost — Main Benefit)
+P: 1. Construct bigger manufacturing facility — ¥418 million — Larger production capacity
+P: 2. Increase advertising budget — ¥210 million — Better brand awareness
+P: 3. Buy out leading competitor — ¥180 million — Reduced competition
+P: 4. Expand distribution — ¥148 million — Increased sales
+P: 5. Redesign packaging — ¥129 million — Lower per-item cost
+@158
+Q: For whom is the information most likely intended?
+O: Individuals who invest in the hair-care industry | Researchers who develop cosmetics | The executives who lead an international company | The customers who buy Mirei Hair Care products
+E: Các phương án đầu tư nội bộ của công ty con → dành cho lãnh đạo tập đoàn đa quốc gia.
+V: Thông tin dành cho ai? → Lãnh đạo một công ty quốc tế.
+@159
+Q: What strategy is proposed to make the company more widely known by the public?
+O: Option 2 | Option 3 | Option 4 | Option 5
+E: "Better brand awareness" = tăng nhận diện thương hiệu → Option 2.
+V: Chiến lược nào giúp công ty được biết đến rộng rãi hơn? → Phương án 2.
+@160
+Q: What is NOT listed as a potential benefit?
+O: Increased production capability | Fewer job vacancies | Lower costs | Higher sales
+E: Không có lợi ích nào về vị trí tuyển dụng.
+V: Lợi ích nào KHÔNG được liệt kê? → Ít vị trí trống hơn.
+
+@SET 161-163
+P: https://www.barbadosairlines.com/baggage — Barbados Airlines Baggage Policies
+P: All Barbados Airlines passengers may bring one personal item (for example, a handbag or laptop bag) into the cabin with them. [1] Personal items must fit under the seat; therefore, they cannot be larger than 45 × 35 × 20 centimetres. Child safety seats do not count toward a passenger's personal item allowance. [2]
+P: For a fee of €20, a passenger may take on board a carry-on item such as a suitcase or duffel bag. To fit in the overhead storage compartment, carry-on items must not exceed 56 × 36 × 23 centimetres, including handles, straps, and wheels. Any carry-on item larger than these dimensions will be checked into the baggage hold and will incur a fee of €50.
+P: [3] With special permission, oversized items like sporting equipment and musical instruments can be taken into the cabin as carry-on items. [4]
+@161
+Q: According to the policy, what is considered a personal item?
+O: A purse | A guitar | A large suitcase | A child seat
+E: Ví dụ vật dụng cá nhân: "a handbag" = túi xách (purse).
+V: Vật dụng cá nhân là gì? → Một chiếc túi xách.
+@162
+Q: What is indicated about carry-on items?
+O: They are free for all passengers. | They have a maximum allowable size. | They cannot have wheels. | They do not include sporting equipment.
+E: "must not exceed 56 × 36 × 23 centimetres" → có kích thước tối đa.
+V: Điều gì được nêu về hành lý xách tay? → Có giới hạn kích thước tối đa.
+@163
+Q: In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "Before bringing large items like these on board, please contact a customer service representative."
+O: [1] | [2] | [3] | [4]
+E: "large items like these" chỉ dụng cụ thể thao, nhạc cụ ngay trước [4].
+V: Câu "Trước khi mang đồ lớn như vậy lên máy bay, hãy liên hệ nhân viên" → vị trí [4].
+
+@SET 164-167
+P: Madson Industrial Supply Virtual Staff Event — 11 April, 7 to 10 P.M.
+P: Calling all Madson Industrial Supply employees! This year's staff gathering features a new twist: an online trivia competition to test your knowledge of popular culture, sports, and entertainment. To foster company-wide collaboration, employees based in the London and Glasgow offices will sign into the Z-Hype room from their homes and be combined into virtual teams for this friendly competition.
+P: Our virtual trivia night will last roughly two hours. Day passes to Good Stuff Theme Park in Manchester will be awarded to the winning team. Once the trivia competition has finished, we will keep the Z-Hype room open for another hour so that employees can mingle.
+P: In addition to the trivia competition, we are excited to feature two contests that are old favourites: an award for the employee wearing the finest festive attire and an award for the most creative Z-Hype virtual background. We've seen many people work from a virtual beach, but how about from a famous World Heritage site or an extraterrestrial universe? Remember last year when Gerard Baxter sported a white tuxedo while phoning in from the rings of Saturn? Use your imagination to come up with something unexpected! Each prize winner will receive a gift card for a meal at Sondra's Grill.
+P: If you plan to join the fun, please complete the questionnaire on the company Web site by 28 March. Friends and family are welcome to participate. We look forward to seeing you there!
+@164
+Q: What is indicated about the staff event?
+O: It will last for one hour. | It will be held in the London office. | It will be open only to employees. | It will take place on April 11.
+E: Tiêu đề: "11 April, 7 to 10 P.M." (C) sai: bạn bè, gia đình được tham gia.
+V: Điều gì được nêu về sự kiện? → Diễn ra ngày 11/4.
+@165
+Q: What do the event's three competitions have in common?
+O: They require participants to join a team. | They award prizes to the winners. | They involve responding to trivia questions. | They have been featured at previous staff events.
+E: Đố vui: vé công viên; trang phục & phông nền: phiếu ăn → đều có giải thưởng. (D) sai: đố vui là mới.
+V: Ba cuộc thi có điểm chung gì? → Đều trao giải cho người thắng.
+@166
+Q: Why does the invitation mention Mr. Baxter?
+O: To introduce a new leader | To address an attendee's concerns | To give an example of how people have participated in the past | To announce a longtime employee's retirement
+E: Năm ngoái ông mặc tuxedo với phông nền sao Thổ → ví dụ cách tham gia trước đây.
+V: Vì sao nhắc đến ông Baxter? → Để nêu ví dụ cách mọi người từng tham gia.
+@167
+Q: What most likely is Z-Hype?
+O: A video conferencing platform | An amusement park | An e-mail service | An online survey company
+E: Đăng nhập "Z-Hype room" từ nhà, có "virtual background" → nền tảng họp trực tuyến.
+V: Z-Hype nhiều khả năng là gì? → Nền tảng hội nghị trực tuyến.
+
+@SET 168-171
+P: Grotel Corporation — EVENT SPEAKER AGREEMENT
+P: This agreement is between Grotel Corporation and Jack Kolman (Event Speaker). The parties agree that the Event Speaker shall deliver a speech lasting 60 minutes for the following:
+P: Name: Annual Employee Recognition and Honors · Date and Time: September 12, 7:00–8:00 P.M. · Location: Millar Conference Hall
+P: 1. Compensation and Expenses. Upon fulfillment of the agreement, Grotel Corporation agrees to pay the Event Speaker a fee of $1,250. Grotel Corporation will reimburse the Event Speaker for lodging and transportation up to $500, provided that original receipts are submitted.
+P: 2. Equipment. Grotel Corporation will provide the Event Speaker with the following equipment: projector, large screen, Internet connection, microphone. (Please see accompanying document for specific information.)
+P: 3. Cancellation. Either party may cancel the agreement without obligation to the other as long as written notice of intent to cancel is provided at least 30 days before the date of the event.
+P: Event Speaker Signature: Jack Kolman · Date: June 4 — Grotel Corporation Representative: Ezra Tan · Date: June 2
+@168
+Q: For what type of event has Mr. Kolman most likely been hired?
+O: An academic conference | An industry trade show | An awards ceremony | A corporate training workshop
+E: "Annual Employee Recognition and Honors" → lễ vinh danh/trao giải.
+V: Ông Kolman được mời cho sự kiện nào? → Một lễ trao giải.
+@169
+Q: What is indicated about the payment Mr. Kolman will receive?
+O: It will be deposited directly to his bank. | It will be issued to him in advance. | It may be increased if the event takes longer than an hour. | It may include transportation costs.
+E: Hoàn tiền ăn ở và đi lại tới $500 → có thể gồm chi phí đi lại.
+V: Điều gì được nêu về khoản thanh toán? → Có thể bao gồm chi phí đi lại.
+@170
+Q: What information is included with the contract?
+O: Details about equipment that will be provided | Instructions for submitting original receipts | Driving directions to the venue | An agenda for the event
+E: "Please see accompanying document for specific information" về thiết bị.
+V: Thông tin nào kèm theo hợp đồng? → Chi tiết về thiết bị được cung cấp.
+@171
+Q: What is indicated about an event cancellation?
+O: It may incur an administrative fee. | It may be announced by phone. | It will not be accepted unless a valid reason is provided. | It will not be permitted if the event is two weeks away.
+E: Phải báo hủy bằng văn bản ít nhất 30 ngày → còn 2 tuần thì không được hủy.
+V: Điều gì được nêu về việc hủy? → Không được hủy nếu chỉ còn hai tuần.
+
+@SET 172-175
+P: Brett Tennison (8:16 A.M.): Hi, Lianne and Shruthi. Did you two get the e-mail I sent yesterday?
+P: Lianne Gammon (8:17 A.M.): About the company video you want to make?
+P: Brett Tennison (8:18 A.M.): Yes. People want to feel a personal connection to the companies they work with. A video could help potential clients relate better to our team and generate business.
+P: Shruthi Mehta (8:19 A.M.): I drafted an e-mail in response, but I haven't sent it yet. I wanted to go over it in my mind before sharing.
+P: Lianne Gammon (8:20 A.M.): I like the idea. We'll have to be creative to get people interested, though.
+P: Shruthi Mehta (8:21 A.M.): I'm not convinced that a video about us is a good idea. I just work at my computer all day. Who would want to watch that?
+P: Brett Tennison (8:22 A.M.): That's why I asked for input. We'll want the video to show our personalities as well as what it is that we do. We can hire professionals to edit it. But let's first decide how we want it to be structured and then record it ourselves.
+P: Lianne Gammon (8:23 A.M.): Why don't we make a few—so that we can reach different audiences? How about a short one to use as a paid ad and a longer one to post on our Web site?
+@172
+Q: Why does Mr. Tennison want to make a video?
+O: To generate new business | To highlight an innovative product | To train employees in a new process | To announce a change in leadership
+E: "help potential clients relate better to our team and generate business".
+V: Vì sao ông Tennison muốn làm video? → Để có thêm khách hàng mới.
+@173
+Q: Why did Ms. Mehta not respond to an e-mail?
+O: She needed more time to think about it. | She was too busy with other work. | She believed her input was not needed. | She misunderstood the contents of the e-mail.
+E: "I wanted to go over it in my mind before sharing" → cần thêm thời gian suy nghĩ.
+V: Vì sao bà Mehta chưa trả lời? → Bà cần thêm thời gian suy nghĩ.
+@174
+Q: At 8:21 A.M., what does Ms. Mehta imply when she writes, "I just work at my computer all day"?
+O: She is not satisfied with her job. | She is not qualified to assist potential clients. | She has very few work responsibilities. | She thinks a video about her job would be boring.
+E: "Who would want to watch that?" → video về công việc của bà sẽ nhàm chán.
+V: Bà Mehta ngụ ý gì? → Video về công việc của bà sẽ nhàm chán.
+@175
+Q: What does Ms. Gammon suggest the writers do with a video?
+O: Edit it in the office | Add original music to it | Make multiple versions of it | Include a company history in it
+E: "Why don't we make a few... a short one... and a longer one" → nhiều phiên bản.
+V: Bà Gammon đề xuất gì? → Làm nhiều phiên bản video.
+
+@SET 176-180
+P: Coming soon from Meridian Press! — A Life in the Spotlight: The True Story of Ibra Maalim, by Helena Mackay
+P: A Life in the Spotlight is the first biography of Ibra Maalim, who created some of the most memorable characters on the big screen. The son of a politician and a newspaper reporter, Mr. Maalim had originally planned to be an archaeologist. While he was a university student, he had a chance encounter with the director Nina Chen, who cast Mr. Maalim in a small role in her film The Winds of Sorrento. He quickly rose to fame. Over the next 30 years, Mr. Maalim became a household name, regularly appearing in motion pictures in Britain and the United States.
+P: Ms. Mackay is known for giving balanced, objective views of her numerous biographical subjects, and A Life in the Spotlight is no exception. She sheds light on previously unknown details of Mr. Maalim's life, gathered from extensive interviews with his longtime agent. Written in straightforward and accessible prose by an award-winning author, this book explores Mr. Maalim's life beginning with his childhood in India. It is sure to inform and entertain all of his fans.
+P: ---
+P: A must-read for Maalim fans!
+P: As a longtime fan of Ibra Maalim, I was looking forward to reading A Life in the Spotlight. I was not disappointed. Mackay paints a fascinating portrait of this enigmatic figure. There are dozens of interesting anecdotes about his life on and off set, most of which were told to Mackay in interviews with Alidia Lugo, who knew Maalim well. Mackay reveals Maalim's strengths and shortcomings, making the book more credible.
+P: I only have two complaints. The book says almost nothing about his childhood years or his relationships with his fellow University of Leeds students. I also wish there were more than two photographs, especially considering how much Maalim's reputation was based on his photogenic qualities.
+P: — Salvador Guerrero
+@176
+Q: What is Mr. Maalim most famous for doing?
+O: Making archaeological discoveries | Writing fictional books | Being a politician | Acting in films
+E: Tạo nên nhân vật đáng nhớ trên màn ảnh, đóng phim ở Anh và Mỹ → diễn viên.
+V: Ông Maalim nổi tiếng nhất vì điều gì? → Đóng phim.
+@177
+Q: What does the advertisement indicate about Ms. Mackay?
+O: She interviewed Mr. Maalim several times. | She has written many biographies. | She worked as a newspaper reporter. | She has collaborated on projects with Ms. Chen.
+E: "her numerous biographical subjects" → bà đã viết nhiều tiểu sử.
+V: Quảng cáo nói gì về bà Mackay? → Bà đã viết nhiều cuốn tiểu sử.
+@178
+Q: In the advertisement, the word "accessible" in paragraph 2, line 4, is closest in meaning to
+O: understandable | open | popular | fashionable
+E: "straightforward and accessible prose" = văn phong dễ hiểu.
+V: "accessible" gần nghĩa nhất với → understandable (dễ hiểu).
+@179
+Q: How most likely did Ms. Lugo know Mr. Maalim?
+O: She was his university classmate. | She was his childhood friend. | She was his agent. | She was his favorite director.
+E: Quảng cáo: thông tin từ phỏng vấn người đại diện lâu năm; bài review: phỏng vấn Alidia Lugo → bà là người đại diện.
+V: Bà Lugo quen ông Maalim thế nào? → Bà là người đại diện của ông.
+@180
+Q: According to the review, what is one problem with A Life in the Spotlight?
+O: It does not have enough photographs. | It has not won any awards. | It is too expensive. | It repeats too many well-known anecdotes.
+E: "I also wish there were more than two photographs".
+V: Một vấn đề của cuốn sách? → Không đủ ảnh.
+
+@SET 181-185
+P: Big Strike Lanes — 20 Fortune Way, Glasgow, G41 4LM · (0141) 496 0184
+P: The excitement is all around you at Big Strike Lanes! Bring your family and friends to bowl, play video games, try out our unique virtual-reality station, and savour delicious meals at our own restaurant. With 18 bowling lanes, state-of-the-art gaming consoles, and award-winning food, Big Strike Lanes has something for everyone.
+P: Visit us for one of our deals today; they will not be available after 31 May!
+P: Gold Deal: Enjoy one hour of bowling and a £25 gaming credit. A £40 value for only £30!
+P: Platinum Deal: Enjoy two hours of bowling and two virtual-reality experiences. A £50 value for only £40!
+P: ---
+P: Big Strike Lanes: Plenty To Enjoy — 16 May
+P: I was very sad when Freeside Bowling shut its doors last year. Rustic, quaint, and run by the same family for three generations, it had the type of charm that only an old establishment can provide. I have many happy memories of good times there.
+P: Then Big Strike Lanes opened a few months ago, and I wondered how it would compare. A few friends and I decided to visit and take advantage of a promotional offer, and I'm happy to say that our experience was better than expected. The bowling was great, and I really enjoyed the virtual reality, which I had never tried before.
+P: At the restaurant, our servers were friendly, and the food was delicious. My only criticism of the place is the location. Big Strike Lanes is situated in a large shopping centre next to a busy motorway, so the surroundings are not exactly inviting.
+P: —Sophie Shaw
+@181
+Q: What can customers do at Big Strike Lanes?
+O: Purchase movies | Eat on-site | Take bowling lessons | Reserve the site for parties
+E: "savour delicious meals at our own restaurant" → ăn tại chỗ.
+V: Khách có thể làm gì? → Ăn uống tại chỗ.
+@182
+Q: According to the advertisement, what will happen on May 31?
+O: A price reduction will end. | A review will be posted online. | A special menu will become available. | A game arcade will open.
+E: Các gói ưu đãi "will not be available after 31 May".
+V: Điều gì xảy ra ngày 31/5? → Chương trình giảm giá kết thúc.
+@183
+Q: What does Ms. Shaw suggest in her review?
+O: She has participated in virtual reality experiences before. | She prefers modern buildings to older ones. | She regrets that an entertainment business closed. | She used to work in a restaurant as a server.
+E: "I was very sad when Freeside Bowling shut its doors".
+V: Bà Shaw ngụ ý gì? → Bà tiếc vì một cơ sở giải trí đóng cửa.
+@184
+Q: How much did Ms. Shaw pay for entertainment activities?
+O: £25 | £30 | £40 | £50
+E: Bà dùng ưu đãi và chơi thực tế ảo → gói Platinum (bowling + 2 lượt VR) giá £40.
+V: Bà Shaw trả bao nhiêu? → £40.
+@185
+Q: In the review, the word "situated" in paragraph 3, line 2, is closest in meaning to
+O: established | arranged | parked | positioned
+E: "is situated in a large shopping centre" = nằm ở, được đặt ở.
+V: "situated" gần nghĩa nhất với → positioned (được đặt ở).
+
+@SET 186-190
+P: Minutes of the Special Meeting of the Arlford City Council — 14 January
+P: 1. Call to Order: Mayor Tremblay called the meeting to order at 6:30 P.M. All members were present.
+P: 2. Vote Taken on Resolution No. 2023-167B: The council approved a resolution to earmark $1.5 million for costs related to establishing Winglite Airlines service at the Arlford Regional Airport. The resolution, authorising an adjustment to the Airport Operating Fund, was passed by a vote of 7-0. Winglite Airlines and the city will bear some costs equally. Costs to be split include recruitment and training of additional security and emergency services workers. Other expenses will be covered 100 percent by the city of Arlford. Chief among these is the construction of another lane on Aviation Boulevard to accommodate the expected increase in airport traffic. Work on the boulevard will start immediately so that it will be finished before the airline begins its service.
+P: 3. Adjournment: The meeting was adjourned at 7:25 P.M.
+P: ---
+P: Winglite Airlines to Begin Service from Arlford Regional Airport
+P: ARLFORD (18 March)—Darwin-based carrier Winglite Airlines has announced plans to begin nonstop daily flights between Arlford Regional Airport and Cranton. Winglite Airlines is one of several recent start-ups specialising in flying to smaller markets in Australia that are not served by the main airlines. "We look forward to providing the region's residents with affordable, convenient service to Cranton," stated Savita Grewal, public relations director at Winglite Airlines.
+P: According to Ms. Grewal, the airline has scheduled its inaugural flight from Arlford Regional Airport for 1 August. Initially, Winglite will offer two daily flights to Cranton. Additional destinations are being considered for the future, including Eider Bay and West Linport. A decision regarding added routes is expected by 31 December.
+P: ---
+P: To: oliverp01@roommateroundup.com · From: sgirard@emailcloud.com · Date: 15 July · Subject: Room in downtown Arlford
+P: Hello, Oliver,
+P: I am interested in sharing the apartment you listed on the Roommate Roundup Web site. I'm looking for a fully furnished space with a private bathroom, and I see that yours has all that plus the bonus of reserved parking. At $850, including utilities, the monthly rent is just within my budget. I agree to give you the required security deposit of one month's rent in advance.
+P: I am quiet, easygoing, and reasonably neat. I work as a flight attendant with Winglite Airlines. I have been assigned to the airline's new route out of Arlford that begins next month. I will be in Arlford only half the time and will stay in a hotel near my destination airport for the rest of the week. That means you would have the apartment to yourself much of the time.
+P: I'm currently in Eider Bay but will be back next week. Could we set a time when I can meet you and look at the apartment?
+P: Many thanks, Stuart Girard
+@186
+Q: For what activity will Winglite Airlines and the city of Arlford share expenses?
+O: Extending a runway | Collecting data about airport usage | Improving roads near the airport | Paying for more security personnel
+E: Chi phí chia đôi: tuyển và đào tạo thêm nhân viên an ninh, cứu hộ. Đường thì thành phố trả 100%.
+V: Hãng và thành phố cùng chia chi phí cho việc gì? → Trả lương thêm nhân viên an ninh.
+@187
+Q: What does the article indicate about Winglite Airlines?
+O: It is headed by Ms. Grewal. | It flies to less popular airports. | It has been in operation for many decades. | It currently offers flights from Arlford to several destinations.
+E: "specialising in flying to smaller markets... not served by the main airlines".
+V: Bài báo nói gì về Winglite? → Hãng bay đến các sân bay ít phổ biến hơn.
+@188
+Q: When should the Aviation Boulevard project be completed?
+O: By January 14 | By March 18 | By August 1 | By December 31
+E: Biên bản: đường xong trước khi hãng bắt đầu bay; bài báo: chuyến bay đầu tiên 1/8.
+V: Dự án đường Aviation phải xong khi nào? → Trước ngày 1/8.
+@189
+Q: According to the e-mail, what will Mr. Girard do if he moves into the apartment?
+O: Park his car on the street | Provide his own furniture | Pay a deposit of $850 | Share a bathroom
+E: Đặt cọc một tháng tiền thuê; tiền thuê $850/tháng → cọc $850.
+V: Ông Girard sẽ làm gì nếu chuyển vào? → Đặt cọc $850.
+@190
+Q: Where will Mr. Girard usually stay when he is not in Arlford?
+O: In Darwin | In Cranton | In Eider Bay | In West Linport
+E: Ông bay tuyến mới từ Arlford (chỉ đến Cranton) và ở khách sạn gần sân bay đích → Cranton.
+V: Khi không ở Arlford, ông Girard thường ở đâu? → Ở Cranton.
+
+@SET 191-195
+P: https://forklifttrainingacademy.com/certification — Forklift Operation Training and Certifications
+P: The Forklift Training Academy's one-day courses satisfy all requirements for certification in Canada and the United States. We offer courses for first timers needing initial certification and for experienced operators needing recertification. A passing score on a final examination is required for certification. Certification is valid for three years.
+P: We have recently transitioned from in-person to online courses only, available on mobile devices, tablets, or computers.
+P: Visit our registration page for more information or to sign up. All reservations must be booked and paid for at least three days in advance of the selected course date.
+P: ---
+P: https://forklifttrainingacademy.com/registration — Registration Form
+P: Name: Philippe Durand · Select your preferred course date:
+P: • Certification—Instructor: Mr. Harris / April 4, 8:00 A.M.–4:00 P.M.
+P: • Recertification—Instructor: Ms. Gogh / April 7, 8:30 A.M.–2:30 P.M.
+P: • Certification—Instructor: Ms. Baldwin / April 10, 8:00 A.M.–4:00 P.M.
+P: • Recertification—Instructor: Ms. Baldwin / April 14, 8:30 A.M.–2:30 P.M.
+P: • Certification—Instructor: Mr. Minors / April 21, 8:00 A.M.–4:00 P.M.
+P: ---
+P: Review: Forklift Training Classes — By Julie Dye, May 18
+P: I took the forklift training class for recertification for my job at Able Industries last month. I was concerned about taking the course online; however, it covered all the material from the on-site training that I had for my original certification—and more. It was also great that I did not have to travel to take the course and that I received my recertification that very same day! The trainer, Ms. Gogh, was excellent. She answered all my questions and was attuned to the challenges that forklift operators face. My only recommendation for the Forklift Training Academy is that they offer more variety in course days and times.
+@191
+Q: What is indicated about Forklift Training Academy courses?
+O: They are conducted online. | They take longer than one day. | They require an in-person examination. | They are difficult to pass.
+E: "transitioned from in-person to online courses only".
+V: Điều gì được nêu về khóa học? → Học trực tuyến.
+@192
+Q: What is suggested about Mr. Durand?
+O: He took his course to get a promotion. | He paid for his course at least three days in advance. | His exam scores were posted online. | His certification was about to expire.
+E: Ông đã đăng ký; quy định phải đặt và trả tiền trước ít nhất 3 ngày.
+V: Điều gì được ngụ ý về ông Durand? → Ông đã trả tiền trước ít nhất ba ngày.
+@193
+Q: Who taught the course on April 14?
+O: Mr. Harris | Ms. Gogh | Ms. Baldwin | Mr. Minors
+E: April 14 — Recertification — Ms. Baldwin.
+V: Ai dạy khóa ngày 14/4? → Bà Baldwin.
+@194
+Q: When did Ms. Dye take her course?
+O: On April 4 | On April 7 | On April 10 | On April 21
+E: Học tái chứng nhận tháng trước (tháng 4) với cô Gogh → ngày 7/4.
+V: Bà Dye học khi nào? → Ngày 7/4.
+@195
+Q: What can be concluded about Ms. Dye?
+O: She was unhappy with her training. | She taught an online course. | She writes reviews for a living. | She is an experienced forklift operator.
+E: Học tái chứng nhận — dành cho người đã có kinh nghiệm.
+V: Có thể kết luận gì về bà Dye? → Bà là người lái xe nâng có kinh nghiệm.
+
+@SET 196-200
+P: To: Janice Bledstone <jbledstone@nickbeatsband.com> · From: Michael Cheung <mcheung@stickersbeyours.com> · Date: June 13 · Subject: Nick Beats promotional stickers
+P: Dear Ms. Bledstone:
+P: Congratulations on your remarkable success managing the Nick Beats band. I have a proposal for you. Why not have your group's logo made into bumper stickers, roll stickers, paper stickers, or vinyl stickers?
+P: Stickers, or decals, are a great way to promote your band. They are a very affordable product that you can sell to your audiences. You could also give them away after a show. Whether you want to use stickers as giveaways or to make extra cash, Stickers Be Yours has you covered. Our stickers are waterproof and resist fading. They last a long time and will adhere to any surface. You can choose from hundreds of templates or upload your own artwork. For more information, please call me at 863-555-0128 or visit our Web site.
+P: By the way, I am a personal fan of Matt Grimm. In fact, I play in a band myself, and I try to model my style of playing after his. Please send him my regards, whether or not we do business together.
+P: Sincerely, Michael Cheung
+P: ---
+P: Nick Beats Vinyl Stickers (Item Number — Sticker Name — Description — Retail Price)
+P: 1022 — Signed Drum Set — Matt Grimm's drum set and signature — $1.99
+P: 1028 — Portrait Shots — Collage showing all five musicians — $2.25
+P: 1035 — Tour Bus — The group's famous striped bus — $2.99
+P: 1042 — Album Cover — Cover art from Laurel in Love — $3.45
+P: 1056 — Nick Beats Band — The group's logo and name in flaming colors — $4.99
+P: ---
+P: To: Michael Cheung · From: Janice Bledstone · Date: August 4 · Subject: Reorder
+P: Dear Mr. Cheung,
+P: Thank you again for the outstanding work you did for Nick Beats. Matt Grimm and the other band members love the stickers, which are selling very well. They received the most comments on the group collage. It really came out beautifully, and we appreciate your help with it. Lorraine Farina, who did the original photography, thinks you could have a second career in graphic art!
+P: We still have plenty of them left from our first order, but I do need 500 more of item 1056.
+P: Gratefully, Janice Bledstone
+@196
+Q: What is suggested in the first e-mail about products made by Stickers Be Yours?
+O: They appeal mainly to children. | They cannot be used on surfaces made of brick or concrete. | They are intended solely for advertising purposes. | They remain sticky even in wet weather.
+E: "Our stickers are waterproof... will adhere to any surface" → vẫn dính khi ẩm ướt.
+V: E-mail đầu ngụ ý gì về sản phẩm? → Vẫn dính tốt cả khi trời ẩm ướt.
+@197
+Q: What is most likely true about Mr. Cheung?
+O: He plays the drums. | He manages a band. | He and Mr. Grimm attended the same school. | He met Ms. Bledstone at a Nick Beats performance.
+E: Ông chơi theo phong cách của Matt Grimm; bảng sticker: "Matt Grimm's drum set" → Grimm là tay trống → Cheung chơi trống.
+V: Điều gì nhiều khả năng đúng về ông Cheung? → Ông chơi trống.
+@198
+Q: How much does a sticker that features a vehicle cost?
+O: $2.25 | $2.99 | $3.45 | $4.99
+E: Sticker xe buýt lưu diễn (Tour Bus, 1035) → $2.99.
+V: Sticker có hình phương tiện giá bao nhiêu? → $2.99.
+@199
+Q: What can be concluded about Nick Beats' most popular sticker?
+O: It is given out for free to the audience at Nick Beats concerts. | It will be changed to make Mr. Grimm's portrait bigger. | It was designed with the help of Mr. Cheung. | It features Ms. Farina's signature.
+E: Ảnh ghép nhóm được nhiều bình luận nhất; "we appreciate your help with it" → ông Cheung giúp thiết kế.
+V: Có thể kết luận gì về sticker được ưa chuộng nhất? → Được thiết kế với sự giúp đỡ của ông Cheung.
+@200
+Q: What is indicated about the sticker ordered by Ms. Bledstone?
+O: It is smaller than the other stickers. | It was based on an album cover. | It has been reordered before. | It is the most expensive sticker sold.
+E: Đặt thêm mẫu 1056 — giá $4.99, cao nhất bảng.
+V: Điều gì được nêu về sticker bà Bledstone đặt? → Đây là sticker đắt nhất.
