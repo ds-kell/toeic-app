@@ -6,9 +6,15 @@
 //   nên đọc sai giọng hoặc câm hẳn. → truyền "en" và chọn giọng Mỹ/Anh qua `voice`.
 // - iOS: không cấu hình audio session thì gạt nút im lặng là giọng đọc mất tiếng.
 //   → expo-audio đặt playsInSilentMode (session dùng chung cả app nên áp cho expo-speech luôn).
-import { setAudioModeAsync } from 'expo-audio';
+//
+// Ưu tiên phát file MP3 làm sẵn (scripts/gen-audio.mjs, giọng Kokoro) cho từ vựng + câu ví dụ:
+// không phụ thuộc giọng đọc của máy, không cần cài đặt gì. Chỉ những chữ không có file sẵn
+// (từ tra trong từ điển, sổ tay…) mới dùng TTS của máy.
+import { createAudioPlayer, setAudioModeAsync, type AudioPlayer } from 'expo-audio';
 import * as Speech from 'expo-speech';
 import { Alert, Linking, Platform } from 'react-native';
+import { AUDIO } from '@/data/audio-index';
+import { audioKey } from './audio-key';
 
 export type Accent = 'en-US' | 'en-GB';
 export type SpeechStatus =
@@ -119,10 +125,46 @@ function warnOnce(s: SpeechStatus) {
   ]);
 }
 
+// ---------- File âm thanh làm sẵn ----------
+
+let player: AudioPlayer | null = null;
+
+/** File MP3 làm sẵn cho văn bản này (ưu tiên đúng accent, thiếu thì lấy accent kia). */
+export function findClip(text: string, want: Accent = accent): number | undefined {
+  const k = audioKey(text);
+  const [a, b] = want === 'en-GB' ? ['gb', 'us'] : ['us', 'gb'];
+  return AUDIO[`${a}:${k}`] ?? AUDIO[`${b}:${k}`];
+}
+
+export const hasClip = (text: string) => findClip(text) !== undefined;
+
+function playClip(clip: number, r: number): boolean {
+  try {
+    player ??= createAudioPlayer(null);
+    player.pause();
+    player.replace(clip);
+    // File đọc ở tốc độ tự nhiên; tốc độ "Vừa" (0.9) = 1×
+    player.setPlaybackRate(Math.min(2, Math.max(0.5, r / 0.9)), 'high');
+    player.play();
+    return true;
+  } catch {
+    return false;
+  }
+}
+
 /** Đọc một từ/câu tiếng Anh. Gọi kiểu fire-and-forget từ nút bấm. */
 export async function speak(text: string, rateOverride?: number) {
   const t = text.trim();
   if (!t) return;
+  const r = rateOverride ?? rate;
+
+  const clip = findClip(t);
+  if (clip !== undefined) {
+    if (await Speech.isSpeakingAsync().catch(() => false)) Speech.stop().catch(() => {});
+    if (playClip(clip, r)) return;
+  }
+  player?.pause();
+
   const status = await getSpeechStatus();
   if (status.kind !== 'ok') {
     warnOnce(status);
@@ -133,7 +175,7 @@ export async function speak(text: string, rateOverride?: number) {
   Speech.speak(t, {
     language: Platform.OS === 'android' ? 'en' : accent,
     voice: status.voice?.identifier,
-    rate: rateOverride ?? rate,
+    rate: r,
     onError: () => {
       // Giọng có thể bị gỡ sau khi đã nạp → nạp lại danh sách cho lần sau và báo người dùng
       voices = null;

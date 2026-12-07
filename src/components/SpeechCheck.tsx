@@ -34,6 +34,9 @@ export function SpeechCheck({ accent }: { accent: Accent }) {
 
   return (
     <Card tone={!status || ok ? undefined : 'warn'} style={{ gap: space.sm, padding: space.md }}>
+      <T kind="sub">
+        Từ vựng và câu ví dụ dùng giọng đọc làm sẵn trong app, không cần cài gì. Giọng đọc của máy chỉ dùng cho từ tra trong từ điển và sổ tay:
+      </T>
       <View style={{ flexDirection: 'row', gap: space.sm, alignItems: 'flex-start' }}>
         <Icon name={ok ? 'check' : status ? 'info' : 'speaker'} size={18} color={ok ? c.good : status ? c.warn : c.sub} style={{ marginTop: 1 }} />
         <T kind="sub" style={{ flex: 1 }}>

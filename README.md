@@ -185,6 +185,7 @@ scripts/                 Build Android/iOS, đặt version, sinh dữ liệu + i
 | `src/data/grammar.ts`, `grammar-vi.json` | Tự soạn | Thêm câu vào `questions` hoặc `EXTRA` |
 | `src/data/exam-part5.json`, `exam-vocab.json` | Trích từ đề ETS 2026, Bộ đề TOEIC 2026 và Ms Hoa TOEIC (đề gốc để ở `docs/`, không commit): **chỉ dùng cá nhân** | Sửa `scripts/exam/*.txt`, rồi `node scripts/build-exam.mjs` |
 | `src/data/reading.json` | Bài đọc Part 6/7 trích từ cùng các đề trên: **chỉ dùng cá nhân** | Sửa `scripts/reading/*.txt` (định dạng ghi ở đầu `scripts/build-reading.mjs`), rồi `node scripts/build-reading.mjs` |
+| `assets/audio/{us,gb}/*.mp3`, `src/data/audio-index.ts` | Giọng đọc từ vựng + câu ví dụ, sinh sẵn bằng [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache-2.0), giọng `af_heart` (Mỹ) / `bf_emma` (Anh) | Thêm/sửa từ xong chạy `node scripts/gen-audio.mjs <thư-mục-có-kokoro-js>` (cài trước: `npm i kokoro-js @breezystack/lamejs` ở thư mục riêng). Chỉ sinh file còn thiếu, tự xoá file thừa. **Quên chạy thì từ mới sẽ đọc bằng giọng của máy** |
 | `assets/images/*` | Tự vẽ (SVG) | `node scripts/make-icons.mjs <thư-mục-có-@resvg/resvg-js>` |
 
 ## License
