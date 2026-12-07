@@ -103,6 +103,18 @@ Thư mục `android/` và `ios/` được sinh tự động bằng `expo prebuil
 
 Cần Android Studio (có SDK) và **JDK 17 thường** (Temurin/Zulu). GraalVM lỗi `jlink` (`Module jdk.internal.vm.ci not found`) nên không dùng được.
 
+Trên macOS không cần Android Studio, chỉ cần command-line tools (~3 GB):
+
+```bash
+brew install --cask android-commandlinetools
+export ANDROID_HOME=/opt/homebrew/share/android-commandlinetools
+yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --licenses
+$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager "platform-tools" "platforms;android-37.0" "build-tools;37.0.0" "ndk;27.1.12297006" "cmake;3.22.1"
+export JAVA17_HOME=<đường-dẫn-JDK-17>   # xem: /usr/libexec/java_home -V
+```
+
+Build lần đầu mất khoảng 10 phút.
+
 ```bash
 npm install
 bash scripts/build-android.sh                     # macOS / Linux
