@@ -1,0 +1,518 @@
+#SOURCE ETS 2026 · Test 2
+#KEY DBADAADDBCDABDBBDCBCABCCABBCBBDBDDBABCBDBCACBACADBDBCDACCADDACDCBBACCD
+
+@SET 131-134
+P: Muffin Lady Muffins
+P: One day nearly 160 years ago, Arianna Sweeney brought some of her homemade muffins to the local town square to give to her friends. Everyone loved them! [131], Ms. Sweeney started sharing muffins with anyone who wanted one. [132] After a few months, she became known around town as the Muffin Lady.
+P: Today, Muffin Lady Muffins are made by hand [133] the same original recipes developed by Arianna Sweeney. We are committed to baking Muffin Lady Muffins authentically with only the finest ingredients. We hope you enjoy our delicious [134]!
+@131
+O: Now that | After all | Otherwise | Before long
+E: Mọi người thích bánh → "chẳng bao lâu sau" bà bắt đầu chia cho bất kỳ ai → Before long. "Now that" là liên từ, cần mệnh đề theo sau.
+V: Chẳng bao lâu sau, bà Sweeney bắt đầu chia bánh cho bất kỳ ai muốn.
+@132
+O: With many savory options, muffins are not just for breakfast anymore. | Every week, she baked a new variety to deliver to eager takers. | She would take daily walks with her friends. | Unfortunately, it took nearly three hours to prepare a batch.
+E: Nối giữa "chia bánh cho mọi người" và "sau vài tháng được gọi là Muffin Lady" → mỗi tuần bà nướng loại mới mang tới cho người mong chờ.
+V: Mỗi tuần, bà nướng một loại bánh mới để mang tới cho những người háo hức đón nhận.
+@133
+O: using | used | use | to use
+E: "made by hand using the same original recipes" — V-ing chỉ cách thức (bằng cách dùng).
+V: Ngày nay, bánh Muffin Lady vẫn được làm thủ công theo đúng công thức gốc của Arianna Sweeney.
+@134
+O: creates | created | creatively | creations
+E: Sau tính từ "delicious" cần danh từ → creations (sản phẩm, món bánh).
+V: Chúng tôi mong bạn sẽ thích những chiếc bánh thơm ngon của chúng tôi!
+
+@SET 135-138
+P: Teksheen Supply >> Products >> Natural Hand Soap
+P: Many brands of hand soap contain unnecessary chemicals. For those who [135] a soap with no added artificial substances, Teksheen Supply's natural hand soap is the ideal choice. This unscented soap is packaged in a handy dispenser bottle. [136] patented formula is designed to keep your hands clean yet soft with a mix of natural vitamins and oils. [137] Do you operate a business and want a safe and effective hand soap manufactured through sustainable processes? If so, you may purchase this [138] in bulk at discounted prices. Visit our Ordering page for details.
+@135
+O: prefer | preferring | preferable | preference
+E: Sau đại từ quan hệ "who" cần động từ chia → prefer.
+V: Với những ai thích loại xà phòng không thêm chất nhân tạo, xà phòng rửa tay tự nhiên của Teksheen là lựa chọn lý tưởng.
+@136
+O: Its | Such | Some | None
+E: Cần tính từ sở hữu chỉ xà phòng ("this soap") → Its patented formula.
+V: Công thức được cấp bằng sáng chế của nó giúp tay sạch mà vẫn mềm nhờ hỗn hợp vitamin và dầu tự nhiên.
+@137
+O: Many soaps have a fragrance that is too strong for customers. | Handwashing is essential for workers in the food industry. | Several factors can influence the price of soap products. | All the ingredients are sourced from plants found in the wild.
+E: Tiếp nối ý "vitamin và dầu tự nhiên" → mọi thành phần lấy từ thực vật hoang dã.
+V: Tất cả thành phần đều lấy từ các loài thực vật mọc tự nhiên.
+@138
+O: equipment | fabric | issue | item
+E: Thứ được mua số lượng lớn là sản phẩm xà phòng → item (mặt hàng).
+V: Nếu vậy, bạn có thể mua sỉ mặt hàng này với giá chiết khấu.
+
+@SET 139-142
+P: Moortap Bistro Plans to Close Its Doors
+P: When Rowena Ellison opened the Moortap Bistro in a remote village in the Downland Moors, she wanted to attract customers from larger towns. She [139] an unusual menu of local dishes prepared with less familiar ingredients, all in a beautiful setting. Her plan worked. The [140] became one of the area's most successful venues and remains so now. At this point, though, Ellison says she is ready to close the bistro and retire.
+P: "I've loved every minute of this adventure," says Ellison. "I've been in the restaurant business for almost 50 years. [141] It's such a [142] environment. I'm finally ready to slow down."
+P: Ellison intends to spend more time in her garden. She is searching for a buyer for the bistro.
+@139
+O: offers | offered | will offer | is offering
+E: Kể chuyện lúc mới mở quán (quá khứ: opened, wanted, worked) → offered.
+V: Bà đã đưa ra một thực đơn khác lạ gồm các món địa phương chế biến từ những nguyên liệu ít quen thuộc.
+@140
+O: field | clinic | eatery | theater
+E: Thay cho "the bistro" → eatery (quán ăn).
+V: Quán ăn này đã trở thành một trong những địa điểm thành công nhất vùng.
+@141
+O: I update the menu quarterly based on diners' feedback. | Even so, business has not been good lately. | My parents managed the bistro before I was born. | But the time has come for something new.
+E: Đã làm gần 50 năm, sắp nghỉ hưu → "Nhưng đã đến lúc cho điều mới". (B) sai vì quán vẫn thành công.
+V: Nhưng đã đến lúc dành cho điều gì đó mới.
+@142
+O: fast-paced | comforting | widespread | family-oriented
+E: Câu sau "cuối cùng tôi đã sẵn sàng sống chậm lại" → môi trường nhịp độ nhanh (fast-paced).
+V: Đó là một môi trường có nhịp độ rất nhanh.
+
+@SET 143-146
+P: To: Amelia Sanchez <amelia.sanchez@silvermail.co.uk>
+P: From: Brooks Hunley <b.hunley@carltonamespaving.co.uk>
+P: Date: 10 October · Subject: Follow-up on our recent meeting
+P: Dear Ms. Sanchez,
+P: I am following up on our recent site visit with recommendations for repairing your business's driveway.
+P: As noted during the visit, the current driveway contains several low spots where water collects during heavy rains. We could address this drainage issue in [143] ways. The first would be to patch the low spots with filler. [144], we could remove all of the old asphalt and replace it with a porous material such as crushed gravel. [145] A gravel bed allows rainwater to pass into the underlying soil and be reabsorbed.
+P: Please give me a call [146] it is convenient so that we can talk about next steps.
+P: Brooks Hunley, Carlton Ames Paving
+@143
+O: any | several | much | enough
+E: Danh từ đếm được số nhiều "ways", sau đó liệt kê nhiều cách → several.
+V: Chúng tôi có thể xử lý vấn đề thoát nước này theo một vài cách.
+@144
+O: Likewise | Therefore | Regardless | Alternatively
+E: Đưa ra phương án thứ hai thay thế → Alternatively (hoặc là).
+V: Hoặc là, chúng tôi có thể bỏ toàn bộ lớp nhựa đường cũ và thay bằng vật liệu thấm nước như sỏi nghiền.
+@145
+O: We regularly repair both commercial and private driveways. | This approach is the one we would recommend. | Please consider posting a review on our Web site. | We will provide you with an itemized receipt.
+E: Câu sau giải thích ưu điểm của lớp sỏi → trước đó là lời khuyên chọn phương án này.
+V: Đây là phương án chúng tôi khuyên dùng.
+@146
+O: yet | whenever | until | besides
+E: "whenever it is convenient" = bất cứ khi nào tiện.
+V: Vui lòng gọi cho tôi bất cứ khi nào tiện để chúng ta bàn các bước tiếp theo.
+
+@SET 147-148
+P: Enjoy Radial Tunes on Us!
+P: Congratulations on your purchase of a Gregerson Pro Phone 13. As a special gift, we are offering you a free three-month subscription to Radial Tunes, an extensive digital music library. As a Radial Tunes subscriber, you can access hundreds of songs, music videos, and playlists specially curated by other users. To subscribe, simply complete the following form. You will receive a coupon code via e-mail. To redeem it, visit www.radialtunes.com/signup and enter the code. The code is valid for one-time use only and expires 24 hours after being sent.
+P: Name: Terrence Furuta · E-mail: tfuruta@silkmail.com
+P: Where did you purchase your Gregerson product? PNE Retailers, Winnipeg, Canada
+@147
+Q: What is NOT offered to Radial Tunes subscribers?
+O: Access to a large library of songs | Music playlists posted by subscribers | Music videos | Audio interviews with popular musicians
+E: Có: hàng trăm bài hát, video nhạc, playlist do người dùng tạo. Không nhắc đến phỏng vấn nghệ sĩ.
+V: Điều gì KHÔNG được cung cấp cho người đăng ký? → Phỏng vấn âm thanh với nghệ sĩ nổi tiếng.
+@148
+Q: What is indicated about Mr. Furuta?
+O: He recently moved to Canada. | He could not activate a special service. | He recently bought a Gregerson Pro Phone 13. | He is employed by PNE Retailers.
+E: Phiếu dành cho người vừa mua Gregerson Pro Phone 13, và ông Furuta đã điền phiếu.
+V: Điều gì được nêu về ông Furuta? → Ông vừa mua điện thoại Gregerson Pro Phone 13.
+
+@SET 149-150
+P: MEMO — To: All Staff · From: Jun Heo, Associate Director, Human Resources · Date: March 31 · Re: New business cards
+P: As a result of our merger with Frantum Corporation, printed business cards for all Ketola Enterprises employees will be replaced. All employees should receive the new business cards by May 1. Please stop distributing the old business cards when the new cards are delivered. The new cards will feature the new corporate name (yet to be revealed) and our exciting new logo. The new cards will be printed on a higher-quality paper stock, as many of you requested.
+P: If your new business cards are not delivered to your desk by May 1, please contact me directly at extension 2933.
+@149
+Q: What prompted the need for the memo?
+O: A recent increase in remote work | A change in a company's name | A series of printing errors | A complaint about paper quality
+E: Sáp nhập → danh thiếp mới có "the new corporate name" → công ty đổi tên.
+V: Điều gì dẫn đến bản ghi nhớ? → Công ty đổi tên.
+@150
+Q: What is suggested about the new business cards?
+O: They will be issued only to full-time employees. | They will be mailed to employees' homes. | They will be printed during the month of April. | They will include the original Frantum Corporation logo.
+E: Memo ngày 31/3, danh thiếp đến tay nhân viên trước 1/5 → được in trong tháng 4. (B) sai: giao đến bàn làm việc.
+V: Có thể suy ra gì về danh thiếp mới? → Chúng sẽ được in trong tháng 4.
+
+@SET 151-152
+P: Priya Begani [9:02 A.M.]: Hi, Jared. Could you tell me the date of the management skills workshop you're leading?
+P: Jared Oxley [9:03 A.M.]: Thursday, September 4. It will take up most of the day. Are you still planning to come?
+P: Priya Begani [9:05 A.M.]: I wouldn't miss it! I only asked because I'm trying to decide when to schedule an accounting department meeting during that week, and the only days I'll be in the office are September 2, 3, and 4. After that, I won't be back until September 15, which would be too late.
+P: Jared Oxley [9:06 A.M.]: Don't forget that the office will be closed on the morning of September 2 for maintenance work. The crew is supposed to be finished by noon, but you never know.
+P: Priya Begani [9:07 A.M.]: Oh, right. The last time they did maintenance work, the office ended up being closed all day. That leaves only one sure date for that accounting meeting then. Thanks for reminding me.
+P: Jared Oxley [9:08 A.M.]: No problem. By the way, a few of us are getting together at Ayala's Bistro after work today. Would you like to join us?
+P: Priya Begani [9:09 A.M.]: I can't—I have a doctor's appointment after work. I'll go next time!
+@151
+Q: At 9:05 A.M., what does Ms. Begani imply when she writes, "I wouldn't miss it"?
+O: She will be present at an upcoming workshop. | The accounting meeting is extremely important. | A social event after work promises to be fun. | She does not expect Mr. Oxley to return a document he borrowed.
+E: Trả lời câu "Chị vẫn định đến chứ?" (hội thảo) → "Tôi không bỏ lỡ đâu" = chắc chắn sẽ tham dự.
+V: Lúc 9:05, bà Begani ngụ ý gì khi viết "Tôi sẽ không bỏ lỡ đâu"? → Bà sẽ có mặt tại buổi hội thảo sắp tới.
+@152
+Q: When most likely will Ms. Begani meet with the accounting department?
+O: On September 2 | On September 3 | On September 4 | On September 15
+E: Ngày 2 văn phòng có thể đóng cả ngày, ngày 4 có hội thảo gần hết ngày, ngày 15 quá muộn → chỉ còn ngày 3.
+V: Bà Begani nhiều khả năng họp với phòng kế toán khi nào? → Ngày 3/9.
+
+@SET 153-155
+P: To: Kele Tso <k.tso@faeberelectric.com>
+P: From: Connie Watkins <c.watkins@faeberelectric.com>
+P: Date: May 13 · Subject: RE: Employee handbook
+P: This e-mail is being sent to all employees who have not yet signed the Faeber Electric Employee Handbook acceptance page. Acceptance of the terms is required of all employees and was requested in an e-mail I sent on May 1. Failure to sign the form may result in delayed salary payments.
+P: The Faeber Electric Employee Handbook and the signature page are available at faeberelectric.com/handbook. A chart summarizing the key points in the handbook is also available on that site.
+P: If you have any questions, please contact your manager or reach out directly to me.
+P: Best, Connie Watkins, Human Resources Officer
+@153
+Q: What is the purpose of the e-mail?
+O: To notify Mr. Tso about a Web site address change | To explain how to access an employee payment system | To remind Mr. Tso of the requirement to sign a form | To inform Mr. Tso about a change to his work schedule
+E: Gửi cho nhân viên "who have not yet signed ... acceptance page" → nhắc phải ký.
+V: Mục đích của email là gì? → Nhắc ông Tso về yêu cầu ký một biểu mẫu.
+@154
+Q: What does the e-mail indicate about Ms. Watkins?
+O: She is a new employee at Faeber Electric. | She wrote the Faeber Electric Employee Handbook. | She sent an e-mail to employees on May 1. | She is Mr. Tso's manager.
+E: "was requested in an e-mail I sent on May 1".
+V: Email cho biết gì về bà Watkins? → Bà đã gửi email cho nhân viên vào ngày 1/5.
+@155
+Q: The word "points" in paragraph 2, line 2, is closest in meaning to
+O: details | locations | opinions | stages
+E: "key points in the handbook" = những nội dung chính → details.
+V: Từ "points" gần nghĩa nhất với → details (chi tiết, nội dung).
+
+@SET 156-157
+P: About Our Magazine
+P: CVT Direct is an Australian trade magazine published by Lorne Transportation, the largest freight vehicle corporation in the country. The magazine is sent free upon request to mid- and upper-level managers of dealerships with fleets of 25 or more vehicles for transporting goods nationwide.
+P: To receive a subscription to CVT Direct, send your company mailing address, e-mail, and phone number to cvtsubscription@lornetransportation.com.au. All personally identifiable information will be treated confidentially in accordance with the Lorne privacy statement, which can be found at lornetransportation.com.au. Your personally identifiable information may be used to provide you with additional information about Lorne's products and services.
+@156
+Q: Executives in what industry would most likely read CVT Direct magazine?
+O: Automotive repair | Commercial trucking | Mechanical engineering | Warehouse construction
+E: Gửi cho quản lý các đại lý có đội xe từ 25 chiếc trở lên để chở hàng toàn quốc → vận tải hàng hóa bằng xe tải.
+V: Lãnh đạo ngành nào nhiều khả năng đọc tạp chí CVT Direct? → Vận tải xe tải thương mại.
+@157
+Q: What is one topic the Web page addresses?
+O: Recent changes to a distribution strategy | How subscriber information is used | Requirements for ordering products | Why demand for a publication has increased
+E: Đoạn 2 nói thông tin cá nhân được bảo mật và "may be used to provide you with additional information" → cách dùng thông tin người đăng ký.
+V: Trang web đề cập đến chủ đề nào? → Cách sử dụng thông tin của người đăng ký.
+
+@SET 158-160
+P: Trust Gernack Home with Your Next Remodeling Project!
+P: Gernack Home has proudly provided customized home-renovation solutions in the Nashville area for 30 years. We work with clients on projects of all kinds, no matter how large or small. Our specialties are renovating kitchens and bathrooms, converting basements and garages into recreation rooms or home offices, and building home additions.
+P: We can assure you that Gernack Home installs only products of the highest quality. You will surely join our list of satisfied customers once you see the work done by our team of expert installers.
+P: Call (615) 555-0118 to schedule a visit for a free consultation. Or visit the showroom on our Web site at www.gernackhome.com. While there, take advantage of our latest feature: a virtual home renovation assistant. Our online assistants can help you build a virtual room so that you can take a first look at the renovation of your dreams.
+@158
+Q: What is NOT indicated as a service provided by Gernack Home?
+O: Kitchen renovation | Home-office creation | Patio installation | Home-addition building
+E: Có: cải tạo bếp, phòng tắm, biến tầng hầm/gara thành văn phòng tại nhà, xây phần nhà mở rộng. Không có làm sân hiên (patio).
+V: Dịch vụ nào KHÔNG được nêu? → Lắp đặt sân hiên.
+@159
+Q: The word "assure" in paragraph 2, line 1, is closest in meaning to
+O: advise | promise | comfort | support
+E: "We can assure you that..." = chúng tôi cam đoan → promise.
+V: Từ "assure" gần nghĩa nhất với → promise (cam kết).
+@160
+Q: What is a new offering provided by Gernack Home?
+O: An online showroom | A visualization tool | A photo-sharing page | A mobile app for scheduling visits
+E: "our latest feature: a virtual home renovation assistant ... build a virtual room" → công cụ hình dung (mô phỏng).
+V: Dịch vụ mới của Gernack Home là gì? → Một công cụ mô phỏng trực quan.
+
+@SET 161-163
+P: To: Lauri Woods <lauriwoods@coralmail.com>
+P: From: Customer Service <customerservice@honeycanyonapparel.com>
+P: Date: October 4 · Subject: Thank you
+P: Dear Ms. Woods,
+P: Thank you for your recent purchase! We hope you are enjoying your items. [1] We wanted to take the opportunity to suggest some other items you might like. [2] Please visit honeycanyonapparel.com/wardrobe and enter code RN49X to see a list of suggestions curated especially for you. [3] Among the selections, we have highlighted several sweaters that would look beautiful with the skirt you bought.
+P: And, to thank you for being a Honey Canyon customer for so many years, we are also offering you a 20 percent discount on your next order. [4] Simply place an order within one month to receive the discount.
+P: We look forward to helping you fill your closet with our latest styles!
+P: Sincerely, Customer Service, Honey Canyon Apparel
+@161
+Q: What is one purpose of the e-mail?
+O: To announce that items have been restocked | To process a returned item | To announce a new line of business | To share personalized clothing recommendations
+E: "a list of suggestions curated especially for you" → gợi ý quần áo dành riêng.
+V: Một mục đích của email là gì? → Chia sẻ gợi ý quần áo cá nhân hóa.
+@162
+Q: What is indicated about Ms. Woods?
+O: She is applying for a job at Honey Canyon Apparel. | She has shopped at Honey Canyon Apparel before. | She prefers to wear casual clothing. | She works as a fashion designer.
+E: "for being a Honey Canyon customer for so many years" → đã mua sắm ở đây trước đó.
+V: Điều gì được nêu về bà Woods? → Bà đã từng mua sắm ở Honey Canyon Apparel.
+@163
+Q: In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "This will be automatically applied to your shopping cart when you check out."
+O: [1] | [2] | [3] | [4]
+E: "This" = khoản giảm giá 20% vừa nhắc → đặt ở [4].
+V: Câu "Khoản này sẽ tự động áp dụng vào giỏ hàng khi bạn thanh toán" hợp nhất ở vị trí nào? → [4].
+
+@SET 164-167
+P: Nibora XC-35 Sport Utility Vehicle (SUV)
+P: Wherever you want to go, from the beach to the backwoods, the Nibora XC-35 can take you there! The XC-35's powerful engine provides up to 275 horsepower, while the redesigned body gives this SUV a sleek and sporty look. With significant clearance from the ground and strong stabilization to protect from bumps, the Nibora XC-35 offers a smooth ride even on the roughest terrain and will give you the confidence to take it on any wilderness adventure.
+P: The Nibora XC-35 is available as a gas-powered vehicle or a hybrid. Customers may also choose between manual and automatic transmissions. All vehicles come standard with all-wheel drive and a navigation system with phone pairing. Options available for the XC-35 include a sunroof, a Sonic Boom stereo system, cruise control, a roof rack, and more. To save on the options you love, visit your nearby Nibora dealer to see what kinds of value packages they offer.
+P: And before you visit, go to www.nibora.com/build and customize the look of your new Nibora XC-35 by choosing exterior color, upholstery style, and graphic decals. Buy your new Nibora XC-35 today!
+@164
+Q: What is suggested about the XC-35?
+O: It is Nibora's best-selling vehicle. | It is good for parking in small spaces. | It has received more positive reviews than other SUVs have received. | It is good for driving on many types of surfaces.
+E: "from the beach to the backwoods", "smooth ride even on the roughest terrain" → chạy tốt trên nhiều loại địa hình.
+V: Có thể suy ra gì về XC-35? → Xe chạy tốt trên nhiều loại mặt đường.
+@165
+Q: What feature comes with all XC-35 SUVs?
+O: A hybrid engine | All-wheel drive | A sunroof | Cruise control
+E: "All vehicles come standard with all-wheel drive".
+V: Tính năng nào có sẵn trên mọi xe XC-35? → Dẫn động bốn bánh.
+@166
+Q: What is mentioned in the advertisement about the options for the XC-35?
+O: They can be discounted if bought as a package. | They are unavailable in some dealerships. | Some will be discontinued soon. | Some are available only if bought in a package.
+E: "To save on the options you love ... value packages" → mua theo gói thì được giảm giá.
+V: Quảng cáo nói gì về các tùy chọn? → Có thể được giảm giá nếu mua theo gói.
+@167
+Q: According to the advertisement, how can customers choose the look of their XC-35?
+O: By making a telephone call | By visiting a Web site | By sending an e-mail | By reviewing automobile magazines
+E: "go to www.nibora.com/build and customize the look".
+V: Khách chọn kiểu dáng xe bằng cách nào? → Truy cập một website.
+
+@SET 168-171
+P: Koloa Music Education Collective
+P: It's never too late to learn to play an instrument. A leader in children's music lessons for over 15 years, Koloa Music Education Collective is pleased to announce our private music education program for adults. [1] Beginning on August 28, we will offer guitar and violin instruction for beginners.
+P: All our instructors hold at least a bachelor's degree in music and have performance experience in orchestras or bands. Our instructors also have a record of success in music education. Instruction is available in several formats. We can schedule in-person instruction at our office or your residence. [2]
+P: Students must provide their instruments. [3] To learn more and to find a list of recommended musical instrument stores, please visit our Web site at www.koloamusiceducationcollective.com.
+P: If you are interested in scheduling our services, please fill out our online information form on our Web site. You can request the instructor of your choice, or we can match you with an instructor. [4] An instructor will contact you within 48 hours. We are excited to help you become the musician you have always wanted to be!
+@168
+Q: Who most likely is the intended audience of the advertisement?
+O: Coordinators of after-school music programs | Professional musicians | Individuals with no music experience | Music store owners
+E: Chương trình cho người lớn, "instruction for beginners" → người chưa có kinh nghiệm âm nhạc.
+V: Đối tượng của quảng cáo nhiều khả năng là ai? → Những người chưa từng học nhạc.
+@169
+Q: What is indicated about Koloa Music Education Collective?
+O: It offers group lessons for adults. | It employs musicians who have university degrees. | It operates a recording studio. | It provides a complimentary musical instrument.
+E: "All our instructors hold at least a bachelor's degree in music".
+V: Điều gì được nêu về Koloa? → Họ tuyển nhạc công có bằng đại học.
+@170
+Q: Who from Koloa Music Education Collective will first contact an interested customer?
+O: A manager | A sales associate | An office administrator | An instructor
+E: "An instructor will contact you within 48 hours".
+V: Ai sẽ liên hệ trước tiên với khách quan tâm? → Một giáo viên.
+@171
+Q: In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "Alternatively, we can provide online lessons to accommodate your schedule."
+O: [1] | [2] | [3] | [4]
+E: Sau câu về các hình thức học trực tiếp (tại văn phòng hoặc tại nhà) → "Ngoài ra có thể học online" ở [2].
+V: Câu "Ngoài ra, chúng tôi có thể dạy trực tuyến cho phù hợp lịch của bạn" hợp nhất ở vị trí nào? → [2].
+
+@SET 172-175
+P: Lynette Walter (4:45 P.M.): Can the three of us get together for lunch tomorrow before the sales meeting?
+P: Tripp Hines (4:46 P.M.): Sure, Lynette. Is there something specific you would like to talk about?
+P: Lynette Walter (4:47 P.M.): I just want to make sure that we're on the same page about the new marketing campaign.
+P: Tripp Hines (4:48 P.M.): The one for the line of summer shoes?
+P: Lynette Walter (4:49 P.M.): Yes. I need to catch up on what I missed while I was away in Boston, both the text and the graphics being developed.
+P: April Au (4:50 P.M.): Sorry, when and where is the sales meeting? I checked my calendar, and I could not find that meeting.
+P: Tripp Hines (4:51 P.M.): It starts at 3:00 in the boardroom. You don't need to be there. It's only for people involved in the graphics.
+P: April Au (4:52 P.M.): What a relief! And yes, I can go to lunch with you, Lynette, and provide an update on the language being considered.
+P: Lynette Walter (4:53 P.M.): Wonderful. I'll see you both tomorrow at 1:30 in the lobby. We can decide where to eat then.
+@172
+Q: Why does Ms. Walter want to have lunch with Mr. Hines and Ms. Au?
+O: To share her experiences on a recent trip | To debate pricing for a line of footwear | To discuss a marketing campaign for a product | To plan a summer retreat for the sales team
+E: "make sure that we're on the same page about the new marketing campaign" (cho dòng giày mùa hè).
+V: Vì sao bà Walter muốn ăn trưa với hai người? → Để bàn về chiến dịch marketing cho một sản phẩm.
+@173
+Q: Who is expected to attend the meeting at 3:00 P.M.?
+O: Graphic designers | Copy editors | Only sales managers | Only staff from the Boston office
+E: "It's only for people involved in the graphics" → nhân viên thiết kế đồ họa.
+V: Ai sẽ dự cuộc họp lúc 3 giờ chiều? → Nhân viên thiết kế đồ họa.
+@174
+Q: At 4:52 P.M., what does Ms. Au most likely mean when she writes, "What a relief"?
+O: She is pleased that Ms. Walter agrees with her. | She is grateful to be invited to an event. | She is happy her calendar is correct. | She is happy to meet with her friends.
+E: Bà Au lo vì không thấy cuộc họp trong lịch; được báo là không cần dự → nhẹ nhõm vì lịch của mình không sai.
+V: Lúc 4:52, bà Au muốn nói gì khi viết "Nhẹ cả người"? → Bà vui vì lịch của mình đúng.
+@175
+Q: Where will Ms. Au, Mr. Hines, and Ms. Walter meet tomorrow?
+O: In the boardroom | In the lobby | In Ms. Walter's office | In the break room
+E: "I'll see you both tomorrow at 1:30 in the lobby".
+V: Ba người sẽ gặp nhau ở đâu ngày mai? → Ở sảnh.
+
+@SET 176-180
+P: Greatford Curtains — 137 Chapel Way, Birmingham B8 3HU · 0121 496 0608
+P: Thank you for your order and for supporting our family's small business. To show our appreciation, we are offering you 10 percent off your next order of £200 or more. Use coupon code NEWCURTAINS.
+P: Customer: Nicolla Grant, 17 Durst Place, Whitstable CT5 1AH · Date: 23 July · Order Number: 19842
+P: Fabric Samples: Cambridge ×1 £8.00 · Manchester ×1 £8.00 · Oxford ×1 £8.00 · Windsor ×1 £8.00 · Shipping £4.25 · Subtotal £36.25 · VAT £7.25 · Total £43.50
+P: ---
+P: To: Greatford Curtains <customerservice@greatfordcurtains.co.uk>
+P: From: Nicolla Grant <ngrant@sapphiremail.co.uk>
+P: Date: 27 July · Subject: Order #19842
+P: Good afternoon,
+P: I received my fabric samples today, and they are beautiful! I would like to get a quote for custom curtains for my dining room using the Manchester fabric. I need four panels, 117 cm x 228 cm each, made in your box pleat style. Please let me know how much that will cost and when I can expect to receive them. As a reminder, I have a coupon code for 10 percent off.
+P: I am also interested in curtains for my living room, but the shades of blue in all the samples I received do not work well in that space. Could you please send me samples of your Edinburgh and Norwich fabrics? I understand that they come in shades of green. Feel free to charge the credit card I saved to my online profile during my last order on 23 July.
+P: Thank you, Nicolla Grant
+@176
+Q: What is indicated about Greatford Curtains?
+O: It is a family-owned business. | It is having a clearance sale. | It is located at 17 Durst Place. | It offers free shipping.
+E: "supporting our family's small business" → doanh nghiệp gia đình. (C) là địa chỉ của khách; phí ship £4.25.
+V: Điều gì được nêu về Greatford Curtains? → Đây là doanh nghiệp gia đình.
+@177
+Q: What does Ms. Grant request?
+O: A refund of an overpayment | An exchange of an item that is too small | A price for a customized product | Express shipping on an order
+E: "I would like to get a quote for custom curtains" → báo giá rèm may đo.
+V: Bà Grant yêu cầu gì? → Báo giá cho một sản phẩm may theo yêu cầu.
+@178
+Q: What is most likely true about the Cambridge fabric sample listed on the invoice?
+O: It is blue. | It cost £43.50. | It will be used in a custom order. | It will be used in Ms. Grant's dining room.
+E: "the shades of blue in all the samples I received" → mẫu Cambridge cũng màu xanh dương. (Câu nối 2 văn bản.)
+V: Điều gì nhiều khả năng đúng về mẫu vải Cambridge? → Nó có màu xanh dương.
+@179
+Q: What is suggested about order number 19842?
+O: It arrived later than expected. | It was missing several items. | It included a sample of Norwich fabric. | It was placed online.
+E: Đơn 23/7 (19842) là "my last order on 23 July", lúc đó bà lưu thẻ vào "online profile" → đặt hàng trực tuyến.
+V: Có thể suy ra gì về đơn hàng 19842? → Đơn được đặt trực tuyến.
+@180
+Q: In the e-mail, the word "last" in paragraph 2, line 4, is closest in meaning to
+O: final | previous | remaining | separate
+E: "my last order" = đơn hàng lần trước → previous.
+V: Từ "last" gần nghĩa nhất với → previous (trước đó).
+
+@SET 181-185
+P: Join Us for the Portland Friends of the Wild Fourteenth Annual Dinner and Fund-Raiser
+P: Saturday, August 13, 5:00 to 9:00 P.M. — At Golden Owl Hall, 926 Hope Street, Portland, OR 97035
+P: We have planned a fabulous night of food and fun in support of Portland Friends of the Wild, a nonprofit environmental organization working to preserve our city's parks and green spaces since 1981.
+P: The evening will include a three-course vegetarian dinner prepared by Green Earth Provisions and an auction of pieces by local artists, followed by dancing to the musical stylings of DJ Shay Silverman.
+P: Tickets for the event are $100 per person and are available for purchase until August 10 at www.portlandfriendsofthewild.org/fund-raiser. If you have questions about the event or would like to donate something for our auction, please contact Minna Nguyen at mnguyen@portlandfriendsofthewild.org.
+P: ---
+P: To: Daniella Atkins <datkins@silkmail.com>
+P: From: Minna Nguyen <mnguyen@portlandfriendsofthewild.org>
+P: Date: June 17 · Subject: Portland Friends of the Wild event
+P: Dear Ms. Atkins,
+P: I hope this e-mail finds you well. My name is Minna Nguyen, and I am the new head of fund-raising operations for Portland Friends of the Wild. I know you worked with Stefano Cleary, who was the head of fund-raising operations when you donated one of your beautiful sculptures last year. Stefano speaks so highly of you!
+P: On that note, would you be open to donating another piece of sculpture to this year's fund-raiser, which is coming up in August? We would be thrilled to include your work again. And as a token of our appreciation, we would happily offer two free tickets to the event. We are working with a new catering company this year, and the food should be delicious.
+P: Please let me know your thoughts by July 15. I can be reached at (503) 555-0145.
+P: Sincerely, Minna Nguyen
+@181
+Q: What is indicated about Portland Friends of the Wild?
+O: It has an office on Hope Street. | It was founded by Mr. Silverman. | It holds a fund-raising event every two years. | It focuses on protecting the environment.
+E: "a nonprofit environmental organization working to preserve our city's parks and green spaces".
+V: Điều gì được nêu về Portland Friends of the Wild? → Tổ chức tập trung bảo vệ môi trường.
+@182
+Q: Where will Portland Friends of the Wild's event be held?
+O: In a park | In a banquet hall | In an artist's studio | In Ms. Nguyen's home
+E: "At Golden Owl Hall" → hội trường tiệc.
+V: Sự kiện sẽ được tổ chức ở đâu? → Tại một hội trường tiệc.
+@183
+Q: What is one purpose of the e-mail?
+O: To request a payment | To confirm a purchase | To request a contribution | To confirm the receipt of tickets
+E: "would you be open to donating another piece of sculpture" → xin đóng góp.
+V: Một mục đích của email là gì? → Kêu gọi một khoản đóng góp.
+@184
+Q: What can be concluded about Green Earth Provisions?
+O: It has been in business since 1981. | It will prepare a chicken dish for the fund-raiser. | It has several locations in downtown Portland. | It will provide the food for the fund-raiser for the first time.
+E: Email: "We are working with a new catering company this year"; thông báo: bữa tối do Green Earth Provisions chuẩn bị → lần đầu phục vụ. (B) sai: thực đơn chay.
+V: Có thể kết luận gì về Green Earth Provisions? → Lần đầu tiên cung cấp đồ ăn cho buổi gây quỹ.
+@185
+Q: What is true about Mr. Cleary?
+O: He previously worked in the position Ms. Nguyen now holds. | He has been offered free tickets to the fund-raiser. | He owns one of Ms. Atkins' sculptures. | He is an accomplished sculptor.
+E: Nguyen là "new head of fund-raising operations"; Cleary "was the head of fund-raising operations" năm ngoái.
+V: Điều gì đúng về ông Cleary? → Ông từng giữ vị trí mà bà Nguyen đang đảm nhiệm.
+
+@SET 186-190
+P: Delta City Art Museum — Current Exhibits
+P: The Impressionists, May 1–June 30, Main Gallery: Paintings from this well-known nineteenth-century art movement will be on display, including works by both famous and lesser-known artists.
+P: Native American Pottery, May 15–July 16, Shawe Memorial Gallery: Visitors to this exhibit will learn about the wide range of pottery-related techniques developed and utilized by Indigenous peoples across North America.
+P: Classical Greece and Beyond, May 22–August 21, Techtmann Gallery: This exhibit features statues of human subjects from classical Greece, along with modern pieces influenced by the classical style.
+P: Artists of Delta City, Permanent Exhibit, Zhang Atrium: This popular exhibit showcases contemporary works by local artists in various media, including oil and watercolor paintings, photographs, fiber art, and mixed-media works. Although the exhibit is ongoing, individual pieces are displayed on a rotating basis and are on view for a limited time only.
+P: ---
+P: To: Delta City Art Museum <info@deltacityartmuseum.org>
+P: From: Lorelei Desnoyers <lorelei.desnoyers@klarsenuniversity.edu>
+P: Date: May 2 · Subject: Inquiry
+P: Good morning,
+P: I am a new art instructor at Klarsen University. One of my colleagues told me that the Delta City Art Museum provides tours for local art students. I am interested in bringing my Art 103 class to view and sketch some of the pieces you have on display. Since Art 103 focuses on studying and drawing the human form, the statues will be getting most of our attention. However, I'm hoping that we could have a brief tour of the whole museum before we begin our work. Please let me know if this could be arranged.
+P: Thank you in advance for your assistance! Lorelei Desnoyers, School of Art & Design, Klarsen University, 504-555-0177
+P: ---
+P: To: Lorelei Desnoyers · From: Jocelyn Grady <jgrady@deltacityartmuseum.org> · Date: May 3 · Subject: RE: Inquiry
+P: Dear Ms. Desnoyers,
+P: Thank you for your e-mail. Your colleague was correct: the museum does indeed provide that service. We would likely schedule you on a Tuesday, since that is typically our least busy day. I have forwarded your message to our office of public programs. A staff member will contact you by phone with more details.
+P: Please note that the use of paints, including watercolors, is prohibited in all museum galleries. Pencils and charcoal are permitted, although visitors are asked to take care not to leave smudges on museum surfaces. We also allow photography and video recording as long as patrons are considerate of other visitors.
+P: We are grateful for your interest in Delta City Art Museum and look forward to hosting your class.
+P: Jocelyn Grady, Information and Community Outreach, Delta City Art Museum
+@186
+Q: What is indicated on the Web page about the Artists of Delta City exhibit?
+O: It includes pottery by Native American artists. | It will be closed from May through August. | The works of art on display are regularly changed. | The paintings on view were created in the nineteenth century.
+E: "individual pieces are displayed on a rotating basis" → tác phẩm được thay đổi định kỳ.
+V: Trang web cho biết gì về triển lãm Artists of Delta City? → Các tác phẩm trưng bày được thay đổi thường xuyên.
+@187
+Q: Where will Ms. Desnoyers' class most likely spend their time sketching?
+O: In the Main Gallery | In the Shawe Memorial Gallery | In the Techtmann Gallery | In the Zhang Atrium
+E: Lớp tập trung vẽ tượng người ("the statues"); triển lãm tượng người Hy Lạp ở Techtmann Gallery. (Câu nối 2 văn bản.)
+V: Lớp của bà Desnoyers nhiều khả năng sẽ ký họa ở đâu? → Phòng trưng bày Techtmann.
+@188
+Q: According to Ms. Grady, what did Ms. Desnoyers' colleague correctly state?
+O: That the museum gives class tours | That the museum provides drawing lessons | That the museum offers group discounts | That the museum allows private events
+E: Đồng nghiệp nói bảo tàng "provides tours for local art students"; bà Grady xác nhận "Your colleague was correct".
+V: Theo bà Grady, đồng nghiệp của bà Desnoyers đã nói đúng điều gì? → Bảo tàng có tổ chức tham quan cho lớp học.
+@189
+Q: What will Ms. Desnoyers most likely do as a result of the second e-mail?
+O: She will forward the e-mail. | She will visit a museum office. | She will consult a Web site. | She will expect a telephone call.
+E: "A staff member will contact you by phone with more details" → chờ điện thoại.
+V: Sau email thứ hai, bà Desnoyers nhiều khả năng sẽ làm gì? → Chờ một cuộc gọi.
+@190
+Q: What activity does Ms. Grady indicate is forbidden in the museum galleries?
+O: Taking photographs | Recording videos | Drawing with charcoal | Painting with watercolors
+E: "the use of paints, including watercolors, is prohibited".
+V: Hoạt động nào bị cấm trong phòng trưng bày? → Vẽ bằng màu nước.
+
+@SET 191-195
+P: BOSTON (January 3)—According to a recent survey by the National Dentifrice Council, the United States toothpaste packaging market is expected to grow by more than 3 percent over the next decade.
+P: Collapsible toothpaste tubes continue to lead the market overall, but because they are composed of multiple layers, it is nearly impossible to recycle them. They are beginning to lose a small part of their market share to recyclable forms of packaging, including jars, bottles, and refillable pump dispensers.
+P: ---
+P: Green Globe, 550 Industrial Parkway, Silver Hills, KY 40502 — March 7
+P: Rohit Patel, Director of Operations, Macker Drugstores, 536 Herald Street, Suite 202, Columbus, OH 43004
+P: Dear Mr. Patel,
+P: Thank you for allowing me to speak with you and your team about Green Globe All-Natural Toothpaste.
+P: As I explained during our meeting, I founded Green Globe ten years ago to offer an alternative to the nonrecyclable packaging used by nearly every other toothpaste brand. Our toothpaste is packaged in 100-milliliter glass jars. It is currently sold in stores throughout the United States and Canada. I hope that shoppers will soon be able to buy the product in all the stores in the Macker Drugstores chain.
+P: I understand that you would like to purchase two cases initially to test sales in a single store. Let me emphasize that, as soon as you are ready, we can immediately ship cases to all Macker Drugstores—and, of course, we will offer you a significant discount on all orders over ten cases.
+P: Thank you again for taking the time to meet with me. I look forward to working with you.
+P: Sincere regards, Verna Brown
+P: ---
+P: INVOICE — Green Globe · Order 673348 · March 15
+P: Ship to: Macker Drugstores Distribution Center, 4000 Highway 36, Logan, OH 43138
+P: 2 cases Green Globe All-Natural Toothpaste — $145.00 per unit — $290.00 · Shipping $26.00 · Subtotal $316.00 · Tax $19.00 · Discount $0.00 · TOTAL $335.00
+@191
+Q: What does the article state about collapsible toothpaste tubes?
+O: They are difficult to recycle. | They are not very popular. | They were invented in the United States. | They were not included in a survey.
+E: "it is nearly impossible to recycle them".
+V: Bài báo nói gì về tuýp kem đánh răng? → Chúng rất khó tái chế.
+@192
+Q: Why did Ms. Brown most likely send the letter?
+O: To request a meeting | To recommend a job candidate | To follow up on a sales presentation | To place an order for a product
+E: "Thank you for allowing me to speak with you and your team about Green Globe" → thư cảm ơn sau buổi giới thiệu sản phẩm.
+V: Vì sao bà Brown gửi thư? → Để tiếp nối sau buổi thuyết trình bán hàng.
+@193
+Q: What is indicated about products sold in the type of packaging used by Green Globe?
+O: They are recommended by the National Dentifrice Council. | They can be purchased only at Macker Drugstores. | Their manufacturing cost is higher than average. | Their share of the market is rising.
+E: Green Globe dùng hũ thủy tinh (thư); bài báo: tuýp đang mất thị phần vào tay bao bì tái chế được như hũ (jars) → thị phần đang tăng.
+V: Điều gì được nêu về sản phẩm dùng loại bao bì như Green Globe? → Thị phần của chúng đang tăng.
+@194
+Q: What does Ms. Brown indicate about Green Globe toothpaste?
+O: It was originally packaged in tubes. | It was created by a dentist. | It is available in two countries. | It comes in multiple flavors.
+E: "sold in stores throughout the United States and Canada" → có bán ở hai nước.
+V: Bà Brown cho biết gì về kem đánh răng Green Globe? → Sản phẩm có bán ở hai quốc gia.
+@195
+Q: What is most likely true about the order placed by Macker Drugstores?
+O: The same order will be delivered every month. | The merchandise will be used in a market test. | The price was discounted significantly. | The shipping fee was refunded by Green Globe.
+E: Hóa đơn: 2 thùng, không giảm giá; thư: mua 2 thùng ban đầu "to test sales in a single store" → dùng để thử thị trường.
+V: Điều gì nhiều khả năng đúng về đơn hàng của Macker? → Hàng sẽ được dùng để thử nghiệm thị trường.
+
+@SET 196-200
+P: To: Sleepy Time Hotel <information@sleepytimehotel.com>
+P: From: Jongwoo Cho <jongwoo.cho@onyxmail.com>
+P: Date: August 15 · Subject: My hotel stay
+P: Greetings!
+P: I made an online booking for a two-night stay at your hotel for this upcoming Friday, August 19, but I cannot figure out how to get to the hotel once I'm in Charlesville. I downloaded the City Link Line app as suggested on your Web site, but I am finding it difficult to navigate. No options are coming up for the Dalton light-rail station, which you specifically mention as the station where hotel guests should disembark. Could you please clarify how best to get to the hotel? Judging from the pictures on the Web site, the hotel looks like a beautiful place to stay. I am looking forward to spending a couple of nights right by the beach.
+P: Thank you, Jongwoo Cho
+P: ---
+P: City Link Line — Monday to Friday Schedule — Johnstown to Charlesville
+P: Departs Johnstown → Arrives Charlesville: 7:00 A.M. → 8:36 A.M. · 10:05 A.M. → 11:41 A.M. · 1:00 P.M. → 2:36 P.M. · 4:05 P.M. → 5:41 P.M. · 7:00 P.M. → 8:36 P.M.
+P: ---
+P: www.sleepytimehotel.com/reviews
+P: My stay at the Sleepy Time Hotel was fantastic. Initially, I was worried I could not get to the hotel easily from Johnstown, where I had just finished an exhilarating three-day professional conference. The hotel Web site is not crystal clear about transportation options. Since I am not familiar with this part of the country, I e-mailed the hotel, and someone responded immediately. Ultimately, it was easy to get to Charlesville. First, I took the 4:05 P.M. train out of Johnstown. Once I arrived at Charlesville Central Station, I rode the elevator to the basement, where the light-rail train platforms are located. I then boarded a light-rail train and rode it to the station directly across the street from the hotel. Apparently, the Charlesville light-rail system is relatively new. Keep in mind that there are no restaurants near the hotel, but there is a small grocery store around the corner. So I was able to purchase some food and have a picnic on the beach. Overall, this small hotel with lovely, bright rooms is a perfect escape from city life. I felt so relaxed when I finally returned to my office and got back to work.
+P: Jongwoo Cho, posted on August 26
+@196
+Q: What is the purpose of the e-mail?
+O: To cancel a hotel reservation | To obtain clear directions to a hotel | To request instructions for downloading an app | To learn more about a hotel's social media account
+E: "Could you please clarify how best to get to the hotel?" → hỏi đường đến khách sạn.
+V: Mục đích của email là gì? → Để được chỉ đường rõ ràng đến khách sạn.
+@197
+Q: What does the e-mail suggest about the Sleepy Time Hotel?
+O: It is near a body of water. | It used to have a restaurant. | It is part of a large hotel chain. | It mainly serves business travelers.
+E: "spending a couple of nights right by the beach" → khách sạn gần biển.
+V: Email ngụ ý gì về khách sạn? → Khách sạn ở gần biển (vùng nước).
+@198
+Q: What is most likely true about the Dalton light-rail station?
+O: It has a large parking area. | It is connected to a conference center. | It is across the street from the Sleepy Time Hotel. | It is being renovated.
+E: Email: Dalton là ga khách nên xuống; review: ông xuống "the station directly across the street from the hotel" → ga Dalton ở bên kia đường. (Câu nối 2 văn bản.)
+V: Điều gì nhiều khả năng đúng về ga Dalton? → Ga nằm ngay bên kia đường đối diện khách sạn.
+@199
+Q: At what time did Mr. Cho's train most likely arrive in Charlesville?
+O: At 11:41 A.M. | At 2:36 P.M. | At 5:41 P.M. | At 8:36 P.M.
+E: Review: đi chuyến 4:05 P.M.; lịch tàu: 4:05 P.M. đến Charlesville lúc 5:41 P.M.
+V: Tàu của ông Cho nhiều khả năng đến Charlesville lúc mấy giờ? → 5:41 chiều.
+@200
+Q: What does Mr. Cho mention in the review?
+O: He ate at a restaurant in Charlesville. | He travels to Johnstown regularly. | He visited a grocery store on August 26. | He recently completed a business trip.
+E: Vừa dự xong hội nghị chuyên môn 3 ngày ở Johnstown rồi quay về văn phòng → vừa hoàn thành chuyến công tác.
+V: Ông Cho nhắc đến điều gì trong bài đánh giá? → Ông vừa hoàn thành một chuyến công tác.
