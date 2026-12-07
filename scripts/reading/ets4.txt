@@ -1,0 +1,520 @@
+#SOURCE ETS 2026 · Test 4
+#KEY CDDACADBACDBBACDADBDADBDBBCBDCABCCDCBABBDABDACDDCABADCBBABDCCBBADADCBA
+
+@SET 131-134
+P: New Vietnamese Restaurant Opens
+P: SAN FRANCISCO (November 5)—Celebrity chef Eric Hoang [131] his first restaurant, Ngon Mieng. It opened last week in the North Beach neighborhood. Ngon Mieng serves authentic Vietnamese cuisine and some innovative dishes developed by Chef Hoang. The restaurant took over the space once occupied by the restaurant Plantains, [132] closed last year.
+P: Chef Hoang won first place on the reality television show Best Chefs in the U.S. two years ago. [133] "After receiving the award, opening a restaurant became my dream," he said. "I am excited to bring my culinary creations to the North Beach area."
+P: At the grand opening, diners echoed Chef Hoang's enthusiasm for the [134]. "Without a doubt, it was some of the best I've ever eaten," said customer Judy Blackburn.
+@131
+O: will launch | could launch | has launched | was launching
+E: Nhà hàng đã mở tuần trước, tin tức hiện tại → hiện tại hoàn thành has launched.
+V: Đầu bếp nổi tiếng Eric Hoang vừa khai trương nhà hàng đầu tiên của mình, Ngon Mieng.
+@132
+O: they | this | where | which
+E: Sau dấu phẩy, thay cho "the restaurant Plantains" làm chủ ngữ → which (mệnh đề không xác định).
+V: Nhà hàng tiếp quản mặt bằng từng thuộc nhà hàng Plantains, quán đã đóng cửa năm ngoái.
+@133
+O: San Francisco has many popular Vietnamese restaurants. | The restaurant may expand to other California cities next year. | The show is entering its fifth season. | He was thrilled to win that competition.
+E: Câu trước nói ông thắng cuộc thi; câu sau "After receiving the award..." → ông rất vui khi thắng.
+V: Ông vô cùng phấn khởi khi giành chiến thắng cuộc thi đó.
+@134
+O: food | event | area | performance
+E: Câu trích sau "it was some of the best I've ever eaten" → món ăn (food).
+V: Tại buổi khai trương, thực khách cũng hào hứng như đầu bếp Hoang về món ăn.
+
+@SET 135-138
+P: Connelly's Parking Garage
+P: Parking is $10 per hour unless you get your parking validated at a [135] store. Stores that can validate your parking include Raymond's Department Store, Lola's Fine Dining, Monique's Boutique, and Gretsch Chocolatiers. Just bring your entrance ticket to [136] of these establishments. [137] You will get your first hour of parking at no charge. [138], the fee will be $5 per hour.
+@135
+O: participates | participated | participating | participation
+E: Tính từ trước danh từ "store": participating store = cửa hàng tham gia chương trình.
+V: Phí gửi xe là 10 đô la/giờ trừ khi bạn được xác nhận vé tại một cửa hàng tham gia chương trình.
+@136
+O: any | all | each | either
+E: "any of these establishments" = bất kỳ cơ sở nào trong số này. "either" chỉ dùng cho hai đối tượng.
+V: Chỉ cần mang vé vào bãi đến bất kỳ cơ sở nào trong số này.
+@137
+O: Park only in specified spots. | Make sure to lock your vehicle. | We cannot accept cash at this time. | A cashier will gladly stamp it for you.
+E: Mang vé đến cửa hàng → thu ngân sẽ đóng dấu xác nhận.
+V: Nhân viên thu ngân sẽ vui lòng đóng dấu vé cho bạn.
+@138
+O: If not | Then | In that case | Nevertheless
+E: Giờ đầu miễn phí, "sau đó" 5 đô la/giờ → Then.
+V: Sau đó, phí sẽ là 5 đô la mỗi giờ.
+
+@SET 139-142
+P: Lost Ocean Theater is thrilled to announce a unique offering coming to its downtown location next week. The talented comedian Maddy Chang [139] a one-person show based on her memoir, That's All I Wanted. Chang's book, filled with funny and engaging [140], is brought to life through this performance. Fans will enjoy experiencing Chang's brilliance in person, while newcomers to her work will receive a [141] introduction to her entertaining world.
+P: Show times are Thursday through Sunday at 7:00 P.M., with an additional matinee on Saturday at 1:00 P.M. [142] Additional information can be found at www.lostoceantheater.com.
+@139
+O: will perform | to perform | performed | performing
+E: "coming ... next week" → tương lai will perform.
+V: Nghệ sĩ hài tài năng Maddy Chang sẽ biểu diễn một chương trình độc diễn dựa trên hồi ký của cô.
+@140
+O: reasons | structures | characters | signs
+E: Cuốn hồi ký "đầy những nhân vật hài hước, lôi cuốn" → characters.
+V: Cuốn sách của Chang, đầy những nhân vật hài hước và lôi cuốn, được tái hiện sống động qua màn trình diễn này.
+@141
+O: delight | delights | delighted | delightful
+E: Tính từ bổ nghĩa cho "introduction" → delightful (thú vị). "delighted" dùng cho người.
+V: …còn người mới biết đến cô sẽ có một màn làm quen thú vị với thế giới giải trí của cô.
+@142
+O: The theater will close for renovations. | Call the theater at 704-555-0138 to reserve tickets. | Chang's memoir is available online and at local booksellers. | Chang was raised in Southern California and attended college in Minnesota.
+E: Sau lịch diễn → hướng dẫn đặt vé là hợp lý.
+V: Gọi cho nhà hát theo số 704-555-0138 để đặt vé.
+
+@SET 143-146
+P: To: tvargas@sandelleinn.com · From: moira@petalsaplenty.com · Date: November 2 · Subject: Floral arrangement
+P: Dear Ms. Vargas,
+P: I left a complimentary floral arrangement with your receptionist today, and she suggested that I contact you directly. I specialize in floral design. I created this bouquet for you, using bold colors that match the inn's lobby, to give you an idea of how I [143] my work.
+P: I was told that you do not currently have a budget for décor. [144], perhaps we could still partner in some way. I see that you host small events, and your Web site has links to local DJs, caterers, and other service providers that you recommend. Would you consider including my company, Petals Aplenty, on your list of [145]? I would be happy to reciprocate by promoting your inn on my own Web site. [146]
+P: I look forward to hearing from you.
+P: Moira Voss, Owner, Petals Aplenty
+@143
+O: document | approach | schedule | verify
+E: "how I approach my work" = cách tôi tiếp cận công việc.
+V: …để chị hình dung được cách tôi làm việc.
+@144
+O: Even so | For example | On the contrary | As you suggested
+E: Không có ngân sách trang trí, "dù vậy" vẫn có thể hợp tác → Even so.
+V: Dù vậy, có lẽ chúng ta vẫn có thể hợp tác theo cách nào đó.
+@145
+O: refers | referred | referrals | referable
+E: Sau "list of" cần danh từ → referrals (danh sách giới thiệu).
+V: Chị có cân nhắc đưa công ty Petals Aplenty vào danh sách giới thiệu của chị không?
+@146
+O: I want to thank you again for the nomination. | I can certainly see the resemblance. | I think it was all just a misunderstanding. | I believe this arrangement can benefit us both.
+E: Đề nghị hai bên quảng bá cho nhau → thỏa thuận có lợi cho cả hai.
+V: Tôi tin rằng thỏa thuận này có lợi cho cả hai bên.
+
+@SET 147-148
+P: Help Wanted
+P: Zestful Cuisine is looking for a server to join our restaurant's team! We specialize in French and Spanish food.
+P: This is a full-time or part-time position. Days and nights are available.
+P: Candidate must have a positive attitude, excellent customer service skills, and the ability to multitask in a fast-paced environment.
+P: Zestful Cuisine offers competitive pay rates based on job experience. All servers receive one meal during each shift. We provide a career path with promotion and increased pay.
+P: Applications are available on our Web site, www.zestfulcuisine.com.
+@147
+Q: What is suggested about Zestful Cuisine?
+O: It offers shift flexibility to employees. | It pays all employees the same base salary. | It offers promotions after six months. | It requires staff to attend a training session.
+E: "full-time or part-time ... Days and nights are available" → linh hoạt ca làm. (B) sai: lương theo kinh nghiệm.
+V: Có thể suy ra gì về Zestful Cuisine? → Nhà hàng cho phép nhân viên linh hoạt ca làm.
+@148
+Q: According to the job posting, what is an essential quality for a candidate?
+O: Knowledge of food safety regulations | Fluency in several languages | Previous experience at a restaurant | Ability to communicate with customers
+E: "Candidate must have ... excellent customer service skills" → khả năng giao tiếp với khách.
+V: Phẩm chất bắt buộc của ứng viên là gì? → Khả năng giao tiếp với khách hàng.
+
+@SET 149-151
+P: WINNIPEG (10 May)—Manitoba-based satellite manufacturer Alita Technology has been awarded a $9 million grant to develop an airborne sensing instrument to be used in the collection of climate data. The device will be engineered to calculate the density and depth of snowpack throughout Canada.
+P: Alita Technology is collaborating with the Microwave Engineering Lab at the University of Southam on the initiative. Dr. Hugh Jaris, director of the lab's Remote Sensing Unit, will lead the effort to test one or more prototypes by collecting and analysing data next winter.
+P: Snowpack data is used to measure year-to-year snow trends and fluctuations as well as to help determine how much water from snowmelt will be available in key areas of the country.
+@149
+Q: According to the article, who is responsible for engineering the device?
+O: Dr. Jaris | Alita Technology | The University of Southam's Microwave Engineering Lab | The government of Winnipeg
+E: Alita (nhà sản xuất vệ tinh) nhận tài trợ "to develop" thiết bị; phòng thí nghiệm chỉ thử nghiệm nguyên mẫu.
+V: Theo bài báo, ai chịu trách nhiệm chế tạo thiết bị? → Alita Technology.
+@150
+Q: The word "initiative" in paragraph 2, line 3, is closest in meaning to
+O: motivation | technique | advantage | project
+E: "collaborating ... on the initiative" = hợp tác trong dự án → project.
+V: Từ "initiative" gần nghĩa nhất với → project (dự án).
+@151
+Q: What is indicated about Dr. Jaris?
+O: He is employed by a university laboratory. | He has published a book on device design and development. | He assembles prototypes of sensing instruments. | He works as an engineer at Alita Technology.
+E: "director of the lab's Remote Sensing Unit" — phòng thí nghiệm thuộc Đại học Southam.
+V: Điều gì được nêu về TS. Jaris? → Ông làm việc tại một phòng thí nghiệm của trường đại học.
+
+@SET 152-153
+P: Stub Master—Your Ticket Source for Concerts, Sports, and Theater
+P: Hello, Mr. Sato,
+P: Thanks for your purchase! Your mobile ticket is ready and available in the Stub Master account you created online. All Stub Master tickets contain a unique barcode and may not be printed, copied, or shared. Please use the Stub Master app on your phone to access your ticket so that it can be scanned electronically for entry to the event.
+P: Confirmation #: 9035768 · Date: Saturday, June 25 · Time: 7 P.M. · Event: Monterrey Medallions at Mayville Dodgers · Venue: Alonso Reyes Stadium
+P: Order: 1 ticket; bleachers - uncovered; regular season baseball · Total: $25 (price includes a $3 building fee)
+P: Notes: Participate in the burger and hot dog buffet for $15 on-site. For corporate ticket purchases, contact service@stubmaster.com.
+@152
+Q: What is mentioned about Stub Master tickets?
+O: They are mailed to customers. | They include parking fees in the price. | They are discounted for corporate purchases. | They are saved electronically.
+E: Vé điện tử nằm trong tài khoản, mở bằng app để quét → lưu dạng điện tử.
+V: Điều gì được nêu về vé Stub Master? → Vé được lưu dưới dạng điện tử.
+@153
+Q: What is true about the event Mr. Sato will attend?
+O: It will take place on June 7. | It is a baseball game. | It will take place indoors. | It includes a free buffet.
+E: "regular season baseball". (C) sai: ghế "uncovered"; (D) buffet trả 15 đô.
+V: Điều gì đúng về sự kiện ông Sato sẽ dự? → Đó là một trận bóng chày.
+
+@SET 154-156
+P: FOR IMMEDIATE RELEASE — Contact: Nadia Khumalo, nadia_khumalo@gulfbrookcreations.co.za
+P: CAPE TOWN (20 August)—Gulfbrook Creations today announced the appointment of Ms. Candace Masondo as the company's chief design officer (CDO), effective 1 September. [1] Most recently, Ms. Masondo headed the materials development division at Deavora Dynamix, based in Durban. [2] She was the driving force behind that company's mission to develop accessibility products to enhance independent living in South Africa's domestic market.
+P: Mr. Jonathan Ngobeni, Gulfbrook's president, acknowledges Ms. Masondo's skills and resourcefulness. "In her three-decades-long design career, Ms. Masondo has designed numerous products that reflect inclusiveness and self-sufficiency. Throughout those years, she has emphasized and demonstrated the importance of collaboration between engineers, designers, and consumers. She has won several prestigious awards for her work. Her achievements demonstrate her commitment to colleagues and product users. We are excited that she will be joining our team." [3]
+P: "It is a tremendous honour and privilege to be appointed Gulfbrook's CDO," Ms. Masondo said. "I will do my best to advance the company's mission and strengthen its industry presence." [4]
+P: Gulfbrook Creations is headquartered in Johannesburg. For 45 years, the company has been manufacturing equipment that facilitates independent living, including ergonomic furniture, audio- and visual-enhancement devices, and motorized mobility aids. Its products are marketed mainly in Africa.
+@154
+Q: What is mentioned about Ms. Masondo?
+O: She received some awards in August. | She regularly meets with consumers. | She frequently travels abroad for business. | She has been a product designer for 30 years.
+E: "In her three-decades-long design career" → làm thiết kế 30 năm.
+V: Điều gì được nhắc đến về bà Masondo? → Bà đã làm thiết kế sản phẩm 30 năm.
+@155
+Q: What do Gulfbrook Creations and Deavora Dynamix have in common?
+O: Their export markets | Their types of products | Their years of operation | Their headquarters location
+E: Deavora làm "accessibility products to enhance independent living"; Gulfbrook làm "equipment that facilitates independent living" → cùng loại sản phẩm.
+V: Hai công ty có điểm chung gì? → Loại sản phẩm.
+@156
+Q: In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "She served in that capacity for ten years, having joined Deavora Dynamix two years after it began operations."
+O: [1] | [2] | [3] | [4]
+E: "that capacity" = vị trí trưởng bộ phận phát triển vật liệu ở Deavora vừa nêu → [2].
+V: Câu "Bà giữ vị trí đó mười năm, gia nhập Deavora hai năm sau khi công ty bắt đầu hoạt động" hợp nhất ở vị trí nào? → [2].
+
+@SET 157-158
+P: Priya Gao (7:52 A.M.): Hi, Luis. Are you working in the office today?
+P: Luis Fuentes (7:53 A.M.): I'm leaving the house now.
+P: Priya Gao (7:54 A.M.): Perfect! I'm wondering if you can do me a big favor.
+P: Luis Fuentes (7:55 A.M.): Absolutely! What do you need?
+P: Priya Gao (7:56 A.M.): I'm working from home today and have a call with the regional managers at 9 A.M. But the notes I need for the call are on my desk. They're in a red folder next to my computer. I was hoping you could scan them and e-mail them to me since you usually get to the office early.
+P: Luis Fuentes (7:58 A.M.): I should be there by 8:30. I'll do it first thing.
+P: Priya Gao (7:59 A.M.): Thank you so much! I'll buy you lunch next time we're in the office together.
+@157
+Q: At 7:53 A.M., what does Mr. Fuentes imply when he writes, "I'm leaving the house now"?
+O: He is late for work. | He will be home in time for lunch. | He is on his way to the office. | He already scanned a document.
+E: Trả lời câu "hôm nay anh làm ở văn phòng chứ?" → đang trên đường đến văn phòng.
+V: Lúc 7:53, ông Fuentes ngụ ý gì khi viết "Tôi đang ra khỏi nhà đây"? → Ông đang trên đường đến văn phòng.
+@158
+Q: What problem does Ms. Gao have?
+O: She mislabeled a folder. | She left important information in her office. | She needs help fixing her computer. | She forgot the number for a conference call.
+E: "the notes I need for the call are on my desk" → để quên tài liệu quan trọng ở văn phòng.
+V: Bà Gao gặp vấn đề gì? → Bà để quên thông tin quan trọng ở văn phòng.
+
+@SET 159-161
+P: Requesting a Building Permit
+P: A city-issued building permit may be required before initiating construction work within Morrisville city limits. No city permit is required for work on a building's interior systems, such as plumbing, electrical, or heating and cooling. A permit will be needed for adding to or expanding the size of a building, for changing the exterior appearance of a building, or for any brand-new construction project.
+P: Below are the steps for obtaining a permit and for ensuring full compliance with city policies.
+P: 1. Check that the building is appropriately registered. See the Registration and Land Use page for more information.
+P: 2. Submit an application for a building permit. Please contact Ronald Abioye at the City Planning Office if you need assistance completing this application.
+P: 3. You will receive a letter, and if your application is approved, your official building permit will be enclosed. Work may commence once the permit is received and then posted in an easily visible location at the main entrance of the construction site.
+@159
+Q: What type of project would require a permit?
+O: Improving a building's plumbing system | Installing an air-conditioning system | Upgrading the wiring in a residence | Enlarging an office building
+E: Cần giấy phép khi "expanding the size of a building"; hệ thống nước, điện, điều hòa bên trong thì không.
+V: Loại dự án nào cần giấy phép? → Mở rộng một tòa nhà văn phòng.
+@160
+Q: According to the Web page, why should someone contact Mr. Abioye?
+O: To make changes to a plan | To schedule building maintenance | To receive help when filling out a form | To check on the status of an application
+E: "contact Ronald Abioye ... if you need assistance completing this application".
+V: Vì sao nên liên hệ ông Abioye? → Để được giúp điền đơn.
+@161
+Q: What is indicated on the Web page as a step in the preconstruction process?
+O: A document is displayed. | The worksite is inspected. | A plan is signed by an engineer. | The building owner receives an e-mail.
+E: Giấy phép phải được "posted in an easily visible location at the main entrance" → treo/trưng giấy tờ. (D) sai: nhận thư chứ không phải email.
+V: Bước nào trong quy trình trước khi thi công được nêu? → Một văn bản được niêm yết.
+
+@SET 162-163
+P: Millsberg Summer Festival — Millsberg's annual Summer Festival returns this June for its sixtieth year!
+P: Opening Parade — June 20, 10:00 A.M.: This is the Summer Festival's oldest and best-known event. The parade marks the official start of the festival and features elaborate floats and marching bands.
+P: Children's Fun Fair — June 20–26, noon–8:00 P.M.: Carnival rides and entertainment at Millsberg Park
+P: Outdoor Concert Series — June 20–26, 7:00 P.M.: Live music, including folk, jazz, and classical, at Greenrow Park. Wood-fired pizza and other snacks will be available for purchase.
+P: Open-Air Art Studio — June 26, 3:00 P.M.–9:00 P.M.: On the final day of the festival, local painters, photographers, and potters welcome the public to view their works at the park in front of the Riverside Art Complex.
+@162
+Q: What is indicated about the festival?
+O: It takes place several times a year. | It has activities for all ages. | Its events are held indoors. | Its events are held at a single location.
+E: Có hội chợ cho trẻ em lẫn hòa nhạc, triển lãm cho người lớn → hoạt động cho mọi lứa tuổi.
+V: Điều gì được nêu về lễ hội? → Có hoạt động cho mọi lứa tuổi.
+@163
+Q: At what event can visitors purchase food?
+O: Opening Parade | Children's Fun Fair | Outdoor Concert Series | Open-Air Art Studio
+E: Chuỗi hòa nhạc ngoài trời: "Wood-fired pizza and other snacks will be available for purchase".
+V: Khách có thể mua đồ ăn ở sự kiện nào? → Chuỗi hòa nhạc ngoài trời.
+
+@SET 164-167
+P: Watch the game you love for the price that's right!
+P: Stream exciting, insightful content from the Total Basketball Channel (TBC) on your smartphone, tablet, or smart TV by subscribing to a TBC Plan! Download the TBC app or visit www.totalbasketballchannel.com to sign up for one of the following subscription options.
+P: TBC Platinum Plan — All live games, commercial-free: • Stream all games and commentary • Watch on up to three devices • Includes nationally televised games • $29/month or $149/year
+P: TBC Gold Plan — Most live games, commercial-free: • Stream games for any team • Watch on up to three devices • Excludes nationally televised games • $19/month or $99/year
+P: TBC Silver Plan — Most live games played by a team of your choice: • Stream games played by your favorite TBC team • Watch on up to two devices • Includes commercials • Excludes nationally televised games • $9/month or $49/year
+P: TBC Copper Plan — TBC game highlights: • Weekly replays of game highlights • Watch or download commentary shows • Includes commercials • Watch on one device • $5/month or $29/year
+@164
+Q: Where would the information most likely be found?
+O: In a journal for sports psychologists | In a manual of basketball rules | In a sports magazine | In a basketball player's biography
+E: Quảng cáo gói xem bóng rổ → nhiều khả năng đăng trên tạp chí thể thao.
+V: Thông tin này nhiều khả năng xuất hiện ở đâu? → Trên một tạp chí thể thao.
+@165
+Q: What is unique about the TBC Platinum Plan?
+O: It has no advertisements. | It does not have a monthly payment option. | It allows streaming on up to three devices. | It includes nationally televised games.
+E: Chỉ gói Platinum "Includes nationally televised games"; không quảng cáo và 3 thiết bị thì gói Gold cũng có.
+V: Điểm riêng của gói Platinum là gì? → Có các trận truyền hình toàn quốc.
+@166
+Q: What plan is designed for a subscriber who is only interested in a single team?
+O: The TBC Platinum Plan | The TBC Gold Plan | The TBC Silver Plan | The TBC Copper Plan
+E: Silver: "games played by a team of your choice".
+V: Gói nào dành cho người chỉ quan tâm một đội? → Gói Silver.
+@167
+Q: How much is the TBC Gold Plan?
+O: $9 per month | $19 per month | $29 per year | $49 per year
+E: Gold: "$19/month or $99/year".
+V: Gói Gold giá bao nhiêu? → 19 đô la/tháng.
+
+@SET 168-171
+P: Regina's Art World Blog
+P: As regular readers of my blog know, over the past few weeks, I have concentrated on the revitalization of the Brentler Heights waterfront district by developer and former architect David Greeley. [1] By far, the most impressive result of this program is the renovation of a former industrial building on Paxton Street. The building's first floor now houses a popular coffee shop and bookstore, and its beautifully landscaped gardens include creative metal sculptures. [2] I am pleased to report that the second floor will be occupied by the Brentler Heights Gallery.
+P: The gallery will be run by Francine Skandar, a Brentler Heights artist I met years ago at a jewelry-making workshop. I always admired her work, and I obtained many of her creations to sell at my shop. I was delighted to learn that she will be managing this high-profile gallery. On a media tour, Ms. Skandar highlighted how Mr. Greeley retained nearly all of the Paxton Street building's original features to give it a vintage character. [3]
+P: The gallery's inaugural exhibit will showcase Ms. Skandar's work. [4] The grand opening will occur on June 8 and 9 from 2:00 P.M. to 7:00 P.M. For more information, visit www.brentlerheightsgallery.org.
+P: —Regina Nguyen, May 2
+@168
+Q: What topic is reported on in the blog post?
+O: The transformation of a city district | The new publication released by a local architect | An art class given at the Brentler Heights Gallery | A grant given to Brentler Heights artists
+E: "the revitalization of the Brentler Heights waterfront district" → sự thay đổi của một khu phố.
+V: Bài blog nói về chủ đề gì? → Sự chuyển mình của một khu phố.
+@169
+Q: What is indicated about Ms. Skandar?
+O: She teaches jewelry-making classes at a university. | She was a supplier for Ms. Nguyen's business. | She has lived in Brentler Heights for most of her life. | She creates large metal sculptures for gardens.
+E: "I obtained many of her creations to sell at my shop" → bà cung cấp hàng cho cửa hàng của bà Nguyen.
+V: Điều gì được nêu về bà Skandar? → Bà từng là nhà cung cấp cho cửa hàng của bà Nguyen.
+@170
+Q: What is true about the Brentler Heights Gallery?
+O: It opened five years ago in another location. | It is located in an older, refurbished space. | It occupies two floors of a building. | It will be managed by Mr. Greeley.
+E: Phòng tranh ở tầng 2 của một tòa nhà công nghiệp cũ được cải tạo, giữ nét cổ điển.
+V: Điều gì đúng về phòng tranh? → Nó nằm trong một không gian cũ đã được tân trang.
+@171
+Q: In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "In the future, Ms. Skandar plans to feature collections from other local artists."
+O: [1] | [2] | [3] | [4]
+E: Sau câu "Triển lãm đầu tiên trưng bày tác phẩm của bà Skandar" → "Sau này sẽ trưng bày của nghệ sĩ khác" ở [4].
+V: Câu "Trong tương lai, bà Skandar dự định giới thiệu bộ sưu tập của các nghệ sĩ địa phương khác" hợp nhất ở vị trí nào? → [4].
+
+@SET 172-175
+P: Liz Yuen (8:58 A.M.): Hi, all. Thank you for your prompt feedback on the Web site content I sent out in the group e-mail. Everyone agrees that the photos and the accompanying content do not seem to market the calendars strongly enough.
+P: Helen Black (8:59 A.M.): Right. But, to confirm that we're looking at the same material—there are several photos showing our desktop calendar each with the caption "The promise of a new year with a calendar from Stenmex Stationery."
+P: Liz Yuen (9:01 A.M.): That's correct. But the main problem is that the photos and the content that accompanies them need to be more engaging and interactive.
+P: Jeff Spina (9:02 A.M.): I agree. What if we ask customers to send us their written comments on how they use our calendars to help them organize their home offices? They could also send us a picture of their home office with our calendar in the image.
+P: Helen Black (9:04 A.M.): I'd be happy to share a photo of my own setup—from one of the days that I'm working from home. And I could write an explanation of how using the calendar helps me keep track of things. We could use that as an example for customers to follow.
+P: Liz Yuen (9:05 A.M.): Great idea. And what about the problems with the functionality of the Web site?
+P: Jeff Spina (9:06 A.M.): That would be great, Helen.
+P: Helen Black (9:07 A.M.): I saw those.
+P: Jeff Spina (9:08 A.M.): I'll speak with Ryeo Jee about that. Her team should be able to get the pop-up window and social media links working again soon.
+P: Liz Yuen (9:09 A.M.): Thanks, Jeff. Once the site is functional and we have our content finalized, her team can update the home page with what we have decided.
+@172
+Q: What are the chat participants discussing?
+O: Changes to a Web site | Feedback from customers | How to order new stationery | What marketing firm to select
+E: Bàn về nội dung, ảnh và lỗi chức năng của website → thay đổi website.
+V: Những người tham gia đang bàn về điều gì? → Những thay đổi cho một website.
+@173
+Q: What is indicated about Ms. Black?
+O: She is a freelance photographer. | She sometimes works from home. | She designed a popular office calendar. | She bought new office furniture recently.
+E: "from one of the days that I'm working from home" → đôi khi làm việc tại nhà.
+V: Điều gì được nêu về bà Black? → Bà thỉnh thoảng làm việc tại nhà.
+@174
+Q: At 9:07 A.M., what does Ms. Black imply when she writes, "I saw those"?
+O: She has selected some photographs. | She accepted Ms. Yuen's meeting invitation. | She received several e-mails from Mr. Spina. | She knows that a Web site is not working correctly.
+E: Đáp lại câu hỏi về "the problems with the functionality of the Web site" → bà đã thấy các lỗi đó.
+V: Lúc 9:07, bà Black ngụ ý gì khi viết "Tôi có thấy mấy lỗi đó"? → Bà biết website đang hoạt động không đúng.
+@175
+Q: What does Ms. Yuen thank Mr. Spina for?
+O: Offering to contact a colleague | Finalizing an employee contract | Reviewing Ms. Jee's performance | Taking photographs of a workspace
+E: Ông Spina: "I'll speak with Ryeo Jee about that" → bà cảm ơn vì ông sẽ liên hệ đồng nghiệp.
+V: Bà Yuen cảm ơn ông Spina vì điều gì? → Vì đề nghị liên hệ một đồng nghiệp.
+
+@SET 176-180
+P: Hillside House Is Ready for Business
+P: AUCKLAND (2 April)—Hillside House, Auckland's newest and most spectacular event space, is now open. This unique venue is a secluded haven only minutes away from the city centre. Its glass walls give guests an enchanted view of green gardens and bright flowers, while multiple windows in the ceiling make the sky part of the interior decoration.
+P: Hillside House is the perfect setting for weddings and other social gatherings, as well as corporate events. The kitchen is under the direction of Chef Bashu Malik, a two-time Franklin Heard Foundation winner. Chef Malik oversees Hillside House's menus, whether the event hosts choose eclectic small plates, a family-style dinner, or a buffet brunch.
+P: "Choosing the right venue is the key to success," says Hillside House Managing Director Russell Isley. "We offer everything—a beautiful setting, an experienced staff, and great food. Our events coordinator will work with you to make your wedding or corporate function an occasion to remember."
+P: ---
+P: To: Hayley Colling <hcolling@kitchendesigns.co.nz>
+P: From: Reka Taimona <rtaimona@hillsidehouse.co.nz>
+P: Date: 10 May · Subject: Information · Attachment: Hillside House options
+P: Dear Ms. Colling:
+P: Thank you for reaching out to Hillside House about your upcoming product launch! Yes, 16 June is available; your Kitchen Designs corporate celebration is now on our schedule.
+P: In preparation for the event, please note that we offer several unique branding opportunities. For example, we can display your company's logo in neon lights and hang up banners. Chef Malik and his staff can also work with you to include logos on food items or a cake. I am attaching information about the menu options and pricing. We have a state-of-the-art sound system and audiovisual equipment for speeches and presentations. If you would like entertainment for your event, I can also supply you with a list of bands.
+P: Please let me know if you have any other questions. We at Hillside House look forward to hosting your event.
+P: Sincerely, Reka Taimona, Events Coordinator, Hillside House
+@176
+Q: What is indicated in the article about Hillside House?
+O: It is far from downtown Auckland. | It is located in a recently renovated building. | It features a view of the outdoors. | It will be purchased by Mr. Isley.
+E: "Its glass walls give guests an enchanted view of green gardens" → có tầm nhìn ra ngoài trời.
+V: Bài báo cho biết gì về Hillside House? → Nơi này có tầm nhìn ra cảnh ngoài trời.
+@177
+Q: In the article, the word "function" in paragraph 3, line 7, is closest in meaning to
+O: occupation | use | organization | gathering
+E: "corporate function" = buổi tiệc/sự kiện công ty → gathering.
+V: Từ "function" gần nghĩa nhất với → gathering (buổi họp mặt, sự kiện).
+@178
+Q: What is one purpose of the e-mail?
+O: To offer a discount on a service | To request feedback on a menu | To provide a reminder about a deadline | To confirm a reservation for a party
+E: "16 June is available; your Kitchen Designs corporate celebration is now on our schedule" → xác nhận đặt chỗ.
+V: Một mục đích của email là gì? → Xác nhận việc đặt chỗ cho một buổi tiệc.
+@179
+Q: What did Ms. Taimona send with the e-mail?
+O: Images of decorations | A list of musicians | Details about food and costs | Designs for a corporate logo
+E: "I am attaching information about the menu options and pricing". (B) chỉ gửi nếu khách yêu cầu.
+V: Bà Taimona gửi kèm gì theo email? → Thông tin về món ăn và chi phí.
+@180
+Q: What can be concluded about Ms. Colling's corporate event?
+O: It will feature food prepared by an award-winning chef. | It will be attended by more than 100 people. | It will conclude with a presentation of awards to Kitchen Designs staff. | It will include music performed by a live band.
+E: Email: bếp trưởng Malik sẽ làm món có logo; bài báo: Malik hai lần đoạt giải Franklin Heard → đồ ăn do đầu bếp đoạt giải chế biến. (Câu nối 2 văn bản.)
+V: Có thể kết luận gì về sự kiện của bà Colling? → Sẽ có đồ ăn do một đầu bếp từng đoạt giải chế biến.
+
+@SET 181-185
+P: To: Customer Service <customerservice@takembootcompany.com>
+P: From: Bella Meyers <b.meyers@leadmail.com>
+P: Date: 15 August · Subject: Order 13783
+P: Hello,
+P: I recently ordered a pair of your Western boots in style Erin, size 40, in the chocolate colour. The boots arrived yesterday, but unfortunately, their actual colour is different from the colour pictured on your Web site. I had been hoping to wear the boots to a special event next month, but they are much darker than expected and do not match my planned outfit.
+P: I would like to exchange the boots for another pair of the same style and size but in the terracotta colour. Please let me know how to proceed. I have purchased several pairs of boots from your company in the past and have always been pleased with their durability.
+P: Bella Meyers
+P: ---
+P: To: Bella Meyers · From: Customer Service · Date: 16 August · Subject: RE: Order 13783
+P: Dear Ms. Meyers,
+P: Thank you for your e-mail. I am sorry you were disappointed with your order. We are happy to arrange an exchange as long as the boots you wish to return have not been worn.
+P: At the moment, boots in the size, style, and colour you are requesting are out of stock. Because we are a small company, our inventory is not always fully available. Other than what you have purchased, we currently have the Erin boots of your size in the following colours: sand and forest. Since you are interested in a paler colour, I recommend sand. It is a warm shade and very versatile. Additionally, we have other styles available in your preferred colour, including Viola boots, our most popular style.
+P: Please let me know if you would like to exchange your boots for any of the above options. If so, I can send you a postage-paid return label via e-mail for you to print at home.
+P: Thank you for your business. If you have not signed up for our newsletter yet, I suggest you do. We offer discounts on discontinued styles.
+P: Sincerely, Brendan Stephens, Customer Service Representative, Takem Boot Company
+@181
+Q: What problem is explained in the first e-mail?
+O: An order was received later than expected. | A product's color on a Web site is inaccurate. | Some boots were not as comfortable as previous pairs were. | An item was accidentally ordered in the wrong size.
+E: "their actual colour is different from the colour pictured on your Web site".
+V: Email đầu nêu vấn đề gì? → Màu sản phẩm trên website không chính xác.
+@182
+Q: What does Ms. Meyers indicate?
+O: She has been a frequent customer of Takem Boot Company. | She still needs to buy an outfit for an event. | She had difficulty navigating a Web site. | She prefers dark-colored boots.
+E: "I have purchased several pairs of boots from your company in the past".
+V: Bà Meyers cho biết điều gì? → Bà là khách hàng thường xuyên của Takem.
+@183
+Q: What color is currently NOT available for boots in the Erin style?
+O: Sand | Forest | Chocolate | Terracotta
+E: Size, kiểu dáng và màu bà yêu cầu (terracotta) đang hết hàng.
+V: Màu nào hiện KHÔNG có cho kiểu Erin? → Terracotta.
+@184
+Q: What does the second e-mail suggest about Takem Boot Company?
+O: It has stores in several locations. | It charges a shipping fee for returns. | It sells a lot of Viola boots. | It is the most popular boot company in the region.
+E: "Viola boots, our most popular style" → bán được nhiều. (B) sai: nhãn gửi trả đã trả phí.
+V: Email thứ hai ngụ ý gì về Takem? → Công ty bán được nhiều bốt Viola.
+@185
+Q: What does Mr. Stephens offer to do?
+O: Print a document | E-mail a shipping label | Send a product catalog | Give a discount on new-style boots
+E: "I can send you a postage-paid return label via e-mail".
+V: Ông Stephens đề nghị làm gì? → Gửi nhãn vận chuyển qua email.
+
+@SET 186-190
+P: To: Jessica Marpone <jmarpone@halecityca.gov> · From: Greg Tanner <gtanner@halecitynews.com> · Date: July 1 · Subject: Community comments
+P: Dear Ms. Marpone,
+P: My last article about East Core Park attracted quite a few online comments. The comments were from residents complaining about overgrown weeds and fallen branches on the Blue Trail. They say the Red Trail is in good condition, but maintenance issues have persisted on the Blue Trail for quite some time.
+P: As the newest member of the city council, you might not have heard many complaints yet. However, if you do get briefings regarding the situation, I would be grateful for any updates you can pass along. I reached out to parks commissioner Oscar Lunes for comments about this, but he hasn't responded. Someone mentioned he might be busy preparing for retirement.
+P: Sincerely, Greg Tanner, Hale City News
+P: ---
+P: City Parks Department Launches Volunteer Initiative — By Greg Tanner
+P: Hale City (July 12)—In response to residents' concerns about conditions on the hiking paths at East Core Park, the Hale City Parks Department offers an explanation and an outline of its plans for trail upkeep.
+P: "Trail maintenance is transitioning from being performed by city employees to an all-volunteer model," said newly appointed parks commissioner Helen Yancey. "Before my predecessor stepped down after twenty years of service to the city, he began this shift. The result was a temporary suspension of maintenance on the Blue Trail."
+P: Ms. Yancey added that the volunteer model will save money and allow residents greater involvement with the park system. Accordingly, the Hale City Parks Department has scheduled its first volunteer cleanup event, Trail Cleanup Day, on August 12, from 9:00 A.M. to 2:00 P.M. Those interested in volunteering may register online at www.halecityparks.org/events.
+P: ---
+P: Hale City Parks Department — August Announcements
+P: The Hale City Parks Department's inaugural Trail Cleanup Day, held on August 8, was a great success. An enthusiastic group of volunteers cleared debris and weeds from the Blue Trail at East Core Park and had the path clean and usable just before noon on the bright, warm day.
+P: Special thanks go to the following participants. • Amy Harris, for coordinating volunteer efforts and bringing beverages • Jason Skoda, resident of the adjacent East Heights neighborhood, for lending his power trimmer, pruning shears, and rakes to our crew of volunteers
+P: We encourage residents to visit this page often to learn about upcoming volunteer events.
+@186
+Q: Why did Mr. Tanner write the e-mail?
+O: To inform his supervisor of an upcoming event | To ask for information about trail maintenance | To discuss enlarging a city park | To congratulate a new city council member
+E: "I would be grateful for any updates you can pass along" về tình trạng bảo trì đường mòn.
+V: Vì sao ông Tanner viết email? → Để xin thông tin về việc bảo trì đường mòn.
+@187
+Q: What is suggested about Ms. Yancey?
+O: She is a replacement for Mr. Lunes. | She lives near East Core Park. | She trains new park volunteers. | She is a fund-raising specialist.
+E: Email: Lunes là ủy viên công viên sắp nghỉ hưu; bài báo: Yancey là "newly appointed parks commissioner", người tiền nhiệm đã nghỉ → bà thay ông Lunes. (Câu nối 2 văn bản.)
+V: Có thể suy ra gì về bà Yancey? → Bà là người thay thế ông Lunes.
+@188
+Q: What interrupted the maintenance of the Blue Trail?
+O: An expansion of the Red Trail | A departmental policy change | A large gathering held at a park | An extended period of wet weather
+E: Chuyển từ nhân viên thành phố sang mô hình tình nguyện → "temporary suspension of maintenance" → thay đổi chính sách.
+V: Điều gì làm gián đoạn việc bảo trì đường Blue Trail? → Một thay đổi chính sách của sở.
+@189
+Q: What most likely is true about Trail Cleanup Day?
+O: Mr. Tanner initially planned it. | The work took two days to complete. | Volunteers attended a training session before the event. | The date of the trail cleanup was changed.
+E: Bài báo: dự kiến 12/8; thông báo: diễn ra ngày 8/8 → ngày đã thay đổi. (Câu nối 2 văn bản.)
+V: Điều gì nhiều khả năng đúng về Ngày dọn đường mòn? → Ngày tổ chức đã bị thay đổi.
+@190
+Q: According to the Web page, what did one nearby resident provide volunteers with?
+O: Breakfast foods | Advice on hiking for health | Landscaping tools | Transportation to a park
+E: Jason Skoda, cư dân khu bên cạnh, cho mượn máy tỉa, kéo cắt cành, cào → dụng cụ làm vườn.
+V: Một cư dân gần đó đã cung cấp gì? → Dụng cụ làm cảnh quan.
+
+@SET 191-195
+P: To: All Staff · From: Miranda Noonan · Date: June 26 · Subject: Art auction · Attachment: Donations
+P: Dear Employees,
+P: Ogunsanya and Bolden Law Firm is hosting our annual art auction, with all proceeds going to building a community garden. Many local artists plan to donate pieces for our auction, and as always, we encourage all amateur artists in our firm to donate work as well. Get out those paintbrushes and pencils and unleash your creativity. It is always a treat to see our colleagues' art hanging alongside pieces by professional artists!
+P: This year's auction will be at Seven Gates Hotel and Restaurant on Friday, July 27, at 7:00 P.M. Our event will be held in the hotel restaurant, which has excellent lighting for our purposes.
+P: I have attached a chart listing the professional art that has been donated so far. If you are interested in contributing this year, please e-mail me the details about your submission. Keep in mind that photographs, paintings, and drawings are the most popular mediums. However, one local artist donated a large sculpture, which will be the auction's centerpiece. Apart from that piece, we will only accept sculptures under 50 centimeters tall.
+P: Best regards, Miranda Noonan, Auction Chairperson
+P: ---
+P: Ogunsanya and Bolden Art Auction: Local Artist Donations
+P: Brian Healey — Surface of the Moon (photograph) — 45 cm x 76 cm · Michaela Green — Streetlight (sculpture) — 90 cm · Shinji Hasegawa — Shuki—Artist's Dog (drawing) — 30 cm x 45 cm · Kim Cheung — Cornfield Sunrise (painting) — 40 cm x 70 cm
+P: ---
+P: To: Miranda Noonan · From: Omonuwa Orou · Date: June 29 · Subject: Re: Art auction
+P: Hello, Ms. Noonan,
+P: I am planning to contribute a piece of art again this year, but I've noticed its subject is very similar to that of another piece listed in your e-mail attachment. I've painted an orchard near my parents' house as it looks just when the sun is rising above it. Could I ask that my painting be placed away from the similar artwork?
+P: Thanks, Omonuwa Orou
+@191
+Q: What is the purpose of the first e-mail?
+O: To commission a work of art | To stress the importance of community gardens | To inform employees about an upcoming event | To share information about local artists
+E: Thông báo buổi đấu giá tranh thường niên (thời gian, địa điểm, cách đóng góp).
+V: Mục đích của email đầu là gì? → Thông báo cho nhân viên về một sự kiện sắp tới.
+@192
+Q: Why does Ms. Noonan comment on the event venue?
+O: To reassure employees that the space will not be too crowded | To explain why the location is appropriate for the event | To ensure guests dress accordingly | To explain why the firm is donating
+E: "which has excellent lighting for our purposes" → giải thích vì sao địa điểm phù hợp.
+V: Vì sao bà Noonan nhận xét về địa điểm? → Để giải thích vì sao nơi đó phù hợp với sự kiện.
+@193
+Q: What artist donated the centerpiece of the auction?
+O: Brian Healey | Michaela Green | Shinji Hasegawa | Kim Cheung
+E: Tâm điểm là một bức tượng lớn (trên 50 cm); bảng: Streetlight của Michaela Green là tượng cao 90 cm. (Câu nối 2 văn bản.)
+V: Nghệ sĩ nào tặng tác phẩm tâm điểm? → Michaela Green.
+@194
+Q: What is indicated about Mr. Orou?
+O: He has donated art in the past. | He wants his art to be hung near the entrance. | He usually paints every morning. | He has invited his parents to the event.
+E: "I am planning to contribute a piece of art again this year" → đã từng đóng góp.
+V: Điều gì được nêu về ông Orou? → Ông đã từng tặng tác phẩm trước đây.
+@195
+Q: What piece of art is similar in subject to Mr. Orou's painting?
+O: Surface of the Moon | Streetlight | Shuki—Artist's Dog | Cornfield Sunrise
+E: Tranh vườn cây lúc mặt trời mọc ↔ "Cornfield Sunrise" (bình minh trên cánh đồng ngô).
+V: Tác phẩm nào có chủ đề giống tranh của ông Orou? → Cornfield Sunrise.
+
+@SET 196-200
+P: To: Haruka Maeda <hmaeda@frantaexports.co.uk> · From: Jerome Lennox <j.lennox@silkmail.co.uk> · Date: 7 May · Subject: Job 3723 · Attachment: lennox_résumé
+P: Dear Ms. Maeda,
+P: I am writing regarding the open office manager position (job 3723) at Franta Exports here in my hometown of Liverpool. With eight years of experience in office management and administration, I am confident that I have the skills and expertise required to excel in this role. In my current position as office manager at Wyler International, I am responsible for managing all aspects of office operations, including budgeting, scheduling, and staff management. My résumé is attached.
+P: I am excited about the possibility of bringing my skills and experience to Franta Exports. I look forward to hearing from you soon.
+P: Sincerely, Jerome Lennox
+P: ---
+P: To: Jerome Lennox · From: Haruka Maeda · Date: 23 May · Subject: Upcoming interview
+P: Dear Mr. Lennox,
+P: Please respond to this e-mail to verify your intention to participate in a telephone interview with Franta Exports. You are scheduled for an interview with Alisha Scott at 11 A.M. on 28 May for the office manager position.
+P: Your initial interview is scheduled as an online telephone appointment. You may call from a smartphone or a computer. However, please ensure that you have a stable Internet connection. We will send you a text message 30 minutes before your scheduled interview with further instructions.
+P: Within two days following your online interview, we will inform you whether we would like to schedule a follow-up in-person appointment at our headquarters in Portsmouth.
+P: Sincerely, Haruka Maeda, Human Resources Associate
+P: ---
+P: Welcome to the Franta Exports Liverpool Office!
+P: Office hours: Monday to Saturday from 8 A.M. to 4 P.M. · Office manager: Jerome Lennox
+P: Franta Exports has eighteen offices worldwide, including five in the United Kingdom at the following convenient locations. • 732 Park Avenue, Portsmouth PO5 3QQ (U.K. Headquarters) • 10 Donegal Lane, Belfast BT1 3JF • 660 Richmond Avenue, Cardiff CF24 2PX • 42 Church Road, Edinburgh EH4 6DU • 9233 Victoria Street, Liverpool CH44 6PX
+@196
+Q: What is the purpose of the first e-mail?
+O: To express interest in an open position | To answer a question about an office job | To provide notice of a planned meeting | To request a transfer to another office
+E: Thư ứng tuyển vị trí quản lý văn phòng → bày tỏ quan tâm đến vị trí đang tuyển.
+V: Mục đích của email đầu là gì? → Bày tỏ mong muốn ứng tuyển một vị trí.
+@197
+Q: In the second e-mail, what does Ms. Maeda request of Mr. Lennox?
+O: That he travel to Ms. Scott's office | That he reschedule a telephone conference call | That he complete an online survey | That he confirm an interview appointment
+E: "Please respond to this e-mail to verify your intention to participate in a telephone interview".
+V: Bà Maeda yêu cầu ông Lennox điều gì? → Xác nhận lịch phỏng vấn.
+@198
+Q: What is indicated on the sign?
+O: The Franta Exports Liverpool office is open on Sundays until 4 P.M. | Franta Exports is currently hiring an office manager. | Franta Exports has offices in multiple countries. | Franta Exports has eighteen offices in the United Kingdom.
+E: "eighteen offices worldwide, including five in the United Kingdom" → văn phòng ở nhiều nước.
+V: Biển hiệu cho biết điều gì? → Franta có văn phòng ở nhiều quốc gia.
+@199
+Q: What can be concluded about Mr. Lennox?
+O: He interviewed for a managerial position in Cardiff. | He was hired to work at an office in his hometown. | He is required to travel throughout the United Kingdom. | He works at the same location as Ms. Scott does.
+E: Ứng tuyển ở quê nhà Liverpool (email 1); biển hiệu văn phòng Liverpool ghi "Office manager: Jerome Lennox" → đã được tuyển. (Câu nối 2 văn bản.)
+V: Có thể kết luận gì về ông Lennox? → Ông được tuyển làm việc tại văn phòng ở quê nhà.
+@200
+Q: Where was Mr. Lennox's follow-up meeting held?
+O: At 732 Park Avenue | At 10 Donegal Lane | At 660 Richmond Avenue | At 42 Church Road
+E: Vòng gặp trực tiếp ở trụ sở Portsmouth (email 2); biển hiệu: trụ sở Portsmouth ở 732 Park Avenue.
+V: Buổi gặp vòng hai của ông Lennox diễn ra ở đâu? → Số 732 Park Avenue.
