@@ -1,0 +1,558 @@
+#SOURCE Bộ đề TOEIC 2026 · Test 1
+#KEY DDDBCCDCDACBCDBCCCBBCBBCCABDADBCBCDBABBABABCBBABCAADCBBDBBADBBACDCADCA
+
+@SET 131-134
+P: To: Erin Reynolds <ereynolds@reesecorp.com>
+P: From: Brandon Holcomb <bholcomb@reesecorp.com>
+P: Date: May 3 · Subject: Parking lot
+P: Dear Ms. Reynolds,
+P: I am writing in response to the announcement that the employee parking lot will be partially closed next month for repairs. [131]
+P: During the partial closure, would it be possible to allocate parking spaces for staff members who carpool? Taking public transportation is not a [132] option for a lot of people. So, this [133] more people to share rides, reducing the number of vehicles in the lot.
+P: If you like the idea, I can write a memo explaining the details and how people can participate. Offering the best parking spots, the ones near the entrance, will provide the most [134] for forming carpool groups. Please let me know what you think.
+P: Sincerely, Brandon
+@131
+O: I apologize for not having made this information public sooner. | Even so, the noise may be a disruption to the staff. | The work may be completed earlier than expected. | Accordingly, I have a suggestion that may be of interest.
+E: Đoạn sau đưa ra đề xuất (dành chỗ đỗ cho người đi chung xe) → câu dẫn "Vì vậy, tôi có một đề xuất".
+V: Vì vậy, tôi có một đề xuất mà có thể chị sẽ quan tâm.
+@132
+O: grateful | consecutive | thorough | viable
+E: "a viable option" = lựa chọn khả thi.
+V: Đi phương tiện công cộng không phải là lựa chọn khả thi với nhiều người.
+@133
+O: to encourage | encouraging | is encouraged | would encourage
+E: Câu thiếu động từ chính, chủ ngữ "this" chủ động, có tân ngữ "more people" → would encourage (sẽ khuyến khích).
+V: Vì vậy, việc này sẽ khuyến khích nhiều người đi chung xe hơn, giảm số xe trong bãi.
+@134
+O: motivate | motivation | motivational | motivated
+E: Sau "the most" làm tân ngữ của "provide" cần danh từ → motivation (động lực).
+V: Dành những chỗ đỗ tốt nhất, gần lối vào, sẽ tạo động lực lớn nhất để mọi người lập nhóm đi chung xe.
+
+@SET 135-138
+P: New Facilities for National Park Visitors
+P: RAVENSBROOK (April 21) – Gray Mountains National Park will open a new visitor center this weekend. The center is open from 8 A.M. to 7 P.M. daily. [135] For a breakdown of charges, visit www.graymts.org/admission.
+P: The new center has been built near the entrance, on the area [136] used to be a meadow. The building features a rooftop garden, recovering some of the lost space for plants and providing habitats for bees and butterflies. In the center, visitors can enjoy interactive exhibits and purchase maps, supplies, and souvenirs. [137], there are restrooms, a small café, and a spacious seating area.
+P: The grand opening is scheduled for April 26. The first one thousand visitors [138] a pin with the park's logo.
+@135
+O: We apologize for the temporary closure of this building. | The national park is home to a wide range of endangered species. | Use of the facility is included in the park's entry fee. | The project budget covers the renovation of numerous centers.
+E: Câu sau nói về "breakdown of charges" (bảng phí) → câu trước phải nói về phí: dùng trung tâm đã gồm trong vé vào công viên.
+V: Phí sử dụng trung tâm đã bao gồm trong vé vào cửa công viên.
+@136
+O: what | such | that | when
+E: Đại từ quan hệ thay cho "the area", làm chủ ngữ của "used to be" → that.
+V: Trung tâm mới được xây gần lối vào, trên khu đất trước đây là đồng cỏ.
+@137
+O: Recently | Conversely | Therefore | Furthermore
+E: Liệt kê thêm tiện ích → Furthermore (ngoài ra).
+V: Ngoài ra, còn có nhà vệ sinh, một quán cà phê nhỏ và khu ghế ngồi rộng rãi.
+@138
+O: were given | are giving | will be given | will have given
+E: Lễ khai trương sắp diễn ra (tương lai), khách "được tặng" → bị động will be given.
+V: Một nghìn khách đầu tiên sẽ được tặng một chiếc huy hiệu có logo của công viên.
+
+@SET 139-142
+P: To: Undisclosed Recipients
+P: From: Tetrick Electronics <info@tetrickelectronics.com>
+P: Date: December 8 · Subject: Product Recall: TH-1749
+P: Dear Customer,
+P: Tetrick Electronics is initiating an immediate recall of our space heater, model TH-1749, due to a critical safety concern. Extensive testing has revealed that the heating element can [139] too much heat, resulting in a fire risk. Customers with this model may visit www.tetrickelectronics.com/recall to print a shipping label and mail it back for free. [140], customers are welcome to bring the defective product to any of our retail locations, where returns will be processed on the spot, and refunds will be issued immediately upon receipt of the item. [141] That's why we are working to reclaim all faulty items despite the high cost and considerable effort. We deeply regret any inconvenience this recall may cause, and we appreciate the ongoing trust and cooperation of our customers while we [142] this issue.
+P: Thank you for your understanding, The Tetrick Electronics Team
+@139
+O: pursue | fulfill | vary | generate
+E: "generate heat" = sinh ra nhiệt.
+V: Thử nghiệm kỹ lưỡng cho thấy bộ phận làm nóng có thể sinh ra quá nhiều nhiệt, gây nguy cơ cháy.
+@140
+O: Alternatively | Consequently | In fact | Nevertheless
+E: Đưa ra cách khác (gửi qua bưu điện HOẶC mang đến cửa hàng) → Alternatively (hoặc là).
+V: Hoặc, khách hàng có thể mang sản phẩm lỗi đến bất kỳ cửa hàng nào của chúng tôi.
+@141
+O: Every unit is subject to a thorough inspection process before leaving the factory. | Due to high demand, your item's delivery date may be subject to delays. | Our foremost priority is the safety and satisfaction of our customers. | We are currently developing a new model that includes more advanced heat settings.
+E: Câu sau "That's why we are working to reclaim all faulty items" → lý do: ưu tiên hàng đầu là an toàn của khách hàng.
+V: Ưu tiên hàng đầu của chúng tôi là sự an toàn và hài lòng của khách hàng.
+@142
+O: have resolved | resolve | will resolve | resolving
+E: Mệnh đề thời gian "while" chỉ việc đang/sẽ làm dùng hiện tại đơn → resolve.
+V: Chúng tôi trân trọng sự tin tưởng và hợp tác của khách hàng trong lúc chúng tôi giải quyết vấn đề này.
+
+@SET 143-146
+P: The Sinclair Gazette · December 13
+P: [143] The museum, which is one of the city's most beloved historical landmarks, has stood on the corner of Markham Road and Drexler Street since its construction in 1934. In all that time, it has barely been modified, and many parts of the building have never changed at all since it was first opened. [144], all of the current fixtures and electrical systems are the original ones installed during the initial construction project.
+P: Sinclair City Council has made funds available for a large-scale renovation project [145] to begin in March. The project will involve the installation of energy-efficient climate control systems, a complete modification of the museum's exterior, and the building of some new exhibit halls and visitor amenities for guests. Work will be completed in time for the museum's grand reopening on May 25th.
+P: Local residents should expect some noise disruptions and minor traffic delays [146] the project is underway, although the city council assures the public that efforts will be made to minimize inconvenience.
+@143
+O: Sinclair Metropolitan Museum will be closed down permanently next year. | The city council has announced plans to relocate Sinclair Metropolitan Museum. | Sinclair Metropolitan Museum will soon undergo significant remodeling work. | Employees are required to fill positions at Sinclair Metropolitan Museum.
+E: Cả bài nói về dự án cải tạo lớn → câu mở đầu: bảo tàng sắp được sửa sang đáng kể.
+V: Bảo tàng Sinclair Metropolitan sắp được cải tạo quy mô lớn.
+@144
+O: However | Recently | On the other hand | In fact
+E: Câu sau nhấn mạnh, làm rõ ý trước (hầu như không thay đổi → thực tế mọi thiết bị đều là đồ gốc) → In fact.
+V: Thực tế, toàn bộ thiết bị và hệ thống điện hiện nay đều là đồ gốc lắp từ lúc xây dựng.
+@145
+O: scheduling | scheduled | will schedule | is scheduled
+E: Phân từ bổ nghĩa cho "project" (dự án được lên lịch) → scheduled; "is scheduled" sẽ thành hai động từ chính.
+V: Hội đồng thành phố đã cấp kinh phí cho dự án cải tạo lớn dự kiến bắt đầu vào tháng 3.
+@146
+O: so that | during | once | following
+E: Theo sau là mệnh đề "the project is underway" → liên từ once (một khi, khi). "during / following" chỉ đi với danh từ; "so that" chỉ mục đích.
+V: Người dân nên chuẩn bị cho tiếng ồn và tắc đường nhẹ khi dự án bắt đầu triển khai.
+
+@SET 147-148
+P: To: Lois Catrell <loiscatrell@vargomail.com>
+P: From: Scott Garvey <s_garvey@cityviewmovingco.com>
+P: Date: June 30 · Subject: Cityview Moving Co. Follow-up
+P: Dear Ms. Catrell,
+P: Thank you for considering Cityview Moving Co. for your forthcoming residential relocation. During our recent telephone conversation, you indicated that your residence comprises a three-bedroom apartment. Based on the dimensions and the inventory you provided, we estimate that the cost of the move will fall within the range of $1,800 to $2,300. As arranged, I will stop by your property tomorrow at 10 A.M. to assess its contents and give you a more accurate custom quote. Regarding the antique furniture pieces that you have, please rest assured that they will be handled by our experienced team with the utmost care. We understand that special items such as these are both expensive and irreplaceable, and we treat them as such.
+P: Best, Scott
+@147
+Q: Why will Mr. Garvey visit Ms. Catrell's property?
+O: To pick up some boxes | To drop off some paperwork | To prepare an estimate | To measure some rooms
+E: "stop by your property ... to assess its contents and give you a more accurate custom quote" → để lập báo giá.
+V: Vì sao ông Garvey sẽ đến nhà bà Catrell? → Để lập báo giá.
+@148
+Q: What is suggested about Ms. Catrell?
+O: She has obtained quotes from various businesses. | She is relocating from one city to another. | She expressed concern about some valuable items. | She has used Mr. Garvey's business in the past.
+E: "please rest assured that they will be handled ... with the utmost care" → bà ấy từng lo lắng về đồ cổ quý giá.
+V: Có thể suy ra gì về bà Catrell? → Bà ấy đã bày tỏ lo lắng về một số món đồ giá trị.
+
+@SET 149-150
+P: Cybo Opens New Branch
+P: SEATTLE (10 April) – Cybersecurity firm Cybo, known for safeguarding businesses across the country with its innovative detection and prevention of viruses and malware, announced at a press conference yesterday that it will open a new branch in Portland. The company's headquarters will remain at its current location in Seattle, where the entire executive team will continue to operate.
+P: As part of this strategic expansion, Cybo will relocate its sales and marketing departments to the new branch, along with half of its security analysts and technical consultants. A spokesperson for Cybo also confirmed that additional network engineers will be hired to support the increased demand at both sites. This expansion reflects Cybo's commitment to improving its service capabilities and reaching key markets.
+@149
+Q: What does Cybo specialize in?
+O: Developing custom software for businesses | Protecting businesses from online threats | Detecting ways in which businesses can save money | Designing digital advertisements for companies
+E: "Cybersecurity firm ... safeguarding businesses ... prevention of viruses and malware" → bảo vệ doanh nghiệp khỏi mối đe dọa trên mạng.
+V: Cybo chuyên về lĩnh vực gì? → Bảo vệ doanh nghiệp khỏi các mối đe dọa trực tuyến.
+@150
+Q: According to the article, what does Cybo intend to do?
+O: Enlarge its sales and marketing teams | Increase recruitment to meet network demands | Provide additional training to security analysts | Enhance and upgrade its range of cyber security products
+E: "additional network engineers will be hired to support the increased demand" → tuyển thêm người. Phòng bán hàng chỉ được chuyển đi, không mở rộng.
+V: Theo bài báo, Cybo dự định làm gì? → Tăng tuyển dụng để đáp ứng nhu cầu về mạng.
+
+@SET 151-152
+P: Sophie Lewis [1:25 P.M.]: I'm working on the gift bags for the Cosmetics Expo. I'm adding a variety of skincare and makeup samples and tying some silver ribbon on the bags as decoration. How soon do you need them?
+P: Neal Vanburen [1:26 P.M.]: By tomorrow at noon. Thanks! Did you put a business card inside each one?
+P: Sophie Lewis [1:27 P.M.]: I decided to tape them to the outside. I think they'll be more noticeable that way. I can send you some photos.
+P: Neal Vanburen [1:28 P.M.]: You know better than me. I'm sure they already look great. Thanks for all your hard work.
+P: Sophie Lewis [1:30 P.M.]: My pleasure. If you need anything else done, just let me know.
+@151
+Q: What does Ms. Lewis inquire about?
+O: How to transport items to an expo | Which colors to use for some decorations | When a project must be completed | What to add to some gift bags
+E: "How soon do you need them?" → hỏi khi nào phải xong.
+V: Bà Lewis hỏi về điều gì? → Khi nào phải hoàn thành công việc.
+@152
+Q: At 1:28 P.M., what does Mr. Vanburen most likely mean when he writes, "You know better than me"?
+O: He would appreciate seeing Ms. Lewis's images. | He has confidence in Ms. Lewis's judgement. | He knows Ms. Lewis will meet a deadline. | He would like Ms. Lewis to present some gift bags.
+E: Cô ấy đề nghị gửi ảnh, anh ấy đáp "chị rành hơn tôi, chắc chắn đã đẹp rồi" → tin vào phán đoán của cô ấy.
+V: Ông Vanburen muốn nói gì khi viết "Chị rành hơn tôi"? → Ông tin tưởng vào phán đoán của bà Lewis.
+
+@SET 153-155
+P: IC Communications, 1805 Lynn Avenue, #106, Appleton, WI 54915
+P: August 27
+P: Daniel Soriano, 922 Veltri Drive, Appleton, WI 54915
+P: Dear Mr. Soriano,
+P: Your one-year service contract with IC Communications is soon coming to an end. Please find below a summary of your current package and the related monthly fees. You requested automatic renewal of your contract, so no further action is needed if you wish to keep the same package. For upgrades or cancellations, which may incur additional charges, contact our customer service team.
+P: Premium high-speed Internet: $95.00
+P: Mobile phone, unlimited data and calls: $70.00
+P: Additional mobile phone, unlimited data and calls: $40.00
+P: Extended protection plan (main phone only): $8.00
+P: Wow-Watcher video streaming service: $15.00
+P: Monthly total: $228.00
+P: If you have any questions, please contact me at 920-555-2045. If I am not available to handle your inquiry, anyone else in the billing department can assist you.
+P: Warmest regards, Gina Rivera, IC Communications
+@153
+Q: What is the purpose of the letter?
+O: To introduce a special promotion for a new Internet package | To confirm the renewal of a service agreement | To inform a customer of an upcoming rate increase | To notify a customer of an error in their billing
+E: Hợp đồng sắp hết hạn, khách đã yêu cầu tự động gia hạn → thư xác nhận gia hạn hợp đồng.
+V: Mục đích của lá thư là gì? → Xác nhận việc gia hạn hợp đồng dịch vụ.
+@154
+Q: Who most likely is Ms. Rivera?
+O: A phone repair technician | A human resources manager | A billing administrator | A loan officer
+E: "If I am not available ..., anyone else in the billing department can assist you" → bà ấy làm ở bộ phận thanh toán.
+V: Bà Rivera nhiều khả năng là ai? → Nhân viên quản lý thanh toán.
+@155
+Q: According to the letter, what is true about Mr. Soriano?
+O: He has been an IC Communications customer for two years. | He will receive a new phone with his contract renewal. | His protection plan only covers one phone. | He is willing to pay additional charges for upgrades.
+E: "Extended protection plan (main phone only)" → gói bảo hành chỉ áp dụng cho một điện thoại.
+V: Theo lá thư, điều gì đúng về ông Soriano? → Gói bảo vệ của ông chỉ áp dụng cho một chiếc điện thoại.
+
+@SET 156-157
+P: AQ Tour Company is the top-rated firm for riverboat tours, welcoming thousands of passengers aboard every year. Make your trip memorable with a ride down Vogel River on our beautiful boat, Sunny Voyager. On board, you can enjoy our casual café for lighter bites or something more sophisticated in our fine-dining restaurant, whichever suits your mood. The enormous vessel has an open-air observation deck on top for those who love fresh air and a climate-controlled interior with floor-to-ceiling windows on both sides.
+P: Along the river, you'll see several chapels, the Alhambra Observatory, Lyon Waterfall, and more. One highlight is the historic Satterfield Manor, which was recently restored by the Midwich Heritage Foundation and is truly an impressive sight to behold. The building is closed to the public and hidden from view from the roadway, but reveals itself to those traveling on our vessel, so do not miss this opportunity to enjoy its 15th century architecture.
+P: Visit www.aqtourco.com to book a departure from Coral Pier or Beacon Harbor. We operate this tour from mid-April to late October.
+@156
+Q: What is indicated about Sunny Voyager?
+O: It features two dining establishments. | It offers a wide variety of onboard activities. | It embarks on tours from Alhambra Observatory. | It has recently been upgraded with modern amenities.
+E: Trên tàu có "casual café" và "fine-dining restaurant" → hai nơi ăn uống.
+V: Điều gì được nêu về tàu Sunny Voyager? → Tàu có hai nơi ăn uống.
+@157
+Q: What is suggested about Satterfield Manor?
+O: It was originally used as a chapel. | It can only be seen from the river. | It was damaged in the 15th century. | It is maintained by AQ Tour Company.
+E: "hidden from view from the roadway, but reveals itself to those traveling on our vessel" → chỉ nhìn thấy từ sông.
+V: Có thể suy ra gì về dinh thự Satterfield? → Chỉ có thể nhìn thấy nó từ trên sông.
+
+@SET 158-160
+P: www.summitrainbarrels.com
+P: Are you new to rain barrels?
+P: Harnessing rainwater in a barrel is not only an environmentally friendly choice but also a practical method to significantly decrease your water consumption. Our Web site features a series of comprehensive tutorial videos designed to guide you through every step of the process, from installation to ongoing maintenance, ensuring your rain barrel operates at maximum efficiency. [1]
+P: Get the benefits!
+P: Setting up a rain barrel requires only basic tools and a straightforward installation process, making it accessible for nearly everyone. [2] Once your barrel is properly affixed to your home's downspout system, you can effortlessly collect free water every time it rains. The collected rainwater is untreated and free of the harsh chemicals commonly found in tap water, making it ideal for use in your garden. [3] Moreover, the water's temperature naturally adjusts to the surrounding environment, creating optimal conditions for your plants, which may otherwise struggle with colder tap water.
+P: A barrel to suit everyone!
+P: At Summit Rain Barrels, we offer an extensive range of sizes and designs, with capacities varying from 100 to 500 liters, ensuring we meet the needs of every household. [4] Wall-mounted barrels provide a space-saving alternative without sacrificing capacity, so they can be a good option. Explore our catalog today to find the perfect rain barrel for your needs!
+@158
+Q: What are visitors able to do on the Web site?
+O: Find tips on using less water at home | Discuss rain barrel issues with other customers | Watch videos on planting gardens | Learn about rain barrel installation
+E: "tutorial videos ... guide you through every step ... from installation to ongoing maintenance" → tìm hiểu cách lắp thùng.
+V: Khách truy cập có thể làm gì trên trang web? → Tìm hiểu cách lắp đặt thùng chứa nước mưa.
+@159
+Q: What is NOT indicated about the water collected by barrels?
+O: It goes through a filtration process. | It is free from harmful substances. | Its temperature correlates with the climate. | It is well-suited for gardening purposes.
+E: Nước "untreated" (không qua xử lý) → không có quá trình lọc. B, C, D đều được nêu.
+V: Điều gì KHÔNG được nêu về nước trong thùng? → Nước được lọc qua một quy trình.
+@160
+Q: In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "Some properties may have limited ground space."
+O: [1] | [2] | [3] | [4]
+E: Câu sau [4] nói thùng treo tường "tiết kiệm diện tích" → hợp với ý "có nhà ít diện tích mặt đất".
+V: Câu "Một số nhà có thể có ít diện tích mặt đất" đặt ở vị trí nào? → [4].
+
+@SET 161-163
+P: The Tully Gallery Seeks Art Contest Judges
+P: Do you have a passion for art as well as formal or informal experience in the art world? The Tully Gallery is seeking knowledgeable and discerning individuals to join the judging panel for our prestigious annual art competition.
+P: Prerequisites:
+P: • A deep engagement with art, either as a practitioner, educator, or dedicated connoisseur
+P: • Exceptional verbal communication skills for discussing entries with other judges
+P: • A keen eye for intricacies to recognize subtle elements within assorted artwork
+P: • Experience in serving as an art contest judge is preferred but not mandatory.
+P: Judges will be expected to attend the following events:
+P: • May 6: A mandatory training session (9:00 A.M. to 12:00 P.M.) with a complimentary lunch served afterwards at 12:30 P.M. All necessary pens, markers, and notepads will be provided.
+P: • May 13: Attendance is required at the welcome reception (6:30 P.M.), the assessment and selection round (7:00 P.M.), and the subsequent award ceremony (8:30 P.M.).
+P: Hourly compensation will be paid. To express interest in this opportunity, contact Colin Frahm at colin@tullygallery.com.
+@161
+Q: According to the announcement, what must applicants have?
+O: Previous judging experience | Excellent attention to detail | Strong written communication skills | A degree in an art-related field
+E: "A keen eye for intricacies to recognize subtle elements" = rất chú ý đến chi tiết. Kinh nghiệm làm giám khảo không bắt buộc.
+V: Theo thông báo, ứng viên bắt buộc phải có gì? → Khả năng chú ý chi tiết xuất sắc.
+@162
+Q: What information does the announcement include?
+O: The timeline for hiring decisions | A deadline for applications | The dates of required participation | The hourly wage for judges
+E: Có ngày 6/5 và 13/5 bắt buộc tham dự; chỉ nói "hourly compensation" mà không nêu mức lương.
+V: Thông báo có thông tin gì? → Những ngày bắt buộc phải tham gia.
+@163
+Q: What is indicated about the training?
+O: Participants will arrive on May 13. | Participants will be given stationery. | Participants will receive food during the session. | Participants will be taught by Colin Frahm.
+E: "All necessary pens, markers, and notepads will be provided" → được phát văn phòng phẩm. Bữa trưa là sau buổi đào tạo.
+V: Điều gì được nêu về buổi đào tạo? → Người tham gia sẽ được phát văn phòng phẩm.
+
+@SET 164-167
+P: EASTON, May 12 – At Wednesday's monthly city council meeting, members discussed a number of park improvement projects that will benefit the public. The projects are made possible by a federal grant, which was given to the city last week, and will satisfy increasing demand among local residents for better recreational amenities. The city has applied for such grants many times over the years. [1]
+P: "Public green spaces are an important component of the well-being of residents," city council member Walter Buchanan said. "It's wonderful to have the opportunity to move forward on projects we've been considering for a long time." [2]
+P: Upcoming work will focus solely on Laurel Park. Bleachers for spectators will be built on both sides of the soccer field there, and ramps will be added next to the steps leading to the picnic shelter by the walking path to accommodate those with walking difficulties. These two projects will be carried out by Parks and Recreation employees. [3] There are also plans to build a bridge to connect the small island on Stoney Lake to the shoreline. As this work requires a specialist, the city is currently accepting bids for the work. To submit one, e-mail Elena Ramos at e.ramos@easton.gov.
+P: The remainder of the funds has not yet been designated. [4] Therefore, residents are invited to attend a meeting on May 31 at the Easton Community Center to share their opinions.
+@164
+Q: What did the city of Easton recently do?
+O: It surveyed local residents. | It elected new city council members. | It obtained government funds. | It opened its parks for the season.
+E: "a federal grant, which was given to the city last week" → nhận tiền tài trợ của chính phủ.
+V: Thành phố Easton vừa làm gì? → Nhận được tiền tài trợ của chính phủ.
+@165
+Q: What is NOT indicated as a change that will take place at Laurel Park?
+O: Improving wheelchair accessibility | Creating access to an island | Adding seating for a sports field | Installing more walking paths
+E: Có làm dốc cho người đi lại khó khăn (A), cầu ra đảo (B), khán đài sân bóng (C); không nhắc làm thêm lối đi bộ.
+V: Điều gì KHÔNG được nêu là thay đổi ở công viên Laurel? → Làm thêm lối đi bộ.
+@166
+Q: Why should people e-mail Ms. Ramos?
+O: To report issues with a park | To make a proposal for a project | To suggest a new project | To get a list of city council members
+E: "the city is currently accepting bids for the work. To submit one, e-mail Elena Ramos" → gửi hồ sơ dự thầu (đề xuất) cho dự án.
+V: Vì sao mọi người nên gửi e-mail cho bà Ramos? → Để gửi hồ sơ đề xuất cho một dự án.
+@167
+Q: In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "After several failed attempts, the efforts of city officials were finally successful."
+O: [1] | [2] | [3] | [4]
+E: Ngay sau câu "The city has applied for such grants many times over the years" → [1].
+V: Câu "Sau vài lần thất bại, nỗ lực của chính quyền cuối cùng đã thành công" đặt ở đâu? → [1].
+
+@SET 168-171
+P: To: Albert Chaney <a.chaney@topqualityins.com>
+P: From: Heather Phillips <heather@greenscape-services.com>
+P: Date: April 26 · Subject: GreenScape Services
+P: Dear Mr. Chaney,
+P: It was a pleasure to speak to you on the phone today. I have updated our records. Beginning May 1, we will increase the frequency of lawn mowing at your Hickory Street commercial property to twice a month rather than the current monthly schedule. Accordingly, your monthly payment for lawn mowing will increase to $70.
+P: Additionally, in the flowerbed, our team will take out the broken statue and replace it with a selection of new plants, including climbing roses. To support the roses, we will install a sturdy frame that complements your garden's style. Please continue to ensure that the gate to this part of the garden is unlocked whenever our team is scheduled to arrive. Our ongoing services will continue to include the weeding of the flowerbeds as needed, ensuring that your garden remains well-maintained throughout the year. Please note that the fee for these services covers the disposal of all garden waste.
+P: We understand that you have an operation in Bloomington as well. That falls under our service area, and we already have numerous other clients in the region, so we would be happy to provide assistance at that site. Please let me know if this is of interest to you.
+P: Regards, Heather Phillips, GreenScape, 309-555-1896
+@168
+Q: What is the main purpose of the e-mail?
+O: To promote a newly offered package | To confirm changes to a service agreement | To suggest options for some new bushes | To request payment for landscaping work
+E: "I have updated our records. Beginning May 1, we will increase the frequency..." → xác nhận thay đổi hợp đồng dịch vụ.
+V: Mục đích chính của e-mail là gì? → Xác nhận thay đổi trong thỏa thuận dịch vụ.
+@169
+Q: What is indicated about the flowerbed?
+O: It is surrounded by a wall. | It has restricted access. | It will be expanded to a larger size. | It currently contains several statues.
+E: "ensure that the gate to this part of the garden is unlocked" → khu này có cổng khóa, ra vào bị hạn chế. Chỉ có một bức tượng hỏng.
+V: Điều gì được nêu về bồn hoa? → Việc ra vào bồn hoa bị hạn chế.
+@170
+Q: The word "support" in paragraph 2, line 2, is closest in meaning to
+O: hold up | encourage | collaborate | look after
+E: Khung chắc chắn để "đỡ" hoa hồng leo → hold up.
+V: Từ "support" (đoạn 2, dòng 2) gần nghĩa nhất với → hold up (đỡ, chống).
+@171
+Q: What is suggested about Mr. Chaney?
+O: His company only receives services seasonally. | He has more than one commercial property. | He is eligible for a discount on services. | He referred others to GreenScape.
+E: Có cơ sở ở phố Hickory và "an operation in Bloomington as well" → có hơn một cơ sở.
+V: Có thể suy ra gì về ông Chaney? → Ông có nhiều hơn một cơ sở kinh doanh.
+
+@SET 172-175
+P: Oscar Ross [2:17 P.M.]: Grace, Dominic, do either of you know what's going on with the boxes in the hallway on the second floor? There's a big stack of about seven or eight of them, next to the elevator.
+P: Grace Marsden [2:19 P.M.]: Those were dropped off by Northbrook Couriers this morning. I don't know who signed for them, but they're addressed to Susan Pearce. I checked to see if there was any label saying what's inside, but there wasn't.
+P: Oscar Ross [2:20 P.M.]: We've got to move them. They're in a high-traffic area. I don't want anyone to trip over them and get hurt, especially a visitor. Do you know why Ms. Pearce hasn't moved them yet?
+P: Dominic Hawley [2:21 P.M.]: She's not in the office this week. She went to Singapore yesterday to discuss the terms of the trade agreement with Pandan Manufacturing. I'm not sure when she'll be back.
+P: Grace Marsden [2:23 P.M.]: As far as I know, her return flight is scheduled for Friday, and she'll be back in the office on Monday.
+P: Oscar Ross [2:26 P.M.]: Okay, now I see why they've gone untouched, but I don't think we can wait until Monday. Do you have any idea what she wants done with them?
+P: Dominic Hawley [2:27 P.M.]: Mr. Curran works closely with Ms. Pearce.
+P: Grace Marsden [2:29 P.M.]: Right. He's your best chance.
+P: Oscar Ross [2:30 P.M.]: All right. Thanks!
+@172
+Q: What happened in the morning?
+O: Some items were delivered. | An elevator started malfunctioning. | Ms. Pearce left for a business trip. | Some boxes went missing.
+E: "Those were dropped off by Northbrook Couriers this morning" → hàng được giao. Bà Pearce đi từ hôm qua.
+V: Chuyện gì xảy ra vào buổi sáng? → Một số hàng hóa được giao đến.
+@173
+Q: What is Mr. Ross concerned about?
+O: Getting stuck in traffic | Causing on-site injuries | Being late for a trip | Having too many visitors
+E: "I don't want anyone to trip over them and get hurt" → lo có người bị thương.
+V: Ông Ross lo lắng điều gì? → Gây ra tai nạn thương tích tại chỗ.
+@174
+Q: Why did Ms. Pearce go to Singapore?
+O: To inspect a manufacturing facility | To address a complaint | To negotiate a contract | To participate in a trade fair
+E: "to discuss the terms of the trade agreement" → đàm phán hợp đồng.
+V: Vì sao bà Pearce đi Singapore? → Để đàm phán một hợp đồng.
+@175
+Q: At 2:27 P.M., what does Mr. Hawley mean when he writes, "Mr. Curran works closely with Ms. Pearce"?
+O: Mr. Curran has an office near Ms. Pearce. | Mr. Curran might know Ms. Pearce's plans. | Mr. Curran can approve a formal request. | Mr. Curran will travel with Ms. Pearce.
+E: Trả lời câu "Do you have any idea what she wants done with them?" → ông Curran có thể biết bà ấy định làm gì.
+V: Ông Hawley muốn nói gì khi viết "Ông Curran làm việc sát với bà Pearce"? → Ông Curran có thể biết kế hoạch của bà Pearce.
+
+@SET 176-180
+P: Final Building Inspection – City of Meadowville
+P: To prepare for a visit from a city building inspector, please ensure that the following areas are ready for assessment: concrete paths leading to the property, outer siding, exterior/interior stairs, handrails (if required), crawl space (insulation and ventilation), smoke detectors, and window seals. Please note that this list aims to provide general information and should not be considered comprehensive.
+P: Upon the arrival of the building inspector, the property owner should have the building permit, building blueprints, and proof of ownership ready to present to the inspector. Failure to do so may result in a delay of the inspection or rescheduling at the owner's cost.
+P: Applicants may schedule either the Standard Service or Premium Service by calling 555-2044, extension 22, during regular business hours, which are Monday to Friday from 8 A.M. to 5 P.M.
+P: Standard Service — Request received Monday–Friday → Inspection one week later
+P: Premium Service — Request received Monday–Thursday → Inspection the following day; request received Friday → Inspection the following Monday
+P: Questions may be directed to Jeff Hesen at 555-2044, extension 40. Residential inspections will be carried out by Anthony Trevino (New Buildings) and Danielle Sullivan (Renovations). Commercial inspections will be carried out by Gerald Ross (New Buildings) and Paul Kotter (Renovations).
+P: ---
+P: Certificate of Building Inspection – City of Meadowville
+P: Permit #: 489-301 · Date of Inspection: Thursday, February 20
+P: Owner: Rita Poole · Address: 2399 Worthington Drive
+P: Service Type: [✓] Premium [ ] Standard
+P: Result: In Compliance · Inspector: Danielle Sullivan
+@176
+Q: What is NOT mentioned as something that will be checked during the inspection?
+O: Outdoor walkways | Roof coverings | The building's exterior | Fire detection devices
+E: Danh sách có lối đi bê tông, vách ngoài, máy báo khói… nhưng không có mái nhà.
+V: Hạng mục nào KHÔNG được nhắc là sẽ kiểm tra? → Lớp phủ mái nhà.
+@177
+Q: In the information, the word "aims" in paragraph 1, line 4, is closest in meaning to
+O: intends | chooses | proposes | targets
+E: "this list aims to provide general information" = danh sách nhằm mục đích cung cấp → intends.
+V: Từ "aims" (đoạn 1, dòng 4) gần nghĩa nhất với → intends (dự định, nhằm).
+@178
+Q: What are applicants asked to do?
+O: Submit photos of the property | Prepare paperwork in advance | Clean the property thoroughly | Show proof of tax payments
+E: Chủ nhà phải có sẵn giấy phép xây dựng, bản vẽ và giấy tờ sở hữu → chuẩn bị giấy tờ trước.
+V: Người đăng ký được yêu cầu làm gì? → Chuẩn bị giấy tờ từ trước.
+@179
+Q: When most likely did Ms. Poole make an inspection request?
+O: On February 13 | On February 15 | On February 19 | On February 20
+E: Dịch vụ Premium, kiểm tra thứ Năm 20/2; yêu cầu từ thứ Hai–thứ Năm được kiểm tra ngày hôm sau → yêu cầu ngày 19/2.
+V: Bà Poole nhiều khả năng gửi yêu cầu kiểm tra khi nào? → Ngày 19 tháng 2.
+@180
+Q: What is suggested about Ms. Poole?
+O: She had renovations performed at her home. | She lives in a newly constructed building. | She did a remodeling project for her business. | She is the owner of a commercial building.
+E: Người kiểm tra là Danielle Sullivan, phụ trách nhà ở (Residential) – cải tạo (Renovations) → nhà bà Poole được cải tạo.
+V: Có thể suy ra gì về bà Poole? → Nhà bà đã được cải tạo.
+
+@SET 181-185
+P: Team Dynamics: Building Effective Collaboration — KL Publishing House
+P: Introduction — Gisela Tate — page 1
+P: Conflict Resolution Strategies — Ravi Anagal, Owner, Venture Institute — page 36
+P: Communication Patterns and Their Effect — Arthur Lowell, Owner, KL Publishing House — page 66
+P: Boosting Motivation — Frank Melgar, President, Hanifan Sales — page 93
+P: Diversity in Decision-Making — Gisela Tate, Professor, Dorsey University — page 118
+P: Defining Roles for Better Results — Yun Lei, HR Consultant, Solutions Co — page 146
+P: ---
+P: Book Review: Team Dynamics: Building Effective Collaboration
+P: This book is useful for anyone who wants to understand how teams function. The publisher, KL Publishing House, is one of my favorites because its Web site has supplemental case studies, templates, checklists, and more. As the book's introduction provides foundational knowledge about managing teams in general, it would not be of much use to experienced managers. However, there are a lot of topics covered in the book's essays. Ravi Anagal's essay on conflict resolution provides numerous practical tools. I have already had the opportunity to try some of these strategies in my workplace, and they have been surprisingly successful. Ms. Lei's advice for defining roles within the team was sensible and constructive.
+P: I was deeply impressed with all of the essays in the book, with one exception. In my opinion, Frank Melgar's commentary on increasing motivation was not broad enough. His methods would only work well on recognition-oriented individuals, which is a small percentage of most employees. Overall, despite some shortcomings, I believe that reading this book is well worth your time.
+P: – Lucas Kemp
+@181
+Q: Who wrote the introduction to Team Dynamics: Building Effective Collaboration?
+O: A university professor | A company president | A publishing company owner | An HR consultant
+E: Phần giới thiệu do Gisela Tate viết, bà là "Professor, Dorsey University".
+V: Ai viết lời giới thiệu cho cuốn sách? → Một giáo sư đại học.
+@182
+Q: What is indicated about KL Publishing House?
+O: It is currently seeking new contributors. | It solely publishes business-related books. | It has been nominated for an award. | It provides additional online resources.
+E: "its Web site has supplemental case studies, templates, checklists" → có tài liệu bổ sung trực tuyến.
+V: Điều gì được nêu về nhà xuất bản KL? → Họ cung cấp thêm tài liệu trực tuyến.
+@183
+Q: What does Mr. Kemp suggest about the book's introduction?
+O: It covers a considerable variety of topics. | It uses technical language aimed at experts. | It is mainly appropriate for new managers. | It describes the dynamics of his own team well.
+E: Phần giới thiệu cung cấp kiến thức nền, "would not be of much use to experienced managers" → hợp với quản lý mới.
+V: Ông Kemp ngụ ý gì về phần giới thiệu? → Nó chủ yếu phù hợp với quản lý mới.
+@184
+Q: In the review, the word "covered" in paragraph 1, line 5, is closest in meaning to
+O: concealed | included | protected | invested
+E: "a lot of topics covered in the book's essays" = các chủ đề được đề cập → included.
+V: Từ "covered" (đoạn 1, dòng 5) gần nghĩa nhất với → included (bao gồm).
+@185
+Q: Where does Mr. Kemp's least favorite essay begin?
+O: On page 66 | On page 93 | On page 118 | On page 146
+E: Ông không hài lòng với bài về động lực của Frank Melgar, bắt đầu ở trang 93.
+V: Bài viết ông Kemp thích ít nhất bắt đầu ở trang nào? → Trang 93.
+
+@SET 186-190
+P: Get your business noticed with a print ad in The Daily Reporter. Our newspaper reaches over 80,000 readers a day, many of whom could be your next new customers. We can run advertisements for up to one full week, increasing the chances of your ads attracting new business. And, throughout the month of July, we're offering a special promotion on 5-line text-only advertisements for small businesses. Even if you currently have a membership discount with our publication, you may still take advantage of this promotion for further savings.
+P: Duration — Standard Price — July Promotional Price
+P: 1 day — $35 — $25
+P: 3 days — $95 — $80
+P: 5 days — $140 — $115
+P: 7 days — $180 — $150
+P: Don't miss your chance to promote your business for a great price! E-mail Marion Watt at m.watt@daily-reporter.com.
+P: ---
+P: To: Marion Watt <m.watt@daily-reporter.com>
+P: From: Robert Hirschman <robert@flexhardware.com>
+P: Date: July 10, 9:23 A.M. · Subject: My advertisement
+P: Dear Ms. Watt,
+P: Earlier this week, I placed an order for an advertisement in The Daily Reporter for an anniversary sale that my hardware store is having this weekend. I paid the applicable $80 fee by credit card and e-mailed the information for the ad. Today was the first day that your newspaper ran the ad, and I was disappointed to see that it contained a number of errors.
+P: First of all, the ad was supposed to be in the Lifestyle section of the paper, but it was included in the Politics section. Also, I wanted the phone number at the top of the ad, along with the address, but you printed the address at the top and the phone number at the bottom. Finally, and most problematic, the ad said our hours of operation are daily from 8 A.M. to 8 P.M. While we do open daily at 8 A.M., we close earlier — at 7 P.M. — on the weekend. This was included in the information I sent, so I'm not sure what went wrong.
+P: Please correct these errors before the next edition of the newspaper comes out.
+P: Sincerely, Robert Hirschman, Owner, Flex Hardware
+P: ---
+P: To: Robert Hirschman <robert@flexhardware.com>
+P: From: Marion Watt <m.watt@daily-reporter.com>
+P: Date: July 10, 11:06 A.M. · Subject: Re: My advertisement
+P: Dear Mr. Hirschman,
+P: On behalf of The Daily Reporter, please accept my sincerest apologies for the issues you experienced with your ad. The ad will be adjusted according to your specifications and the correct version will appear for the remainder of the time you paid for. We are currently running an internship program here at our publication, and occasionally, our interns are prone to making errors. To avoid any similar occurrences, I will review your ad myself this evening before the paper goes to press.
+P: In addition, I have attached to this e-mail a voucher for a free one-week advertisement (5 lines). It can be used at any time, not just during our July promotional period. I hope this resolves the problem. If you have any questions about your current ad, or about using the voucher, please feel free to e-mail me.
+P: Sincerely, Marion Watt, Advertising Editor, The Daily Reporter
+@186
+Q: What is indicated about the July promotion?
+O: Discounts cannot be combined with other offers. | Ms. Watt can write text for customers upon request. | The special price is for new customers only. | The advertisements cannot include images.
+E: Khuyến mãi áp dụng cho quảng cáo "5-line text-only" → chỉ có chữ, không có hình. Vẫn cộng được với giảm giá hội viên nên A sai.
+V: Điều gì được nêu về khuyến mãi tháng 7? → Quảng cáo không được có hình ảnh.
+@187
+Q: How many days of advertising did Mr. Hirschman pay for?
+O: One | Three | Five | Seven
+E: Ông trả $80 trong tháng 7; bảng giá khuyến mãi $80 = 3 ngày.
+V: Ông Hirschman đã trả tiền cho mấy ngày quảng cáo? → Ba ngày.
+@188
+Q: What is NOT indicated as a problem with the advertisement for Mr. Hirschman?
+O: The business hours listed | The street number of the business | The section in which it was printed | The placement of a phone number
+E: Lỗi: sai chuyên mục, vị trí số điện thoại, giờ mở cửa. Không nhắc lỗi số nhà.
+V: Lỗi nào KHÔNG được nhắc đến trong quảng cáo của ông Hirschman? → Số nhà của cửa hàng.
+@189
+Q: What does Ms. Watt plan to do on July 10?
+O: Personally check some information | Provide Mr. Hirschman with details of an internship | Issue a full refund to Mr. Hirschman | Extend the duration of an advertisement
+E: E-mail gửi ngày 10/7: "I will review your ad myself this evening" → tự mình kiểm tra.
+V: Bà Watt dự định làm gì vào ngày 10/7? → Tự mình kiểm tra lại thông tin.
+@190
+Q: What is the standard value of the voucher given to Mr. Hirschman?
+O: $35 | $95 | $140 | $180
+E: Phiếu quảng cáo miễn phí một tuần; giá tiêu chuẩn 7 ngày là $180.
+V: Phiếu tặng ông Hirschman có giá trị tiêu chuẩn bao nhiêu? → $180.
+
+@SET 191-195
+P: www.custer-library.org/news
+P: Custer Library is seeking people to assist with library activities as well as administrative tasks from April until August. If you would like to share your time with us, please fill out an application at the library's circulation desk. Brief descriptions of our open tasks are listed below. Although these are unpaid roles, helpers will be provided with a free lunch and full borrowing access to all library collections. Be sure to include the task number on your application form.
+P: Event Host/Hostess (Task #312): Greet visitors at library events, distribute program materials (if applicable), and answer questions about the library's facilities. You must be available for two evenings per month.
+P: Interlibrary Loan Assistant (Task #209): Retrieve books, CDs, and DVDs and prepare them for loans to other libraries. A strong knowledge of the library's layout and organizational system is required.
+P: Books-On-Wheels Driver (Task #477): Drop off and pick up books during the day from members of the community who are unable to come to the branch in person. You must have your own vehicle and a valid driver's license. You will be reimbursed for gas usage.
+P: Readers Corner Tutor (Task #120): Assist in tutoring children and young adults in reading skills. You must commit to three sessions a week. Experience in teaching is a plus but is not required.
+P: ---
+P: To: Joyce Clawson <clawsonj@pjinternet.com>
+P: From: Rebecca Blair <r.blair@custer-library.org>
+P: Date: April 4 · Subject: Application Accepted
+P: Dear Ms. Clawson,
+P: Thank you for your interest in helping out at Custer Library. Your application for Task #477 has been approved. All volunteers must attend a brief training session with our library director, Gretchen Howell, prior to beginning to work with us. The next session will be held on Tuesday, April 19, at 6 P.M. You will need to submit a recent photo when you come. This will be used for your library ID badge.
+P: We really appreciate your assistance, and we look forward to working with you!
+P: Sincerely, Rebecca Blair, Program Coordinator, Custer Library
+P: ---
+P: Library Activities: Week of April 25
+P: Monday, April 25 · 9 A.M.–10 A.M. · Skills Class: Learn the basics of word processing and sending e-mails on our laptops with Tom Manning. (Senior citizens)
+P: Tuesday, April 26 · 2 P.M.–4 P.M. · Puppet Show: Led by Jimmy Winifred, stories come alive with colorful and playful puppets. (Preschool students, 5 and under)
+P: Thursday, April 28 · 5 P.M.–6 P.M. · Craft Time: Gretchen Howell teaches you how to make your own decorative vase. Please bring three dollars for materials. (Ages 8–12)
+P: Friday, April 29 · 7 P.M. · Poetry Reading: Share your own poems or simply listen to others reciting theirs. (All ages)
+@191
+Q: What is the purpose of the Web page?
+O: To outline new library policies | To recruit temporary volunteers | To announce a community lunch | To promote new book collections
+E: Tìm người giúp từ tháng 4 đến tháng 8, "unpaid roles" → tuyển tình nguyện viên tạm thời.
+V: Mục đích của trang web là gì? → Tuyển tình nguyện viên tạm thời.
+@192
+Q: What is most likely true about Ms. Clawson?
+O: She has experience in teaching. | She has a driver's license. | She is available in the evening. | She is familiar with the library's layout.
+E: Bà được nhận Task #477 (tài xế Books-On-Wheels) – yêu cầu có bằng lái.
+V: Điều gì nhiều khả năng đúng về bà Clawson? → Bà có bằng lái xe.
+@193
+Q: What is Ms. Clawson asked to do at the April 19 event?
+O: Bring a picture of herself | Make book recommendations | Present an ID card | Take a brief test
+E: "You will need to submit a recent photo when you come" → mang ảnh của mình.
+V: Bà Clawson được yêu cầu làm gì ở buổi ngày 19/4? → Mang theo ảnh của bản thân.
+@194
+Q: What can library patrons do on April 25?
+O: Listen to some poetry | Improve their research skills | Learn how to use a computer | Design a Web site
+E: Thứ Hai 25/4: học soạn thảo văn bản và gửi e-mail trên laptop → học dùng máy tính.
+V: Bạn đọc có thể làm gì vào ngày 25/4? → Học cách sử dụng máy tính.
+@195
+Q: What is suggested about Craft Time?
+O: It can be attended free of charge. | It is intended for preschool children. | It will be held twice a week. | It is taught by the library director.
+E: Craft Time do Gretchen Howell dạy; e-mail cho biết bà là "our library director".
+V: Có thể suy ra gì về Craft Time? → Lớp do giám đốc thư viện dạy.
+
+@SET 196-200
+P: Leblanc Supplies — Order Date: 14 May
+P: Client Account: 08478 · Client Industry: Garment · Client Name: Swartz Incorporated
+P: C8394 · Cotton jersey fabric, Dark purple, £8.50 per yard × 450 · £3,825.00
+P: S2011 · Silk fabric, Dark purple, £28.75 per yard × 50 · £1,437.50
+P: F7466 · Black zipper, 3 mm × 50 cm, £1.75 each × 100 · £175.00
+P: F8293 · *Gold effect buttons, 10 mm, £0.65 each × 300 · £195.00
+P: Shipping · £50.00 · Total Due · £5,682.50
+P: Leblanc Rewards Club Points Earned: 5,877 · *May featured item
+P: Please note that Leblanc Supplies is making changes from next month. These are outlined in the enclosed notice.
+P: ---
+P: Notice to All Leblanc Supplies Customers
+P: From 1 June, we will take more time to check for pricing accuracy before issuing an invoice. Currently, invoices are issued on the same day as the order, but under the new system, they will be sent 3 days later. Customers will still have 1 month to make returns or exchanges of unused goods.
+P: The opportunities to earn points through our loyalty program will remain the same. One point will be earned per pound spent, and one bonus point per pound will be issued for the following:
+P: • Bulk orders of 500 yards or more of a single fabric
+P: • Repeat orders that continue for at least three months
+P: • The purchase of the featured item of the month
+P: • Funds spent with our business partner, Felosa Logistics
+P: ---
+P: To: Rohan Joshi <rjoshi@leblancsupplies.co.uk>
+P: From: Marilyn Flannery <mflannery@leblancsupplies.co.uk>
+P: Date: 27 June · Subject: Invoices
+P: Hi Rohan,
+P: I've just received an e-mail from Patrick Gordon of Anaheim Fashions. He placed an order on 21 June, and although the goods were delivered, he never received an invoice. I've issued a new one for him manually, and I have contacted him by phone to apologize for this oversight. If there is some kind of issue with the invoicing software, Mr. Gordon may not be the only customer affected. Could you please look into the matter to find out if there are any others? Delays like this could put too much pressure on our cash flow situation and may even lead to a loss of valued clients.
+P: Thank you, Marilyn
+@196
+Q: What does the invoice indicate about Swartz Incorporated?
+O: It creates graphic designs. | It requested next-day shipping. | It manufactures clothing. | It ordered two colors of fabric.
+E: "Client Industry: Garment" → ngành may mặc. Vải đều màu tím đậm.
+V: Hóa đơn cho biết gì về Swartz Incorporated? → Công ty sản xuất quần áo.
+@197
+Q: Why most likely did Swartz Incorporated receive bonus points?
+O: For purchasing some buttons | For patronizing Leblanc Supplies' partner | For placing a bulk order over a certain size | For repeating the same order for several months
+E: Tổng £5,682.50 nhưng được 5,877 điểm, dư 195 = đúng tiền nút áo (*mặt hàng nổi bật tháng 5). Vải không đơn nào ≥ 500 yard.
+V: Vì sao Swartz Incorporated được điểm thưởng? → Vì mua nút áo.
+@198
+Q: What change does the notice inform customers about?
+O: An expansion of payment options | An arrangement with a new delivery provider | An extension of a product return period | A revised timeline for issuing a document
+E: Hóa đơn sẽ gửi sau 3 ngày thay vì trong ngày → thay đổi thời gian phát hành chứng từ.
+V: Thông báo cho khách biết thay đổi gì? → Thay đổi thời điểm phát hành một loại chứng từ.
+@199
+Q: When should Mr. Gordon have received an invoice?
+O: On 21 June | On 22 June | On 24 June | On 27 June
+E: Đặt hàng 21/6, từ 1/6 hóa đơn gửi sau 3 ngày → 24/6.
+V: Ông Gordon lẽ ra phải nhận hóa đơn khi nào? → Ngày 24 tháng 6.
+@200
+Q: What does Ms. Flannery ask Mr. Joshi to do?
+O: Check for some similar problems | Make an apology to Mr. Gordon | Upgrade some invoicing software | Send a new invoice to Mr. Gordon
+E: "Could you please look into the matter to find out if there are any others?" → kiểm tra xem có trường hợp tương tự không.
+V: Bà Flannery nhờ ông Joshi làm gì? → Kiểm tra xem có lỗi tương tự không.

@@ -3,6 +3,7 @@ import { View } from 'react-native';
 import { Icon } from '@/components/Icon';
 import { Button, Card, Progress, Screen, SectionTitle, T } from '@/components/ui';
 import { ALL_QUESTIONS, EXAM_COUNT, GRAMMAR } from '@/data/grammar';
+import { questionCount, setsOfPart } from '@/data/reading';
 import { useStore } from '@/lib/store';
 import { radius, space, useColors } from '@/theme';
 
@@ -16,7 +17,7 @@ export default function GrammarHome() {
 
   return (
     <>
-      <Stack.Screen options={{ title: 'Ngữ pháp Part 5' }} />
+      <Stack.Screen options={{ title: 'Reading Part 5–7' }} />
       <Screen>
         <Card tone="warn" style={{ gap: space.md }}>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: space.md }}>
@@ -59,6 +60,25 @@ export default function GrammarHome() {
             onPress={() => router.push('/learn/quiz?src=wrong')}
           />
         </View>
+
+        <SectionTitle>Đọc hiểu từ đề thật</SectionTitle>
+        {([6, 7] as const).map((part) => {
+          const sets = setsOfPart(part);
+          if (!sets.length) return null;
+          const done = sets.filter((s) => state.reading[s.id]).length;
+          return (
+            <Card key={part} onPress={() => router.push(`/grammar/reading?part=${part}`)} style={{ flexDirection: 'row', alignItems: 'center', gap: space.md }}>
+              <View style={{ width: 44, height: 44, borderRadius: radius.md, backgroundColor: c.primarySoft, alignItems: 'center', justifyContent: 'center' }}>
+                <Icon name={part === 6 ? 'pencil' : 'book'} size={22} color={c.primary} />
+              </View>
+              <View style={{ flex: 1 }}>
+                <T kind="h2">{part === 6 ? 'Part 6 · Điền đoạn văn' : 'Part 7 · Đọc hiểu'}</T>
+                <T kind="sub">{`${sets.length} bài · ${questionCount(sets)} câu${done ? ` · đã làm ${done}` : ''}`}</T>
+              </View>
+              <Icon name="chevron" size={14} color={c.sub} />
+            </Card>
+          );
+        })}
 
         <SectionTitle>{`${GRAMMAR.length} chủ điểm · ${ALL_QUESTIONS.length} câu${all.answered ? ` · đúng ${Math.round((all.correct / all.answered) * 100)}%` : ''}`}</SectionTitle>
         {GRAMMAR.map((t) => {

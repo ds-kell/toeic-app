@@ -30,6 +30,7 @@ function RootStack() {
         <Stack.Screen name="(tabs)" />
         <Stack.Screen name="learn/flashcards" options={learn} />
         <Stack.Screen name="learn/quiz" options={learn} />
+        <Stack.Screen name="learn/reading" options={learn} />
         <Stack.Screen name="learn/vocab" options={learn} />
         <Stack.Screen name="learn/test" options={{ ...learn, gestureEnabled: false }} />
       </Stack.Protected>
