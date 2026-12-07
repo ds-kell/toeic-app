@@ -1,0 +1,181 @@
+#SOURCE Bộ đề TOEIC 2026 · Test 2
+@101 pronouns
+A: D
+Q: Ms. Mitchell had to borrow a laptop from the IT department because ------- was malfunctioning.
+O: she | herself | her | hers
+E: Làm chủ ngữ, thay cho "her laptop" (máy của cô ấy) → đại từ sở hữu hers.
+V: Bà Mitchell phải mượn máy tính xách tay của phòng IT vì máy của bà bị trục trặc.
+@102 prepositions
+A: A
+Q: We provide a complete refund for all returns made within 10 days of purchase, ------- any shipping fees.
+O: minus | on | down | behind
+E: "minus" (giới từ) = trừ đi.
+V: Chúng tôi hoàn tiền toàn bộ cho mọi đơn trả hàng trong vòng 10 ngày kể từ khi mua, trừ đi phí vận chuyển.
+@103 vocab-in-context
+A: B
+Q: The courier cannot make the delivery to the correct location unless the ------- have an address printed on them.
+O: layouts | packages | routes | deposits
+E: Thứ có in địa chỉ để người giao hàng giao đúng nơi → packages (kiện hàng).
+V: Nhân viên giao hàng không thể giao đúng địa điểm nếu trên kiện hàng không in địa chỉ.
+@104 conjunctions
+A: D
+Q: The airport check-in counter cannot issue the boarding pass ------- the luggage is weighed.
+O: yet | for | into | until
+E: "not ... until" = không ... cho đến khi.
+V: Quầy làm thủ tục ở sân bay không thể cấp thẻ lên máy bay cho đến khi hành lý được cân.
+@105 vocab-in-context
+A: D
+Q: Please ------- a unique username and password, and do not share this information with anyone.
+O: continue | plan | remain | create
+E: "create a username and password" = tạo tên đăng nhập và mật khẩu.
+V: Vui lòng tạo tên đăng nhập và mật khẩu riêng, và không chia sẻ thông tin này với bất kỳ ai.
+@106 conjunctions
+A: D
+Q: Mr. Winslow will go sightseeing in New York for a few hours ------- he completes his business meeting.
+O: often | every | either | after
+E: Nối mệnh đề chỉ thời gian → after (sau khi).
+V: Ông Winslow sẽ đi tham quan New York vài giờ sau khi xong cuộc họp công việc.
+@107 vocab-in-context
+A: B
+Q: To ensure security, the bank sends a notification for every ------- made on your account.
+O: resource | transaction | foundation | qualification
+E: Ngân hàng báo mỗi "giao dịch" trên tài khoản → transaction.
+V: Để đảm bảo an toàn, ngân hàng gửi thông báo cho mỗi giao dịch thực hiện trên tài khoản của bạn.
+@108 word-form
+A: B
+Q: The technician ------- diagnosed the issue with the packing machine, minimizing downtime for the factory.
+O: experts | expertly | expertise | expert
+E: Bổ nghĩa cho động từ "diagnosed" cần trạng từ → expertly (thành thạo).
+V: Kỹ thuật viên đã chẩn đoán thành thạo sự cố của máy đóng gói, giúp nhà máy giảm thời gian ngừng hoạt động.
+@109 word-form
+A: A
+Q: The event's policy clearly indicates that the tickets purchased are not ------- and must be used by the original buyer.
+O: transferable | transfers | transferred | transfer
+E: Sau "are not" cần tính từ; "not transferable" = không được chuyển nhượng.
+V: Chính sách của sự kiện ghi rõ vé đã mua không được chuyển nhượng và phải do chính người mua sử dụng.
+@110 vocab-in-context
+A: D
+Q: The project manager provided detailed schedules and estimated ------- to ensure the team stays on track and within budget.
+O: considerations | responses | drawbacks | costs
+E: "estimated costs" = chi phí ước tính, hợp với "within budget".
+V: Quản lý dự án đã đưa ra lịch trình chi tiết và chi phí ước tính để đảm bảo nhóm đi đúng tiến độ và trong ngân sách.
+@111 vocab-in-context
+A: D
+Q: Mr. Thomas ------- to complete all of his assigned tasks before he left for his three-week vacation to Singapore.
+O: achieved | controlled | operated | managed
+E: "manage to V" = xoay xở làm được việc gì. Các động từ khác không đi với "to V".
+V: Ông Thomas đã kịp hoàn thành mọi việc được giao trước khi đi nghỉ ba tuần ở Singapore.
+@112 vocab-in-context
+A: C
+Q: Evergreen Footwear is ------- on the latest advertising campaign to boost its shoe sales.
+O: predicting | believing | counting | turning
+E: "count on" = trông cậy vào.
+V: Evergreen Footwear đang trông cậy vào chiến dịch quảng cáo mới nhất để tăng doanh số giày.
+@113 word-form
+A: C
+Q: The participants who had perfect class ------- for the entire fall session were recognized by the instructor.
+O: attendant | attended | attendance | attends
+E: "perfect attendance" = đi học đầy đủ (danh từ sau tính từ "perfect class").
+V: Những học viên đi học đầy đủ suốt khóa mùa thu đã được giảng viên tuyên dương.
+@114 prepositions
+A: B
+Q: Thanks to the office's many windows, the rooms stay bright ------- the day even with the lights off.
+O: while | during | onto | beside
+E: Trước cụm danh từ chỉ thời gian "the day" → during (trong suốt). "while" cần mệnh đề.
+V: Nhờ văn phòng có nhiều cửa sổ, các phòng luôn sáng suốt cả ngày ngay cả khi tắt đèn.
+@115 vocab-in-context
+A: A
+Q: ------- used as a ceramics factory, the Lunetta Building is now a modern office complex.
+O: Formerly | Merely | Precisely | Exactly
+E: Đối lập với "now" → Formerly (trước đây).
+V: Trước đây là xưởng gốm, tòa nhà Lunetta giờ là khu văn phòng hiện đại.
+@116 conjunctions
+A: B
+Q: ------- the drug is approved for human trials, it will still be several years before Jasmine Pharmaceuticals can sell it.
+O: At least | Even if | As much as | Due to
+E: Nối mệnh đề nhượng bộ (có "still") → Even if (ngay cả khi).
+V: Ngay cả khi thuốc được phép thử nghiệm trên người, vẫn phải vài năm nữa Jasmine Pharmaceuticals mới có thể bán nó.
+@117 tenses
+A: A
+Q: There were plenty of security personnel at yesterday's outdoor concert because the event planners ------- crowds.
+O: had anticipated | anticipate | would anticipate | are anticipating
+E: Việc dự đoán xảy ra trước buổi hòa nhạc hôm qua → quá khứ hoàn thành had anticipated.
+V: Buổi hòa nhạc ngoài trời hôm qua có rất nhiều nhân viên an ninh vì ban tổ chức đã lường trước sẽ đông người.
+@118 verb-forms
+A: B
+Q: Cev Technology's customer service response times are notably quicker ------- to industry standards.
+O: compares | compared | compare | comparison
+E: "compared to" = so với (phân từ hai).
+V: Thời gian phản hồi chăm sóc khách hàng của Cev Technology nhanh hơn rõ rệt so với tiêu chuẩn ngành.
+@119 conjunctions
+A: A
+Q: ------- increased demand, Lundy Manufacturing has accelerated its production schedule by hiring temporary workers.
+O: Owing to | Now that | Instead of | Everywhere
+E: Chỉ nguyên nhân, theo sau là cụm danh từ → Owing to (do). "Now that" cần mệnh đề.
+V: Do nhu cầu tăng, Lundy Manufacturing đã đẩy nhanh lịch sản xuất bằng cách thuê công nhân thời vụ.
+@120 word-form
+A: B
+Q: The guests were ------- greeted by the ground crew when they arrived at the airport.
+O: enthusiastic | enthusiastically | enthusiast | enthusiasm
+E: Bổ nghĩa cho phân từ "greeted" cần trạng từ → enthusiastically.
+V: Các vị khách được nhân viên mặt đất chào đón nhiệt tình khi đến sân bay.
+@121 verb-forms
+A: A
+Q: Traffic will be diverted from Pritchard Avenue as the Department of Transportation ------- the faded lines on the road.
+O: repaints | repainting | is repainted | to be repainted
+E: Mệnh đề "as ..." thiếu động từ chính; Sở Giao thông chủ động sơn lại, có tân ngữ "the faded lines" → repaints.
+V: Giao thông sẽ được chuyển hướng khỏi đại lộ Pritchard trong khi Sở Giao thông sơn lại vạch kẻ đường bị mờ.
+@122 conjunctions
+A: A
+Q: The original plans for the festival went well over the budget and ------- required additional funding from sponsors to proceed.
+O: consequently | previously | whereas | for instance
+E: Vế sau là kết quả của vế trước → consequently (do đó).
+V: Kế hoạch ban đầu của lễ hội vượt xa ngân sách và do đó cần thêm tiền tài trợ để tiếp tục.
+@123 prepositions
+A: B
+Q: All job applicants are required to take a computer-based personality test ------- their interview.
+O: out of | prior to | such as | except for
+E: "prior to" = trước (thời gian).
+V: Mọi ứng viên phải làm bài kiểm tra tính cách trên máy tính trước buổi phỏng vấn.
+@124 verb-forms
+A: B
+Q: The consultant urged the company ------- the compliance issues promptly to avoid penalties.
+O: will be resolved | to resolve | resolve | to be resolved
+E: "urge sb to V" = thúc giục ai làm gì; có tân ngữ "the compliance issues" → chủ động to resolve.
+V: Chuyên gia tư vấn thúc giục công ty nhanh chóng giải quyết các vấn đề tuân thủ để tránh bị phạt.
+@125 relative
+A: D
+Q: Two companies have presented bids for the roadwork repairs, but city officials have not decided ------- will be selected.
+O: whenever | if | that | which
+E: Chọn một trong hai công ty, từ để hỏi làm chủ ngữ cho "will be selected" → which (công ty nào).
+V: Hai công ty đã nộp hồ sơ dự thầu sửa đường, nhưng chính quyền thành phố chưa quyết định chọn công ty nào.
+@126 word-form
+A: B
+Q: Cheshire Inc.'s policy changes had ------- effects on the company's overall efficiency.
+O: considerably | considerable | consideration | consider
+E: Trước danh từ "effects" cần tính từ → considerable (đáng kể).
+V: Những thay đổi chính sách của Cheshire Inc. đã ảnh hưởng đáng kể đến hiệu quả chung của công ty.
+@127 vocab-in-context
+A: B
+Q: Team leaders at Hamilton Enterprises always communicate and cooperate with each other to prevent ------- conflicts.
+O: recent | internal | advisable | seasonal
+E: "internal conflicts" = mâu thuẫn nội bộ.
+V: Các trưởng nhóm ở Hamilton Enterprises luôn trao đổi và hợp tác với nhau để tránh mâu thuẫn nội bộ.
+@128 passive
+A: B
+Q: The new accounting software will undergo several rounds of testing before it ------- to the public.
+O: released | is released | will release | is releasing
+E: Phần mềm "được phát hành" → bị động; mệnh đề thời gian "before" dùng hiện tại thay tương lai → is released.
+V: Phần mềm kế toán mới sẽ trải qua vài vòng thử nghiệm trước khi được phát hành ra công chúng.
+@129 vocab-in-context
+A: C
+Q: According to the quarterly report, it became ------- that our employee productivity had improved since the equipment upgrades.
+O: supplemental | extensive | apparent | inevitable
+E: "it became apparent that" = rõ ràng là.
+V: Theo báo cáo quý, rõ ràng năng suất của nhân viên đã cải thiện kể từ khi nâng cấp thiết bị.
+@130 word-form
+A: D
+Q: Due to many positive reviews from -------, Ms. Howard purchased the first novel in the Bright Wonders series.
+O: critical | critically | criticizing | critics
+E: Sau giới từ "from" cần danh từ → critics (nhà phê bình).
+V: Nhờ nhiều đánh giá tích cực từ giới phê bình, bà Howard đã mua cuốn tiểu thuyết đầu tiên của loạt Bright Wonders.

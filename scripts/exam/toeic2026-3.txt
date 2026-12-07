@@ -1,0 +1,181 @@
+#SOURCE Bộ đề TOEIC 2026 · Test 3
+@101 comparison
+A: C
+Q: In its town center, Westland has the ------- stone wall of all structures in the region.
+O: constant | actual | oldest | simple
+E: "the ... of all structures" → so sánh nhất → oldest.
+V: Ở trung tâm thị trấn, Westland có bức tường đá cổ nhất trong tất cả công trình của vùng.
+@102 tenses
+A: A
+Q: Ms. Morgan is trying to finalize the terms of the commercial building's lease before the owner ------- to raise the monthly rental fee.
+O: decides | to decide | decided | decide
+E: Mệnh đề thời gian "before" chỉ tương lai dùng hiện tại đơn; chủ ngữ số ít "the owner" → decides.
+V: Bà Morgan đang cố chốt các điều khoản thuê tòa nhà thương mại trước khi chủ nhà quyết định tăng tiền thuê hằng tháng.
+@103 prepositions
+A: B
+Q: We ------- Horizon Technologies value innovation, customer satisfaction, and a relentless pursuit of excellence.
+O: onto | at | of | to
+E: "We at + tên công ty" = chúng tôi tại công ty …
+V: Chúng tôi tại Horizon Technologies coi trọng sự đổi mới, sự hài lòng của khách hàng và không ngừng theo đuổi sự xuất sắc.
+@104 verb-forms
+A: D
+Q: On Friday morning, Mr. Lund plans ------- all applicants who passed the initial screening phase.
+O: notifies | notified | notifying | to notify
+E: "plan to V" = dự định làm gì.
+V: Sáng thứ Sáu, ông Lund dự định thông báo cho tất cả ứng viên đã qua vòng sàng lọc đầu tiên.
+@105 vocab-in-context
+A: B
+Q: To ------- the lowest rates for your homeowners insurance, compare quotes from multiple providers.
+O: affect | secure | reassure | signify
+E: "secure the lowest rates" = giành được mức giá thấp nhất.
+V: Để có được mức phí thấp nhất cho bảo hiểm nhà ở, hãy so sánh báo giá của nhiều nhà cung cấp.
+@106 quantifiers
+A: A
+Q: All vacation requests must be submitted in writing to Ms. Blanche ------- five business days in advance.
+O: at least | instead of | by means of | so that
+E: "at least + con số" = ít nhất.
+V: Mọi đơn xin nghỉ phép phải được gửi bằng văn bản cho bà Blanche trước ít nhất năm ngày làm việc.
+@107 pronouns
+A: D
+Q: In case of a lost or damaged pass, we will deactivate it and issue ------- immediately.
+O: other | other one | one another | another
+E: Làm tân ngữ, nghĩa "một cái khác" → another. "one another" = lẫn nhau.
+V: Nếu thẻ bị mất hoặc hỏng, chúng tôi sẽ vô hiệu hóa thẻ đó và cấp ngay thẻ khác.
+@108 vocab-in-context
+A: A
+Q: The customer service team is ------- most active during peak business hours, but they provide excellent support even outside these times.
+O: typically | gradually | preferably | barely
+E: "typically" = thường thì, thông thường.
+V: Đội chăm sóc khách hàng thường hoạt động nhiều nhất vào giờ cao điểm, nhưng ngoài giờ đó họ vẫn hỗ trợ rất tốt.
+@109 word-form
+A: B
+Q: The architect used ------- solutions for incorporating sustainable materials into the building design of the new recreation center.
+O: create | creative | creatively | creation
+E: Trước danh từ "solutions" cần tính từ → creative (sáng tạo).
+V: Kiến trúc sư đã dùng các giải pháp sáng tạo để đưa vật liệu bền vững vào thiết kế trung tâm giải trí mới.
+@110 conjunctions
+A: C
+Q: ------- the application is completed fully and correctly, the loan may be approved within three working days.
+O: Contrary to | As though | Provided that | To illustrate
+E: Nối mệnh đề điều kiện → Provided that (miễn là).
+V: Miễn là hồ sơ được điền đầy đủ và chính xác, khoản vay có thể được duyệt trong ba ngày làm việc.
+@111 quantifiers
+A: A
+Q: ------- half the passengers on the flight from Tokyo to Los Angeles prefer Japanese food, so the meal service is planned accordingly.
+O: About | Since | Though | As if
+E: "About + con số/half" = khoảng.
+V: Khoảng một nửa hành khách trên chuyến bay từ Tokyo đến Los Angeles thích đồ ăn Nhật, nên suất ăn được lên kế hoạch tương ứng.
+@112 word-form
+A: B
+Q: The Café Sunset, with gorgeous views of the sandy beach, has become ------- popular since its appearance in a movie.
+O: significant | significantly | signifies | significance
+E: Bổ nghĩa cho tính từ "popular" cần trạng từ → significantly (đáng kể).
+V: Quán Café Sunset, với tầm nhìn tuyệt đẹp ra bãi cát, đã nổi tiếng hơn hẳn từ khi xuất hiện trong một bộ phim.
+@113 vocab-in-context
+A: B
+Q: We should hold a meeting to invite the employees' ------- on the location of the future office expansion to ensure it meets the team's needs.
+O: experience | feedback | funding | access
+E: Họp để lấy "ý kiến" của nhân viên → feedback.
+V: Chúng ta nên tổ chức cuộc họp để lấy ý kiến nhân viên về địa điểm mở rộng văn phòng, đảm bảo đáp ứng nhu cầu của nhóm.
+@114 word-form
+A: D
+Q: A team leader must have the ability to stay calm and make a sound ------- under a lot of pressure.
+O: decide | decides | decided | decision
+E: Sau "a sound" (tính từ) cần danh từ; "make a decision" = đưa ra quyết định.
+V: Trưởng nhóm phải có khả năng giữ bình tĩnh và đưa ra quyết định đúng đắn khi chịu nhiều áp lực.
+@115 quantifiers
+A: A
+Q: ------- recruit is matched with a senior employee who will provide guidance for the 3-month probationary period.
+O: Each | All | Some | Most
+E: Danh từ đếm được số ít "recruit" và động từ "is" → Each.
+V: Mỗi nhân viên mới được ghép với một nhân viên lâu năm, người sẽ hướng dẫn trong 3 tháng thử việc.
+@116 vocab-in-context
+A: D
+Q: Pro-TX athletic shoes can be recognized almost instantly from a distance on account of their ------- logo.
+O: precise | enthusiastic | capable | distinctive
+E: Nhận ra từ xa nhờ logo "đặc trưng" → distinctive.
+V: Giày thể thao Pro-TX có thể được nhận ra gần như ngay lập tức từ xa nhờ logo đặc trưng.
+@117 word-form
+A: C
+Q: Those interested in starting a free trial of our commercial video monitoring service are asked to contact our sales ------- after this demonstration.
+O: represent | representing | representative | representation
+E: "sales representative" = nhân viên kinh doanh (danh từ chỉ người, làm tân ngữ của "contact").
+V: Ai muốn dùng thử miễn phí dịch vụ giám sát video thương mại xin liên hệ nhân viên kinh doanh của chúng tôi sau buổi giới thiệu này.
+@118 vocab-in-context
+A: A
+Q: Now that we have streamlined the process, completing the project on time is not a ------- task.
+O: complicated | foreign | moderate | productive
+E: Quy trình đã được tinh gọn → không còn là việc phức tạp (complicated).
+V: Vì chúng ta đã tinh gọn quy trình, hoàn thành dự án đúng hạn không còn là việc phức tạp.
+@119 conjunctions
+A: C
+Q: When Mr. Anderson observed the heavy traffic, he opted to complete his commute by subway ------- bus.
+O: because of | such as | rather than | even though
+E: "A rather than B" = A thay vì B (tàu điện ngầm thay vì xe buýt).
+V: Khi thấy giao thông đông đúc, ông Anderson chọn đi nốt quãng đường bằng tàu điện ngầm thay vì xe buýt.
+@120 relative
+A: D
+Q: ------- leaves the office last is asked to make sure all computers and monitors are turned off.
+O: Anyone | Either | Nobody | Whoever
+E: Mệnh đề danh từ làm chủ ngữ, tự có chủ ngữ cho "leaves" → Whoever (bất kỳ ai). "Anyone" phải là "Anyone who".
+V: Ai rời văn phòng sau cùng cần kiểm tra để tắt hết máy tính và màn hình.
+@121 verb-forms
+A: B
+Q: Carson International considerably reduced its operating expenses last year by ------- its vehicles with leased ones.
+O: replace | replacing | replaceable | replacement
+E: Sau giới từ "by" cần V-ing, có tân ngữ "its vehicles" → replacing.
+V: Năm ngoái Carson International đã giảm đáng kể chi phí vận hành bằng cách thay xe của mình bằng xe thuê.
+@122 word-form
+A: B
+Q: Foster Automotive will not honor the warranty of any vehicle whose engine has been repaired with ------- components.
+O: use | used | using | usage
+E: Trước danh từ "components" cần tính từ; "used" = đã qua sử dụng.
+V: Foster Automotive sẽ không bảo hành bất kỳ xe nào có động cơ được sửa bằng linh kiện đã qua sử dụng.
+@123 vocab-in-context
+A: D
+Q: The company strives to cater to the diverse ------- of its employees by offering various professional development opportunities and wellness programs.
+O: applications | actions | evaluations | interests
+E: "cater to the diverse interests" = đáp ứng những mối quan tâm đa dạng.
+V: Công ty cố gắng đáp ứng những nhu cầu đa dạng của nhân viên bằng nhiều cơ hội phát triển nghề nghiệp và chương trình chăm sóc sức khỏe.
+@124 word-form
+A: D
+Q: The owner of Granville Stadium has ------- agreed to let the Children's Baseball League use the site free of charge.
+O: generous | more generous | generosity | generously
+E: Giữa "has" và phân từ "agreed" cần trạng từ → generously (hào phóng).
+V: Chủ sân vận động Granville đã hào phóng đồng ý cho giải bóng chày thiếu nhi sử dụng sân miễn phí.
+@125 vocab-in-context
+A: D
+Q: The director of the Meadow Museum reminded patrons that a ------- of the admission fee goes toward sponsoring local art programs.
+O: refund | rate | quality | portion
+E: "a portion of" = một phần của.
+V: Giám đốc bảo tàng Meadow nhắc khách rằng một phần phí vào cửa được dùng để tài trợ các chương trình nghệ thuật địa phương.
+@126 vocab-in-context
+A: C
+Q: The conference venue is already ------- booked, so we will need to look for alternative locations.
+O: annually | broadly | completely | kindly
+E: "completely booked" = kín chỗ hoàn toàn.
+V: Địa điểm hội nghị đã kín lịch hoàn toàn, nên chúng ta cần tìm nơi khác.
+@127 verb-forms
+A: D
+Q: New government legislation requires all frozen food labels to include a warning that ------- foods with artificial additives can be unhealthy.
+O: consumer | consumption | consumes | consuming
+E: Danh động từ làm chủ ngữ, có tân ngữ "foods" → consuming (việc ăn).
+V: Luật mới của chính phủ yêu cầu nhãn mọi thực phẩm đông lạnh phải có cảnh báo rằng ăn thực phẩm có phụ gia nhân tạo có thể không tốt cho sức khỏe.
+@128 passive
+A: D
+Q: As explained in the company's brochure, all of the tax accountants at Bennett Consulting are ------- by the state.
+O: certificates | certifying | certifies | certified
+E: "are + V3 + by" (bị động) → certified (được cấp chứng nhận).
+V: Như đã nêu trong tài liệu giới thiệu, tất cả kế toán thuế của Bennett Consulting đều được nhà nước cấp chứng nhận.
+@129 vocab-in-context
+A: B
+Q: While preparing for the safety inspection, please ensure that all boxes are removed from the hallways to ------- with fire regulations.
+O: associate | comply | compare | handle
+E: "comply with regulations" = tuân thủ quy định.
+V: Trong lúc chuẩn bị kiểm tra an toàn, vui lòng đảm bảo dọn hết thùng ra khỏi hành lang để tuân thủ quy định phòng cháy.
+@130 vocab-in-context
+A: C
+Q: Starlight Restaurant has decided to ------- Ms. Verma's proposal to purchase advertising space at half price for the first six months.
+O: remind | relate | accept | restore
+E: "accept a proposal" = chấp nhận đề xuất.
+V: Nhà hàng Starlight đã quyết định chấp nhận đề xuất của bà Verma về việc mua chỗ quảng cáo với nửa giá trong sáu tháng đầu.

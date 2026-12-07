@@ -1091,6 +1091,316 @@
    "ex": "The meteorological agency recommended that tourists to the region be suitably dressed for frigid conditions.",
    "exVi": "Cơ quan khí tượng khuyến cáo du khách đến vùng này nên mặc đồ phù hợp với thời tiết giá rét.",
    "topic": "exam-adv"
+  },
+  {
+   "id": "exam-adj:devoted",
+   "word": "devoted",
+   "pos": "adj",
+   "ipa": "/dɪˈvəʊtɪd/",
+   "vi": "tận tâm, dồn sức (be devoted to)",
+   "ex": "Ryder Tech has been devoted to developing innovative solutions for supply chain optimization.",
+   "exVi": "Ryder Tech luôn dồn sức phát triển các giải pháp sáng tạo để tối ưu chuỗi cung ứng.",
+   "topic": "exam-adj"
+  },
+  {
+   "id": "exam-v:stimulate",
+   "word": "stimulate",
+   "pos": "v",
+   "ipa": "/ˈstɪmjuleɪt/",
+   "vi": "thúc đẩy, kích thích",
+   "ex": "Local business owners predict that the newly opened theme park will stimulate economic growth.",
+   "exVi": "Các chủ doanh nghiệp địa phương dự đoán công viên giải trí mới mở sẽ thúc đẩy tăng trưởng kinh tế.",
+   "topic": "exam-v"
+  },
+  {
+   "id": "exam-adv:instantly",
+   "word": "instantly",
+   "pos": "adv",
+   "ipa": "/ˈɪntstəntli/",
+   "vi": "ngay lập tức",
+   "ex": "Designers hope that the new logo will help consumers instantly recognize the brand.",
+   "exVi": "Các nhà thiết kế hy vọng logo mới sẽ giúp người tiêu dùng nhận ra thương hiệu ngay lập tức.",
+   "topic": "exam-adv"
+  },
+  {
+   "id": "exam-v:refrain",
+   "word": "refrain",
+   "pos": "v",
+   "ipa": "/rɪˈfreɪn/",
+   "vi": "kiềm chế, hạn chế (refrain from)",
+   "ex": "Wonderworld Theme Park visitors are reminded to refrain from using mobile phones while enjoying the park's rides.",
+   "exVi": "Khách đến công viên Wonderworld được nhắc không sử dụng điện thoại khi chơi các trò chơi trong công viên.",
+   "topic": "exam-v"
+  },
+  {
+   "id": "exam-v:elect",
+   "word": "elect",
+   "pos": "v",
+   "ipa": "/ɪˈlekt/",
+   "vi": "bầu (bằng bỏ phiếu)",
+   "ex": "Board members will elect a new chairperson by secret ballot at the annual meeting in June.",
+   "exVi": "Các thành viên hội đồng quản trị sẽ bầu chủ tịch mới bằng bỏ phiếu kín tại cuộc họp thường niên tháng 6.",
+   "topic": "exam-v"
+  },
+  {
+   "id": "exam-adj:strict",
+   "word": "strict",
+   "pos": "adj",
+   "ipa": "/strɪkt/",
+   "vi": "nghiêm ngặt",
+   "ex": "To avoid contamination from agricultural goods, the country has strict regulations regarding imports.",
+   "exVi": "Để tránh nhiễm bẩn từ hàng nông sản, nước này có quy định nghiêm ngặt về hàng nhập khẩu.",
+   "topic": "exam-adj"
+  },
+  {
+   "id": "exam-adv:necessarily",
+   "word": "necessarily",
+   "pos": "adv",
+   "ipa": "/ˌnɛsəˈsɛrəli/",
+   "vi": "nhất thiết (not necessarily: không hẳn)",
+   "ex": "Working long hours does not necessarily contribute to an increase in productivity overall.",
+   "exVi": "Làm việc nhiều giờ không hẳn sẽ giúp tăng năng suất tổng thể.",
+   "topic": "exam-adv"
+  },
+  {
+   "id": "exam-n:uncertainty",
+   "word": "uncertainty",
+   "pos": "n",
+   "ipa": "/ʌnˈsɜːtənti/",
+   "vi": "sự không chắc chắn, băn khoăn",
+   "ex": "During the presentation, exhibiting confidence will help to reduce investors' uncertainties about the project.",
+   "exVi": "Trong buổi thuyết trình, thể hiện sự tự tin sẽ giúp giảm những băn khoăn của nhà đầu tư về dự án.",
+   "topic": "exam-n"
+  },
+  {
+   "id": "exam-v:qualify",
+   "word": "qualify",
+   "pos": "v",
+   "ipa": "/ˈkwɒlɪfaɪ/",
+   "vi": "đủ điều kiện, đủ tiêu chuẩn",
+   "ex": "To qualify for the sales position, candidates must have at least three years of relevant experience.",
+   "exVi": "Để đủ điều kiện ứng tuyển vị trí bán hàng, ứng viên phải có ít nhất ba năm kinh nghiệm liên quan.",
+   "topic": "exam-v"
+  },
+  {
+   "id": "exam-n:activation",
+   "word": "activation",
+   "pos": "n",
+   "ipa": "/ˌæktɪˈveɪʃn/",
+   "vi": "sự kích hoạt",
+   "ex": "The activation of your online account will be completed within 24 hours after your details are verified.",
+   "exVi": "Việc kích hoạt tài khoản trực tuyến của bạn sẽ hoàn tất trong vòng 24 giờ sau khi thông tin được xác minh.",
+   "topic": "exam-n"
+  },
+  {
+   "id": "exam-v:donate",
+   "word": "donate",
+   "pos": "v",
+   "ipa": "/dəʊˈneɪt/",
+   "vi": "quyên góp, tặng",
+   "ex": "Visitors to the cathedral can easily donate five euros by tapping their credit card on the payment terminal.",
+   "exVi": "Khách tham quan nhà thờ có thể dễ dàng quyên góp 5 euro bằng cách chạm thẻ tín dụng vào máy thanh toán.",
+   "topic": "exam-v"
+  },
+  {
+   "id": "exam-v:honor",
+   "word": "honor",
+   "pos": "v",
+   "ipa": "/ˈɒnə/",
+   "vi": "vinh danh, tôn vinh",
+   "ex": "At the year-end party, Ms. Cohen was honored with the Employee of the Year award for her exceptional dedication and outstanding performance.",
+   "exVi": "Tại tiệc cuối năm, bà Cohen được vinh danh với giải Nhân viên của năm nhờ sự tận tụy và thành tích xuất sắc.",
+   "topic": "exam-v"
+  },
+  {
+   "id": "exam-adv:expertly",
+   "word": "expertly",
+   "pos": "adv",
+   "ipa": "/ˈɛkˌspɜːtli/",
+   "vi": "thành thạo, điêu luyện",
+   "ex": "The technician expertly diagnosed the issue with the packing machine, minimizing downtime for the factory.",
+   "exVi": "Kỹ thuật viên đã chẩn đoán thành thạo sự cố của máy đóng gói, giúp nhà máy giảm thời gian ngừng hoạt động.",
+   "topic": "exam-adv"
+  },
+  {
+   "id": "exam-adj:transferable",
+   "word": "transferable",
+   "pos": "adj",
+   "ipa": "/trænsˈfɜːrəbl/",
+   "vi": "có thể chuyển nhượng",
+   "ex": "The event's policy clearly indicates that the tickets purchased are not transferable and must be used by the original buyer.",
+   "exVi": "Chính sách của sự kiện ghi rõ vé đã mua không được chuyển nhượng và phải do chính người mua sử dụng.",
+   "topic": "exam-adj"
+  },
+  {
+   "id": "exam-v:count on",
+   "word": "count on",
+   "pos": "v",
+   "ipa": "/kaʊnt ɒn/",
+   "vi": "trông cậy vào",
+   "ex": "Evergreen Footwear is counting on the latest advertising campaign to boost its shoe sales.",
+   "exVi": "Evergreen Footwear đang trông cậy vào chiến dịch quảng cáo mới nhất để tăng doanh số giày.",
+   "topic": "exam-v"
+  },
+  {
+   "id": "exam-n:attendance",
+   "word": "attendance",
+   "pos": "n",
+   "ipa": "/əˈtendəns/",
+   "vi": "sự có mặt, chuyên cần",
+   "ex": "The participants who had perfect class attendance for the entire fall session were recognized by the instructor.",
+   "exVi": "Những học viên đi học đầy đủ suốt khóa mùa thu đã được giảng viên tuyên dương.",
+   "topic": "exam-n"
+  },
+  {
+   "id": "exam-adv:formerly",
+   "word": "formerly",
+   "pos": "adv",
+   "ipa": "/ˈfɔrmərli/",
+   "vi": "trước đây",
+   "ex": "Formerly used as a ceramics factory, the Lunetta Building is now a modern office complex.",
+   "exVi": "Trước đây là xưởng gốm, tòa nhà Lunetta giờ là khu văn phòng hiện đại.",
+   "topic": "exam-adv"
+  },
+  {
+   "id": "exam-v:anticipate",
+   "word": "anticipate",
+   "pos": "v",
+   "ipa": "/ænˈtɪsɪpeɪt/",
+   "vi": "dự đoán, lường trước",
+   "ex": "Tickets for Saturday's football game sold out on Thursday, much sooner than organizers had anticipated.",
+   "exVi": "Vé trận bóng đá thứ Bảy đã bán hết vào thứ Năm, sớm hơn nhiều so với ban tổ chức dự đoán.",
+   "topic": "exam-v"
+  },
+  {
+   "id": "exam-adv:consequently",
+   "word": "consequently",
+   "pos": "adv",
+   "ipa": "/ˈkɑːntsəˌkwɛntli/",
+   "vi": "do đó, vì vậy",
+   "ex": "The original plans for the festival went well over the budget and consequently required additional funding from sponsors to proceed.",
+   "exVi": "Kế hoạch ban đầu của lễ hội vượt xa ngân sách và do đó cần thêm tiền tài trợ để tiếp tục.",
+   "topic": "exam-adv"
+  },
+  {
+   "id": "exam-adj:considerable",
+   "word": "considerable",
+   "pos": "adj",
+   "ipa": "/kənˈsɪdərəbl/",
+   "vi": "đáng kể",
+   "ex": "Cheshire Inc.'s policy changes had considerable effects on the company's overall efficiency.",
+   "exVi": "Những thay đổi chính sách của Cheshire Inc. đã ảnh hưởng đáng kể đến hiệu quả chung của công ty.",
+   "topic": "exam-adj"
+  },
+  {
+   "id": "exam-adj:internal",
+   "word": "internal",
+   "pos": "adj",
+   "ipa": "/ɪnˈtɜːnl/",
+   "vi": "nội bộ",
+   "ex": "Team leaders at Hamilton Enterprises always communicate and cooperate with each other to prevent internal conflicts.",
+   "exVi": "Các trưởng nhóm ở Hamilton Enterprises luôn trao đổi và hợp tác với nhau để tránh mâu thuẫn nội bộ.",
+   "topic": "exam-adj"
+  },
+  {
+   "id": "exam-adj:apparent",
+   "word": "apparent",
+   "pos": "adj",
+   "ipa": "/əˈpærənt/",
+   "vi": "rõ ràng, hiển nhiên",
+   "ex": "According to the quarterly report, it became apparent that our employee productivity had improved since the equipment upgrades.",
+   "exVi": "Theo báo cáo quý, rõ ràng năng suất của nhân viên đã cải thiện kể từ khi nâng cấp thiết bị.",
+   "topic": "exam-adj"
+  },
+  {
+   "id": "exam-n:critic",
+   "word": "critic",
+   "pos": "n",
+   "ipa": "/ˈkrɪtɪk/",
+   "vi": "nhà phê bình",
+   "ex": "Due to many positive reviews from critics, Ms. Howard purchased the first novel in the Bright Wonders series.",
+   "exVi": "Nhờ nhiều đánh giá tích cực từ giới phê bình, bà Howard đã mua cuốn tiểu thuyết đầu tiên của loạt Bright Wonders.",
+   "topic": "exam-n"
+  },
+  {
+   "id": "exam-n:feedback",
+   "word": "feedback",
+   "pos": "n",
+   "ipa": "/ˈfiːdbæk/",
+   "vi": "ý kiến phản hồi",
+   "ex": "We should hold a meeting to invite the employees' feedback on the location of the future office expansion to ensure it meets the team's needs.",
+   "exVi": "Chúng ta nên tổ chức cuộc họp để lấy ý kiến nhân viên về địa điểm mở rộng văn phòng, đảm bảo đáp ứng nhu cầu của nhóm.",
+   "topic": "exam-n"
+  },
+  {
+   "id": "exam-adj:distinctive",
+   "word": "distinctive",
+   "pos": "adj",
+   "ipa": "/dɪˈstɪŋktɪv/",
+   "vi": "đặc trưng, dễ nhận ra",
+   "ex": "Pro-TX athletic shoes can be recognized almost instantly from a distance on account of their distinctive logo.",
+   "exVi": "Giày thể thao Pro-TX có thể được nhận ra gần như ngay lập tức từ xa nhờ logo đặc trưng.",
+   "topic": "exam-adj"
+  },
+  {
+   "id": "exam-n:representative",
+   "word": "representative",
+   "pos": "n",
+   "ipa": "/ˌreprɪˈzentətɪv/",
+   "vi": "người đại diện, nhân viên (sales representative)",
+   "ex": "Those interested in starting a free trial of our commercial video monitoring service are asked to contact our sales representative after this demonstration.",
+   "exVi": "Ai muốn dùng thử miễn phí dịch vụ giám sát video thương mại xin liên hệ nhân viên kinh doanh của chúng tôi sau buổi giới thiệu này.",
+   "topic": "exam-n"
+  },
+  {
+   "id": "exam-adj:complicated",
+   "word": "complicated",
+   "pos": "adj",
+   "ipa": "/ˈkɒmplɪkeɪtɪd/",
+   "vi": "phức tạp",
+   "ex": "Now that we have streamlined the process, completing the project on time is not a complicated task.",
+   "exVi": "Vì chúng ta đã tinh gọn quy trình, hoàn thành dự án đúng hạn không còn là việc phức tạp.",
+   "topic": "exam-adj"
+  },
+  {
+   "id": "exam-adv:generously",
+   "word": "generously",
+   "pos": "adv",
+   "ipa": "/ˈdʒɛnrəsli/",
+   "vi": "hào phóng",
+   "ex": "The owner of Granville Stadium has generously agreed to let the Children's Baseball League use the site free of charge.",
+   "exVi": "Chủ sân vận động Granville đã hào phóng đồng ý cho giải bóng chày thiếu nhi sử dụng sân miễn phí.",
+   "topic": "exam-adv"
+  },
+  {
+   "id": "exam-v:comply",
+   "word": "comply",
+   "pos": "v",
+   "ipa": "/kəmˈplɑɪ/",
+   "vi": "tuân thủ (comply with)",
+   "ex": "While preparing for the safety inspection, please ensure that all boxes are removed from the hallways to comply with fire regulations.",
+   "exVi": "Trong lúc chuẩn bị kiểm tra an toàn, vui lòng đảm bảo dọn hết thùng ra khỏi hành lang để tuân thủ quy định phòng cháy.",
+   "topic": "exam-v"
+  },
+  {
+   "id": "exam-v:certify",
+   "word": "certify",
+   "pos": "v",
+   "ipa": "/ˈsɜːtɪfaɪ/",
+   "vi": "chứng nhận, cấp chứng chỉ",
+   "ex": "As explained in the company's brochure, all of the tax accountants at Bennett Consulting are certified by the state.",
+   "exVi": "Như đã nêu trong tài liệu giới thiệu, tất cả kế toán thuế của Bennett Consulting đều được nhà nước cấp chứng nhận.",
+   "topic": "exam-v"
+  },
+  {
+   "id": "exam-adv:significantly",
+   "word": "significantly",
+   "pos": "adv",
+   "ipa": "/sɪɡˈnɪfɪkəntli/",
+   "vi": "đáng kể",
+   "ex": "During Mr. Nagahori's tenure as CEO at Unten Properties, the company has grown significantly.",
+   "exVi": "Trong nhiệm kỳ CEO của ông Nagahori tại Unten Properties, công ty đã phát triển đáng kể.",
+   "topic": "exam-adv"
   }
  ]
 }

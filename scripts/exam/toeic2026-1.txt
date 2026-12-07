@@ -1,0 +1,152 @@
+#SOURCE Bộ đề TOEIC 2026 · Test 1
+#KEY DBDBABCBBCBDCBABACDABBBBACCDCC
+@101 pronouns
+Q: Rather than restocking products that do not sell well, the store donates ------- to local charities in need.
+O: it | its | their | them
+E: Làm tân ngữ cho "donates", thay cho "products" (số nhiều) → them.
+V: Thay vì nhập thêm những sản phẩm bán không chạy, cửa hàng quyên góp chúng cho các tổ chức từ thiện địa phương.
+@102 conjunctions
+Q: ------- the city is repairing Sabo Road, please access the parking lot from Hutton Street only.
+O: Later | While | As though | Yet
+E: Nối mệnh đề chỉ thời gian đang diễn ra → While (trong khi).
+V: Trong khi thành phố đang sửa đường Sabo, vui lòng chỉ vào bãi đỗ xe từ phố Hutton.
+@103 pronouns
+Q: Restaurant patrons can try a sample of the new appetizer ------- created for the summer menu.
+O: ours | our | us | we
+E: Mệnh đề quan hệ rút gọn "that" (the appetizer [that] we created), cần chủ ngữ cho "created" → we.
+V: Thực khách có thể nếm thử món khai vị mới mà chúng tôi tạo ra cho thực đơn mùa hè.
+@104 vocab-in-context
+Q: Unless the event organizer can ------- an alternative venue, the Melody Music Festival may not be held this year.
+O: distribute | select | perform | withdraw
+E: "select an alternative venue" = chọn địa điểm thay thế.
+V: Nếu ban tổ chức không chọn được địa điểm thay thế, lễ hội âm nhạc Melody có thể sẽ không được tổ chức năm nay.
+@105 prepositions
+Q: Ms. Burton accepted a position at Rendy Tech ------- a senior software programmer.
+O: as | on | upon | about
+E: "as + chức danh" = với tư cách là.
+V: Bà Burton đã nhận vị trí lập trình viên phần mềm cấp cao tại Rendy Tech.
+@106 word-form
+Q: The blender includes ------- blades, so customers should use extreme caution when cleaning it.
+O: sharply | sharp | sharpness | sharpen
+E: Trước danh từ "blades" cần tính từ → sharp (sắc).
+V: Máy xay sinh tố có lưỡi dao sắc, vì vậy khách hàng cần hết sức cẩn thận khi vệ sinh.
+@107 vocab-in-context
+Q: Ryder Tech has been ------- to developing innovative solutions for supply chain optimization.
+O: finalized | emerged | devoted | tended
+E: "be devoted to + V-ing" = tận tâm, dồn sức vào việc gì.
+V: Ryder Tech luôn dồn sức phát triển các giải pháp sáng tạo để tối ưu chuỗi cung ứng.
+@108 pronouns
+Q: The details about the new Web site's contents as well as ------- functionality will be withheld until further notice.
+O: it | its | they | them
+E: Trước danh từ "functionality" cần tính từ sở hữu, thay cho "the new Web site" → its.
+V: Thông tin chi tiết về nội dung cũng như chức năng của trang web mới sẽ được giữ kín cho đến khi có thông báo mới.
+@109 vocab-in-context
+Q: Local business owners predict that the newly opened theme park will ------- economic growth.
+O: contain | stimulate | prefer | negotiate
+E: "stimulate economic growth" = thúc đẩy tăng trưởng kinh tế.
+V: Các chủ doanh nghiệp địa phương dự đoán công viên giải trí mới mở sẽ thúc đẩy tăng trưởng kinh tế.
+@110 word-form
+Q: The HR manager cannot personally conduct the numerous in-depth ------- required for the hiring process.
+O: interviewing | interviewer | interviews | interviewed
+E: Sau "the numerous in-depth" cần danh từ số nhiều; "conduct interviews" = tiến hành phỏng vấn.
+V: Trưởng phòng nhân sự không thể tự mình thực hiện hết rất nhiều buổi phỏng vấn chuyên sâu cần cho quy trình tuyển dụng.
+@111 conjunctions
+Q: The company excursion to Bali was a great success, ------- the weather was slightly disappointing.
+O: seldom | though | rarely | even
+E: Hai mệnh đề đối lập → though (mặc dù). "even" phải là "even though".
+V: Chuyến du lịch Bali của công ty rất thành công, dù thời tiết hơi đáng thất vọng.
+@112 vocab-in-context
+Q: Designers hope that the new logo will help consumers ------- recognize the brand.
+O: recently | partially | originally | instantly
+E: Logo giúp nhận ra thương hiệu "ngay lập tức" → instantly.
+V: Các nhà thiết kế hy vọng logo mới sẽ giúp người tiêu dùng nhận ra thương hiệu ngay lập tức.
+@113 prepositions
+Q: ------- the lack of vegetarian dishes, the menu at Eduardo's Restaurant is very diverse.
+O: Along | Even if | Aside from | Because
+E: Theo sau là cụm danh từ, nghĩa "ngoại trừ" → Aside from. "Even if / Because" cần mệnh đề.
+V: Ngoại trừ việc thiếu món chay, thực đơn của nhà hàng Eduardo rất đa dạng.
+@114 relative
+Q: ------- is ordered through our online store by midnight will be shipped within the next 24 hours.
+O: Each | Whatever | That | Neither
+E: Mệnh đề danh từ làm chủ ngữ, tự có chủ ngữ cho "is ordered" → Whatever (bất cứ thứ gì).
+V: Bất cứ thứ gì được đặt qua cửa hàng trực tuyến của chúng tôi trước nửa đêm sẽ được giao đi trong vòng 24 giờ tới.
+@115 vocab-in-context
+Q: Wonderworld Theme Park visitors are reminded to ------- from using mobile phones while enjoying the park's rides.
+O: refrain | forbid | retreat | hesitate
+E: "refrain from + V-ing" = hạn chế, kiềm chế không làm gì.
+V: Khách đến công viên Wonderworld được nhắc không sử dụng điện thoại khi chơi các trò chơi trong công viên.
+@116 tenses
+Q: Televisions sold during Digital Center's grand opening event this weekend ------- an extended 5-year warranty.
+O: includes | will include | including | had included
+E: "this weekend" sắp tới → tương lai will include. "includes" sai số (chủ ngữ Televisions số nhiều).
+V: Ti vi bán ra trong sự kiện khai trương của Digital Center cuối tuần này sẽ kèm bảo hành mở rộng 5 năm.
+@117 vocab-in-context
+Q: Board members will ------- a new chairperson by secret ballot at the annual meeting in June.
+O: elect | alleviate | perceive | dedicate
+E: Bỏ phiếu kín → "bầu" chủ tịch mới (elect).
+V: Các thành viên hội đồng quản trị sẽ bầu chủ tịch mới bằng bỏ phiếu kín tại cuộc họp thường niên tháng 6.
+@118 word-form
+Q: Taxes and shipping fees will be calculated ------- from the total cost of the goods.
+O: separated | separation | separately | separating
+E: Bổ nghĩa cho động từ "be calculated" cần trạng từ → separately (riêng).
+V: Thuế và phí vận chuyển sẽ được tính riêng với tổng giá trị hàng hóa.
+@119 word-form
+Q: To avoid contamination from agricultural goods, the country has ------- regulations regarding imports.
+O: strictest | strictness | strictly | strict
+E: Trước danh từ "regulations" cần tính từ → strict. "strictest" phải có "the".
+V: Để tránh nhiễm bẩn từ hàng nông sản, nước này có quy định nghiêm ngặt về hàng nhập khẩu.
+@120 vocab-in-context
+Q: Ms. Pullman must keep her work attendance above 93 percent or she will ------- losing her annual bonus.
+O: risk | protect | hold | cancel
+E: "risk + V-ing" = có nguy cơ (mất).
+V: Bà Pullman phải giữ tỉ lệ đi làm trên 93%, nếu không bà có nguy cơ mất tiền thưởng cuối năm.
+@121 word-form
+Q: Working long hours does not ------- contribute to an increase in productivity overall.
+O: necessitate | necessarily | necessary | necessity
+E: Giữa "does not" và động từ "contribute" cần trạng từ; "not necessarily" = không hẳn, không nhất thiết.
+V: Làm việc nhiều giờ không hẳn sẽ giúp tăng năng suất tổng thể.
+@122 vocab-in-context
+Q: During the presentation, exhibiting confidence will help to reduce investors' ------- about the project.
+O: settlements | uncertainties | preferences | fluctuations
+E: Tự tin giúp giảm "sự e ngại, nghi ngờ" của nhà đầu tư → uncertainties.
+V: Trong buổi thuyết trình, thể hiện sự tự tin sẽ giúp giảm những băn khoăn của nhà đầu tư về dự án.
+@123 passive
+Q: Patrons ------- from bringing their own food or beverages into the movie theater.
+O: prohibit | are prohibited | prohibited | prohibiting
+E: Khán giả "bị cấm" → bị động are prohibited; "be prohibited from + V-ing".
+V: Khán giả không được mang đồ ăn hay đồ uống riêng vào rạp chiếu phim.
+@124 vocab-in-context
+Q: To ------- for the sales position, candidates must have at least three years of relevant experience.
+O: enroll | qualify | involve | persuade
+E: "qualify for a position" = đủ điều kiện cho vị trí.
+V: Để đủ điều kiện ứng tuyển vị trí bán hàng, ứng viên phải có ít nhất ba năm kinh nghiệm liên quan.
+@125 word-form
+Q: The ------- of your online account will be completed within 24 hours after your details are verified.
+O: activation | active | actively | activate
+E: Sau "The" và trước "of" cần danh từ → activation (việc kích hoạt).
+V: Việc kích hoạt tài khoản trực tuyến của bạn sẽ hoàn tất trong vòng 24 giờ sau khi thông tin được xác minh.
+@126 vocab-in-context
+Q: Real estate agents understand that hosting an open house is a great way to show the property to ------- buyers.
+O: temporary | unlimited | potential | extensive
+E: "potential buyers" = người mua tiềm năng.
+V: Các môi giới bất động sản hiểu rằng tổ chức buổi xem nhà mở là cách tuyệt vời để giới thiệu bất động sản với người mua tiềm năng.
+@127 word-form
+Q: The train stops in ------- cities before reaching its final destination in Berlin at approximately 11 P.M.
+O: multiplied | multiply | multiple | multiplying
+E: Trước danh từ "cities" cần tính từ → multiple (nhiều).
+V: Tàu dừng ở nhiều thành phố trước khi đến ga cuối ở Berlin vào khoảng 11 giờ đêm.
+@128 vocab-in-context
+Q: Visitors to the cathedral can easily ------- five euros by tapping their credit card on the payment terminal.
+O: recharge | settle | participate | donate
+E: Khách tham quan nhà thờ "quyên góp" 5 euro → donate.
+V: Khách tham quan nhà thờ có thể dễ dàng quyên góp 5 euro bằng cách chạm thẻ tín dụng vào máy thanh toán.
+@129 word-form
+Q: The current safety procedures at Ewing Manufacturing ------- all industry standards.
+O: satisfactory | satisfactorily | satisfy | satisfaction
+E: Câu thiếu động từ chính, chủ ngữ số nhiều "procedures" → satisfy (đáp ứng).
+V: Quy trình an toàn hiện tại của Ewing Manufacturing đáp ứng mọi tiêu chuẩn ngành.
+@130 vocab-in-context
+Q: At the year-end party, Ms. Cohen was ------- with the Employee of the Year award for her exceptional dedication and outstanding performance.
+O: nominated | evaluated | honored | accepted
+E: "be honored with an award" = được vinh danh bằng giải thưởng. "nominated for" mới đúng giới từ.
+V: Tại tiệc cuối năm, bà Cohen được vinh danh với giải Nhân viên của năm nhờ sự tận tụy và thành tích xuất sắc.

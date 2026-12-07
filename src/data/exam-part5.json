@@ -4758,5 +4758,1265 @@
   "vi": "Lá thư của bà Win dường như đã biến mất không dấu vết.",
   "source": "Đề Ms Hoa TOEIC · câu 40",
   "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Rather than restocking products that do not sell well, the store donates ------- to local charities in need.",
+  "options": [
+   "it",
+   "its",
+   "their",
+   "them"
+  ],
+  "answer": 3,
+  "explain": "Làm tân ngữ cho \"donates\", thay cho \"products\" (số nhiều) → them.",
+  "vi": "Thay vì nhập thêm những sản phẩm bán không chạy, cửa hàng quyên góp chúng cho các tổ chức từ thiện địa phương.",
+  "source": "Bộ đề TOEIC 2026 · Test 1 · câu 101",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "------- the city is repairing Sabo Road, please access the parking lot from Hutton Street only.",
+  "options": [
+   "Later",
+   "While",
+   "As though",
+   "Yet"
+  ],
+  "answer": 1,
+  "explain": "Nối mệnh đề chỉ thời gian đang diễn ra → While (trong khi).",
+  "vi": "Trong khi thành phố đang sửa đường Sabo, vui lòng chỉ vào bãi đỗ xe từ phố Hutton.",
+  "source": "Bộ đề TOEIC 2026 · Test 1 · câu 102",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "Restaurant patrons can try a sample of the new appetizer ------- created for the summer menu.",
+  "options": [
+   "ours",
+   "our",
+   "us",
+   "we"
+  ],
+  "answer": 3,
+  "explain": "Mệnh đề quan hệ rút gọn \"that\" (the appetizer [that] we created), cần chủ ngữ cho \"created\" → we.",
+  "vi": "Thực khách có thể nếm thử món khai vị mới mà chúng tôi tạo ra cho thực đơn mùa hè.",
+  "source": "Bộ đề TOEIC 2026 · Test 1 · câu 103",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "Unless the event organizer can ------- an alternative venue, the Melody Music Festival may not be held this year.",
+  "options": [
+   "distribute",
+   "select",
+   "perform",
+   "withdraw"
+  ],
+  "answer": 1,
+  "explain": "\"select an alternative venue\" = chọn địa điểm thay thế.",
+  "vi": "Nếu ban tổ chức không chọn được địa điểm thay thế, lễ hội âm nhạc Melody có thể sẽ không được tổ chức năm nay.",
+  "source": "Bộ đề TOEIC 2026 · Test 1 · câu 104",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Ms. Burton accepted a position at Rendy Tech ------- a senior software programmer.",
+  "options": [
+   "as",
+   "on",
+   "upon",
+   "about"
+  ],
+  "answer": 0,
+  "explain": "\"as + chức danh\" = với tư cách là.",
+  "vi": "Bà Burton đã nhận vị trí lập trình viên phần mềm cấp cao tại Rendy Tech.",
+  "source": "Bộ đề TOEIC 2026 · Test 1 · câu 105",
+  "topicId": "prepositions"
+ },
+ {
+  "q": "The blender includes ------- blades, so customers should use extreme caution when cleaning it.",
+  "options": [
+   "sharply",
+   "sharp",
+   "sharpness",
+   "sharpen"
+  ],
+  "answer": 1,
+  "explain": "Trước danh từ \"blades\" cần tính từ → sharp (sắc).",
+  "vi": "Máy xay sinh tố có lưỡi dao sắc, vì vậy khách hàng cần hết sức cẩn thận khi vệ sinh.",
+  "source": "Bộ đề TOEIC 2026 · Test 1 · câu 106",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Ryder Tech has been ------- to developing innovative solutions for supply chain optimization.",
+  "options": [
+   "finalized",
+   "emerged",
+   "devoted",
+   "tended"
+  ],
+  "answer": 2,
+  "explain": "\"be devoted to + V-ing\" = tận tâm, dồn sức vào việc gì.",
+  "vi": "Ryder Tech luôn dồn sức phát triển các giải pháp sáng tạo để tối ưu chuỗi cung ứng.",
+  "source": "Bộ đề TOEIC 2026 · Test 1 · câu 107",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "The details about the new Web site's contents as well as ------- functionality will be withheld until further notice.",
+  "options": [
+   "it",
+   "its",
+   "they",
+   "them"
+  ],
+  "answer": 1,
+  "explain": "Trước danh từ \"functionality\" cần tính từ sở hữu, thay cho \"the new Web site\" → its.",
+  "vi": "Thông tin chi tiết về nội dung cũng như chức năng của trang web mới sẽ được giữ kín cho đến khi có thông báo mới.",
+  "source": "Bộ đề TOEIC 2026 · Test 1 · câu 108",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "Local business owners predict that the newly opened theme park will ------- economic growth.",
+  "options": [
+   "contain",
+   "stimulate",
+   "prefer",
+   "negotiate"
+  ],
+  "answer": 1,
+  "explain": "\"stimulate economic growth\" = thúc đẩy tăng trưởng kinh tế.",
+  "vi": "Các chủ doanh nghiệp địa phương dự đoán công viên giải trí mới mở sẽ thúc đẩy tăng trưởng kinh tế.",
+  "source": "Bộ đề TOEIC 2026 · Test 1 · câu 109",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "The HR manager cannot personally conduct the numerous in-depth ------- required for the hiring process.",
+  "options": [
+   "interviewing",
+   "interviewer",
+   "interviews",
+   "interviewed"
+  ],
+  "answer": 2,
+  "explain": "Sau \"the numerous in-depth\" cần danh từ số nhiều; \"conduct interviews\" = tiến hành phỏng vấn.",
+  "vi": "Trưởng phòng nhân sự không thể tự mình thực hiện hết rất nhiều buổi phỏng vấn chuyên sâu cần cho quy trình tuyển dụng.",
+  "source": "Bộ đề TOEIC 2026 · Test 1 · câu 110",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The company excursion to Bali was a great success, ------- the weather was slightly disappointing.",
+  "options": [
+   "seldom",
+   "though",
+   "rarely",
+   "even"
+  ],
+  "answer": 1,
+  "explain": "Hai mệnh đề đối lập → though (mặc dù). \"even\" phải là \"even though\".",
+  "vi": "Chuyến du lịch Bali của công ty rất thành công, dù thời tiết hơi đáng thất vọng.",
+  "source": "Bộ đề TOEIC 2026 · Test 1 · câu 111",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "Designers hope that the new logo will help consumers ------- recognize the brand.",
+  "options": [
+   "recently",
+   "partially",
+   "originally",
+   "instantly"
+  ],
+  "answer": 3,
+  "explain": "Logo giúp nhận ra thương hiệu \"ngay lập tức\" → instantly.",
+  "vi": "Các nhà thiết kế hy vọng logo mới sẽ giúp người tiêu dùng nhận ra thương hiệu ngay lập tức.",
+  "source": "Bộ đề TOEIC 2026 · Test 1 · câu 112",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "------- the lack of vegetarian dishes, the menu at Eduardo's Restaurant is very diverse.",
+  "options": [
+   "Along",
+   "Even if",
+   "Aside from",
+   "Because"
+  ],
+  "answer": 2,
+  "explain": "Theo sau là cụm danh từ, nghĩa \"ngoại trừ\" → Aside from. \"Even if / Because\" cần mệnh đề.",
+  "vi": "Ngoại trừ việc thiếu món chay, thực đơn của nhà hàng Eduardo rất đa dạng.",
+  "source": "Bộ đề TOEIC 2026 · Test 1 · câu 113",
+  "topicId": "prepositions"
+ },
+ {
+  "q": "------- is ordered through our online store by midnight will be shipped within the next 24 hours.",
+  "options": [
+   "Each",
+   "Whatever",
+   "That",
+   "Neither"
+  ],
+  "answer": 1,
+  "explain": "Mệnh đề danh từ làm chủ ngữ, tự có chủ ngữ cho \"is ordered\" → Whatever (bất cứ thứ gì).",
+  "vi": "Bất cứ thứ gì được đặt qua cửa hàng trực tuyến của chúng tôi trước nửa đêm sẽ được giao đi trong vòng 24 giờ tới.",
+  "source": "Bộ đề TOEIC 2026 · Test 1 · câu 114",
+  "topicId": "relative"
+ },
+ {
+  "q": "Wonderworld Theme Park visitors are reminded to ------- from using mobile phones while enjoying the park's rides.",
+  "options": [
+   "refrain",
+   "forbid",
+   "retreat",
+   "hesitate"
+  ],
+  "answer": 0,
+  "explain": "\"refrain from + V-ing\" = hạn chế, kiềm chế không làm gì.",
+  "vi": "Khách đến công viên Wonderworld được nhắc không sử dụng điện thoại khi chơi các trò chơi trong công viên.",
+  "source": "Bộ đề TOEIC 2026 · Test 1 · câu 115",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Televisions sold during Digital Center's grand opening event this weekend ------- an extended 5-year warranty.",
+  "options": [
+   "includes",
+   "will include",
+   "including",
+   "had included"
+  ],
+  "answer": 1,
+  "explain": "\"this weekend\" sắp tới → tương lai will include. \"includes\" sai số (chủ ngữ Televisions số nhiều).",
+  "vi": "Ti vi bán ra trong sự kiện khai trương của Digital Center cuối tuần này sẽ kèm bảo hành mở rộng 5 năm.",
+  "source": "Bộ đề TOEIC 2026 · Test 1 · câu 116",
+  "topicId": "tenses"
+ },
+ {
+  "q": "Board members will ------- a new chairperson by secret ballot at the annual meeting in June.",
+  "options": [
+   "elect",
+   "alleviate",
+   "perceive",
+   "dedicate"
+  ],
+  "answer": 0,
+  "explain": "Bỏ phiếu kín → \"bầu\" chủ tịch mới (elect).",
+  "vi": "Các thành viên hội đồng quản trị sẽ bầu chủ tịch mới bằng bỏ phiếu kín tại cuộc họp thường niên tháng 6.",
+  "source": "Bộ đề TOEIC 2026 · Test 1 · câu 117",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Taxes and shipping fees will be calculated ------- from the total cost of the goods.",
+  "options": [
+   "separated",
+   "separation",
+   "separately",
+   "separating"
+  ],
+  "answer": 2,
+  "explain": "Bổ nghĩa cho động từ \"be calculated\" cần trạng từ → separately (riêng).",
+  "vi": "Thuế và phí vận chuyển sẽ được tính riêng với tổng giá trị hàng hóa.",
+  "source": "Bộ đề TOEIC 2026 · Test 1 · câu 118",
+  "topicId": "word-form"
+ },
+ {
+  "q": "To avoid contamination from agricultural goods, the country has ------- regulations regarding imports.",
+  "options": [
+   "strictest",
+   "strictness",
+   "strictly",
+   "strict"
+  ],
+  "answer": 3,
+  "explain": "Trước danh từ \"regulations\" cần tính từ → strict. \"strictest\" phải có \"the\".",
+  "vi": "Để tránh nhiễm bẩn từ hàng nông sản, nước này có quy định nghiêm ngặt về hàng nhập khẩu.",
+  "source": "Bộ đề TOEIC 2026 · Test 1 · câu 119",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Ms. Pullman must keep her work attendance above 93 percent or she will ------- losing her annual bonus.",
+  "options": [
+   "risk",
+   "protect",
+   "hold",
+   "cancel"
+  ],
+  "answer": 0,
+  "explain": "\"risk + V-ing\" = có nguy cơ (mất).",
+  "vi": "Bà Pullman phải giữ tỉ lệ đi làm trên 93%, nếu không bà có nguy cơ mất tiền thưởng cuối năm.",
+  "source": "Bộ đề TOEIC 2026 · Test 1 · câu 120",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Working long hours does not ------- contribute to an increase in productivity overall.",
+  "options": [
+   "necessitate",
+   "necessarily",
+   "necessary",
+   "necessity"
+  ],
+  "answer": 1,
+  "explain": "Giữa \"does not\" và động từ \"contribute\" cần trạng từ; \"not necessarily\" = không hẳn, không nhất thiết.",
+  "vi": "Làm việc nhiều giờ không hẳn sẽ giúp tăng năng suất tổng thể.",
+  "source": "Bộ đề TOEIC 2026 · Test 1 · câu 121",
+  "topicId": "word-form"
+ },
+ {
+  "q": "During the presentation, exhibiting confidence will help to reduce investors' ------- about the project.",
+  "options": [
+   "settlements",
+   "uncertainties",
+   "preferences",
+   "fluctuations"
+  ],
+  "answer": 1,
+  "explain": "Tự tin giúp giảm \"sự e ngại, nghi ngờ\" của nhà đầu tư → uncertainties.",
+  "vi": "Trong buổi thuyết trình, thể hiện sự tự tin sẽ giúp giảm những băn khoăn của nhà đầu tư về dự án.",
+  "source": "Bộ đề TOEIC 2026 · Test 1 · câu 122",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Patrons ------- from bringing their own food or beverages into the movie theater.",
+  "options": [
+   "prohibit",
+   "are prohibited",
+   "prohibited",
+   "prohibiting"
+  ],
+  "answer": 1,
+  "explain": "Khán giả \"bị cấm\" → bị động are prohibited; \"be prohibited from + V-ing\".",
+  "vi": "Khán giả không được mang đồ ăn hay đồ uống riêng vào rạp chiếu phim.",
+  "source": "Bộ đề TOEIC 2026 · Test 1 · câu 123",
+  "topicId": "passive"
+ },
+ {
+  "q": "To ------- for the sales position, candidates must have at least three years of relevant experience.",
+  "options": [
+   "enroll",
+   "qualify",
+   "involve",
+   "persuade"
+  ],
+  "answer": 1,
+  "explain": "\"qualify for a position\" = đủ điều kiện cho vị trí.",
+  "vi": "Để đủ điều kiện ứng tuyển vị trí bán hàng, ứng viên phải có ít nhất ba năm kinh nghiệm liên quan.",
+  "source": "Bộ đề TOEIC 2026 · Test 1 · câu 124",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "The ------- of your online account will be completed within 24 hours after your details are verified.",
+  "options": [
+   "activation",
+   "active",
+   "actively",
+   "activate"
+  ],
+  "answer": 0,
+  "explain": "Sau \"The\" và trước \"of\" cần danh từ → activation (việc kích hoạt).",
+  "vi": "Việc kích hoạt tài khoản trực tuyến của bạn sẽ hoàn tất trong vòng 24 giờ sau khi thông tin được xác minh.",
+  "source": "Bộ đề TOEIC 2026 · Test 1 · câu 125",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Real estate agents understand that hosting an open house is a great way to show the property to ------- buyers.",
+  "options": [
+   "temporary",
+   "unlimited",
+   "potential",
+   "extensive"
+  ],
+  "answer": 2,
+  "explain": "\"potential buyers\" = người mua tiềm năng.",
+  "vi": "Các môi giới bất động sản hiểu rằng tổ chức buổi xem nhà mở là cách tuyệt vời để giới thiệu bất động sản với người mua tiềm năng.",
+  "source": "Bộ đề TOEIC 2026 · Test 1 · câu 126",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "The train stops in ------- cities before reaching its final destination in Berlin at approximately 11 P.M.",
+  "options": [
+   "multiplied",
+   "multiply",
+   "multiple",
+   "multiplying"
+  ],
+  "answer": 2,
+  "explain": "Trước danh từ \"cities\" cần tính từ → multiple (nhiều).",
+  "vi": "Tàu dừng ở nhiều thành phố trước khi đến ga cuối ở Berlin vào khoảng 11 giờ đêm.",
+  "source": "Bộ đề TOEIC 2026 · Test 1 · câu 127",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Visitors to the cathedral can easily ------- five euros by tapping their credit card on the payment terminal.",
+  "options": [
+   "recharge",
+   "settle",
+   "participate",
+   "donate"
+  ],
+  "answer": 3,
+  "explain": "Khách tham quan nhà thờ \"quyên góp\" 5 euro → donate.",
+  "vi": "Khách tham quan nhà thờ có thể dễ dàng quyên góp 5 euro bằng cách chạm thẻ tín dụng vào máy thanh toán.",
+  "source": "Bộ đề TOEIC 2026 · Test 1 · câu 128",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "The current safety procedures at Ewing Manufacturing ------- all industry standards.",
+  "options": [
+   "satisfactory",
+   "satisfactorily",
+   "satisfy",
+   "satisfaction"
+  ],
+  "answer": 2,
+  "explain": "Câu thiếu động từ chính, chủ ngữ số nhiều \"procedures\" → satisfy (đáp ứng).",
+  "vi": "Quy trình an toàn hiện tại của Ewing Manufacturing đáp ứng mọi tiêu chuẩn ngành.",
+  "source": "Bộ đề TOEIC 2026 · Test 1 · câu 129",
+  "topicId": "word-form"
+ },
+ {
+  "q": "At the year-end party, Ms. Cohen was ------- with the Employee of the Year award for her exceptional dedication and outstanding performance.",
+  "options": [
+   "nominated",
+   "evaluated",
+   "honored",
+   "accepted"
+  ],
+  "answer": 2,
+  "explain": "\"be honored with an award\" = được vinh danh bằng giải thưởng. \"nominated for\" mới đúng giới từ.",
+  "vi": "Tại tiệc cuối năm, bà Cohen được vinh danh với giải Nhân viên của năm nhờ sự tận tụy và thành tích xuất sắc.",
+  "source": "Bộ đề TOEIC 2026 · Test 1 · câu 130",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Ms. Mitchell had to borrow a laptop from the IT department because ------- was malfunctioning.",
+  "options": [
+   "she",
+   "herself",
+   "her",
+   "hers"
+  ],
+  "answer": 3,
+  "explain": "Làm chủ ngữ, thay cho \"her laptop\" (máy của cô ấy) → đại từ sở hữu hers.",
+  "vi": "Bà Mitchell phải mượn máy tính xách tay của phòng IT vì máy của bà bị trục trặc.",
+  "source": "Bộ đề TOEIC 2026 · Test 2 · câu 101",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "We provide a complete refund for all returns made within 10 days of purchase, ------- any shipping fees.",
+  "options": [
+   "minus",
+   "on",
+   "down",
+   "behind"
+  ],
+  "answer": 0,
+  "explain": "\"minus\" (giới từ) = trừ đi.",
+  "vi": "Chúng tôi hoàn tiền toàn bộ cho mọi đơn trả hàng trong vòng 10 ngày kể từ khi mua, trừ đi phí vận chuyển.",
+  "source": "Bộ đề TOEIC 2026 · Test 2 · câu 102",
+  "topicId": "prepositions"
+ },
+ {
+  "q": "The courier cannot make the delivery to the correct location unless the ------- have an address printed on them.",
+  "options": [
+   "layouts",
+   "packages",
+   "routes",
+   "deposits"
+  ],
+  "answer": 1,
+  "explain": "Thứ có in địa chỉ để người giao hàng giao đúng nơi → packages (kiện hàng).",
+  "vi": "Nhân viên giao hàng không thể giao đúng địa điểm nếu trên kiện hàng không in địa chỉ.",
+  "source": "Bộ đề TOEIC 2026 · Test 2 · câu 103",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "The airport check-in counter cannot issue the boarding pass ------- the luggage is weighed.",
+  "options": [
+   "yet",
+   "for",
+   "into",
+   "until"
+  ],
+  "answer": 3,
+  "explain": "\"not ... until\" = không ... cho đến khi.",
+  "vi": "Quầy làm thủ tục ở sân bay không thể cấp thẻ lên máy bay cho đến khi hành lý được cân.",
+  "source": "Bộ đề TOEIC 2026 · Test 2 · câu 104",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "Please ------- a unique username and password, and do not share this information with anyone.",
+  "options": [
+   "continue",
+   "plan",
+   "remain",
+   "create"
+  ],
+  "answer": 3,
+  "explain": "\"create a username and password\" = tạo tên đăng nhập và mật khẩu.",
+  "vi": "Vui lòng tạo tên đăng nhập và mật khẩu riêng, và không chia sẻ thông tin này với bất kỳ ai.",
+  "source": "Bộ đề TOEIC 2026 · Test 2 · câu 105",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Mr. Winslow will go sightseeing in New York for a few hours ------- he completes his business meeting.",
+  "options": [
+   "often",
+   "every",
+   "either",
+   "after"
+  ],
+  "answer": 3,
+  "explain": "Nối mệnh đề chỉ thời gian → after (sau khi).",
+  "vi": "Ông Winslow sẽ đi tham quan New York vài giờ sau khi xong cuộc họp công việc.",
+  "source": "Bộ đề TOEIC 2026 · Test 2 · câu 106",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "To ensure security, the bank sends a notification for every ------- made on your account.",
+  "options": [
+   "resource",
+   "transaction",
+   "foundation",
+   "qualification"
+  ],
+  "answer": 1,
+  "explain": "Ngân hàng báo mỗi \"giao dịch\" trên tài khoản → transaction.",
+  "vi": "Để đảm bảo an toàn, ngân hàng gửi thông báo cho mỗi giao dịch thực hiện trên tài khoản của bạn.",
+  "source": "Bộ đề TOEIC 2026 · Test 2 · câu 107",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "The technician ------- diagnosed the issue with the packing machine, minimizing downtime for the factory.",
+  "options": [
+   "experts",
+   "expertly",
+   "expertise",
+   "expert"
+  ],
+  "answer": 1,
+  "explain": "Bổ nghĩa cho động từ \"diagnosed\" cần trạng từ → expertly (thành thạo).",
+  "vi": "Kỹ thuật viên đã chẩn đoán thành thạo sự cố của máy đóng gói, giúp nhà máy giảm thời gian ngừng hoạt động.",
+  "source": "Bộ đề TOEIC 2026 · Test 2 · câu 108",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The event's policy clearly indicates that the tickets purchased are not ------- and must be used by the original buyer.",
+  "options": [
+   "transferable",
+   "transfers",
+   "transferred",
+   "transfer"
+  ],
+  "answer": 0,
+  "explain": "Sau \"are not\" cần tính từ; \"not transferable\" = không được chuyển nhượng.",
+  "vi": "Chính sách của sự kiện ghi rõ vé đã mua không được chuyển nhượng và phải do chính người mua sử dụng.",
+  "source": "Bộ đề TOEIC 2026 · Test 2 · câu 109",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The project manager provided detailed schedules and estimated ------- to ensure the team stays on track and within budget.",
+  "options": [
+   "considerations",
+   "responses",
+   "drawbacks",
+   "costs"
+  ],
+  "answer": 3,
+  "explain": "\"estimated costs\" = chi phí ước tính, hợp với \"within budget\".",
+  "vi": "Quản lý dự án đã đưa ra lịch trình chi tiết và chi phí ước tính để đảm bảo nhóm đi đúng tiến độ và trong ngân sách.",
+  "source": "Bộ đề TOEIC 2026 · Test 2 · câu 110",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Mr. Thomas ------- to complete all of his assigned tasks before he left for his three-week vacation to Singapore.",
+  "options": [
+   "achieved",
+   "controlled",
+   "operated",
+   "managed"
+  ],
+  "answer": 3,
+  "explain": "\"manage to V\" = xoay xở làm được việc gì. Các động từ khác không đi với \"to V\".",
+  "vi": "Ông Thomas đã kịp hoàn thành mọi việc được giao trước khi đi nghỉ ba tuần ở Singapore.",
+  "source": "Bộ đề TOEIC 2026 · Test 2 · câu 111",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Evergreen Footwear is ------- on the latest advertising campaign to boost its shoe sales.",
+  "options": [
+   "predicting",
+   "believing",
+   "counting",
+   "turning"
+  ],
+  "answer": 2,
+  "explain": "\"count on\" = trông cậy vào.",
+  "vi": "Evergreen Footwear đang trông cậy vào chiến dịch quảng cáo mới nhất để tăng doanh số giày.",
+  "source": "Bộ đề TOEIC 2026 · Test 2 · câu 112",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "The participants who had perfect class ------- for the entire fall session were recognized by the instructor.",
+  "options": [
+   "attendant",
+   "attended",
+   "attendance",
+   "attends"
+  ],
+  "answer": 2,
+  "explain": "\"perfect attendance\" = đi học đầy đủ (danh từ sau tính từ \"perfect class\").",
+  "vi": "Những học viên đi học đầy đủ suốt khóa mùa thu đã được giảng viên tuyên dương.",
+  "source": "Bộ đề TOEIC 2026 · Test 2 · câu 113",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Thanks to the office's many windows, the rooms stay bright ------- the day even with the lights off.",
+  "options": [
+   "while",
+   "during",
+   "onto",
+   "beside"
+  ],
+  "answer": 1,
+  "explain": "Trước cụm danh từ chỉ thời gian \"the day\" → during (trong suốt). \"while\" cần mệnh đề.",
+  "vi": "Nhờ văn phòng có nhiều cửa sổ, các phòng luôn sáng suốt cả ngày ngay cả khi tắt đèn.",
+  "source": "Bộ đề TOEIC 2026 · Test 2 · câu 114",
+  "topicId": "prepositions"
+ },
+ {
+  "q": "------- used as a ceramics factory, the Lunetta Building is now a modern office complex.",
+  "options": [
+   "Formerly",
+   "Merely",
+   "Precisely",
+   "Exactly"
+  ],
+  "answer": 0,
+  "explain": "Đối lập với \"now\" → Formerly (trước đây).",
+  "vi": "Trước đây là xưởng gốm, tòa nhà Lunetta giờ là khu văn phòng hiện đại.",
+  "source": "Bộ đề TOEIC 2026 · Test 2 · câu 115",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "------- the drug is approved for human trials, it will still be several years before Jasmine Pharmaceuticals can sell it.",
+  "options": [
+   "At least",
+   "Even if",
+   "As much as",
+   "Due to"
+  ],
+  "answer": 1,
+  "explain": "Nối mệnh đề nhượng bộ (có \"still\") → Even if (ngay cả khi).",
+  "vi": "Ngay cả khi thuốc được phép thử nghiệm trên người, vẫn phải vài năm nữa Jasmine Pharmaceuticals mới có thể bán nó.",
+  "source": "Bộ đề TOEIC 2026 · Test 2 · câu 116",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "There were plenty of security personnel at yesterday's outdoor concert because the event planners ------- crowds.",
+  "options": [
+   "had anticipated",
+   "anticipate",
+   "would anticipate",
+   "are anticipating"
+  ],
+  "answer": 0,
+  "explain": "Việc dự đoán xảy ra trước buổi hòa nhạc hôm qua → quá khứ hoàn thành had anticipated.",
+  "vi": "Buổi hòa nhạc ngoài trời hôm qua có rất nhiều nhân viên an ninh vì ban tổ chức đã lường trước sẽ đông người.",
+  "source": "Bộ đề TOEIC 2026 · Test 2 · câu 117",
+  "topicId": "tenses"
+ },
+ {
+  "q": "Cev Technology's customer service response times are notably quicker ------- to industry standards.",
+  "options": [
+   "compares",
+   "compared",
+   "compare",
+   "comparison"
+  ],
+  "answer": 1,
+  "explain": "\"compared to\" = so với (phân từ hai).",
+  "vi": "Thời gian phản hồi chăm sóc khách hàng của Cev Technology nhanh hơn rõ rệt so với tiêu chuẩn ngành.",
+  "source": "Bộ đề TOEIC 2026 · Test 2 · câu 118",
+  "topicId": "verb-forms"
+ },
+ {
+  "q": "------- increased demand, Lundy Manufacturing has accelerated its production schedule by hiring temporary workers.",
+  "options": [
+   "Owing to",
+   "Now that",
+   "Instead of",
+   "Everywhere"
+  ],
+  "answer": 0,
+  "explain": "Chỉ nguyên nhân, theo sau là cụm danh từ → Owing to (do). \"Now that\" cần mệnh đề.",
+  "vi": "Do nhu cầu tăng, Lundy Manufacturing đã đẩy nhanh lịch sản xuất bằng cách thuê công nhân thời vụ.",
+  "source": "Bộ đề TOEIC 2026 · Test 2 · câu 119",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "The guests were ------- greeted by the ground crew when they arrived at the airport.",
+  "options": [
+   "enthusiastic",
+   "enthusiastically",
+   "enthusiast",
+   "enthusiasm"
+  ],
+  "answer": 1,
+  "explain": "Bổ nghĩa cho phân từ \"greeted\" cần trạng từ → enthusiastically.",
+  "vi": "Các vị khách được nhân viên mặt đất chào đón nhiệt tình khi đến sân bay.",
+  "source": "Bộ đề TOEIC 2026 · Test 2 · câu 120",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Traffic will be diverted from Pritchard Avenue as the Department of Transportation ------- the faded lines on the road.",
+  "options": [
+   "repaints",
+   "repainting",
+   "is repainted",
+   "to be repainted"
+  ],
+  "answer": 0,
+  "explain": "Mệnh đề \"as ...\" thiếu động từ chính; Sở Giao thông chủ động sơn lại, có tân ngữ \"the faded lines\" → repaints.",
+  "vi": "Giao thông sẽ được chuyển hướng khỏi đại lộ Pritchard trong khi Sở Giao thông sơn lại vạch kẻ đường bị mờ.",
+  "source": "Bộ đề TOEIC 2026 · Test 2 · câu 121",
+  "topicId": "verb-forms"
+ },
+ {
+  "q": "The original plans for the festival went well over the budget and ------- required additional funding from sponsors to proceed.",
+  "options": [
+   "consequently",
+   "previously",
+   "whereas",
+   "for instance"
+  ],
+  "answer": 0,
+  "explain": "Vế sau là kết quả của vế trước → consequently (do đó).",
+  "vi": "Kế hoạch ban đầu của lễ hội vượt xa ngân sách và do đó cần thêm tiền tài trợ để tiếp tục.",
+  "source": "Bộ đề TOEIC 2026 · Test 2 · câu 122",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "All job applicants are required to take a computer-based personality test ------- their interview.",
+  "options": [
+   "out of",
+   "prior to",
+   "such as",
+   "except for"
+  ],
+  "answer": 1,
+  "explain": "\"prior to\" = trước (thời gian).",
+  "vi": "Mọi ứng viên phải làm bài kiểm tra tính cách trên máy tính trước buổi phỏng vấn.",
+  "source": "Bộ đề TOEIC 2026 · Test 2 · câu 123",
+  "topicId": "prepositions"
+ },
+ {
+  "q": "The consultant urged the company ------- the compliance issues promptly to avoid penalties.",
+  "options": [
+   "will be resolved",
+   "to resolve",
+   "resolve",
+   "to be resolved"
+  ],
+  "answer": 1,
+  "explain": "\"urge sb to V\" = thúc giục ai làm gì; có tân ngữ \"the compliance issues\" → chủ động to resolve.",
+  "vi": "Chuyên gia tư vấn thúc giục công ty nhanh chóng giải quyết các vấn đề tuân thủ để tránh bị phạt.",
+  "source": "Bộ đề TOEIC 2026 · Test 2 · câu 124",
+  "topicId": "verb-forms"
+ },
+ {
+  "q": "Two companies have presented bids for the roadwork repairs, but city officials have not decided ------- will be selected.",
+  "options": [
+   "whenever",
+   "if",
+   "that",
+   "which"
+  ],
+  "answer": 3,
+  "explain": "Chọn một trong hai công ty, từ để hỏi làm chủ ngữ cho \"will be selected\" → which (công ty nào).",
+  "vi": "Hai công ty đã nộp hồ sơ dự thầu sửa đường, nhưng chính quyền thành phố chưa quyết định chọn công ty nào.",
+  "source": "Bộ đề TOEIC 2026 · Test 2 · câu 125",
+  "topicId": "relative"
+ },
+ {
+  "q": "Cheshire Inc.'s policy changes had ------- effects on the company's overall efficiency.",
+  "options": [
+   "considerably",
+   "considerable",
+   "consideration",
+   "consider"
+  ],
+  "answer": 1,
+  "explain": "Trước danh từ \"effects\" cần tính từ → considerable (đáng kể).",
+  "vi": "Những thay đổi chính sách của Cheshire Inc. đã ảnh hưởng đáng kể đến hiệu quả chung của công ty.",
+  "source": "Bộ đề TOEIC 2026 · Test 2 · câu 126",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Team leaders at Hamilton Enterprises always communicate and cooperate with each other to prevent ------- conflicts.",
+  "options": [
+   "recent",
+   "internal",
+   "advisable",
+   "seasonal"
+  ],
+  "answer": 1,
+  "explain": "\"internal conflicts\" = mâu thuẫn nội bộ.",
+  "vi": "Các trưởng nhóm ở Hamilton Enterprises luôn trao đổi và hợp tác với nhau để tránh mâu thuẫn nội bộ.",
+  "source": "Bộ đề TOEIC 2026 · Test 2 · câu 127",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "The new accounting software will undergo several rounds of testing before it ------- to the public.",
+  "options": [
+   "released",
+   "is released",
+   "will release",
+   "is releasing"
+  ],
+  "answer": 1,
+  "explain": "Phần mềm \"được phát hành\" → bị động; mệnh đề thời gian \"before\" dùng hiện tại thay tương lai → is released.",
+  "vi": "Phần mềm kế toán mới sẽ trải qua vài vòng thử nghiệm trước khi được phát hành ra công chúng.",
+  "source": "Bộ đề TOEIC 2026 · Test 2 · câu 128",
+  "topicId": "passive"
+ },
+ {
+  "q": "According to the quarterly report, it became ------- that our employee productivity had improved since the equipment upgrades.",
+  "options": [
+   "supplemental",
+   "extensive",
+   "apparent",
+   "inevitable"
+  ],
+  "answer": 2,
+  "explain": "\"it became apparent that\" = rõ ràng là.",
+  "vi": "Theo báo cáo quý, rõ ràng năng suất của nhân viên đã cải thiện kể từ khi nâng cấp thiết bị.",
+  "source": "Bộ đề TOEIC 2026 · Test 2 · câu 129",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Due to many positive reviews from -------, Ms. Howard purchased the first novel in the Bright Wonders series.",
+  "options": [
+   "critical",
+   "critically",
+   "criticizing",
+   "critics"
+  ],
+  "answer": 3,
+  "explain": "Sau giới từ \"from\" cần danh từ → critics (nhà phê bình).",
+  "vi": "Nhờ nhiều đánh giá tích cực từ giới phê bình, bà Howard đã mua cuốn tiểu thuyết đầu tiên của loạt Bright Wonders.",
+  "source": "Bộ đề TOEIC 2026 · Test 2 · câu 130",
+  "topicId": "word-form"
+ },
+ {
+  "q": "In its town center, Westland has the ------- stone wall of all structures in the region.",
+  "options": [
+   "constant",
+   "actual",
+   "oldest",
+   "simple"
+  ],
+  "answer": 2,
+  "explain": "\"the ... of all structures\" → so sánh nhất → oldest.",
+  "vi": "Ở trung tâm thị trấn, Westland có bức tường đá cổ nhất trong tất cả công trình của vùng.",
+  "source": "Bộ đề TOEIC 2026 · Test 3 · câu 101",
+  "topicId": "comparison"
+ },
+ {
+  "q": "Ms. Morgan is trying to finalize the terms of the commercial building's lease before the owner ------- to raise the monthly rental fee.",
+  "options": [
+   "decides",
+   "to decide",
+   "decided",
+   "decide"
+  ],
+  "answer": 0,
+  "explain": "Mệnh đề thời gian \"before\" chỉ tương lai dùng hiện tại đơn; chủ ngữ số ít \"the owner\" → decides.",
+  "vi": "Bà Morgan đang cố chốt các điều khoản thuê tòa nhà thương mại trước khi chủ nhà quyết định tăng tiền thuê hằng tháng.",
+  "source": "Bộ đề TOEIC 2026 · Test 3 · câu 102",
+  "topicId": "tenses"
+ },
+ {
+  "q": "We ------- Horizon Technologies value innovation, customer satisfaction, and a relentless pursuit of excellence.",
+  "options": [
+   "onto",
+   "at",
+   "of",
+   "to"
+  ],
+  "answer": 1,
+  "explain": "\"We at + tên công ty\" = chúng tôi tại công ty …",
+  "vi": "Chúng tôi tại Horizon Technologies coi trọng sự đổi mới, sự hài lòng của khách hàng và không ngừng theo đuổi sự xuất sắc.",
+  "source": "Bộ đề TOEIC 2026 · Test 3 · câu 103",
+  "topicId": "prepositions"
+ },
+ {
+  "q": "On Friday morning, Mr. Lund plans ------- all applicants who passed the initial screening phase.",
+  "options": [
+   "notifies",
+   "notified",
+   "notifying",
+   "to notify"
+  ],
+  "answer": 3,
+  "explain": "\"plan to V\" = dự định làm gì.",
+  "vi": "Sáng thứ Sáu, ông Lund dự định thông báo cho tất cả ứng viên đã qua vòng sàng lọc đầu tiên.",
+  "source": "Bộ đề TOEIC 2026 · Test 3 · câu 104",
+  "topicId": "verb-forms"
+ },
+ {
+  "q": "To ------- the lowest rates for your homeowners insurance, compare quotes from multiple providers.",
+  "options": [
+   "affect",
+   "secure",
+   "reassure",
+   "signify"
+  ],
+  "answer": 1,
+  "explain": "\"secure the lowest rates\" = giành được mức giá thấp nhất.",
+  "vi": "Để có được mức phí thấp nhất cho bảo hiểm nhà ở, hãy so sánh báo giá của nhiều nhà cung cấp.",
+  "source": "Bộ đề TOEIC 2026 · Test 3 · câu 105",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "All vacation requests must be submitted in writing to Ms. Blanche ------- five business days in advance.",
+  "options": [
+   "at least",
+   "instead of",
+   "by means of",
+   "so that"
+  ],
+  "answer": 0,
+  "explain": "\"at least + con số\" = ít nhất.",
+  "vi": "Mọi đơn xin nghỉ phép phải được gửi bằng văn bản cho bà Blanche trước ít nhất năm ngày làm việc.",
+  "source": "Bộ đề TOEIC 2026 · Test 3 · câu 106",
+  "topicId": "quantifiers"
+ },
+ {
+  "q": "In case of a lost or damaged pass, we will deactivate it and issue ------- immediately.",
+  "options": [
+   "other",
+   "other one",
+   "one another",
+   "another"
+  ],
+  "answer": 3,
+  "explain": "Làm tân ngữ, nghĩa \"một cái khác\" → another. \"one another\" = lẫn nhau.",
+  "vi": "Nếu thẻ bị mất hoặc hỏng, chúng tôi sẽ vô hiệu hóa thẻ đó và cấp ngay thẻ khác.",
+  "source": "Bộ đề TOEIC 2026 · Test 3 · câu 107",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "The customer service team is ------- most active during peak business hours, but they provide excellent support even outside these times.",
+  "options": [
+   "typically",
+   "gradually",
+   "preferably",
+   "barely"
+  ],
+  "answer": 0,
+  "explain": "\"typically\" = thường thì, thông thường.",
+  "vi": "Đội chăm sóc khách hàng thường hoạt động nhiều nhất vào giờ cao điểm, nhưng ngoài giờ đó họ vẫn hỗ trợ rất tốt.",
+  "source": "Bộ đề TOEIC 2026 · Test 3 · câu 108",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "The architect used ------- solutions for incorporating sustainable materials into the building design of the new recreation center.",
+  "options": [
+   "create",
+   "creative",
+   "creatively",
+   "creation"
+  ],
+  "answer": 1,
+  "explain": "Trước danh từ \"solutions\" cần tính từ → creative (sáng tạo).",
+  "vi": "Kiến trúc sư đã dùng các giải pháp sáng tạo để đưa vật liệu bền vững vào thiết kế trung tâm giải trí mới.",
+  "source": "Bộ đề TOEIC 2026 · Test 3 · câu 109",
+  "topicId": "word-form"
+ },
+ {
+  "q": "------- the application is completed fully and correctly, the loan may be approved within three working days.",
+  "options": [
+   "Contrary to",
+   "As though",
+   "Provided that",
+   "To illustrate"
+  ],
+  "answer": 2,
+  "explain": "Nối mệnh đề điều kiện → Provided that (miễn là).",
+  "vi": "Miễn là hồ sơ được điền đầy đủ và chính xác, khoản vay có thể được duyệt trong ba ngày làm việc.",
+  "source": "Bộ đề TOEIC 2026 · Test 3 · câu 110",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "------- half the passengers on the flight from Tokyo to Los Angeles prefer Japanese food, so the meal service is planned accordingly.",
+  "options": [
+   "About",
+   "Since",
+   "Though",
+   "As if"
+  ],
+  "answer": 0,
+  "explain": "\"About + con số/half\" = khoảng.",
+  "vi": "Khoảng một nửa hành khách trên chuyến bay từ Tokyo đến Los Angeles thích đồ ăn Nhật, nên suất ăn được lên kế hoạch tương ứng.",
+  "source": "Bộ đề TOEIC 2026 · Test 3 · câu 111",
+  "topicId": "quantifiers"
+ },
+ {
+  "q": "The Café Sunset, with gorgeous views of the sandy beach, has become ------- popular since its appearance in a movie.",
+  "options": [
+   "significant",
+   "significantly",
+   "signifies",
+   "significance"
+  ],
+  "answer": 1,
+  "explain": "Bổ nghĩa cho tính từ \"popular\" cần trạng từ → significantly (đáng kể).",
+  "vi": "Quán Café Sunset, với tầm nhìn tuyệt đẹp ra bãi cát, đã nổi tiếng hơn hẳn từ khi xuất hiện trong một bộ phim.",
+  "source": "Bộ đề TOEIC 2026 · Test 3 · câu 112",
+  "topicId": "word-form"
+ },
+ {
+  "q": "We should hold a meeting to invite the employees' ------- on the location of the future office expansion to ensure it meets the team's needs.",
+  "options": [
+   "experience",
+   "feedback",
+   "funding",
+   "access"
+  ],
+  "answer": 1,
+  "explain": "Họp để lấy \"ý kiến\" của nhân viên → feedback.",
+  "vi": "Chúng ta nên tổ chức cuộc họp để lấy ý kiến nhân viên về địa điểm mở rộng văn phòng, đảm bảo đáp ứng nhu cầu của nhóm.",
+  "source": "Bộ đề TOEIC 2026 · Test 3 · câu 113",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "A team leader must have the ability to stay calm and make a sound ------- under a lot of pressure.",
+  "options": [
+   "decide",
+   "decides",
+   "decided",
+   "decision"
+  ],
+  "answer": 3,
+  "explain": "Sau \"a sound\" (tính từ) cần danh từ; \"make a decision\" = đưa ra quyết định.",
+  "vi": "Trưởng nhóm phải có khả năng giữ bình tĩnh và đưa ra quyết định đúng đắn khi chịu nhiều áp lực.",
+  "source": "Bộ đề TOEIC 2026 · Test 3 · câu 114",
+  "topicId": "word-form"
+ },
+ {
+  "q": "------- recruit is matched with a senior employee who will provide guidance for the 3-month probationary period.",
+  "options": [
+   "Each",
+   "All",
+   "Some",
+   "Most"
+  ],
+  "answer": 0,
+  "explain": "Danh từ đếm được số ít \"recruit\" và động từ \"is\" → Each.",
+  "vi": "Mỗi nhân viên mới được ghép với một nhân viên lâu năm, người sẽ hướng dẫn trong 3 tháng thử việc.",
+  "source": "Bộ đề TOEIC 2026 · Test 3 · câu 115",
+  "topicId": "quantifiers"
+ },
+ {
+  "q": "Pro-TX athletic shoes can be recognized almost instantly from a distance on account of their ------- logo.",
+  "options": [
+   "precise",
+   "enthusiastic",
+   "capable",
+   "distinctive"
+  ],
+  "answer": 3,
+  "explain": "Nhận ra từ xa nhờ logo \"đặc trưng\" → distinctive.",
+  "vi": "Giày thể thao Pro-TX có thể được nhận ra gần như ngay lập tức từ xa nhờ logo đặc trưng.",
+  "source": "Bộ đề TOEIC 2026 · Test 3 · câu 116",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Those interested in starting a free trial of our commercial video monitoring service are asked to contact our sales ------- after this demonstration.",
+  "options": [
+   "represent",
+   "representing",
+   "representative",
+   "representation"
+  ],
+  "answer": 2,
+  "explain": "\"sales representative\" = nhân viên kinh doanh (danh từ chỉ người, làm tân ngữ của \"contact\").",
+  "vi": "Ai muốn dùng thử miễn phí dịch vụ giám sát video thương mại xin liên hệ nhân viên kinh doanh của chúng tôi sau buổi giới thiệu này.",
+  "source": "Bộ đề TOEIC 2026 · Test 3 · câu 117",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Now that we have streamlined the process, completing the project on time is not a ------- task.",
+  "options": [
+   "complicated",
+   "foreign",
+   "moderate",
+   "productive"
+  ],
+  "answer": 0,
+  "explain": "Quy trình đã được tinh gọn → không còn là việc phức tạp (complicated).",
+  "vi": "Vì chúng ta đã tinh gọn quy trình, hoàn thành dự án đúng hạn không còn là việc phức tạp.",
+  "source": "Bộ đề TOEIC 2026 · Test 3 · câu 118",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "When Mr. Anderson observed the heavy traffic, he opted to complete his commute by subway ------- bus.",
+  "options": [
+   "because of",
+   "such as",
+   "rather than",
+   "even though"
+  ],
+  "answer": 2,
+  "explain": "\"A rather than B\" = A thay vì B (tàu điện ngầm thay vì xe buýt).",
+  "vi": "Khi thấy giao thông đông đúc, ông Anderson chọn đi nốt quãng đường bằng tàu điện ngầm thay vì xe buýt.",
+  "source": "Bộ đề TOEIC 2026 · Test 3 · câu 119",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "------- leaves the office last is asked to make sure all computers and monitors are turned off.",
+  "options": [
+   "Anyone",
+   "Either",
+   "Nobody",
+   "Whoever"
+  ],
+  "answer": 3,
+  "explain": "Mệnh đề danh từ làm chủ ngữ, tự có chủ ngữ cho \"leaves\" → Whoever (bất kỳ ai). \"Anyone\" phải là \"Anyone who\".",
+  "vi": "Ai rời văn phòng sau cùng cần kiểm tra để tắt hết máy tính và màn hình.",
+  "source": "Bộ đề TOEIC 2026 · Test 3 · câu 120",
+  "topicId": "relative"
+ },
+ {
+  "q": "Carson International considerably reduced its operating expenses last year by ------- its vehicles with leased ones.",
+  "options": [
+   "replace",
+   "replacing",
+   "replaceable",
+   "replacement"
+  ],
+  "answer": 1,
+  "explain": "Sau giới từ \"by\" cần V-ing, có tân ngữ \"its vehicles\" → replacing.",
+  "vi": "Năm ngoái Carson International đã giảm đáng kể chi phí vận hành bằng cách thay xe của mình bằng xe thuê.",
+  "source": "Bộ đề TOEIC 2026 · Test 3 · câu 121",
+  "topicId": "verb-forms"
+ },
+ {
+  "q": "Foster Automotive will not honor the warranty of any vehicle whose engine has been repaired with ------- components.",
+  "options": [
+   "use",
+   "used",
+   "using",
+   "usage"
+  ],
+  "answer": 1,
+  "explain": "Trước danh từ \"components\" cần tính từ; \"used\" = đã qua sử dụng.",
+  "vi": "Foster Automotive sẽ không bảo hành bất kỳ xe nào có động cơ được sửa bằng linh kiện đã qua sử dụng.",
+  "source": "Bộ đề TOEIC 2026 · Test 3 · câu 122",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The company strives to cater to the diverse ------- of its employees by offering various professional development opportunities and wellness programs.",
+  "options": [
+   "applications",
+   "actions",
+   "evaluations",
+   "interests"
+  ],
+  "answer": 3,
+  "explain": "\"cater to the diverse interests\" = đáp ứng những mối quan tâm đa dạng.",
+  "vi": "Công ty cố gắng đáp ứng những nhu cầu đa dạng của nhân viên bằng nhiều cơ hội phát triển nghề nghiệp và chương trình chăm sóc sức khỏe.",
+  "source": "Bộ đề TOEIC 2026 · Test 3 · câu 123",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "The owner of Granville Stadium has ------- agreed to let the Children's Baseball League use the site free of charge.",
+  "options": [
+   "generous",
+   "more generous",
+   "generosity",
+   "generously"
+  ],
+  "answer": 3,
+  "explain": "Giữa \"has\" và phân từ \"agreed\" cần trạng từ → generously (hào phóng).",
+  "vi": "Chủ sân vận động Granville đã hào phóng đồng ý cho giải bóng chày thiếu nhi sử dụng sân miễn phí.",
+  "source": "Bộ đề TOEIC 2026 · Test 3 · câu 124",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The director of the Meadow Museum reminded patrons that a ------- of the admission fee goes toward sponsoring local art programs.",
+  "options": [
+   "refund",
+   "rate",
+   "quality",
+   "portion"
+  ],
+  "answer": 3,
+  "explain": "\"a portion of\" = một phần của.",
+  "vi": "Giám đốc bảo tàng Meadow nhắc khách rằng một phần phí vào cửa được dùng để tài trợ các chương trình nghệ thuật địa phương.",
+  "source": "Bộ đề TOEIC 2026 · Test 3 · câu 125",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "The conference venue is already ------- booked, so we will need to look for alternative locations.",
+  "options": [
+   "annually",
+   "broadly",
+   "completely",
+   "kindly"
+  ],
+  "answer": 2,
+  "explain": "\"completely booked\" = kín chỗ hoàn toàn.",
+  "vi": "Địa điểm hội nghị đã kín lịch hoàn toàn, nên chúng ta cần tìm nơi khác.",
+  "source": "Bộ đề TOEIC 2026 · Test 3 · câu 126",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "New government legislation requires all frozen food labels to include a warning that ------- foods with artificial additives can be unhealthy.",
+  "options": [
+   "consumer",
+   "consumption",
+   "consumes",
+   "consuming"
+  ],
+  "answer": 3,
+  "explain": "Danh động từ làm chủ ngữ, có tân ngữ \"foods\" → consuming (việc ăn).",
+  "vi": "Luật mới của chính phủ yêu cầu nhãn mọi thực phẩm đông lạnh phải có cảnh báo rằng ăn thực phẩm có phụ gia nhân tạo có thể không tốt cho sức khỏe.",
+  "source": "Bộ đề TOEIC 2026 · Test 3 · câu 127",
+  "topicId": "verb-forms"
+ },
+ {
+  "q": "As explained in the company's brochure, all of the tax accountants at Bennett Consulting are ------- by the state.",
+  "options": [
+   "certificates",
+   "certifying",
+   "certifies",
+   "certified"
+  ],
+  "answer": 3,
+  "explain": "\"are + V3 + by\" (bị động) → certified (được cấp chứng nhận).",
+  "vi": "Như đã nêu trong tài liệu giới thiệu, tất cả kế toán thuế của Bennett Consulting đều được nhà nước cấp chứng nhận.",
+  "source": "Bộ đề TOEIC 2026 · Test 3 · câu 128",
+  "topicId": "passive"
+ },
+ {
+  "q": "While preparing for the safety inspection, please ensure that all boxes are removed from the hallways to ------- with fire regulations.",
+  "options": [
+   "associate",
+   "comply",
+   "compare",
+   "handle"
+  ],
+  "answer": 1,
+  "explain": "\"comply with regulations\" = tuân thủ quy định.",
+  "vi": "Trong lúc chuẩn bị kiểm tra an toàn, vui lòng đảm bảo dọn hết thùng ra khỏi hành lang để tuân thủ quy định phòng cháy.",
+  "source": "Bộ đề TOEIC 2026 · Test 3 · câu 129",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Starlight Restaurant has decided to ------- Ms. Verma's proposal to purchase advertising space at half price for the first six months.",
+  "options": [
+   "remind",
+   "relate",
+   "accept",
+   "restore"
+  ],
+  "answer": 2,
+  "explain": "\"accept a proposal\" = chấp nhận đề xuất.",
+  "vi": "Nhà hàng Starlight đã quyết định chấp nhận đề xuất của bà Verma về việc mua chỗ quảng cáo với nửa giá trong sáu tháng đầu.",
+  "source": "Bộ đề TOEIC 2026 · Test 3 · câu 130",
+  "topicId": "vocab-in-context"
  }
 ]
