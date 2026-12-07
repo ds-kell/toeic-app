@@ -1,0 +1,152 @@
+#SOURCE ETS 2026 · Test 5
+#KEY CABBDACAACBCCBBDCCCACDCDBBBBCD
+@101 conjunctions
+Q: Mr. Choi, who recently joined the advisory board, is an experienced accountant ------- investor.
+O: but | that | and | yet
+E: Nối hai danh từ cùng chức năng, nghĩa bổ sung → and.
+V: Ông Choi, người vừa gia nhập ban cố vấn, là một kế toán và nhà đầu tư giàu kinh nghiệm.
+@102 word-form
+Q: The first 150 visitors to the new fitness park will each receive a complimentary water -------.
+O: bottle | bottled | bottling | to bottle
+E: Sau "a complimentary water" cần danh từ → water bottle (bình nước).
+V: 150 khách đầu tiên đến công viên thể dục mới sẽ mỗi người nhận một bình nước miễn phí.
+@103 word-form
+Q: Operating instructions for the printer will be e-mailed to employees -------.
+O: short | shortly | shorter | shortening
+E: Bổ nghĩa cho động từ "will be e-mailed" cần trạng từ → shortly (sắp, chẳng bao lâu nữa).
+V: Hướng dẫn sử dụng máy in sẽ sớm được gửi qua e-mail cho nhân viên.
+@104 word-form
+Q: Dozens of ------- customers have posted positive reviews of Stellenbosch Cycle Works.
+O: satisfy | satisfied | satisfaction | satisfies
+E: Trước danh từ "customers" cần tính từ; khách hàng "hài lòng" → satisfied.
+V: Hàng chục khách hàng hài lòng đã đăng đánh giá tốt về Stellenbosch Cycle Works.
+@105 vocab-in-context
+Q: Ms. Lim's best-selling novel has been ------- praised.
+O: respectively | tightly | unhappily | widely
+E: "widely praised" = được khen ngợi rộng rãi.
+V: Cuốn tiểu thuyết bán chạy của bà Lim đã được khen ngợi rộng rãi.
+@106 pronouns
+Q: The marketing manager, Ms. Abyola, plans to meet with the press following ------- meeting with the vice president.
+O: her | she | hers | herself
+E: Trước danh từ "meeting" cần tính từ sở hữu → her.
+V: Trưởng phòng tiếp thị, bà Abyola, dự định gặp báo chí sau cuộc họp của bà với phó chủ tịch.
+@107 vocab-in-context
+Q: Last weekend, Terriville Community Center held a ------- game night for neighborhood children.
+O: removable | plentiful | lively | current
+E: "lively game night" = đêm trò chơi sôi nổi.
+V: Cuối tuần trước, trung tâm cộng đồng Terriville đã tổ chức một đêm trò chơi sôi nổi cho trẻ em trong khu phố.
+@108 word-form
+Q: Mr. Lenthe will distribute ------- of the workshop agenda to all managers by Tuesday morning.
+O: copies | copier | copy | copying
+E: Sau động từ "distribute" cần danh từ; phát cho nhiều quản lý, không có mạo từ → copies (các bản sao).
+V: Ông Lenthe sẽ phát bản sao chương trình hội thảo cho tất cả quản lý trước sáng thứ Ba.
+@109 conjunctions
+Q: Employees are eligible for more vacation time ------- they have been employed for five years.
+O: after | neither | so | thus
+E: Sau chỗ trống là mệnh đề chỉ thời gian → after (sau khi).
+V: Nhân viên được hưởng thêm ngày nghỉ phép sau khi đã làm việc đủ năm năm.
+@110 word-form
+Q: Managers at Afton Accounting are urged to provide ------- feedback to employees on a regular basis.
+O: construct | constructor | constructive | construction
+E: Trước danh từ "feedback" cần tính từ → constructive feedback (góp ý mang tính xây dựng).
+V: Các quản lý tại Afton Accounting được khuyến khích thường xuyên góp ý mang tính xây dựng cho nhân viên.
+@111 vocab-in-context
+Q: Many farmers markets operate on a seasonal -------, opening in spring and closing in late autumn.
+O: topic | basis | root | sum
+E: "on a seasonal basis" = theo mùa.
+V: Nhiều chợ nông sản hoạt động theo mùa, mở cửa vào mùa xuân và đóng cửa vào cuối thu.
+@112 word-form
+Q: ------- in the housing market has continued to drag down real estate profits.
+O: Weak | Weakly | Weakness | Weakened
+E: Chủ ngữ của câu cần danh từ → Weakness (sự yếu kém).
+V: Sự suy yếu của thị trường nhà ở tiếp tục kéo lợi nhuận bất động sản đi xuống.
+@113 vocab-in-context
+Q: The sudden merger of Alvy Brothers and Craford Enterprises ------- most financial analysts.
+O: enabled | arranged | surprised | suspected
+E: Vụ sáp nhập "đột ngột" → làm các nhà phân tích bất ngờ (surprised).
+V: Vụ sáp nhập đột ngột giữa Alvy Brothers và Craford Enterprises đã khiến hầu hết các nhà phân tích tài chính bất ngờ.
+@114 comparison
+Q: Of all the mistakes people make in the office, not proofreading their e-mails is one of the -------.
+O: commoners | most common | in common | more commonly
+E: "one of the + so sánh nhất" → most common.
+V: Trong mọi lỗi người ta mắc ở văn phòng, không đọc lại e-mail là một trong những lỗi phổ biến nhất.
+@115 vocab-in-context
+Q: Cayfair Global's ------- mission is to transport and deliver client goods in a timely manner.
+O: prompt | primary | bright | nearest
+E: "primary mission" = sứ mệnh chính.
+V: Sứ mệnh chính của Cayfair Global là vận chuyển và giao hàng cho khách đúng hạn.
+@116 word-form
+Q: The department supervisor is ------- for ensuring that all safety gear is stowed properly at the end of the shift.
+O: responsibilities | responsibility | responsibly | responsible
+E: "be responsible for" = chịu trách nhiệm về; sau "is" cần tính từ.
+V: Trưởng bộ phận chịu trách nhiệm đảm bảo mọi đồ bảo hộ được cất đúng chỗ khi hết ca.
+@117 vocab-in-context
+Q: A three-year project deepened the -------, allowing it to accommodate the largest cargo ships.
+O: tide | boat | harbor | island
+E: Nạo vét sâu "bến cảng" để đón tàu hàng lớn nhất → harbor.
+V: Một dự án kéo dài ba năm đã nạo sâu bến cảng, giúp nơi đây đón được những tàu hàng lớn nhất.
+@118 word-form
+Q: The experiment's initial results were ------- different from what was expected.
+O: wild | wildest | wildly | wildness
+E: Bổ nghĩa cho tính từ "different" cần trạng từ → wildly (hoàn toàn, cực kỳ).
+V: Kết quả ban đầu của thí nghiệm khác hẳn so với dự kiến.
+@119 conjunctions
+Q: ------- critical reviews, the movie was a great success at the box office.
+O: During | About | Despite | Over
+E: Nhượng bộ, sau chỗ trống là cụm danh từ → Despite.
+V: Bất chấp những lời phê bình, bộ phim vẫn rất thành công về doanh thu phòng vé.
+@120 agreement
+Q: The spray-on sealant ------- as a protective layer that keeps your tiles from getting scratched.
+O: acts | acting | action | actively
+E: Câu thiếu động từ chính; chủ ngữ số ít "sealant" → acts (act as = đóng vai trò như).
+V: Chất phủ dạng xịt hoạt động như một lớp bảo vệ giúp gạch không bị trầy xước.
+@121 conjunctions
+Q: The contract for the renovation of the park will not be awarded ------- all bids have been submitted.
+O: nor | next | until | because
+E: "not ... until" = không … cho đến khi.
+V: Hợp đồng cải tạo công viên sẽ chưa được trao cho đến khi tất cả hồ sơ dự thầu đã nộp.
+@122 vocab-in-context
+Q: A recent study showed that substituting refined sugars with maple syrup may have some important ------- benefits.
+O: only | full | legal | health
+E: "health benefits" = lợi ích sức khỏe.
+V: Một nghiên cứu gần đây cho thấy thay đường tinh luyện bằng siro phong có thể mang lại một số lợi ích sức khỏe quan trọng.
+@123 prepositions
+Q: Margie Fung was ------- the winners at Sternetz Institute's art competition.
+O: from | upon | among | beyond
+E: "be among + nhóm" = là một trong số.
+V: Margie Fung là một trong những người thắng cuộc thi nghệ thuật của Viện Sternetz.
+@124 passive
+Q: Posting updates too infrequently on social media can cause small businesses ------- by their customers.
+O: forgets | to forget | been forgotten | to be forgotten
+E: "cause sb to V"; doanh nghiệp "bị khách quên", có "by their customers" → bị động to be forgotten.
+V: Đăng bài quá thưa trên mạng xã hội có thể khiến các doanh nghiệp nhỏ bị khách hàng lãng quên.
+@125 vocab-in-context
+Q: Ideal for conference rooms, our soundproof panels have been specially designed to ------- unwanted background noise.
+O: compete | absorb | surpass | remain
+E: Tấm cách âm "hấp thụ" tiếng ồn → absorb.
+V: Lý tưởng cho phòng họp, tấm cách âm của chúng tôi được thiết kế đặc biệt để hấp thụ tiếng ồn nền không mong muốn.
+@126 verb-forms
+Q: Mr. Sato will call into the meeting ------- the hotel's wireless network.
+O: used | using | use | had used
+E: Câu đã có động từ chính "will call"; diễn tả cách thức chủ động → V-ing using.
+V: Ông Sato sẽ gọi vào cuộc họp bằng mạng không dây của khách sạn.
+@127 vocab-in-context
+Q: Not only has Mr. Ogbu ------- worked on the project, but he has also trained Ms. Jeong to continue the work.
+O: accessibly | diligently | eventfully | completely
+E: "diligently worked" = làm việc chăm chỉ.
+V: Ông Ogbu không chỉ làm việc chăm chỉ cho dự án mà còn đào tạo cô Jeong để tiếp tục công việc.
+@128 pronouns
+Q: Belker Auto offers a ten-year warranty for ------- who want greater peace of mind.
+O: this | those | somebody | everyone
+E: "those who" = những người mà; động từ "want" số nhiều.
+V: Belker Auto có gói bảo hành mười năm cho những ai muốn yên tâm hơn.
+@129 vocab-in-context
+Q: After months of planning, the Lanton Bookstore school reading program will finally ------- in October.
+O: observe | represent | commence | access
+E: Chương trình "bắt đầu" → commence (nội động từ, không cần tân ngữ).
+V: Sau nhiều tháng chuẩn bị, chương trình đọc sách cho trường học của hiệu sách Lanton cuối cùng sẽ bắt đầu vào tháng 10.
+@130 vocab-in-context
+Q: Independent consultants can be a valuable source of ------- advice to new entrepreneurs.
+O: unfulfilled | indefinite | obedient | impartial
+E: Chuyên gia "độc lập" đưa ra lời khuyên "khách quan" → impartial.
+V: Các chuyên gia tư vấn độc lập có thể là nguồn lời khuyên khách quan quý giá cho những người mới khởi nghiệp.

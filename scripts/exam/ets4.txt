@@ -1,0 +1,152 @@
+#SOURCE ETS 2026 · Test 4
+#KEY DBBCBABABCBABACDAABACDDACDCCAD
+@101 pronouns
+Q: Ms. Chiu recently announced that ------- is planning to retire in September.
+O: her | hers | herself | she
+E: Mệnh đề "that" thiếu chủ ngữ cho "is planning" → đại từ chủ ngữ she.
+V: Bà Chiu vừa thông báo rằng bà dự định nghỉ hưu vào tháng 9.
+@102 prepositions
+Q: Mr. Kashnitz will interview the applicants ------- the holiday.
+O: above | before | among | along
+E: Chỉ thời gian trước một sự kiện → before.
+V: Ông Kashnitz sẽ phỏng vấn các ứng viên trước kỳ nghỉ lễ.
+@103 verb-forms
+Q: The real estate agent may ------- a buyer with a neighborhood analysis upon request.
+O: providing | provide | provided | provides
+E: Sau động từ khuyết thiếu "may" dùng động từ nguyên mẫu → provide (provide sb with sth).
+V: Nhân viên bất động sản có thể cung cấp cho người mua bản phân tích khu dân cư khi được yêu cầu.
+@104 vocab-in-context
+Q: The city's development committee is looking for a ------- to plant a community garden.
+O: flower | topic | location | show
+E: Tìm "địa điểm" để trồng vườn cộng đồng → location.
+V: Ủy ban phát triển thành phố đang tìm một địa điểm để làm vườn cộng đồng.
+@105 word-form
+Q: We hope our customer service team has answered your questions in a ------- manner.
+O: satisfy | satisfactory | satisfaction | satisfactorily
+E: Giữa "a" và danh từ "manner" cần tính từ → satisfactory.
+V: Chúng tôi hy vọng đội ngũ chăm sóc khách hàng đã trả lời câu hỏi của bạn một cách thỏa đáng.
+@106 vocab-in-context
+Q: Mr. Hanley expressed interest in the position ------- held by Ms. Akello.
+O: previously | slowly | widely | loosely
+E: "previously held by" = trước đây do … đảm nhiệm.
+V: Ông Hanley bày tỏ quan tâm đến vị trí trước đây do bà Akello đảm nhiệm.
+@107 tenses
+Q: Once Ms. Jeong ------- the contract, she will sign and return it to Allory Pharmaceuticals.
+O: to receive | receives | was received | receiving
+E: Mệnh đề thời gian "Once ..." nói về tương lai nhưng chia hiện tại đơn → receives.
+V: Ngay khi nhận được hợp đồng, bà Jeong sẽ ký và gửi lại cho Allory Pharmaceuticals.
+@108 quantifiers
+Q: Ten board members plan to attend, which is just ------- to approve the proposal.
+O: enough | several | most | those
+E: "enough to + V" = đủ để làm gì.
+V: Mười thành viên hội đồng dự kiến tham dự, vừa đủ để thông qua đề xuất.
+@109 word-form
+Q: Mr. Aziz is often alone in the shop while his partner is out making a -------.
+O: deliver | delivery | delivered | delivering
+E: Sau mạo từ "a" cần danh từ; "make a delivery" = đi giao hàng.
+V: Ông Aziz thường ở một mình trong cửa hàng khi người cộng sự đi giao hàng.
+@110 vocab-in-context
+Q: The Pacific Coast Sunset Run has been ------- to August 31 because of bad weather.
+O: canceled | combined | rescheduled | administered
+E: "rescheduled to + ngày" = dời lịch sang. "canceled" không đi với "to August 31".
+V: Giải chạy Pacific Coast Sunset Run đã được dời sang ngày 31 tháng 8 vì thời tiết xấu.
+@111 conjunctions
+Q: Graber hair and nail growth supplements come in ------- pill and liquid form.
+O: these | both | almost | likely
+E: Cặp liên từ "both A and B" = cả A và B.
+V: Thực phẩm bổ sung giúp mọc tóc và móng Graber có cả dạng viên và dạng lỏng.
+@112 conjunctions
+Q: The posters must be completed soon ------- they can be put up in advance of the gala.
+O: so that | despite | whenever | as if
+E: Mệnh đề chỉ mục đích → so that (để mà).
+V: Áp phích phải hoàn thành sớm để có thể treo lên trước buổi dạ tiệc.
+@113 word-form
+Q: Mr. Olivero praised the film in his review, even though he ------- disliked its aesthetic style.
+O: personal | personally | personals | person
+E: Bổ nghĩa cho động từ "disliked" cần trạng từ → personally (cá nhân ông).
+V: Ông Olivero khen bộ phim trong bài đánh giá, dù cá nhân ông không thích phong cách thẩm mỹ của nó.
+@114 prepositions
+Q: ------- weeks of record-setting rain, expect only blue skies this weekend.
+O: After | Besides | Opposite | Alongside
+E: Sau nhiều tuần mưa kỷ lục thì cuối tuần trời quang → After.
+V: Sau nhiều tuần mưa kỷ lục, cuối tuần này trời sẽ chỉ có nắng xanh.
+@115 verb-forms
+Q: The Serenica dining table comes with levelers ------- its stability on uneven surfaces.
+O: ensure | ensures | to ensure | to be ensured
+E: Câu đã có động từ chính "comes"; chỉ mục đích dùng to V, có tân ngữ "its stability" → to ensure.
+V: Bàn ăn Serenica có kèm chân cân bằng để đảm bảo bàn vững trên mặt sàn không phẳng.
+@116 vocab-in-context
+Q: Applicants to any open position at Allcrest Engineering can expect a ------- within three business days.
+O: degree | raise | change | response
+E: Ứng viên chờ "phản hồi" trong ba ngày làm việc → response.
+V: Ứng viên cho bất kỳ vị trí nào đang tuyển tại Allcrest Engineering sẽ nhận được phản hồi trong vòng ba ngày làm việc.
+@117 relative
+Q: ------- prepares the patient's medical records is required to maintain confidentiality.
+O: Whoever | Who | Whose | What
+E: Cần mệnh đề danh từ làm chủ ngữ, chỉ người bất kỳ → Whoever (bất kỳ ai).
+V: Bất kỳ ai chuẩn bị hồ sơ bệnh án của bệnh nhân đều phải giữ bí mật.
+@118 vocab-in-context
+Q: Because of the high demand for our services, our office was ------- expanded last year.
+O: significantly | tightly | remotely | identically
+E: "significantly expanded" = mở rộng đáng kể.
+V: Do nhu cầu dịch vụ cao, văn phòng của chúng tôi đã được mở rộng đáng kể vào năm ngoái.
+@119 word-form
+Q: The Terry Hoig Prize for ------- architecture was awarded to Ms. Helblon on Tuesday.
+O: sustain | sustainable | sustainer | sustains
+E: Trước danh từ "architecture" cần tính từ → sustainable (bền vững).
+V: Giải thưởng Terry Hoig về kiến trúc bền vững đã được trao cho bà Helblon vào thứ Ba.
+@120 vocab-in-context
+Q: We have been ------- problems with the thermostat in the western end of the warehouse.
+O: experiencing | regarding | repurposing | establishing
+E: "experience problems" = gặp sự cố.
+V: Chúng tôi đang gặp sự cố với bộ điều nhiệt ở đầu phía tây nhà kho.
+@121 word-form
+Q: Two students from Wrisley University worked ------- on the design of the new library in Lorth Park.
+O: collaborate | collaborative | collaboratively | collaborated
+E: Bổ nghĩa cho động từ "worked" cần trạng từ → collaboratively (cùng hợp tác).
+V: Hai sinh viên Đại học Wrisley đã cùng hợp tác thiết kế thư viện mới ở công viên Lorth.
+@122 vocab-in-context
+Q: The images displayed on our gallery's Web site may not reflect the ------- colors of the artwork for sale.
+O: loyal | smart | close | exact
+E: "exact colors" = màu chính xác.
+V: Hình ảnh trên trang web của phòng tranh có thể không thể hiện đúng màu sắc chính xác của tác phẩm được bán.
+@123 word-form
+Q: At Beautyvale Cosmetics, our representatives answer customers' ------- within 24 hours of receipt.
+O: inquirers | inquired | to inquire | inquiries
+E: Sau sở hữu cách "customers'" cần danh từ; trả lời "câu hỏi" (không phải người hỏi) → inquiries.
+V: Tại Beautyvale Cosmetics, nhân viên của chúng tôi trả lời thắc mắc của khách hàng trong vòng 24 giờ kể từ khi nhận.
+@124 vocab-in-context
+Q: We would like to attend the retreat, but ------- we are unavailable on that date.
+O: regrettably | scarcely | exceptionally | annually
+E: "regrettably" = thật đáng tiếc, hợp với lời từ chối lịch sự.
+V: Chúng tôi rất muốn tham dự buổi nghỉ dưỡng, nhưng tiếc là hôm đó chúng tôi bận.
+@125 prepositions
+Q: In celebration of Ms. Tseng's promotion, tea and cookies will be served ------- the meeting.
+O: later | as soon as | following | in case of
+E: Trước cụm danh từ "the meeting" cần giới từ chỉ thời gian → following (sau).
+V: Để mừng bà Tseng được thăng chức, trà và bánh quy sẽ được phục vụ sau cuộc họp.
+@126 vocab-in-context
+Q: Beginning next month, all employees at Sartson Analytics will have the ------- of working from home two days per week.
+O: place | combination | range | option
+E: "have the option of + V-ing" = được lựa chọn làm gì.
+V: Từ tháng sau, tất cả nhân viên Sartson Analytics được chọn làm việc tại nhà hai ngày mỗi tuần.
+@127 word-form
+Q: The accounting department's new policy outlines the ------- process for the procurement of office equipment.
+O: preferring | preferably | preferred | preferability
+E: Trước danh từ "process" cần tính từ; quy trình "được ưu tiên" → preferred.
+V: Chính sách mới của phòng kế toán nêu quy trình ưu tiên để mua sắm thiết bị văn phòng.
+@128 vocab-in-context
+Q: All documents ------- to the company merger will become available to the public within one year.
+O: assigning | facilitating | pertaining | embarking
+E: "pertaining to" = liên quan đến.
+V: Mọi tài liệu liên quan đến vụ sáp nhập công ty sẽ được công khai trong vòng một năm.
+@129 word-form
+Q: Granta Hospital has added several pediatric nurses to its staff as part of its new ------- with the Friel School of Nursing.
+O: affiliation | affiliated | affiliating | affiliates
+E: Sau "its new" cần danh từ; "affiliation with" = sự liên kết với.
+V: Bệnh viện Granta đã tuyển thêm vài y tá nhi khoa trong khuôn khổ hợp tác mới với Trường Điều dưỡng Friel.
+@130 conjunctions
+Q: During checkout, cashiers must be able to scan purchased items accurately ------- field questions from customers.
+O: but | for instance | although | as well as
+E: Nối hai động từ nguyên mẫu "scan ... field" với nghĩa bổ sung → as well as.
+V: Khi thanh toán, thu ngân phải quét hàng chính xác và đồng thời trả lời câu hỏi của khách.

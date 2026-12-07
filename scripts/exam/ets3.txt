@@ -1,0 +1,152 @@
+#SOURCE ETS 2026 · Test 3
+#KEY BABCDBABACBCBBDADDAABCDABACCCA
+@101 pronouns
+Q: Despite ------- youth, Ms. Cho is already quite popular on social media.
+O: she | her | hers | herself
+E: Trước danh từ "youth" cần tính từ sở hữu → her.
+V: Dù còn trẻ, cô Cho đã khá nổi tiếng trên mạng xã hội.
+@102 vocab-in-context
+Q: Most of the materials distributed at last month's accounting conference are now ------- online.
+O: available | intended | comparable | decisive
+E: "available online" = có sẵn trên mạng.
+V: Hầu hết tài liệu phát tại hội nghị kế toán tháng trước giờ đã có trên mạng.
+@103 word-form
+Q: A full-scale ------- will be conducted by the accounting department.
+O: reviewer | review | reviewed | reviews
+E: Sau "A full-scale" cần danh từ số ít chỉ việc (không phải người, vì "be conducted") → review.
+V: Phòng kế toán sẽ tiến hành một cuộc rà soát toàn diện.
+@104 vocab-in-context
+Q: Poshy Shoes vice president Lucille Jeris has been ------- to president of the company.
+O: provided | decorated | promoted | responded
+E: "be promoted to + chức vụ" = được thăng chức lên.
+V: Phó chủ tịch Poshy Shoes Lucille Jeris đã được thăng chức lên chủ tịch công ty.
+@105 comparison
+Q: The report found that employees who take regular breaks are more ------- than those who take no breaks.
+O: production | productively | productivity | productive
+E: Sau "are more ... than" cần tính từ so sánh hơn → more productive.
+V: Báo cáo cho thấy nhân viên nghỉ giải lao đều đặn làm việc hiệu quả hơn những người không nghỉ.
+@106 vocab-in-context
+Q: Customers of Twins Photocopiers are encouraged to contact a ------- if their machines need repairs.
+O: replacement | technician | renewal | structure
+E: Máy cần sửa → liên hệ "kỹ thuật viên" (technician).
+V: Khách hàng của Twins Photocopiers nên liên hệ kỹ thuật viên nếu máy cần sửa chữa.
+@107 word-form
+Q: The heavy traffic on the way to the airport ------- caused Ms. Ikeda to miss her flight.
+O: nearly | near | nears | nearness
+E: Trạng từ bổ nghĩa cho động từ "caused" → nearly (suýt).
+V: Giao thông đông đúc trên đường ra sân bay suýt khiến bà Ikeda lỡ chuyến bay.
+@108 vocab-in-context
+Q: A news source suggested that the merger will ------- take place next year.
+O: originally | probably | regularly | thoughtfully
+E: Dự đoán từ nguồn tin → probably (có lẽ).
+V: Một nguồn tin cho biết vụ sáp nhập có lẽ sẽ diễn ra vào năm sau.
+@109 quantifiers
+Q: The Seaborne Inn has ------- beautiful guest rooms that can be booked on a monthly basis.
+O: various | among | throughout | itself
+E: Trước cụm danh từ số nhiều "beautiful guest rooms" cần từ hạn định → various (nhiều loại).
+V: Nhà trọ Seaborne có nhiều phòng nghỉ đẹp có thể đặt theo tháng.
+@110 prepositions
+Q: Ahearn Accessories' retail shop is located ------- Gordon Avenue and Hutch Street.
+O: until | against | at | aside from
+E: Góc giao của hai con đường dùng "at" (at A and B).
+V: Cửa hàng bán lẻ của Ahearn Accessories nằm ở giao lộ đại lộ Gordon và phố Hutch.
+@111 word-form
+Q: A majority of the city's residents rated its transportation app as -------.
+O: acceptability | acceptable | acceptance | accepting
+E: "rate something as + tính từ" = đánh giá là … → acceptable.
+V: Đa số cư dân thành phố đánh giá ứng dụng giao thông của thành phố là chấp nhận được.
+@112 tenses
+Q: Dr. Cheung ------- Silk Valley Hospital at next weekend's medical fair.
+O: represent | did represent | is representing | had represented
+E: "next weekend" → kế hoạch tương lai đã định, dùng hiện tại tiếp diễn → is representing.
+V: Bác sĩ Cheung sẽ đại diện cho bệnh viện Silk Valley tại hội chợ y tế cuối tuần tới.
+@113 vocab-in-context
+Q: Frankie's Boutique had a financially ------- quarter after taking measures to reduce costs.
+O: plain | profitable | full | additional
+E: Sau khi cắt giảm chi phí → quý "có lãi" (profitable).
+V: Frankie's Boutique đã có một quý có lãi sau khi áp dụng các biện pháp cắt giảm chi phí.
+@114 word-form
+Q: Because it submitted the lowest bid, Deb's Gifting has been chosen as the ------- of this year's holiday cards.
+O: supply | supplier | supplies | supplying
+E: Sau "the" cần danh từ chỉ đơn vị (Deb's Gifting là công ty) → supplier (nhà cung cấp).
+V: Vì đưa ra giá thầu thấp nhất, Deb's Gifting được chọn làm nhà cung cấp thiệp mừng lễ năm nay.
+@115 vocab-in-context
+Q: The Whitetail Institute is the only ------- that tracks deer populations in rapidly expanding suburban areas.
+O: leadership | neighborhood | official | organization
+E: Viện Whitetail là một "tổ chức" (organization).
+V: Viện Whitetail là tổ chức duy nhất theo dõi quần thể hươu ở các vùng ngoại ô đang mở rộng nhanh.
+@116 relative
+Q: The committee members ------- attended the meeting are listed in the appendix.
+O: who | they | when | some
+E: Mệnh đề quan hệ bổ nghĩa cho người "members", làm chủ ngữ → who.
+V: Các thành viên ủy ban đã dự cuộc họp được liệt kê trong phụ lục.
+@117 word-form
+Q: Our new app is ------- designed to provide data-driven insights to investment professionals.
+O: specify | specific | specificity | specifically
+E: Bổ nghĩa cho phân từ "designed" cần trạng từ → specifically (đặc biệt, chuyên để).
+V: Ứng dụng mới của chúng tôi được thiết kế riêng để cung cấp thông tin dựa trên dữ liệu cho giới chuyên gia đầu tư.
+@118 agreement
+Q: The results of the study suggest that more people ------- with night driving than previously believed.
+O: struggles | struggling | to struggle | struggle
+E: Mệnh đề "that" cần động từ chia; chủ ngữ số nhiều "more people" → struggle.
+V: Kết quả nghiên cứu cho thấy nhiều người gặp khó khăn khi lái xe ban đêm hơn so với trước đây người ta nghĩ.
+@119 prepositions
+Q: Each department has been asked to develop an action plan in ------- to the budget cuts announced last week.
+O: response | effect | apology | confirmation
+E: Cụm cố định "in response to" = để đáp lại.
+V: Mỗi phòng ban được yêu cầu xây dựng kế hoạch hành động để ứng phó với đợt cắt giảm ngân sách công bố tuần trước.
+@120 vocab-in-context
+Q: Our popular online training materials have ------- been shown to improve job seekers' skills.
+O: consistently | emotionally | spaciously | randomly
+E: "consistently shown" = liên tục được chứng minh.
+V: Tài liệu đào tạo trực tuyến được ưa chuộng của chúng tôi đã liên tục được chứng minh là cải thiện kỹ năng của người tìm việc.
+@121 word-form
+Q: Ms. Yamada, ------- director of the Midlands Chamber of Commerce, was recently appointed to the state trade commission.
+O: formed | former | formalize | formality
+E: Trước danh từ "director" cần tính từ → former (cựu, trước đây).
+V: Bà Yamada, cựu giám đốc Phòng Thương mại Midlands, vừa được bổ nhiệm vào ủy ban thương mại của bang.
+@122 quantifiers
+Q: The software uses computer memory efficiently, allowing users to open ------- five files simultaneously.
+O: far from | as for | up to | out of
+E: "up to + số lượng" = tối đa.
+V: Phần mềm dùng bộ nhớ hiệu quả, cho phép người dùng mở tối đa năm tập tin cùng lúc.
+@123 vocab-in-context
+Q: A monthly newsletter is an excellent way to ------- your group's activities and events.
+O: realize | propose | observe | promote
+E: "promote activities" = quảng bá hoạt động.
+V: Bản tin hằng tháng là cách tuyệt vời để quảng bá các hoạt động và sự kiện của nhóm bạn.
+@124 conjunctions
+Q: ------- the hotel does not have a restaurant on site, there are many dining options nearby.
+O: While | Such as | Unless | Without
+E: Hai vế đối lập, sau chỗ trống là mệnh đề → While (trong khi/mặc dù).
+V: Dù khách sạn không có nhà hàng riêng, gần đó có rất nhiều chỗ ăn uống.
+@125 conjunctions
+Q: ------- a slight decline in revenue from the previous quarter, Blakely Components is moving forward with its expansion plan.
+O: Aside | Despite | Becoming | Often
+E: Sau chỗ trống là cụm danh từ, ý nhượng bộ → Despite.
+V: Dù doanh thu giảm nhẹ so với quý trước, Blakely Components vẫn tiếp tục kế hoạch mở rộng.
+@126 prepositions
+Q: Abelia Dairy Company has undergone several changes in leadership ------- the past ten years.
+O: over | into | since | beside
+E: "over the past + khoảng thời gian" đi với hiện tại hoàn thành. "since" cần mốc thời gian.
+V: Công ty sữa Abelia đã trải qua nhiều lần thay đổi lãnh đạo trong mười năm qua.
+@127 word-form
+Q: Opal City's Community Theater is holding ------- for its spring production during the first week of December.
+O: to audition | auditioned | auditions | audition
+E: "hold auditions" = tổ chức thử vai; sau "holding" cần danh từ, không có mạo từ → số nhiều auditions.
+V: Nhà hát cộng đồng thành phố Opal tổ chức thử vai cho vở diễn mùa xuân trong tuần đầu tháng 12.
+@128 vocab-in-context
+Q: Mr. Kane said he packed so ------- this morning that he forgot to bring a suit and tie for tomorrow's dinner.
+O: enormously | briefly | hastily | mysteriously
+E: Quên mang đồ vì xếp đồ "vội vàng" → hastily.
+V: Ông Kane nói sáng nay ông xếp đồ vội đến nỗi quên mang bộ vest và cà vạt cho bữa tối mai.
+@129 tenses
+Q: Long before the training program began, Ms. Morris ------- the schedule to allow her team to attend.
+O: was revised | is revising | had revised | has to revise
+E: Hành động xảy ra trước một hành động quá khứ khác (began) → quá khứ hoàn thành had revised.
+V: Từ lâu trước khi chương trình đào tạo bắt đầu, bà Morris đã điều chỉnh lịch để nhóm của bà có thể tham gia.
+@130 conjunctions
+Q: Mr. Swan will return to the planning meeting ------- the interns have arrived.
+O: once | unlike | whereas | regarding
+E: Sau chỗ trống là mệnh đề chỉ thời gian → once (ngay khi).
+V: Ông Swan sẽ quay lại cuộc họp kế hoạch ngay khi các thực tập sinh đến.

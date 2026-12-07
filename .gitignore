@@ -50,3 +50,6 @@ dist/
 keystore.properties
 *.jks.base64
 keystore/
+
+# Đề thi gốc (PDF/audio có bản quyền, chỉ dùng để trích dữ liệu)
+/docs/

@@ -2,7 +2,7 @@ import { router, Stack } from 'expo-router';
 import { View } from 'react-native';
 import { Icon } from '@/components/Icon';
 import { Button, Card, Progress, Screen, SectionTitle, T } from '@/components/ui';
-import { ALL_QUESTIONS, GRAMMAR } from '@/data/grammar';
+import { ALL_QUESTIONS, EXAM_COUNT, GRAMMAR } from '@/data/grammar';
 import { useStore } from '@/lib/store';
 import { radius, space, useColors } from '@/theme';
 
@@ -34,6 +34,17 @@ export default function GrammarHome() {
             </T>
           ) : null}
           <Button title="Bắt đầu thi" icon="play" color={c.fire} onPress={() => router.push('/learn/test')} />
+        </Card>
+
+        <Card onPress={() => router.push('/learn/quiz?src=exam')} style={{ flexDirection: 'row', alignItems: 'center', gap: space.md }}>
+          <View style={{ width: 44, height: 44, borderRadius: radius.md, backgroundColor: c.primarySoft, alignItems: 'center', justifyContent: 'center' }}>
+            <Icon name="star" size={22} color={c.primary} />
+          </View>
+          <View style={{ flex: 1 }}>
+            <T kind="h2">Câu từ đề thật</T>
+            <T kind="sub">{`10 câu ngẫu nhiên trong ${EXAM_COUNT} câu ETS 2026 & đề luyện, có dịch nghĩa`}</T>
+          </View>
+          <Icon name="chevron" size={14} color={c.sub} />
         </Card>
 
         <View style={{ flexDirection: 'row', gap: space.md }}>

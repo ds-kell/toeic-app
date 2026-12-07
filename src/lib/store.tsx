@@ -230,7 +230,12 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   }, []);
 
   const replaceAll = useCallback((next: State) => setState(migrate(next)), []);
-  const resetAll = useCallback(() => setState({ ...initialState, onboarded: true }), []);
+  // Về đúng trạng thái như mới cài: xoá tiến độ, cài đặt, sổ tay; quay lại onboarding.
+  // Ghi ngay (không chờ debounce) để tắt app liền sau đó cũng không còn dữ liệu cũ.
+  const resetAll = useCallback(() => {
+    setState(initialState);
+    AsyncStorage.setItem(KEY, JSON.stringify(initialState)).catch(() => {});
+  }, []);
 
   const value = useMemo(
     () => ({

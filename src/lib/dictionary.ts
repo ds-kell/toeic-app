@@ -45,3 +45,38 @@ export async function getEntry(db: SQLiteDatabase, id: number) {
   const senses = await db.getAllAsync<Sense>('SELECT pos, def, ex FROM senses WHERE entry_id = ?', id);
   return { entry, senses };
 }
+
+/** Các dạng gốc có thể của một từ trong câu: offices → office, delayed → delay, studies → study… */
+export function baseForms(raw: string): string[] {
+  const w = raw.toLowerCase().replace(/[’']s$/, '').replace(/[^a-z-]/g, '');
+  if (!w) return [];
+  const out = [w];
+  const add = (x: string) => x.length > 1 && !out.includes(x) && out.push(x);
+  if (w.endsWith('ies')) add(w.slice(0, -3) + 'y');
+  if (w.endsWith('ied')) add(w.slice(0, -3) + 'y');
+  if (w.endsWith('es')) add(w.slice(0, -2));
+  if (w.endsWith('s') && !w.endsWith('ss')) add(w.slice(0, -1));
+  for (const suf of ['ed', 'ing']) {
+    if (!w.endsWith(suf)) continue;
+    const stem = w.slice(0, -suf.length);
+    add(stem);
+    add(stem + 'e');
+    if (/([b-df-hj-np-tv-z])\1$/.test(stem)) add(stem.slice(0, -1)); // planned → plan
+  }
+  if (w.endsWith('ily')) add(w.slice(0, -3) + 'y');
+  if (w.endsWith('ly')) add(w.slice(0, -2));
+  return out;
+}
+
+export type Lookup = { entry: Entry; senses: Sense[] };
+
+/** Tra một từ trong câu: thử từ nguyên dạng trước rồi đến các dạng gốc. */
+export async function lookupInSentence(db: SQLiteDatabase, raw: string): Promise<Lookup | null> {
+  for (const form of baseForms(raw)) {
+    const entry = await db.getFirstAsync<Entry>('SELECT id, word, ipa FROM entries WHERE word = ? COLLATE NOCASE ORDER BY word = ? DESC LIMIT 1', form, form);
+    if (!entry) continue;
+    const senses = await db.getAllAsync<Sense>('SELECT pos, def, ex FROM senses WHERE entry_id = ? LIMIT 4', entry.id);
+    if (senses.length) return { entry, senses };
+  }
+  return null;
+}

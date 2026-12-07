@@ -3,6 +3,7 @@ import { useMemo, useState } from 'react';
 import { ScrollView, View } from 'react-native';
 import { Choice, FeedbackBar, LearnShell, SessionDone } from '@/components/learn';
 import { Card, Pill, T } from '@/components/ui';
+import { TappableText, WordSheet } from '@/components/WordLookup';
 import { LETTERS, QMAP, TOPIC_NAME } from '@/data/grammar';
 import { haptic } from '@/lib/feedback';
 import { quizKeys, shuffle, type QuizSource } from '@/lib/session';
@@ -19,6 +20,7 @@ export default function Quiz() {
   const [i, setI] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
   const [score, setScore] = useState(0);
+  const [lookup, setLookup] = useState<string | null>(null);
 
   if (!questions.length) {
     return <SessionDone icon="check" color={c.good} title="Không còn câu nào" lines={['Bạn đã sửa hết các câu làm sai. Tuyệt!']} />;
@@ -45,7 +47,8 @@ export default function Quiz() {
   const ok = picked === q.answer;
 
   const pick = (orig: number) => {
-    if (answered) return;
+    // Đã trả lời: chạm vào đáp án để tra nghĩa của nó
+    if (answered) return setLookup(q.options[orig]);
     setPicked(orig);
     const right = orig === q.answer;
     if (right) {
@@ -78,16 +81,31 @@ export default function Quiz() {
       }
     >
       <ScrollView contentContainerStyle={{ padding: space.lg, gap: space.md }}>
-        <Pill label={TOPIC_NAME[q.topicId]} />
+        <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: space.sm }}>
+          <Pill label={TOPIC_NAME[q.topicId]} />
+          {q.source ? <Pill label={q.source} color={c.fire} bg={c.warnSoft} /> : null}
+        </View>
         <Card>
           <T style={{ fontSize: 18, lineHeight: 28 }}>
-            {parts[0]}
+            <TappableText text={parts[0]} onWord={setLookup} />
             <T style={{ fontSize: 18, fontWeight: '800' }} color={answered ? (ok ? c.good : c.bad) : c.primary}>
               {answered ? ` ${q.options[q.answer]} ` : ' _______ '}
             </T>
-            {parts[1]}
+            <TappableText text={parts[1] ?? ''} onWord={setLookup} />
           </T>
         </Card>
+        {answered && q.vi ? (
+          <Card tone="primary" style={{ gap: 4 }}>
+            <T kind="caption" color={c.primary}>
+              BẢN DỊCH
+            </T>
+            <T>{q.vi}</T>
+          </Card>
+        ) : (
+          <T kind="sub" center style={{ fontSize: 12 }}>
+            {answered ? 'Chạm vào đáp án hoặc từ trong câu để xem nghĩa' : 'Chạm vào từ bất kỳ để xem nghĩa'}
+          </T>
+        )}
         <View style={{ gap: space.sm }}>
           {orders[i].map((orig, pos) => (
             <Choice
@@ -100,6 +118,7 @@ export default function Quiz() {
           ))}
         </View>
       </ScrollView>
+      <WordSheet word={lookup} onClose={() => setLookup(null)} />
     </LearnShell>
   );
 }

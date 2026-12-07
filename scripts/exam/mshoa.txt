@@ -1,0 +1,241 @@
+#SOURCE Đề Ms Hoa TOEIC
+@1 vocab-in-context
+A: A
+Q: Its ------- into Brazil has given Darrow Textiles Ltd. an advantage over much of its competition.
+O: expansion | process | creation | action
+E: Sau "Its" cần danh từ; "expansion into + nơi chốn" = sự mở rộng sang. process of / creation of / sb's action không đi với "into".
+V: Việc mở rộng sang Brazil đã mang lại cho Darrow Textiles lợi thế trước phần lớn đối thủ.
+@2 word-form
+A: D
+Q: Employees at NC Media Co., Ltd. ------- donate to local charities by hosting fund-raising parties.
+O: regularity | regularize | regularities | regularly
+E: Cần trạng từ bổ nghĩa cho động từ "donate" → regularly.
+V: Nhân viên công ty NC Media thường xuyên quyên góp cho các tổ chức từ thiện địa phương bằng cách tổ chức tiệc gây quỹ.
+@3 pronouns
+A: C
+Q: From winning an Olympic gold medal in 2000 to becoming an NBA champion in 2008, Kevin Garnett has shown ------- to be one of the most talented players.
+O: he | him | himself | his
+E: Tân ngữ trùng với chủ ngữ (Kevin Garnett tự chứng tỏ mình) → đại từ phản thân himself.
+V: Từ huy chương vàng Olympic năm 2000 đến chức vô địch NBA năm 2008, Kevin Garnett đã chứng tỏ mình là một trong những cầu thủ tài năng nhất.
+@4 vocab-in-context
+A: D
+Q: An accurate ------- of surveys is imperative to building a good understanding of customer needs.
+O: opportunity | contract | destination | analysis
+E: "analysis of surveys" = phân tích khảo sát; hợp nghĩa với việc hiểu nhu cầu khách hàng.
+V: Phân tích chính xác các cuộc khảo sát là điều bắt buộc để hiểu rõ nhu cầu khách hàng.
+@5 word-form
+A: C
+Q: QIB will work ------- to maintain sustainable growth and expansion plans.
+O: Persisted | Persistent | Persistently | Persistence
+E: Sau động từ "work" cần trạng từ → persistently (bền bỉ).
+V: QIB sẽ làm việc bền bỉ để duy trì tăng trưởng bền vững và các kế hoạch mở rộng.
+@6 vocab-in-context
+A: B
+Q: The president has just realized that the launch of our new product must be postponed owing to ------- conditions in the market.
+O: unwilling | unfavorable | opposing | reluctant
+E: Cần tính từ trước danh từ "conditions"; "unfavorable conditions" = điều kiện không thuận lợi.
+V: Chủ tịch vừa nhận ra rằng việc ra mắt sản phẩm mới phải hoãn lại do điều kiện thị trường không thuận lợi.
+@7 verb-forms
+A: C
+Q: A letter ------- by a copy of the press release was mailed to the public relations department yesterday.
+O: accompanies | accompanying | accompanied | will accompany
+E: Câu đã có động từ chính "was mailed" → rút gọn mệnh đề quan hệ bị động (which was accompanied by) → accompanied.
+V: Một lá thư kèm bản sao thông cáo báo chí đã được gửi đến phòng quan hệ công chúng hôm qua.
+@8 word-form
+A: D
+Q: The announcement of John Stanton's retirement was not well received by most of the staff members, but Leslie, his long-time friend and colleague, was extremely ------- to hear that Mr. Stanton will now be able to enjoy some leisure time.
+O: happiest | happily | happier | happy
+E: "extremely + tính từ" sau "was"; không có đối tượng so sánh nên loại happier/happiest → happy.
+V: Tin John Stanton nghỉ hưu không được đa số nhân viên đón nhận, nhưng Leslie, bạn và đồng nghiệp lâu năm của ông, lại rất vui khi biết giờ ông có thể tận hưởng thời gian nhàn rỗi.
+@9 word-form
+A: B
+Q: Nevada Jobfind Inc. is planning to host a career fair for college graduates seeking ------- in the healthcare sector.
+O: employ | employment | employee | employing
+E: "seek + danh từ"; sinh viên mới ra trường tìm "việc làm" → employment.
+V: Nevada Jobfind đang lên kế hoạch tổ chức hội chợ việc làm cho sinh viên mới tốt nghiệp tìm việc trong ngành y tế.
+@10 prepositions
+A: D
+Q: The manager has asked Mr. Lim to submit his final report on the sales of the new washing machine ------- April 30th.
+O: with | toward | between | by
+E: "by + mốc thời gian" = trước/không muộn hơn.
+V: Quản lý đã yêu cầu ông Lim nộp báo cáo cuối cùng về doanh số máy giặt mới trước ngày 30 tháng 4.
+@11 tenses
+A: A
+Q: Following the visit to your production facility in Hong Kong next week, we ------- a comprehensive factory automation program to meet your company's needs.
+O: will create | was created | having created | had been creating
+E: Dấu hiệu "next week" → tương lai will create.
+V: Sau chuyến thăm cơ sở sản xuất của quý công ty ở Hồng Kông tuần tới, chúng tôi sẽ xây dựng một chương trình tự động hóa nhà máy toàn diện đáp ứng nhu cầu của quý công ty.
+@12 vocab-in-context
+A: C
+Q: Any employers or contractors who are found to have ------- safety laws will be subject to a heavy fine.
+O: complied | observed | breached | adhered
+E: Bị phạt nặng vì "vi phạm" luật → breached. (comply/adhere cần "with/to", observe = tuân thủ.)
+V: Bất kỳ chủ lao động hay nhà thầu nào bị phát hiện vi phạm luật an toàn sẽ bị phạt nặng.
+@13 word-form
+A: D
+Q: Mr. Tanaka decided to resign because a significant drop in customer satisfaction has had an adverse impact on sales -------.
+O: grower | grow | grown | growth
+E: "impact on + danh từ"; "sales growth" = tăng trưởng doanh số.
+V: Ông Tanaka quyết định từ chức vì mức hài lòng của khách hàng giảm mạnh đã ảnh hưởng xấu đến tăng trưởng doanh số.
+@14 prepositions
+A: B
+Q: ------- his appointment as our head of accounting services, Paul Robinson was working as a high-powered merchant banker in London.
+O: Since | Prior to | Except | Because
+E: Theo sau là cụm danh từ; nghĩa "trước khi" → Prior to.
+V: Trước khi được bổ nhiệm làm trưởng bộ phận kế toán của chúng tôi, Paul Robinson là một chủ ngân hàng thương mại có tầm ảnh hưởng ở London.
+@15 pronouns
+A: C
+Q: We believe that the popularity of ------- products is the result of a combination of beauty and functionality.
+O: us | we | our | ours
+E: Trước danh từ "products" cần tính từ sở hữu → our.
+V: Chúng tôi tin rằng sản phẩm của chúng tôi được ưa chuộng nhờ kết hợp giữa vẻ đẹp và tính năng.
+@16 conjunctions
+A: D
+Q: ------- his falling out with his former employer, Mr. Lee still meets with some of his old co-workers from time to time.
+O: Subsequently | However | Meanwhile | Despite
+E: Theo sau là cụm danh từ, ý nhượng bộ → Despite.
+V: Dù đã bất hòa với chủ cũ, ông Lee thỉnh thoảng vẫn gặp một số đồng nghiệp cũ.
+@17 vocab-in-context
+A: B
+Q: Library users must remove all ------- belongings when they leave the library for more than a half hour.
+O: unlimited | personal | accurate | believable
+E: "personal belongings" = đồ dùng cá nhân.
+V: Người dùng thư viện phải mang theo mọi đồ dùng cá nhân khi rời thư viện quá nửa tiếng.
+@18 vocab-in-context
+A: B
+Q: Personnel changes within the marketing department ------- no surprise, as it completely failed to meet the target on the most recent project.
+O: made of | came as | spoke of | came across
+E: Cụm cố định "come as no surprise" = chẳng có gì đáng ngạc nhiên.
+V: Việc thay đổi nhân sự ở phòng tiếp thị chẳng có gì đáng ngạc nhiên, vì phòng này hoàn toàn không đạt chỉ tiêu ở dự án gần nhất.
+@19 conjunctions
+A: B
+Q: ------- anyone wish to access information about the status of his or her order, the password should be entered.
+O: If | Should | Whether | As though
+E: Động từ "wish" ở dạng nguyên mẫu → đảo ngữ câu điều kiện loại 1: Should + S + V.
+V: Nếu ai muốn xem thông tin về tình trạng đơn hàng của mình thì cần nhập mật khẩu.
+@20 vocab-in-context
+A: B
+Q: The latest training ------- contains tips on teaching a second language to international students.
+O: method | guide | staff | role
+E: "training guide" = tài liệu hướng dẫn đào tạo; chỉ tài liệu mới "chứa" mẹo.
+V: Tài liệu hướng dẫn đào tạo mới nhất có các mẹo dạy ngôn ngữ thứ hai cho sinh viên quốc tế.
+@21 comparison
+A: D
+Q: The more time we spent with the sales team, the more ------- we were with their innovative marketing skills.
+O: impression | impress | impresses | impressed
+E: So sánh kép "the more ..., the more + tính từ + S + be"; "be impressed with" = ấn tượng với.
+V: Càng làm việc với nhóm bán hàng lâu, chúng tôi càng ấn tượng với kỹ năng tiếp thị sáng tạo của họ.
+@22 conjunctions
+A: D
+Q: ------- Mega Foods imports only one kind of cheese now, the company will be importing a total of five varieties by next year.
+O: Until | Once | Unless | Although
+E: Hai mệnh đề đối lập (bây giờ một loại / năm sau năm loại) → Although.
+V: Dù hiện nay Mega Foods chỉ nhập một loại phô mai, đến năm sau công ty sẽ nhập tổng cộng năm loại.
+@23 relative
+A: A
+Q: Anyone ------- experiences complications with the new software is encouraged to bring this matter to Mr. Gruber's attention in room 210.
+O: who | which | whom | whose
+E: "Anyone" chỉ người, sau chỗ trống là động từ → đại từ quan hệ chủ ngữ who.
+V: Bất kỳ ai gặp trục trặc với phần mềm mới nên báo cho ông Gruber ở phòng 210.
+@24 vocab-in-context
+A: C
+Q: Fast ------- in computer technology have made it possible for the public to access a second-to-none amount of news and information.
+O: Inspections | Belongings | Advances | Commitments
+E: "advances in technology" = những tiến bộ công nghệ.
+V: Những tiến bộ nhanh chóng của công nghệ máy tính đã giúp công chúng tiếp cận lượng tin tức và thông tin chưa từng có.
+@25 word-form
+A: A
+Q: Whether it is ------- to register for a student discount card depends on the needs of the individual.
+O: necessary | necessarily | necessitate | necessity
+E: Cấu trúc "it is + tính từ + to V" → necessary.
+V: Có cần đăng ký thẻ giảm giá sinh viên hay không tùy vào nhu cầu của từng người.
+@26 vocab-in-context
+A: C
+Q: As space is limited, be sure to contact Bill in the personnel department a minimum of three days in advance to ------- for a workshop.
+O: approve | express | register | record
+E: "register for" = đăng ký tham gia.
+V: Vì số chỗ có hạn, hãy liên hệ Bill ở phòng nhân sự trước ít nhất ba ngày để đăng ký hội thảo.
+@27 verb-forms
+A: D
+Q: Ms. Walters was ------- to make a presentation on how to increase revenue when I entered the room.
+O: nearly | off | close | about
+E: "be about to + V" = sắp sửa làm gì.
+V: Bà Walters sắp thuyết trình về cách tăng doanh thu thì tôi bước vào phòng.
+@28 vocab-in-context
+A: A
+Q: Considering her ability, dedication, and expertise, I am ------- that Ms. Yoko will be the most suitable person for the position of marketing manager.
+O: confident | obvious | noticeable | intelligent
+E: Chủ ngữ "I", "be confident that" = tin chắc rằng.
+V: Xét năng lực, sự tận tụy và chuyên môn của cô ấy, tôi tin chắc cô Yoko là người phù hợp nhất cho vị trí trưởng phòng tiếp thị.
+@29 conjunctions
+A: A
+Q: ------- the workload is very high at the moment, all the team members are optimistic that they will be able to finish the required work on time.
+O: Even though | According to | As if | In order for
+E: Hai vế đối lập, sau chỗ trống là mệnh đề → Even though.
+V: Dù hiện tại khối lượng công việc rất lớn, mọi thành viên trong nhóm đều lạc quan sẽ hoàn thành đúng hạn.
+@30 word-form
+A: C
+Q: Because the store was ------- located, it had a huge advantage in exposing its goods to the public, which had an impact on its increase in sales.
+O: center | central | centrally | centered
+E: "be + trạng từ + V3" → centrally located (ở vị trí trung tâm).
+V: Vì cửa hàng nằm ở vị trí trung tâm, nó có lợi thế lớn trong việc giới thiệu hàng hóa đến công chúng, góp phần tăng doanh số.
+@31 conjunctions
+A: D
+Q: ------- the city council has approved the urban renewal project, we need to recruit several new workers.
+O: If so | Rather than | Owing to | Given that
+E: Sau chỗ trống là mệnh đề, chỉ lý do → Given that (vì, xét rằng).
+V: Vì hội đồng thành phố đã phê duyệt dự án chỉnh trang đô thị, chúng tôi cần tuyển thêm vài nhân viên mới.
+@32 vocab-in-context
+A: A
+Q: The technicians ------- tested all air-conditioning units to ensure that the cooling system is running smoothly.
+O: systematically | exceedingly | increasingly | lastly
+E: "systematically tested" = kiểm tra có hệ thống.
+V: Các kỹ thuật viên đã kiểm tra có hệ thống tất cả máy điều hòa để đảm bảo hệ thống làm mát chạy trơn tru.
+@33 vocab-in-context
+A: D
+Q: We have ------- confidence in the product's ability to provide unrivaled protection in an exposed blast environment.
+O: productive | eventual | informative | absolute
+E: "absolute confidence" = niềm tin tuyệt đối.
+V: Chúng tôi tin tuyệt đối vào khả năng bảo vệ vô song của sản phẩm trong môi trường dễ cháy nổ.
+@34 vocab-in-context
+A: A
+Q: The marketers make an ------- of products that attract a wide variety of potential customers.
+O: array | alleviation | origin | extension
+E: "an array of" = một loạt.
+V: Các nhà tiếp thị tạo ra một loạt sản phẩm thu hút nhiều khách hàng tiềm năng khác nhau.
+@35 conjunctions
+A: A
+Q: Newer branches can be opened worldwide ------- we can properly translate our marketing goals.
+O: as soon as | right away | promptly | in time for
+E: Nối hai mệnh đề → liên từ as soon as (ngay khi). right away/promptly là trạng từ; in time for + N.
+V: Các chi nhánh mới có thể mở trên toàn thế giới ngay khi chúng tôi chuyển tải được đúng mục tiêu tiếp thị.
+@36 agreement
+A: A
+Q: Despite the fact that the new ------- was developed by MIN Communications, its parent company received all the credit for it.
+O: technology | technologies | technological | technologists
+E: Sau "the new" cần danh từ chỉ vật; động từ "was" số ít → technology.
+V: Dù công nghệ mới do MIN Communications phát triển, công ty mẹ lại nhận toàn bộ công lao.
+@37 prepositions
+A: B
+Q: Greg O'Leary has been leading research in our laboratories ------- over eighteen years.
+O: in | for | up | from
+E: Hiện tại hoàn thành + khoảng thời gian → for.
+V: Greg O'Leary đã dẫn dắt nghiên cứu trong các phòng thí nghiệm của chúng tôi hơn mười tám năm.
+@38 word-form
+A: A
+Q: Library and information science majors should be reminded of the seminar beginning ------- at 6:00 P.M. in room 212B.
+O: promptly | prompts | prompter | prompted
+E: Trạng từ bổ nghĩa cho "beginning" → promptly (đúng giờ).
+V: Cần nhắc sinh viên ngành thư viện và thông tin rằng hội thảo bắt đầu đúng 6 giờ chiều tại phòng 212B.
+@39 word-form
+A: B
+Q: The meteorological agency recommended that tourists to the region be ------- dressed for frigid conditions.
+O: suitable | suitably | suitability | suitableness
+E: "be + trạng từ + V3" → suitably dressed (ăn mặc phù hợp).
+V: Cơ quan khí tượng khuyến cáo du khách đến vùng này nên mặc đồ phù hợp với thời tiết giá rét.
+@40 vocab-in-context
+A: C
+Q: The letter from Ms. Win seems to have disappeared without a -------.
+O: whisper | peep | trace | flash
+E: Thành ngữ "disappear without a trace" = biến mất không dấu vết.
+V: Lá thư của bà Win dường như đã biến mất không dấu vết.

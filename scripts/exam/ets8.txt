@@ -1,0 +1,152 @@
+#SOURCE ETS 2026 · Test 8
+#KEY BABACBBCDACBDBDBACCDADCACCDABB
+@101 word-form
+Q: Sydney Fashion Week drew thousands of ------- visitors to the city last week.
+O: excite | excited | excites | excitement
+E: Trước danh từ "visitors" cần tính từ; người "hào hứng" → excited (V-ed chỉ cảm xúc của người).
+V: Tuần lễ thời trang Sydney đã thu hút hàng nghìn du khách hào hứng đến thành phố vào tuần trước.
+@102 pronouns
+Q: Ms. Choi was pleased to learn that ------- is a finalist in the technology competition.
+O: she | her | hers | herself
+E: Mệnh đề "that" thiếu chủ ngữ → she.
+V: Bà Choi vui mừng khi biết mình lọt vào chung kết cuộc thi công nghệ.
+@103 word-form
+Q: All visitors to the factory should use the ------- on the north side of the building.
+O: enter | entrance | entering | entered
+E: Sau "the" cần danh từ → entrance (lối vào).
+V: Tất cả khách đến nhà máy nên dùng lối vào ở phía bắc tòa nhà.
+@104 vocab-in-context
+Q: Unfortunately, we cannot provide an ------- time for the delivery of the new laptops.
+O: exact | obvious | absent | inspirational
+E: "exact time" = thời gian chính xác; "an" hợp với nguyên âm "exact".
+V: Rất tiếc, chúng tôi không thể đưa ra thời gian chính xác giao những chiếc laptop mới.
+@105 verb-forms
+Q: Tourists visiting Star Island are asked ------- the privacy of residents.
+O: respects | have respected | to respect | will respect
+E: "be asked to V" = được yêu cầu làm gì.
+V: Du khách đến đảo Star được yêu cầu tôn trọng sự riêng tư của cư dân.
+@106 quantifiers
+Q: Rivlyn, Inc., has recycled ------- 11 million kilograms of paper waste over the past decade.
+O: firmly | nearly | closely | freely
+E: "nearly + con số" = gần.
+V: Công ty Rivlyn đã tái chế gần 11 triệu kg giấy thải trong thập kỷ qua.
+@107 vocab-in-context
+Q: The new Dorvale 500 exercise machine is significantly heavier and sturdier than the previous -------.
+O: time | model | weight | class
+E: So sánh máy mới với "mẫu" trước → model.
+V: Máy tập Dorvale 500 mới nặng và chắc chắn hơn hẳn mẫu trước.
+@108 vocab-in-context
+Q: Beachside Inn is the perfect place to ------- an event for your corporate clients.
+O: entertain | gather | host | stay
+E: "host an event" = tổ chức sự kiện.
+V: Beachside Inn là nơi lý tưởng để tổ chức sự kiện cho khách hàng doanh nghiệp của bạn.
+@109 agreement
+Q: ------- in cloud computing have transformed the gaming industry in many ways.
+O: Advance | Advancing | Advancement | Advancements
+E: Động từ "have" số nhiều → chủ ngữ danh từ số nhiều Advancements (những tiến bộ).
+V: Những tiến bộ trong điện toán đám mây đã thay đổi ngành công nghiệp game theo nhiều cách.
+@110 prepositions
+Q: To provide feedback ------- your recent dental appointment, please respond to this brief survey.
+O: about | below | near | onto
+E: "feedback about" = phản hồi về.
+V: Để góp ý về lần khám răng gần đây, vui lòng trả lời khảo sát ngắn này.
+@111 word-form
+Q: If your company computer is not ------- functional, please call the IT Department at extension 12.
+O: complete | completed | completely | completing
+E: Bổ nghĩa cho tính từ "functional" cần trạng từ → completely.
+V: Nếu máy tính công ty của bạn không hoạt động hoàn toàn bình thường, hãy gọi phòng IT số máy lẻ 12.
+@112 vocab-in-context
+Q: The ------- of electric buses to our current fleet has made commuting much more pleasant.
+O: replacement | addition | substitution | building
+E: "the addition of A to B" = việc bổ sung A vào B.
+V: Việc bổ sung xe buýt điện vào đội xe hiện tại đã khiến việc đi lại dễ chịu hơn nhiều.
+@113 word-form
+Q: The Zwick Air Wave generates a powerful blast to cool your workspace -------.
+O: quickness | quicken | quickens | quickly
+E: Bổ nghĩa cho động từ "cool" cần trạng từ → quickly.
+V: Máy Zwick Air Wave tạo luồng gió mạnh để làm mát nhanh chỗ làm việc của bạn.
+@114 vocab-in-context
+Q: The Oak Hill Art Museum offers several ------- exhibits and a series of limited-time exhibits.
+O: previous | permanent | inevitable | entire
+E: Đối lập với "limited-time" → permanent (thường trực).
+V: Bảo tàng Nghệ thuật Oak Hill có nhiều khu trưng bày thường trực và một loạt triển lãm có thời hạn.
+@115 vocab-in-context
+Q: Any remote employees wanting an additional computer monitor should ------- Ms. Suzuki.
+O: participate | activate | convene | notify
+E: "notify sb" = báo cho ai.
+V: Nhân viên làm việc từ xa nào muốn có thêm màn hình máy tính nên báo cho bà Suzuki.
+@116 word-form
+Q: Customer loyalty programs are ------- for many retail businesses.
+O: profited | profitable | profitably | profitability
+E: Sau "are" cần tính từ → profitable (có lợi nhuận).
+V: Chương trình khách hàng thân thiết mang lại lợi nhuận cho nhiều doanh nghiệp bán lẻ.
+@117 prepositions
+Q: Prompt submission of travel vouchers ------- the accounts department will expedite refunds.
+O: to | as | on | up
+E: "submission of A to B" = nộp A cho B.
+V: Nộp phiếu công tác cho phòng kế toán sớm sẽ giúp hoàn tiền nhanh hơn.
+@118 verb-forms
+Q: After extensively ------- our hiring policies, the consultant recommended a simpler process.
+O: be reviewing | reviewed | reviewing | reviews
+E: Sau giới từ "After" dùng V-ing → reviewing.
+V: Sau khi xem xét kỹ chính sách tuyển dụng của chúng tôi, chuyên gia tư vấn đã đề xuất một quy trình đơn giản hơn.
+@119 prepositions
+Q: Under the ------- of Ms. Kenu, the historical society's fund-raiser went very well this year.
+O: cover | field | direction | summary
+E: "under the direction of" = dưới sự chỉ đạo của.
+V: Dưới sự chỉ đạo của bà Kenu, buổi gây quỹ của hội lịch sử năm nay diễn ra rất tốt.
+@120 word-form
+Q: The company decided to proceed ------- with plans to expand into new sales territories.
+O: caution | cautionary | cautious | cautiously
+E: Bổ nghĩa cho động từ "proceed" cần trạng từ → cautiously.
+V: Công ty quyết định thận trọng tiến hành kế hoạch mở rộng sang các thị trường bán hàng mới.
+@121 conjunctions
+Q: ------- access the building, enter the code listed on the tenant directory.
+O: In order to | For instance | Due to | As a result of
+E: Sau chỗ trống là động từ nguyên mẫu, chỉ mục đích → In order to.
+V: Để vào tòa nhà, hãy nhập mã ghi trên bảng danh sách người thuê.
+@122 prepositions
+Q: Mr. Davis ------- the marketing department will attend Monday's meeting with the client.
+O: when | into | so | from
+E: "Mr. Davis from + bộ phận" = ông Davis của phòng …
+V: Ông Davis bên phòng tiếp thị sẽ dự cuộc họp với khách hàng vào thứ Hai.
+@123 vocab-in-context
+Q: Several ------- reviews helped make the debut novel a best seller.
+O: pending | resolved | outstanding | equivalent
+E: "outstanding reviews" = những bài đánh giá xuất sắc.
+V: Nhiều bài đánh giá xuất sắc đã giúp cuốn tiểu thuyết đầu tay trở thành sách bán chạy.
+@124 verb-forms
+Q: Please ------- us in welcoming Dr. Sito, who brings ten years of experience in the aerospace industry to his new position.
+O: join | joins | joining | joined
+E: Câu mệnh lệnh: Please + V nguyên mẫu → join.
+V: Xin mời mọi người cùng chúng tôi chào đón Tiến sĩ Sito, người mang mười năm kinh nghiệm trong ngành hàng không vũ trụ đến vị trí mới.
+@125 vocab-in-context
+Q: A survey of new car buyers asked them to ------- features in order from most to least important.
+O: opt | turn | rank | guide
+E: "rank in order" = xếp hạng theo thứ tự.
+V: Một khảo sát yêu cầu người mua ô tô mới xếp hạng các tính năng từ quan trọng nhất đến ít quan trọng nhất.
+@126 word-form
+Q: As head of the Poels Museum, Mr. Ahuja oversaw the ------- of several significant works of art.
+O: acquires | acquired | acquisition | acquisitional
+E: Giữa "the" và "of" cần danh từ → acquisition (việc mua lại).
+V: Với vai trò giám đốc bảo tàng Poels, ông Ahuja đã giám sát việc mua lại một số tác phẩm nghệ thuật quan trọng.
+@127 conjunctions
+Q: Later today, we will hold a meeting to discuss changes to protocols ------- they go into effect next month.
+O: rather than | as well as | despite | before
+E: Mệnh đề thời gian → before (trước khi có hiệu lực).
+V: Cuối ngày hôm nay, chúng tôi sẽ họp để thảo luận về các thay đổi quy trình trước khi chúng có hiệu lực vào tháng sau.
+@128 prepositions
+Q: Customer service representatives can be reached ------- calling 800-555-0121 between 8:00 A.M. and 4:00 P.M.
+O: by | because | ever | at
+E: "by + V-ing" = bằng cách.
+V: Có thể liên hệ nhân viên chăm sóc khách hàng bằng cách gọi số 800-555-0121 từ 8 giờ sáng đến 4 giờ chiều.
+@129 vocab-in-context
+Q: Collaboration between multiple agencies is ------- challenging, but our project-based consulting can simplify the process for you.
+O: well | often | deliberately | finally
+E: "is often challenging" = thường khó khăn.
+V: Việc phối hợp giữa nhiều cơ quan thường đầy thử thách, nhưng dịch vụ tư vấn theo dự án của chúng tôi có thể đơn giản hóa quy trình cho bạn.
+@130 pronouns
+Q: The desserts we had at Giovanni's Bistro were not as delicious as ------- we enjoyed at Monteverdi's Taverna.
+O: whose | those | which | them
+E: Thay cho danh từ số nhiều "desserts" đã nhắc → those.
+V: Món tráng miệng ở Giovanni's Bistro không ngon bằng những món chúng tôi đã ăn ở Monteverdi's Taverna.

@@ -58,11 +58,14 @@ export function flashIds(state: State, src: FlashSource, topic?: string): string
   return ids.length ? ids : shuffle(allWords(state, topic).map((w) => w.id));
 }
 
-export type QuizSource = 'mix' | 'wrong' | 'topic';
+export type QuizSource = 'mix' | 'wrong' | 'topic' | 'exam';
+
+export const TOPIC_QUIZ_SIZE = 20;
 
 export function quizKeys(state: State, src: QuizSource, topic?: string, n = 10): string[] {
   if (src === 'wrong') return shuffle(state.wrong);
-  if (src === 'topic') return shuffle(ALL_QUESTIONS.filter((q) => q.topicId === topic).map((q) => q.key));
+  if (src === 'topic') return shuffle(ALL_QUESTIONS.filter((q) => q.topicId === topic).map((q) => q.key)).slice(0, TOPIC_QUIZ_SIZE);
+  if (src === 'exam') return shuffle(ALL_QUESTIONS.filter((q) => q.source).map((q) => q.key)).slice(0, n);
   return shuffle(ALL_QUESTIONS.map((q) => q.key)).slice(0, n);
 }
 

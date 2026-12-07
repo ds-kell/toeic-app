@@ -1,0 +1,152 @@
+#SOURCE ETS 2026 · Test 1
+#KEY BAABBCCDAACCACCDADCBDCBCAADDDB
+@101 prepositions
+Q: The lecture will take place at 6:00 P.M., ------- which attendees may ask questions.
+O: across | after | inside | among
+E: "after which" = sau đó (sau buổi giảng). Giới từ + which mở đầu mệnh đề quan hệ; chỉ "after" hợp nghĩa thời gian.
+V: Buổi giảng sẽ diễn ra lúc 6 giờ chiều, sau đó người tham dự có thể đặt câu hỏi.
+@102 word-form
+Q: The ------- antique shop in Pepper Valley will close down next month.
+O: last | lasts | lasted | lasting
+E: Giữa "The" và danh từ "antique shop" cần tính từ; "last" (cuối cùng, duy nhất còn lại) hợp nghĩa.
+V: Cửa hàng đồ cổ cuối cùng ở Pepper Valley sẽ đóng cửa vào tháng tới.
+@103 vocab-in-context
+Q: Merryville residents will receive an online status ------- about the ongoing bridge construction project.
+O: update | change | payment | request
+E: "status update" = bản cập nhật tình hình. Cư dân nhận thông tin về dự án đang thi công.
+V: Cư dân Merryville sẽ nhận được bản cập nhật tình hình trực tuyến về dự án xây cầu đang triển khai.
+@104 pronouns
+Q: As a result of ------- many years leading media organizations, Ms. Ayo was selected for the Dowel Journalism Prize.
+O: she | her | hers | herself
+E: Trước cụm danh từ "many years" cần tính từ sở hữu → her.
+V: Nhờ nhiều năm lãnh đạo các tổ chức truyền thông, bà Ayo đã được chọn trao giải Báo chí Dowel.
+@105 vocab-in-context
+Q: To stop the ------- of computer viruses, do not open suspicious e-mails.
+O: break | spread | balance | surface
+E: "the spread of viruses" = sự lây lan của vi-rút.
+V: Để ngăn vi-rút máy tính lây lan, đừng mở các e-mail đáng ngờ.
+@106 word-form
+Q: The hiring manager ------- considered each applicant's résumé and qualifications.
+O: caring | careful | carefully | carefulness
+E: Đứng trước động từ "considered" để bổ nghĩa cần trạng từ → carefully.
+V: Người quản lý tuyển dụng đã xem xét kỹ lưỡng sơ yếu lý lịch và bằng cấp của từng ứng viên.
+@107 conjunctions
+Q: In October, Mr. Sakamoto will leave for New Zealand ------- will oversee the opening of the new Auckland branch.
+O: because | in addition | and | prior to
+E: Hai động từ cùng chủ ngữ (will leave ... will oversee) được nối bằng liên từ đẳng lập "and". "because" cần mệnh đề có chủ ngữ.
+V: Vào tháng 10, ông Sakamoto sẽ sang New Zealand và giám sát việc khai trương chi nhánh mới ở Auckland.
+@108 word-form
+Q: Tarateer Pharmaceuticals is varying its product ------- to include over-the-counter medications.
+O: to line | lining | lined | line
+E: Sau "its" cần danh từ; "product line" = dòng sản phẩm.
+V: Công ty dược Tarateer đang đa dạng hóa dòng sản phẩm để có thêm thuốc không kê đơn.
+@109 agreement
+Q: Dynart, Inc., continuously ------- new ways to reduce its use of plastics.
+O: seeks | seeker | to seek | seeking
+E: Câu thiếu động từ chính; chủ ngữ số ít "Dynart, Inc." → seeks.
+V: Công ty Dynart liên tục tìm cách mới để giảm lượng nhựa sử dụng.
+@110 word-form
+Q: The cash registers at Pirkle Books automatically ------- the remaining inventory of books available.
+O: calculate | calculator | calculating | calculation
+E: Sau trạng từ "automatically" và chủ ngữ số nhiều "registers", câu cần động từ chính → calculate.
+V: Máy tính tiền ở hiệu sách Pirkle tự động tính lượng sách còn tồn kho.
+@111 vocab-in-context
+Q: The product team is designing mapping software that can ------- locate underground minerals.
+O: infinitely | sincerely | precisely | greatly
+E: "precisely locate" = định vị chính xác. Các trạng từ khác không hợp nghĩa.
+V: Nhóm sản phẩm đang thiết kế phần mềm bản đồ có thể định vị chính xác khoáng sản dưới lòng đất.
+@112 word-form
+Q: According to CEO Mayu Yamada, it would not be ------- responsible to expand the warehouse at this time.
+O: finance | financials | financially | financing
+E: Bổ nghĩa cho tính từ "responsible" cần trạng từ → financially responsible (có trách nhiệm về mặt tài chính).
+V: Theo CEO Mayu Yamada, mở rộng nhà kho vào lúc này là không hợp lý về mặt tài chính.
+@113 vocab-in-context
+Q: Analysts cannot say with any ------- what the regional demand for electric trucks will be.
+O: certainty | justice | excellence | denial
+E: "say with certainty" = nói chắc chắn.
+V: Các nhà phân tích không thể nói chắc chắn nhu cầu xe tải điện trong khu vực sẽ ra sao.
+@114 vocab-in-context
+Q: As part of its marketing campaign, Elegancia Dishware is ------- soliciting feedback from customers.
+O: lightly | loyally | actively | cleanly
+E: "actively soliciting feedback" = tích cực thu thập phản hồi.
+V: Trong chiến dịch tiếp thị, Elegancia Dishware đang tích cực thu thập ý kiến khách hàng.
+@115 vocab-in-context
+Q: Rain gardens are intended to ------- water to prevent flooding of local roads.
+O: engage | undergo | absorb | overwhelm
+E: Vườn mưa "hấp thụ" nước để chống ngập → absorb.
+V: Vườn mưa được thiết kế để hấp thụ nước, tránh ngập các con đường trong khu vực.
+@116 word-form
+Q: Theta Industries' training program aims to increase the ------- of its manufacturing systems.
+O: producer | produced | productive | productivity
+E: Sau "the" và trước "of" cần danh từ; tăng "năng suất" của hệ thống → productivity.
+V: Chương trình đào tạo của Theta Industries nhằm tăng năng suất của các hệ thống sản xuất.
+@117 prepositions
+Q: The board of directors has voted to award Mr. Mitrakos a bonus for his role ------- obtaining the international contract.
+O: in | at | except | apart
+E: Cụm cố định "role in (doing) something" = vai trò trong việc gì.
+V: Hội đồng quản trị đã biểu quyết thưởng cho ông Mitrakos vì vai trò của ông trong việc giành hợp đồng quốc tế.
+@118 conjunctions
+Q: The finance director gave his approval ------- the project can move forward.
+O: along | furthermore | cautiously | so that
+E: Sau chỗ trống là mệnh đề (the project can move forward) chỉ mục đích → so that.
+V: Giám đốc tài chính đã phê duyệt để dự án có thể tiến hành.
+@119 vocab-in-context
+Q: The newspaper article describes ways job seekers can ------- for having little workplace experience.
+O: reply | capture | compensate | accumulate
+E: "compensate for" = bù đắp cho (thiếu kinh nghiệm).
+V: Bài báo mô tả những cách người tìm việc có thể bù đắp cho việc ít kinh nghiệm làm việc.
+@120 pronouns
+Q: Mr. Ellis and Ms. Barnes were both highly qualified, but ------- got the job.
+O: myself | neither | anybody | whoever
+E: Nói về hai người, "neither" = không ai trong hai người; hợp với "but".
+V: Ông Ellis và bà Barnes đều rất đủ năng lực, nhưng không ai trong hai người được nhận.
+@121 conjunctions
+Q: Ennis Photography purchased all new lighting equipment ------- the high cost.
+O: even though | however | until | despite
+E: Sau chỗ trống là cụm danh từ "the high cost" → giới từ despite (mặc dù). "even though" cần mệnh đề.
+V: Ennis Photography đã mua toàn bộ thiết bị chiếu sáng mới bất chấp chi phí cao.
+@122 verb-forms
+Q: Marburton residents who wish to ------- a home should contact the award-winning team at Kwan Real Estate.
+O: seller | sold | sell | selling
+E: "wish to + V nguyên mẫu" → sell.
+V: Cư dân Marburton muốn bán nhà nên liên hệ đội ngũ từng đoạt giải của Kwan Real Estate.
+@123 vocab-in-context
+Q: Maswa Bistro began a ------- agreement with local farmers to purchase a set amount of produce each week.
+O: disruptive | cooperative | grateful | concerned
+E: "cooperative agreement" = thỏa thuận hợp tác.
+V: Nhà hàng Maswa Bistro đã bắt đầu thỏa thuận hợp tác với nông dân địa phương để mua một lượng nông sản cố định mỗi tuần.
+@124 word-form
+Q: The City of Doyle's new downtown parking ------- have been met with opposition by residents and visitors.
+O: restricts | restricted | restrictions | restricting
+E: Cần danh từ số nhiều làm chủ ngữ cho "have been met" → parking restrictions (các quy định hạn chế đỗ xe).
+V: Các quy định hạn chế đỗ xe mới ở trung tâm thành phố Doyle đã vấp phải sự phản đối của cư dân và du khách.
+@125 vocab-in-context
+Q: The plumbing position requires extensive training, even for those who studied ------- in technical school.
+O: diligently | scientifically | objectively | decidedly
+E: "studied diligently" = học chăm chỉ.
+V: Vị trí thợ ống nước đòi hỏi đào tạo nhiều, kể cả với những người đã học chăm chỉ ở trường kỹ thuật.
+@126 word-form
+Q: With its fixed price -------, Omega Cellular guarantees no phone bill increases for three years.
+O: assurance | assuredly | assuring | assures
+E: Sau "its fixed price" cần danh từ (danh từ ghép) → price assurance (cam kết giá).
+V: Với cam kết giữ giá cố định, Omega Cellular đảm bảo không tăng cước điện thoại trong ba năm.
+@127 vocab-in-context
+Q: As chief analytics officer, Mr. Ko has worked at Lochston Ltd. with great ------- for more than twenty years.
+O: deduction | duplication | declaration | dedication
+E: "with great dedication" = rất tận tụy.
+V: Với vai trò giám đốc phân tích, ông Ko đã làm việc rất tận tụy tại Lochston hơn hai mươi năm.
+@128 conjunctions
+Q: Milltown Hospital's cafeteria serves lunch seven days a week ------- only on weekdays.
+O: up to | as though | each time | rather than
+E: "rather than" = thay vì; đối lập "seven days a week" với "only on weekdays".
+V: Căng tin bệnh viện Milltown phục vụ bữa trưa cả bảy ngày trong tuần thay vì chỉ các ngày thường.
+@129 vocab-in-context
+Q: The store's entire inventory of lumber comes from a nearby ------- supplier.
+O: financial | promotional | chemical | commercial
+E: "commercial supplier" = nhà cung cấp thương mại (bán gỗ). Các lựa chọn khác không hợp với gỗ xẻ.
+V: Toàn bộ gỗ xẻ trong kho của cửa hàng đến từ một nhà cung cấp thương mại gần đó.
+@130 word-form
+Q: For a $95 ------- fee, our mechanics will determine what repairs are needed.
+O: diagnosed | diagnostic | diagnosable | diagnose
+E: Trước danh từ "fee" cần tính từ; "diagnostic fee" = phí chẩn đoán (kiểm tra).
+V: Với phí kiểm tra 95 đô la, thợ máy của chúng tôi sẽ xác định cần sửa chữa những gì.

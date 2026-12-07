@@ -1,12 +1,20 @@
-// Câu hỏi ngữ pháp kiểu TOEIC Part 5 (soạn mới, không chép từ đề thật).
-// Thêm câu: thêm object vào `questions` của chủ điểm. `answer` là chỉ số đáp án đúng (0–3).
+// Câu hỏi ngữ pháp kiểu TOEIC Part 5.
+// - Câu soạn riêng: thêm object vào `questions` của chủ điểm. `answer` là chỉ số đáp án đúng (0–3).
+// - Câu từ đề thật: src/data/exam-part5.json (gộp vào chủ điểm theo `topicId`, có `source`).
+// - Bản dịch tiếng Việt của câu soạn riêng: src/data/grammar-vi.json (khoá = câu tiếng Anh).
+import EXAM from './exam-part5.json';
+import VI from './grammar-vi.json';
 
 export type Question = {
   q: string; // dùng "-------" cho chỗ trống
   options: [string, string, string, string];
   answer: 0 | 1 | 2 | 3;
   explain: string;
+  vi?: string; // bản dịch cả câu (đã điền đáp án đúng)
+  source?: string; // vd "ETS 2026 · Test 1 · câu 101"
 };
+
+type ExamQuestion = Question & { topicId: string };
 
 export type GrammarTopic = {
   id: string;
@@ -312,7 +320,15 @@ const EXTRA: Record<string, Question[]> = {
     { q: 'Our sales team ------- its quarterly target two weeks early.', options: ['achieved', 'arrived', 'reached out', 'got up'], answer: 0, explain: 'achieve a target = đạt chỉ tiêu.' },
   ],
 };
-for (const t of GRAMMAR) t.questions.push(...(EXTRA[t.id] ?? []));
+const EXAM_BY_TOPIC: Record<string, Question[]> = {};
+for (const { topicId, ...q } of EXAM as ExamQuestion[]) (EXAM_BY_TOPIC[topicId] ??= []).push(q);
+const VI_MAP = VI as Record<string, string>;
+
+// Thứ tự gộp giữ nguyên chỉ số câu cũ (khoá `${topic}#${i}` đang lưu trong danh sách câu sai)
+for (const t of GRAMMAR) {
+  t.questions.push(...(EXTRA[t.id] ?? []), ...(EXAM_BY_TOPIC[t.id] ?? []));
+  for (const q of t.questions) q.vi ??= VI_MAP[q.q];
+}
 
 export const ALL_QUESTIONS = GRAMMAR.flatMap((t) => t.questions.map((q, i) => ({ ...q, topicId: t.id, key: `${t.id}#${i}` })));
 
@@ -320,3 +336,4 @@ export type QuestionWithKey = (typeof ALL_QUESTIONS)[number];
 export const QMAP: Record<string, QuestionWithKey> = Object.fromEntries(ALL_QUESTIONS.map((q) => [q.key, q]));
 export const TOPIC_NAME: Record<string, string> = Object.fromEntries(GRAMMAR.map((t) => [t.id, t.name]));
 export const LETTERS = ['A', 'B', 'C', 'D'];
+export const EXAM_COUNT = ALL_QUESTIONS.filter((q) => q.source).length;

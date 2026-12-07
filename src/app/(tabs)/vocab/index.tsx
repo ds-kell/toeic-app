@@ -20,6 +20,7 @@ export default function VocabHome() {
     (t) => !q || `${t.vi} ${t.en}`.toLowerCase().includes(q.trim().toLowerCase()),
   );
   const cards = Object.values(state.cards);
+  const seenWords = WORDS.filter((w) => state.cards[w.id]).length;
   const mature = cards.filter(isMature).length;
   const modeColor: Record<VocabMode, string> = { meaning: c.primary, reverse: c.purple, listen: c.good, spell: c.fire };
 
@@ -30,9 +31,9 @@ export default function VocabHome() {
         <Card style={{ gap: space.sm }}>
           <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-end' }}>
             <View>
-              <T kind="sub">600 từ TOEIC</T>
+              <T kind="sub">Từ vựng TOEIC</T>
               <T kind="title">
-                {Math.min(cards.length, WORDS.length)}
+                {seenWords}
                 <T kind="h2" color={c.sub}>
                   {' '}
                   / {WORDS.length} đã gặp
@@ -41,7 +42,7 @@ export default function VocabHome() {
             </View>
             <Pill label={`${mature} đã thuộc`} color={c.good} bg={c.goodSoft} />
           </View>
-          <Progress value={cards.length / WORDS.length} color={c.good} />
+          <Progress value={seenWords / WORDS.length} color={c.good} />
         </Card>
 
         <SectionTitle>Chế độ luyện</SectionTitle>

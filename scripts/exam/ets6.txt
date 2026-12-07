@@ -1,0 +1,152 @@
+#SOURCE ETS 2026 · Test 6
+#KEY CABBDADABDCACDADBCBDBBAADDBCCD
+@101 vocab-in-context
+Q: On Saturday, the Edbridge Orchestra will ------- a new work by local composer Nina Borstein.
+O: make | operate | perform | fulfill
+E: Dàn nhạc "biểu diễn" một tác phẩm → perform.
+V: Thứ Bảy này, dàn nhạc Edbridge sẽ biểu diễn một tác phẩm mới của nhà soạn nhạc địa phương Nina Borstein.
+@102 word-form
+Q: It is important to be especially ------- when in the company of new clients.
+O: polite | politely | politest | politeness
+E: Sau "be" (và trạng từ "especially") cần tính từ → polite.
+V: Điều quan trọng là phải đặc biệt lịch sự khi ở cùng khách hàng mới.
+@103 pronouns
+Q: Although Ms. Endou was not chosen for an award, ------- achievements were praised.
+O: she | her | hers | herself
+E: Trước danh từ "achievements" cần tính từ sở hữu → her.
+V: Dù bà Endou không được chọn trao giải, những thành tích của bà vẫn được khen ngợi.
+@104 vocab-in-context
+Q: At the end of the year, organizations face pressure to achieve their financial -------.
+O: procedure | goals | season | bills
+E: "achieve financial goals" = đạt mục tiêu tài chính.
+V: Vào cuối năm, các tổ chức chịu áp lực phải đạt được mục tiêu tài chính.
+@105 vocab-in-context
+Q: Online ordering is ------- on Naito Café's Web site.
+O: called | printed | capable | available
+E: "be available on" = có sẵn trên.
+V: Có thể đặt hàng trực tuyến trên trang web của quán Naito.
+@106 prepositions
+Q: Mayor Park plans to meet with his campaign staff ------- the televised debate.
+O: following | beside | from | under
+E: "following + sự kiện" = sau.
+V: Thị trưởng Park dự định gặp đội ngũ vận động tranh cử sau buổi tranh luận trên truyền hình.
+@107 word-form
+Q: Mr. Suh has requested that a more ------- copy machine be purchased for the finance department.
+O: reliably | relying | relied | reliable
+E: Sau "a more" và trước danh từ "copy machine" cần tính từ → reliable.
+V: Ông Suh đã đề nghị mua một máy photocopy đáng tin cậy hơn cho phòng tài chính.
+@108 word-form
+Q: Mr. Aponte's photograph of the autumn foliage will be featured on the front ------- of Outward Expansion Magazine.
+O: cover | coverage | covered | coverable
+E: "front cover" = trang bìa.
+V: Bức ảnh lá mùa thu của ông Aponte sẽ xuất hiện trên trang bìa tạp chí Outward Expansion.
+@109 prepositions
+Q: Handi Office Supplies' new desk organizers serve ------- practical and stylish additions to any office workstation.
+O: of | as | out | until
+E: "serve as" = đóng vai trò là.
+V: Các khay sắp xếp bàn làm việc mới của Handi Office Supplies là món bổ sung vừa tiện dụng vừa đẹp cho mọi bàn làm việc.
+@110 quantifiers
+Q: The efficient redesign of the airline terminal led to ------- flight delays.
+O: friendlier | accurate | previous | fewer
+E: Thiết kế lại hiệu quả → "ít" chuyến bay trễ hơn; "fewer" đi với danh từ đếm được số nhiều.
+V: Việc thiết kế lại nhà ga hiệu quả đã giúp giảm số chuyến bay bị trễ.
+@111 word-form
+Q: Mr. Ogbu's editor appreciated his ability to approach the subject matter -------.
+O: objects | objectivity | objectively | objected
+E: Bổ nghĩa cho động từ "approach" cần trạng từ → objectively (một cách khách quan).
+V: Biên tập viên của ông Ogbu đánh giá cao khả năng tiếp cận chủ đề một cách khách quan của ông.
+@112 conjunctions
+Q: Mr. Nakayama was named Employee of the Year, ------- being new to the company.
+O: despite | unless | prior to | whether
+E: Nhượng bộ, theo sau là V-ing → despite.
+V: Ông Nakayama được bầu là Nhân viên của năm dù mới vào công ty.
+@113 comparison
+Q: For the ------- selection of premium paints and art-making supplies anywhere, visit your nearest Painters' Best store.
+O: widen | widening | widest | widely
+E: "the ... anywhere" → so sánh nhất → widest.
+V: Để có lựa chọn sơn cao cấp và dụng cụ mỹ thuật phong phú nhất, hãy đến cửa hàng Painters' Best gần nhất.
+@114 vocab-in-context
+Q: The Stallmain Corporation's latest survey was intended to ------- employee satisfaction in several key categories.
+O: overcome | prolong | deserve | determine
+E: Khảo sát nhằm "xác định" mức độ hài lòng → determine.
+V: Khảo sát mới nhất của tập đoàn Stallmain nhằm xác định mức độ hài lòng của nhân viên ở một số hạng mục chính.
+@115 word-form
+Q: Garza's Restaurant is ------- decorated with paintings and photographs of southern Mexico.
+O: elaborately | elaborating | elaborates | elaboration
+E: Bổ nghĩa cho phân từ "decorated" cần trạng từ → elaborately (công phu).
+V: Nhà hàng Garza được trang trí công phu bằng tranh và ảnh về miền nam Mexico.
+@116 word-form
+Q: Mr. Brighton's first ------- at Glynn Engineering was in the materials testing group.
+O: assign | assigned | assigning | assignment
+E: Sau "Mr. Brighton's first" cần danh từ → assignment (nhiệm vụ được giao).
+V: Nhiệm vụ đầu tiên của ông Brighton tại Glynn Engineering là ở nhóm kiểm định vật liệu.
+@117 vocab-in-context
+Q: The installation of new benches throughout Haverford Park will cost ------- €5,000.
+O: briefly | roughly | correctly | generously
+E: "roughly + con số" = khoảng chừng.
+V: Việc lắp đặt ghế dài mới khắp công viên Haverford sẽ tốn khoảng 5.000 euro.
+@118 pronouns
+Q: ------- who is unable to attend the quarterly stakeholder meeting is welcome to appoint a representative.
+O: Such | Whichever | Anyone | Those
+E: "Anyone who + động từ số ít (is)" = bất kỳ ai. "Those" cần động từ số nhiều.
+V: Bất kỳ ai không thể dự cuộc họp cổ đông hằng quý đều có thể cử người đại diện.
+@119 tenses
+Q: Singer Maria Stanley ------- today that she is scheduling a world tour.
+O: reveal | revealed | to reveal | revealing
+E: Câu thiếu động từ chính; việc tiết lộ đã xảy ra hôm nay → revealed.
+V: Hôm nay ca sĩ Maria Stanley đã tiết lộ cô đang lên lịch cho một chuyến lưu diễn thế giới.
+@120 word-form
+Q: Biographer Amber Bowen has been recognized for her distinctive writing -------.
+O: styleless | styled | stylish | style
+E: Sau tính từ "distinctive writing" cần danh từ → writing style (văn phong).
+V: Nhà viết tiểu sử Amber Bowen được công nhận nhờ văn phong đặc sắc.
+@121 vocab-in-context
+Q: The award-winning stationery created by the artists at Paperi Designs is of ------- quality.
+O: comfortable | exceptional | hospitable | ambitious
+E: "of exceptional quality" = có chất lượng vượt trội.
+V: Văn phòng phẩm từng đoạt giải do các nghệ sĩ của Paperi Designs tạo ra có chất lượng vượt trội.
+@122 quantifiers
+Q: During the past quarter, ------- all of Renafy Technology's sales came from one region.
+O: between | nearly | somewhat | next to
+E: "nearly all" = gần như tất cả.
+V: Trong quý vừa qua, gần như toàn bộ doanh số của Renafy Technology đến từ một khu vực.
+@123 vocab-in-context
+Q: Commercial property insurance covers the ------- associated with repairing or rebuilding a business property after certain events.
+O: expenses | symptoms | challenges | opportunities
+E: Bảo hiểm chi trả "chi phí" sửa chữa → expenses.
+V: Bảo hiểm tài sản thương mại chi trả các chi phí sửa chữa hoặc xây lại cơ sở kinh doanh sau một số sự cố nhất định.
+@124 vocab-in-context
+Q: The first-aid class usually fills up quickly, so prompt ------- is recommended.
+O: registration | detection | information | certification
+E: Lớp nhanh đầy → nên "đăng ký" sớm.
+V: Lớp sơ cứu thường nhanh kín chỗ, vì vậy nên đăng ký sớm.
+@125 vocab-in-context
+Q: Manufacturing all its products in-house allows Long Bridge Steel Corp. to ------- every aspect of the production process.
+O: expect | impress | remain | control
+E: Tự sản xuất → "kiểm soát" mọi khâu.
+V: Tự sản xuất toàn bộ sản phẩm giúp Long Bridge Steel kiểm soát mọi khía cạnh của quy trình sản xuất.
+@126 conjunctions
+Q: ------- its use on home-cooking shows, consumer demand for Silvershine Cookware has doubled.
+O: Moreover | For example | Even though | Because of
+E: Chỉ nguyên nhân, theo sau là cụm danh từ → Because of.
+V: Nhờ được dùng trong các chương trình nấu ăn tại gia, nhu cầu với dụng cụ nấu Silvershine đã tăng gấp đôi.
+@127 word-form
+Q: Artists at Cavin Graphics work ------- with clients through all stages of the design process to ensure satisfaction.
+O: collaborative | collaboratively | collaborates | collaborators
+E: Bổ nghĩa cho động từ "work" cần trạng từ → collaboratively.
+V: Các họa sĩ của Cavin Graphics phối hợp chặt chẽ với khách hàng ở mọi giai đoạn thiết kế để đảm bảo sự hài lòng.
+@128 passive
+Q: Brile Construction's contract for the mall development project has finally been ------- by the city supervisor.
+O: verifying | verifiably | verified | verification
+E: "has been + V3" (bị động, có "by") → verified.
+V: Hợp đồng dự án trung tâm thương mại của Brile Construction cuối cùng đã được giám sát viên thành phố xác nhận.
+@129 quantifiers
+Q: ------- 4,000 Urivac trash removal systems are in use in the eastern region.
+O: Always | Quite | Almost | Closely
+E: "almost + con số" = gần.
+V: Gần 4.000 hệ thống xử lý rác Urivac đang được sử dụng ở khu vực phía đông.
+@130 conjunctions
+Q: The conference schedule will be posted online ------- mailed to attendees.
+O: in order that | as soon as | in case | rather than
+E: "A rather than B" = A thay vì B; nối hai phân từ posted / mailed.
+V: Lịch hội nghị sẽ được đăng trực tuyến thay vì gửi qua bưu điện cho người tham dự.

@@ -71,7 +71,7 @@ export default function EntryScreen() {
         {toeic ? (
           <Card tone="good" style={{ gap: 4 }}>
             <T kind="h2" color={c.good}>
-              Thuộc 600 từ TOEIC · {TOPIC_VI[toeic.topic]}
+              Từ vựng TOEIC · {TOPIC_VI[toeic.topic]}
             </T>
             <T>{toeic.vi}</T>
             {toeic.ex ? <T kind="sub" style={{ fontStyle: 'italic' }}>{toeic.ex}</T> : null}

@@ -178,8 +178,18 @@ export default function Settings() {
             icon="trash"
             iconColor={c.bad}
             title="Xoá toàn bộ tiến độ"
-            subtitle="Không thể hoàn tác"
-            onPress={() => confirm('Xoá toàn bộ tiến độ?', 'Mọi thẻ đã học, XP, streak và lịch sử thi thử sẽ bị xoá vĩnh viễn.', 'Xoá hết', resetAll)}
+            subtitle="Trở về như lúc mới cài, không thể hoàn tác"
+            onPress={() =>
+              confirm(
+                'Xoá toàn bộ tiến độ?',
+                'App sẽ trở về như lúc mới cài: xoá mọi từ đã học, XP, streak, câu sai, lịch sử thi thử, sổ tay từ và cài đặt. Không thể hoàn tác.',
+                'Xoá hết',
+                () => {
+                  applyReminder(false, s.reminder.hour, s.reminder.minute).catch(() => {});
+                  resetAll();
+                },
+              )
+            }
           />
         </Card>
         {busy ? <T kind="sub" center>Đang chuẩn bị file…</T> : null}
@@ -188,7 +198,7 @@ export default function Settings() {
         <Card style={{ gap: 6 }}>
           <T kind="sub">Từ vựng: toeic-600-words-dataset (nội dung của TFLAT) — chỉ dùng cá nhân.</T>
           <T kind="sub">Từ điển: english-vietnamese-dictionary (Skypedia, minhqnd, Wiktionary…), giấy phép CC BY-SA 4.0.</T>
-          <T kind="sub">Câu hỏi ngữ pháp: soạn riêng cho app.</T>
+          <T kind="sub">Câu hỏi ngữ pháp: soạn riêng cho app, cùng câu Part 5 từ sách ETS 2026 và đề luyện Ms Hoa TOEIC — chỉ dùng cá nhân.</T>
         </Card>
       </Screen>
     </>

@@ -1,0 +1,117 @@
+# Từ vựng lấy từ đáp án đúng của câu đề thật (scripts/exam/*.txt). Mỗi dòng:
+# dạng-trong-đề | từ gốc | từ loại | nghĩa tiếng Việt | IPA (tuỳ chọn, khi từ điển không có)
+# Câu ví dụ + bản dịch lấy tự động từ câu đề có đáp án = dạng-trong-đề.
+spread|spread|n|sự lây lan, sự lan rộng
+certainty|certainty|n|sự chắc chắn
+guarantee|guarantee|n|sự bảo đảm, cam kết
+technician|technician|n|kỹ thuật viên
+organization|organization|n|tổ chức
+response|response|n|sự phản hồi; in response to: để đáp lại
+harbor|harbor|n|bến cảng
+expenses|expense|n|chi phí, khoản chi
+registration|registration|n|sự đăng ký
+lack|lack|n|sự thiếu hụt
+maximum|maximum|n|mức tối đa
+addition|addition|n|sự bổ sung, phần thêm vào
+proposal|proposal|n|đề xuất, đề nghị
+knowledge|knowledge|n|kiến thức, hiểu biết
+reminder|reminder|n|lời nhắc, thông báo nhắc
+expansion|expansion|n|sự mở rộng
+analysis|analysis|n|sự phân tích
+advances|advance|n|sự tiến bộ
+array|array|n|một loạt, một dãy
+trace|trace|n|dấu vết
+productivity|productivity|n|năng suất
+restrictions|restriction|n|sự hạn chế, quy định hạn chế
+supplier|supplier|n|nhà cung cấp
+auditions|audition|n|buổi thử vai
+inquiries|inquiry|n|câu hỏi, yêu cầu thông tin
+affiliation|affiliation|n|sự liên kết, hợp tác
+weakness|weakness|n|sự yếu kém, điểm yếu
+intention|intention|n|ý định
+entrance|entrance|n|lối vào
+acquisition|acquisition|n|sự mua lại, thâu tóm
+partnerships|partnership|n|quan hệ đối tác
+imitations|imitation|n|hàng nhái, sự bắt chước
+employment|employment|n|việc làm
+growth|growth|n|sự tăng trưởng
+production|production|n|sự sản xuất
+absorb|absorb|v|hấp thụ
+commence|commence|v|bắt đầu
+familiarize|familiarize|v|làm quen (familiarize oneself with)
+instruct|instruct|v|hướng dẫn, chỉ thị
+rank|rank|v|xếp hạng
+soar|soar|v|tăng vọt
+neglected|neglect|v|sao nhãng, bỏ quên không làm
+reschedule|reschedule|v|dời lịch, sắp xếp lại lịch|/ˌriːˈskedʒuːl/
+breached|breach|v|vi phạm (luật, hợp đồng)
+pertaining|pertain|v|liên quan (pertain to)
+promoted|promote|v|thăng chức; quảng bá
+experiencing|experience|v|trải qua, gặp phải
+host|host|v|tổ chức (sự kiện), làm chủ nhà
+calculate|calculate|v|tính toán
+seeking|seek|v|tìm kiếm
+compensate|compensate|v|bù đắp (compensate for)
+distinguish|distinguish|v|phân biệt, làm khác biệt
+determine|determine|v|xác định, quyết định
+notify|notify|v|thông báo cho
+cooperative|cooperative|adj|hợp tác
+commercial|commercial|adj|thương mại
+relieved|relieved|adj|nhẹ nhõm, yên tâm
+unforeseen|unforeseen|adj|không lường trước, bất ngờ
+profitable|profitable|adj|có lãi, sinh lợi
+primary|primary|adj|chính, chủ yếu
+impartial|impartial|adj|khách quan, công bằng
+exceptional|exceptional|adj|xuất sắc, vượt trội
+favorable|favorable|adj|thuận lợi, tích cực
+permanent|permanent|adj|thường trực, lâu dài
+rigorous|rigorous|adj|nghiêm ngặt, kỹ lưỡng
+minor|minor|adj|nhỏ, không đáng kể
+fashionable|fashionable|adj|hợp thời trang
+convincing|convincing|adj|thuyết phục
+unfavorable|unfavorable|adj|không thuận lợi|/ʌnˈfeɪvərəbl/
+confident|confident|adj|tự tin, tin chắc
+absolute|absolute|adj|tuyệt đối
+lively|lively|adj|sôi nổi, sinh động
+diagnostic|diagnostic|adj|(thuộc) chẩn đoán, kiểm tra
+qualified|qualified|adj|đủ trình độ, đủ năng lực
+acceptable|acceptable|adj|chấp nhận được
+former|former|adj|cũ, trước đây
+satisfactory|satisfactory|adj|thỏa đáng, đạt yêu cầu
+sustainable|sustainable|adj|bền vững
+preferred|preferred|adj|được ưu tiên, ưa chuộng hơn
+constructive|constructive|adj|mang tính xây dựng
+reliable|reliable|adj|đáng tin cậy
+diverse|diverse|adj|đa dạng
+personable|personable|adj|dễ mến, ưa nhìn
+magnetic|magnetic|adj|có từ tính, nam châm
+engaged|engaged|adj|chú tâm, cuốn hút; bận
+noticeable|noticeable|adj|đáng kể, dễ nhận thấy
+coordinated|coordinated|adj|phối hợp nhịp nhàng|/koʊˈɔːrdɪneɪtɪd/
+necessary|necessary|adj|cần thiết
+precisely|precisely|adv|chính xác
+actively|actively|adv|tích cực, chủ động
+diligently|diligently|adv|chăm chỉ, cần mẫn
+abruptly|abruptly|adv|đột ngột
+unseasonably|unseasonably|adv|bất thường so với mùa
+consistently|consistently|adv|liên tục, nhất quán
+hastily|hastily|adv|vội vàng
+previously|previously|adv|trước đây
+regrettably|regrettably|adv|đáng tiếc là
+widely|widely|adv|rộng rãi
+roughly|roughly|adv|khoảng chừng
+elsewhere|elsewhere|adv|ở nơi khác
+favorably|favorably|adv|một cách tích cực, thuận lợi|/ˈfeɪvərəbli/
+financially|financially|adv|về mặt tài chính
+notably|notably|adv|đáng chú ý là
+specifically|specifically|adv|đặc biệt, cụ thể là
+collaboratively|collaboratively|adv|một cách hợp tác|/kəˈlæbərətɪvli/
+shortly|shortly|adv|sớm, chẳng bao lâu nữa
+objectively|objectively|adv|một cách khách quan
+elaborately|elaborately|adv|công phu, tỉ mỉ
+enthusiastically|enthusiastically|adv|nhiệt tình, hào hứng
+effectively|effectively|adv|coi như là; một cách hiệu quả
+continuously|continuously|adv|liên tục
+persistently|persistently|adv|bền bỉ, kiên trì
+centrally|centrally|adv|ở trung tâm (centrally located)
+suitably|suitably|adv|phù hợp, thích hợp

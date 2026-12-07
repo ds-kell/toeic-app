@@ -1,0 +1,152 @@
+#SOURCE ETS 2026 · Test 7
+#KEY ABBADDABABADCDBACDCCDBAABCDDAB
+@101 pronouns
+Q: After Ms. Takido finishes ------- presentation, the audience will be permitted to ask questions.
+O: her | she | hers | herself
+E: Trước danh từ "presentation" cần tính từ sở hữu → her.
+V: Sau khi bà Takido kết thúc bài thuyết trình, khán giả sẽ được đặt câu hỏi.
+@102 vocab-in-context
+Q: Mike's Café offers a free ------- with every meal on Tuesdays from 11 A.M. to 7 P.M.
+O: table | drink | price | menu
+E: Quán tặng "đồ uống" miễn phí kèm bữa ăn → drink.
+V: Quán Mike's tặng một đồ uống miễn phí kèm mỗi bữa ăn vào thứ Ba từ 11 giờ sáng đến 7 giờ tối.
+@103 verb-forms
+Q: Mr. Ozawa generally prefers ------- to work by train instead of by car.
+O: commute | to commute | having commuted | is commuting
+E: "prefer to V" = thích làm gì hơn.
+V: Ông Ozawa thường thích đi làm bằng tàu hỏa hơn là bằng ô tô.
+@104 conjunctions
+Q: ------- the new branch office was understaffed, more workers were hired.
+O: Because | Having | Usually | Following
+E: Hai mệnh đề, vế đầu là nguyên nhân → Because.
+V: Vì văn phòng chi nhánh mới thiếu người nên đã tuyển thêm nhân viên.
+@105 word-form
+Q: Dumbbells, also known as free weights, are ------- for keeping fit at home.
+O: use | using | to use | useful
+E: Sau "are" cần tính từ → useful (hữu ích).
+V: Tạ tay, còn gọi là tạ tự do, rất hữu ích để giữ dáng tại nhà.
+@106 vocab-in-context
+Q: The scheduled completion date was September 4, but the job was ------- finished two weeks ahead of schedule.
+O: additionally | rarely | extremely | actually
+E: Đối lập với dự kiến: "but ... actually" = nhưng thực tế.
+V: Ngày hoàn thành theo kế hoạch là 4 tháng 9, nhưng thực tế công việc đã xong sớm hai tuần.
+@107 word-form
+Q: Please click on the ------- below to subscribe to our monthly newsletter.
+O: link | linker | linking | linkage
+E: Sau "the" cần danh từ; "click on the link" = bấm vào đường liên kết.
+V: Vui lòng bấm vào đường liên kết bên dưới để đăng ký nhận bản tin hằng tháng.
+@108 vocab-in-context
+Q: Candidates for the entry-level marketing position need to have a ------- understanding of consumer behavior.
+O: proud | basic | short | considerate
+E: Vị trí mới vào nghề → hiểu biết "cơ bản" (basic).
+V: Ứng viên cho vị trí tiếp thị mới vào nghề cần có hiểu biết cơ bản về hành vi người tiêu dùng.
+@109 word-form
+Q: Ms. Person was able to respond ------- to government leaders about their concerns regarding the funding plan.
+O: directly | direct | directions | directed
+E: Bổ nghĩa cho động từ "respond" cần trạng từ → directly.
+V: Bà Person đã có thể trả lời trực tiếp các lãnh đạo chính phủ về mối lo ngại của họ đối với kế hoạch tài trợ.
+@110 prepositions
+Q: Leigh Ainsley, the featured soloist in tonight's performance, began taking violin lessons ------- the age of five.
+O: on | at | with | along
+E: Cụm cố định "at the age of" = ở tuổi.
+V: Leigh Ainsley, nghệ sĩ độc tấu chính trong buổi diễn tối nay, bắt đầu học violin từ năm 5 tuổi.
+@111 pronouns
+Q: From among the seven candidates for the management position, the hiring committee must choose only -------.
+O: one | either | such | other
+E: Chọn "một" người trong bảy → one. "either" chỉ dùng cho hai.
+V: Trong bảy ứng viên cho vị trí quản lý, hội đồng tuyển dụng chỉ được chọn một người.
+@112 vocab-in-context
+Q: GT International Foods sells unique products that are difficult to find -------.
+O: aside | instead | likewise | elsewhere
+E: "difficult to find elsewhere" = khó tìm ở nơi khác.
+V: GT International Foods bán những sản phẩm độc đáo khó tìm ở nơi khác.
+@113 conjunctions
+Q: Contact the hotel's main office ------- you wish to receive daily linen service.
+O: moreover | besides | if | also
+E: Nối mệnh đề điều kiện → if.
+V: Hãy liên hệ văn phòng chính của khách sạn nếu bạn muốn được thay khăn trải giường hằng ngày.
+@114 vocab-in-context
+Q: Please ------- yourself with the company's tuition-reimbursement policy before enrolling in any classes.
+O: organize | identify | consider | familiarize
+E: "familiarize oneself with" = làm quen, tìm hiểu kỹ.
+V: Vui lòng tìm hiểu kỹ chính sách hoàn học phí của công ty trước khi đăng ký bất kỳ lớp học nào.
+@115 word-form
+Q: The proposed purchase agreement is ------- being evaluated by officials at Corlan Tech.
+O: active | actively | activity | activate
+E: Bổ nghĩa cho "being evaluated" cần trạng từ → actively.
+V: Thỏa thuận mua bán được đề xuất đang được các lãnh đạo Corlan Tech tích cực đánh giá.
+@116 vocab-in-context
+Q: Another ------- option for getting to the airport will be available once the subway station at the international terminal is completed.
+O: convenient | receptive | fortunate | traditional
+E: "convenient option" = lựa chọn thuận tiện.
+V: Sẽ có thêm một lựa chọn thuận tiện để đến sân bay khi ga tàu điện ngầm ở nhà ga quốc tế hoàn thành.
+@117 passive
+Q: Given the forecast for rain on Saturday, the ceremony ------- indoors at the Raheen Gallery.
+O: is held | was held | will be held | had been held
+E: Buổi lễ "được tổ chức" (bị động); thứ Bảy sắp tới → will be held.
+V: Vì dự báo có mưa vào thứ Bảy, buổi lễ sẽ được tổ chức trong nhà tại phòng trưng bày Raheen.
+@118 prepositions
+Q: As Mr. Rzayev requested, the extra wood pallets have been stacked ------- the old warehouse.
+O: between | across | over | behind
+E: Chỉ vị trí so với một tòa nhà → behind (phía sau). "between" cần hai đối tượng.
+V: Theo yêu cầu của ông Rzayev, các pa-lét gỗ dư đã được xếp chồng phía sau nhà kho cũ.
+@119 word-form
+Q: Professor McNamara has published books on a ------- range of topics.
+O: diversion | diversely | diverse | diversify
+E: Giữa "a" và danh từ "range" cần tính từ → diverse.
+V: Giáo sư McNamara đã xuất bản sách về nhiều chủ đề đa dạng.
+@120 vocab-in-context
+Q: A ------- of clearly defined milestones was likely why the software development project failed.
+O: consent | break | lack | complex
+E: "a lack of" = sự thiếu.
+V: Việc thiếu các mốc tiến độ rõ ràng có lẽ là lý do dự án phát triển phần mềm thất bại.
+@121 word-form
+Q: Rosemont Department Store employees are said to be very well-informed, ------- and responsive.
+O: person | personably | personify | personable
+E: Liệt kê các tính từ sau "be" → personable (dễ mến).
+V: Nhân viên cửa hàng bách hóa Rosemont được cho là rất am hiểu, dễ mến và nhanh nhạy.
+@122 vocab-in-context
+Q: The security officer at the front gate will ------- delivery drivers as to where to drop off packages.
+O: invite | instruct | provide | present
+E: "instruct sb as to where ..." = hướng dẫn ai về việc ở đâu.
+V: Nhân viên bảo vệ ở cổng trước sẽ hướng dẫn tài xế giao hàng nơi để gói hàng.
+@123 conjunctions
+Q: ------- some tickets to the concert are still available, all the best seats have already been taken.
+O: Although | Except | Notice | After
+E: Hai mệnh đề đối lập → Although.
+V: Dù vẫn còn một số vé cho buổi hòa nhạc, tất cả chỗ ngồi đẹp nhất đã hết.
+@124 conjunctions
+Q: Visitors must park in the designated parking area ------- risk having their vehicle towed.
+O: or | but | yet | and
+E: "or" = nếu không thì.
+V: Khách phải đỗ xe ở khu vực quy định, nếu không xe có thể bị kéo đi.
+@125 word-form
+Q: When Ms. Liu was hired, the ------- was to train her to work in the chemistry lab.
+O: intend | intention | intended | intentional
+E: Sau "the" làm chủ ngữ cần danh từ → intention (ý định).
+V: Khi bà Liu được tuyển, dự định là đào tạo bà làm việc trong phòng thí nghiệm hóa học.
+@126 vocab-in-context
+Q: A ------- effect of increased tourism in our city has been rapid growth in the number of hospitality-related jobs.
+O: tentative | negotiable | favorable | perceptive
+E: Tăng việc làm là tác động "tích cực" → favorable.
+V: Một tác động tích cực của việc du lịch tăng trưởng ở thành phố chúng tôi là số việc làm ngành dịch vụ lưu trú tăng nhanh.
+@127 conjunctions
+Q: The new payroll system will send an e-mail to employees ------- a manager edits their time sheet.
+O: now that | or else | despite | whenever
+E: "whenever" = bất cứ khi nào.
+V: Hệ thống tính lương mới sẽ gửi e-mail cho nhân viên mỗi khi quản lý chỉnh sửa bảng chấm công của họ.
+@128 conjunctions
+Q: The order of the speakers has been changed ------- Mr. Chen arrives late.
+O: so | as of | during | in case
+E: "in case" = phòng khi.
+V: Thứ tự diễn giả đã được thay đổi phòng khi ông Chen đến muộn.
+@129 vocab-in-context
+Q: Even though the fuel container can hold up to a ------- of ten liters, the manufacturer recommends putting in only nine.
+O: maximum | potential | greatness | collection
+E: "up to a maximum of" = tối đa là.
+V: Dù bình nhiên liệu chứa được tối đa 10 lít, nhà sản xuất khuyên chỉ đổ 9 lít.
+@130 tenses
+Q: Ever since the Unicycle Café opened for business last May, it ------- weekly live music events.
+O: to have hosted | has been hosting | was hosted | will be hosting
+E: "Ever since + mốc quá khứ" → hiện tại hoàn thành (tiếp diễn) → has been hosting.
+V: Kể từ khi khai trương vào tháng 5 năm ngoái, quán Unicycle đã liên tục tổ chức các buổi nhạc sống hằng tuần.

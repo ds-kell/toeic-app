@@ -11,8 +11,8 @@ App học TOEIC miễn phí cho **iPhone/iPad và Android**. Chạy offline hoà
 
 ## Tính năng
 
-- **Từ vựng:** 615 từ TOEIC, 50 chủ đề. Flashcard lật 3D, ôn lặp lại ngắt quãng (SM-2 như Anki), 4 kiểu luyện: chọn nghĩa, chọn từ, nghe chọn từ, gõ chính tả.
-- **Ngữ pháp Part 5:** 12 chủ điểm, 124 câu, giải thích tiếng Việt. Ôn lại câu sai, **thi thử 30 câu / 15 phút**, phân tích kết quả theo chủ điểm.
+- **Từ vựng:** 722 từ TOEIC, 54 chủ đề (107 từ lấy từ đề thật 2026, kèm câu ví dụ trong đề). Flashcard lật 3D, ôn lặp lại ngắt quãng (SM-2 như Anki), 4 kiểu luyện: chọn nghĩa, chọn từ, nghe chọn từ, gõ chính tả.
+- **Ngữ pháp Part 5:** 12 chủ điểm, 464 câu (340 câu trích từ đề thật ETS 2026 và Ms Hoa), giải thích và bản dịch tiếng Việt, chạm vào từ bất kỳ để tra nghĩa. Ôn lại câu sai, **thi thử 30 câu / 15 phút**, phân tích kết quả theo chủ điểm.
 - **Từ điển Anh – Việt offline:** hơn 106.000 mục, tra 2 chiều, lưu từ vào "Sổ tay" để ôn.
 - **Động lực học:** XP, level, streak, mục tiêu ngày, heatmap 12 tuần, 12 huy hiệu.
 - **Nhắc học hằng ngày:** thông báo local, không cần server.
@@ -181,7 +181,8 @@ scripts/                 Build Android/iOS, đặt version, sinh dữ liệu + i
 |---|---|---|
 | `src/data/toeic600.json` | [toeic-600-words-dataset](https://github.com/tranngocminhhieu/toeic-600-words-dataset). Không ghi license, nội dung gốc của TFLAT: **chỉ dùng cá nhân** | `node scripts/convert-toeic600.mjs <csv>` |
 | `assets/dict.db` | [english-vietnamese-dictionary](https://github.com/skypediacode/english-vietnamese-dictionary), CC BY-SA 4.0 | `node scripts/build-dict.mjs <db>`, rồi tăng `DICT_DB_NAME` trong `src/lib/dictionary.ts` |
-| `src/data/grammar.ts` | Tự soạn | Thêm câu vào `questions` hoặc `EXTRA` |
+| `src/data/grammar.ts`, `grammar-vi.json` | Tự soạn | Thêm câu vào `questions` hoặc `EXTRA` |
+| `src/data/exam-part5.json`, `exam-vocab.json` | Trích từ đề ETS 2026 và Ms Hoa TOEIC (đề gốc để ở `docs/`, không commit): **chỉ dùng cá nhân** | Sửa `scripts/exam/*.txt`, rồi `node scripts/build-exam.mjs` |
 | `assets/images/*` | Tự vẽ (SVG) | `node scripts/make-icons.mjs <thư-mục-có-@resvg/resvg-js>` |
 
 ## License

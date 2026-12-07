@@ -1,0 +1,4762 @@
+[
+ {
+  "q": "The lecture will take place at 6:00 P.M., ------- which attendees may ask questions.",
+  "options": [
+   "across",
+   "after",
+   "inside",
+   "among"
+  ],
+  "answer": 1,
+  "explain": "\"after which\" = sau đó (sau buổi giảng). Giới từ + which mở đầu mệnh đề quan hệ; chỉ \"after\" hợp nghĩa thời gian.",
+  "vi": "Buổi giảng sẽ diễn ra lúc 6 giờ chiều, sau đó người tham dự có thể đặt câu hỏi.",
+  "source": "ETS 2026 · Test 1 · câu 101",
+  "topicId": "prepositions"
+ },
+ {
+  "q": "The ------- antique shop in Pepper Valley will close down next month.",
+  "options": [
+   "last",
+   "lasts",
+   "lasted",
+   "lasting"
+  ],
+  "answer": 0,
+  "explain": "Giữa \"The\" và danh từ \"antique shop\" cần tính từ; \"last\" (cuối cùng, duy nhất còn lại) hợp nghĩa.",
+  "vi": "Cửa hàng đồ cổ cuối cùng ở Pepper Valley sẽ đóng cửa vào tháng tới.",
+  "source": "ETS 2026 · Test 1 · câu 102",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Merryville residents will receive an online status ------- about the ongoing bridge construction project.",
+  "options": [
+   "update",
+   "change",
+   "payment",
+   "request"
+  ],
+  "answer": 0,
+  "explain": "\"status update\" = bản cập nhật tình hình. Cư dân nhận thông tin về dự án đang thi công.",
+  "vi": "Cư dân Merryville sẽ nhận được bản cập nhật tình hình trực tuyến về dự án xây cầu đang triển khai.",
+  "source": "ETS 2026 · Test 1 · câu 103",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "As a result of ------- many years leading media organizations, Ms. Ayo was selected for the Dowel Journalism Prize.",
+  "options": [
+   "she",
+   "her",
+   "hers",
+   "herself"
+  ],
+  "answer": 1,
+  "explain": "Trước cụm danh từ \"many years\" cần tính từ sở hữu → her.",
+  "vi": "Nhờ nhiều năm lãnh đạo các tổ chức truyền thông, bà Ayo đã được chọn trao giải Báo chí Dowel.",
+  "source": "ETS 2026 · Test 1 · câu 104",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "To stop the ------- of computer viruses, do not open suspicious e-mails.",
+  "options": [
+   "break",
+   "spread",
+   "balance",
+   "surface"
+  ],
+  "answer": 1,
+  "explain": "\"the spread of viruses\" = sự lây lan của vi-rút.",
+  "vi": "Để ngăn vi-rút máy tính lây lan, đừng mở các e-mail đáng ngờ.",
+  "source": "ETS 2026 · Test 1 · câu 105",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "The hiring manager ------- considered each applicant's résumé and qualifications.",
+  "options": [
+   "caring",
+   "careful",
+   "carefully",
+   "carefulness"
+  ],
+  "answer": 2,
+  "explain": "Đứng trước động từ \"considered\" để bổ nghĩa cần trạng từ → carefully.",
+  "vi": "Người quản lý tuyển dụng đã xem xét kỹ lưỡng sơ yếu lý lịch và bằng cấp của từng ứng viên.",
+  "source": "ETS 2026 · Test 1 · câu 106",
+  "topicId": "word-form"
+ },
+ {
+  "q": "In October, Mr. Sakamoto will leave for New Zealand ------- will oversee the opening of the new Auckland branch.",
+  "options": [
+   "because",
+   "in addition",
+   "and",
+   "prior to"
+  ],
+  "answer": 2,
+  "explain": "Hai động từ cùng chủ ngữ (will leave ... will oversee) được nối bằng liên từ đẳng lập \"and\". \"because\" cần mệnh đề có chủ ngữ.",
+  "vi": "Vào tháng 10, ông Sakamoto sẽ sang New Zealand và giám sát việc khai trương chi nhánh mới ở Auckland.",
+  "source": "ETS 2026 · Test 1 · câu 107",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "Tarateer Pharmaceuticals is varying its product ------- to include over-the-counter medications.",
+  "options": [
+   "to line",
+   "lining",
+   "lined",
+   "line"
+  ],
+  "answer": 3,
+  "explain": "Sau \"its\" cần danh từ; \"product line\" = dòng sản phẩm.",
+  "vi": "Công ty dược Tarateer đang đa dạng hóa dòng sản phẩm để có thêm thuốc không kê đơn.",
+  "source": "ETS 2026 · Test 1 · câu 108",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Dynart, Inc., continuously ------- new ways to reduce its use of plastics.",
+  "options": [
+   "seeks",
+   "seeker",
+   "to seek",
+   "seeking"
+  ],
+  "answer": 0,
+  "explain": "Câu thiếu động từ chính; chủ ngữ số ít \"Dynart, Inc.\" → seeks.",
+  "vi": "Công ty Dynart liên tục tìm cách mới để giảm lượng nhựa sử dụng.",
+  "source": "ETS 2026 · Test 1 · câu 109",
+  "topicId": "agreement"
+ },
+ {
+  "q": "The cash registers at Pirkle Books automatically ------- the remaining inventory of books available.",
+  "options": [
+   "calculate",
+   "calculator",
+   "calculating",
+   "calculation"
+  ],
+  "answer": 0,
+  "explain": "Sau trạng từ \"automatically\" và chủ ngữ số nhiều \"registers\", câu cần động từ chính → calculate.",
+  "vi": "Máy tính tiền ở hiệu sách Pirkle tự động tính lượng sách còn tồn kho.",
+  "source": "ETS 2026 · Test 1 · câu 110",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The product team is designing mapping software that can ------- locate underground minerals.",
+  "options": [
+   "infinitely",
+   "sincerely",
+   "precisely",
+   "greatly"
+  ],
+  "answer": 2,
+  "explain": "\"precisely locate\" = định vị chính xác. Các trạng từ khác không hợp nghĩa.",
+  "vi": "Nhóm sản phẩm đang thiết kế phần mềm bản đồ có thể định vị chính xác khoáng sản dưới lòng đất.",
+  "source": "ETS 2026 · Test 1 · câu 111",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "According to CEO Mayu Yamada, it would not be ------- responsible to expand the warehouse at this time.",
+  "options": [
+   "finance",
+   "financials",
+   "financially",
+   "financing"
+  ],
+  "answer": 2,
+  "explain": "Bổ nghĩa cho tính từ \"responsible\" cần trạng từ → financially responsible (có trách nhiệm về mặt tài chính).",
+  "vi": "Theo CEO Mayu Yamada, mở rộng nhà kho vào lúc này là không hợp lý về mặt tài chính.",
+  "source": "ETS 2026 · Test 1 · câu 112",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Analysts cannot say with any ------- what the regional demand for electric trucks will be.",
+  "options": [
+   "certainty",
+   "justice",
+   "excellence",
+   "denial"
+  ],
+  "answer": 0,
+  "explain": "\"say with certainty\" = nói chắc chắn.",
+  "vi": "Các nhà phân tích không thể nói chắc chắn nhu cầu xe tải điện trong khu vực sẽ ra sao.",
+  "source": "ETS 2026 · Test 1 · câu 113",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "As part of its marketing campaign, Elegancia Dishware is ------- soliciting feedback from customers.",
+  "options": [
+   "lightly",
+   "loyally",
+   "actively",
+   "cleanly"
+  ],
+  "answer": 2,
+  "explain": "\"actively soliciting feedback\" = tích cực thu thập phản hồi.",
+  "vi": "Trong chiến dịch tiếp thị, Elegancia Dishware đang tích cực thu thập ý kiến khách hàng.",
+  "source": "ETS 2026 · Test 1 · câu 114",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Rain gardens are intended to ------- water to prevent flooding of local roads.",
+  "options": [
+   "engage",
+   "undergo",
+   "absorb",
+   "overwhelm"
+  ],
+  "answer": 2,
+  "explain": "Vườn mưa \"hấp thụ\" nước để chống ngập → absorb.",
+  "vi": "Vườn mưa được thiết kế để hấp thụ nước, tránh ngập các con đường trong khu vực.",
+  "source": "ETS 2026 · Test 1 · câu 115",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Theta Industries' training program aims to increase the ------- of its manufacturing systems.",
+  "options": [
+   "producer",
+   "produced",
+   "productive",
+   "productivity"
+  ],
+  "answer": 3,
+  "explain": "Sau \"the\" và trước \"of\" cần danh từ; tăng \"năng suất\" của hệ thống → productivity.",
+  "vi": "Chương trình đào tạo của Theta Industries nhằm tăng năng suất của các hệ thống sản xuất.",
+  "source": "ETS 2026 · Test 1 · câu 116",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The board of directors has voted to award Mr. Mitrakos a bonus for his role ------- obtaining the international contract.",
+  "options": [
+   "in",
+   "at",
+   "except",
+   "apart"
+  ],
+  "answer": 0,
+  "explain": "Cụm cố định \"role in (doing) something\" = vai trò trong việc gì.",
+  "vi": "Hội đồng quản trị đã biểu quyết thưởng cho ông Mitrakos vì vai trò của ông trong việc giành hợp đồng quốc tế.",
+  "source": "ETS 2026 · Test 1 · câu 117",
+  "topicId": "prepositions"
+ },
+ {
+  "q": "The finance director gave his approval ------- the project can move forward.",
+  "options": [
+   "along",
+   "furthermore",
+   "cautiously",
+   "so that"
+  ],
+  "answer": 3,
+  "explain": "Sau chỗ trống là mệnh đề (the project can move forward) chỉ mục đích → so that.",
+  "vi": "Giám đốc tài chính đã phê duyệt để dự án có thể tiến hành.",
+  "source": "ETS 2026 · Test 1 · câu 118",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "The newspaper article describes ways job seekers can ------- for having little workplace experience.",
+  "options": [
+   "reply",
+   "capture",
+   "compensate",
+   "accumulate"
+  ],
+  "answer": 2,
+  "explain": "\"compensate for\" = bù đắp cho (thiếu kinh nghiệm).",
+  "vi": "Bài báo mô tả những cách người tìm việc có thể bù đắp cho việc ít kinh nghiệm làm việc.",
+  "source": "ETS 2026 · Test 1 · câu 119",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Mr. Ellis and Ms. Barnes were both highly qualified, but ------- got the job.",
+  "options": [
+   "myself",
+   "neither",
+   "anybody",
+   "whoever"
+  ],
+  "answer": 1,
+  "explain": "Nói về hai người, \"neither\" = không ai trong hai người; hợp với \"but\".",
+  "vi": "Ông Ellis và bà Barnes đều rất đủ năng lực, nhưng không ai trong hai người được nhận.",
+  "source": "ETS 2026 · Test 1 · câu 120",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "Ennis Photography purchased all new lighting equipment ------- the high cost.",
+  "options": [
+   "even though",
+   "however",
+   "until",
+   "despite"
+  ],
+  "answer": 3,
+  "explain": "Sau chỗ trống là cụm danh từ \"the high cost\" → giới từ despite (mặc dù). \"even though\" cần mệnh đề.",
+  "vi": "Ennis Photography đã mua toàn bộ thiết bị chiếu sáng mới bất chấp chi phí cao.",
+  "source": "ETS 2026 · Test 1 · câu 121",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "Marburton residents who wish to ------- a home should contact the award-winning team at Kwan Real Estate.",
+  "options": [
+   "seller",
+   "sold",
+   "sell",
+   "selling"
+  ],
+  "answer": 2,
+  "explain": "\"wish to + V nguyên mẫu\" → sell.",
+  "vi": "Cư dân Marburton muốn bán nhà nên liên hệ đội ngũ từng đoạt giải của Kwan Real Estate.",
+  "source": "ETS 2026 · Test 1 · câu 122",
+  "topicId": "verb-forms"
+ },
+ {
+  "q": "Maswa Bistro began a ------- agreement with local farmers to purchase a set amount of produce each week.",
+  "options": [
+   "disruptive",
+   "cooperative",
+   "grateful",
+   "concerned"
+  ],
+  "answer": 1,
+  "explain": "\"cooperative agreement\" = thỏa thuận hợp tác.",
+  "vi": "Nhà hàng Maswa Bistro đã bắt đầu thỏa thuận hợp tác với nông dân địa phương để mua một lượng nông sản cố định mỗi tuần.",
+  "source": "ETS 2026 · Test 1 · câu 123",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "The City of Doyle's new downtown parking ------- have been met with opposition by residents and visitors.",
+  "options": [
+   "restricts",
+   "restricted",
+   "restrictions",
+   "restricting"
+  ],
+  "answer": 2,
+  "explain": "Cần danh từ số nhiều làm chủ ngữ cho \"have been met\" → parking restrictions (các quy định hạn chế đỗ xe).",
+  "vi": "Các quy định hạn chế đỗ xe mới ở trung tâm thành phố Doyle đã vấp phải sự phản đối của cư dân và du khách.",
+  "source": "ETS 2026 · Test 1 · câu 124",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The plumbing position requires extensive training, even for those who studied ------- in technical school.",
+  "options": [
+   "diligently",
+   "scientifically",
+   "objectively",
+   "decidedly"
+  ],
+  "answer": 0,
+  "explain": "\"studied diligently\" = học chăm chỉ.",
+  "vi": "Vị trí thợ ống nước đòi hỏi đào tạo nhiều, kể cả với những người đã học chăm chỉ ở trường kỹ thuật.",
+  "source": "ETS 2026 · Test 1 · câu 125",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "With its fixed price -------, Omega Cellular guarantees no phone bill increases for three years.",
+  "options": [
+   "assurance",
+   "assuredly",
+   "assuring",
+   "assures"
+  ],
+  "answer": 0,
+  "explain": "Sau \"its fixed price\" cần danh từ (danh từ ghép) → price assurance (cam kết giá).",
+  "vi": "Với cam kết giữ giá cố định, Omega Cellular đảm bảo không tăng cước điện thoại trong ba năm.",
+  "source": "ETS 2026 · Test 1 · câu 126",
+  "topicId": "word-form"
+ },
+ {
+  "q": "As chief analytics officer, Mr. Ko has worked at Lochston Ltd. with great ------- for more than twenty years.",
+  "options": [
+   "deduction",
+   "duplication",
+   "declaration",
+   "dedication"
+  ],
+  "answer": 3,
+  "explain": "\"with great dedication\" = rất tận tụy.",
+  "vi": "Với vai trò giám đốc phân tích, ông Ko đã làm việc rất tận tụy tại Lochston hơn hai mươi năm.",
+  "source": "ETS 2026 · Test 1 · câu 127",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Milltown Hospital's cafeteria serves lunch seven days a week ------- only on weekdays.",
+  "options": [
+   "up to",
+   "as though",
+   "each time",
+   "rather than"
+  ],
+  "answer": 3,
+  "explain": "\"rather than\" = thay vì; đối lập \"seven days a week\" với \"only on weekdays\".",
+  "vi": "Căng tin bệnh viện Milltown phục vụ bữa trưa cả bảy ngày trong tuần thay vì chỉ các ngày thường.",
+  "source": "ETS 2026 · Test 1 · câu 128",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "The store's entire inventory of lumber comes from a nearby ------- supplier.",
+  "options": [
+   "financial",
+   "promotional",
+   "chemical",
+   "commercial"
+  ],
+  "answer": 3,
+  "explain": "\"commercial supplier\" = nhà cung cấp thương mại (bán gỗ). Các lựa chọn khác không hợp với gỗ xẻ.",
+  "vi": "Toàn bộ gỗ xẻ trong kho của cửa hàng đến từ một nhà cung cấp thương mại gần đó.",
+  "source": "ETS 2026 · Test 1 · câu 129",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "For a $95 ------- fee, our mechanics will determine what repairs are needed.",
+  "options": [
+   "diagnosed",
+   "diagnostic",
+   "diagnosable",
+   "diagnose"
+  ],
+  "answer": 1,
+  "explain": "Trước danh từ \"fee\" cần tính từ; \"diagnostic fee\" = phí chẩn đoán (kiểm tra).",
+  "vi": "Với phí kiểm tra 95 đô la, thợ máy của chúng tôi sẽ xác định cần sửa chữa những gì.",
+  "source": "ETS 2026 · Test 1 · câu 130",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The all-new Amore sports sedan is engineered for maximum reliability ------- gas mileage.",
+  "options": [
+   "so",
+   "but",
+   "and",
+   "nor"
+  ],
+  "answer": 2,
+  "explain": "Nối hai danh từ cùng chức năng (reliability, gas mileage) mang nghĩa bổ sung → and.",
+  "vi": "Mẫu sedan thể thao Amore hoàn toàn mới được thiết kế để tối đa độ bền bỉ và mức tiết kiệm nhiên liệu.",
+  "source": "ETS 2026 · Test 2 · câu 101",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "The staff was grateful for the ------- that Mr. Schuller distributed at the meeting.",
+  "options": [
+   "information",
+   "informed",
+   "informs",
+   "inform"
+  ],
+  "answer": 0,
+  "explain": "Sau \"the\" cần danh từ → information.",
+  "vi": "Nhân viên rất biết ơn những thông tin mà ông Schuller đã phát trong cuộc họp.",
+  "source": "ETS 2026 · Test 2 · câu 102",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The next meeting of the planning committee will be held ------- at 2 P.M.",
+  "options": [
+   "barely",
+   "closely",
+   "evenly",
+   "promptly"
+  ],
+  "answer": 3,
+  "explain": "\"promptly at 2 P.M.\" = đúng 2 giờ chiều.",
+  "vi": "Cuộc họp tới của ủy ban kế hoạch sẽ được tổ chức đúng 2 giờ chiều.",
+  "source": "ETS 2026 · Test 2 · câu 103",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Reimbursement for travel expenses will be included in ------- October 1 paycheck.",
+  "options": [
+   "you",
+   "your",
+   "yours",
+   "yourself"
+  ],
+  "answer": 1,
+  "explain": "Trước cụm danh từ \"October 1 paycheck\" cần tính từ sở hữu → your.",
+  "vi": "Tiền hoàn chi phí đi lại sẽ được tính vào phiếu lương ngày 1 tháng 10 của bạn.",
+  "source": "ETS 2026 · Test 2 · câu 104",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "The ------- design engineer on the drone camera project is Iseul Bae.",
+  "options": [
+   "lead",
+   "each",
+   "front",
+   "most"
+  ],
+  "answer": 0,
+  "explain": "\"lead engineer\" = kỹ sư chính (trưởng nhóm).",
+  "vi": "Kỹ sư thiết kế chính của dự án camera drone là Iseul Bae.",
+  "source": "ETS 2026 · Test 2 · câu 105",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "After reading several reviews, Mr. Kim was able to decide which printer ------- for the office.",
+  "options": [
+   "buying",
+   "had bought",
+   "buy",
+   "to buy"
+  ],
+  "answer": 3,
+  "explain": "\"decide which + N + to V\" = quyết định nên … cái nào → to buy.",
+  "vi": "Sau khi đọc vài bài đánh giá, ông Kim đã quyết định được nên mua máy in nào cho văn phòng.",
+  "source": "ETS 2026 · Test 2 · câu 106",
+  "topicId": "verb-forms"
+ },
+ {
+  "q": "Please remove the boxes left in the staff lounge ------- 5 P.M.",
+  "options": [
+   "of",
+   "to",
+   "as",
+   "by"
+  ],
+  "answer": 3,
+  "explain": "\"by + mốc thời gian\" = trước/không muộn hơn.",
+  "vi": "Vui lòng dọn những chiếc hộp để trong phòng nghỉ nhân viên trước 5 giờ chiều.",
+  "source": "ETS 2026 · Test 2 · câu 107",
+  "topicId": "prepositions"
+ },
+ {
+  "q": "The Southport ------- plant is expected to begin production in three days.",
+  "options": [
+   "manufacture",
+   "manufactured",
+   "manufacturing",
+   "manufactures"
+  ],
+  "answer": 2,
+  "explain": "\"manufacturing plant\" = nhà máy sản xuất (danh từ ghép).",
+  "vi": "Nhà máy sản xuất Southport dự kiến bắt đầu hoạt động sau ba ngày nữa.",
+  "source": "ETS 2026 · Test 2 · câu 108",
+  "topicId": "word-form"
+ },
+ {
+  "q": "After accepting a job offer, a candidate must ------- all onboarding tasks before the start date.",
+  "options": [
+   "complete",
+   "proceed",
+   "recover",
+   "enlist"
+  ],
+  "answer": 0,
+  "explain": "\"complete tasks\" = hoàn thành các thủ tục. \"proceed\" cần \"with\".",
+  "vi": "Sau khi nhận lời mời làm việc, ứng viên phải hoàn thành mọi thủ tục nhận việc trước ngày bắt đầu.",
+  "source": "ETS 2026 · Test 2 · câu 109",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Although ------- training has just begun, Ms. Yu has already mastered the company's proprietary accounting software.",
+  "options": [
+   "her",
+   "she",
+   "hers",
+   "herself"
+  ],
+  "answer": 0,
+  "explain": "Trước danh từ \"training\" cần tính từ sở hữu → her.",
+  "vi": "Dù khóa đào tạo của cô ấy mới bắt đầu, cô Yu đã thành thạo phần mềm kế toán riêng của công ty.",
+  "source": "ETS 2026 · Test 2 · câu 110",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "Ms. Clayton was ------- to find that none of her files had been lost during the power failure.",
+  "options": [
+   "easy",
+   "delightful",
+   "relieved",
+   "absolute"
+  ],
+  "answer": 2,
+  "explain": "\"be relieved to find\" = nhẹ nhõm khi thấy. Chủ ngữ là người, cảm xúc → relieved.",
+  "vi": "Bà Clayton nhẹ nhõm khi thấy không tập tin nào bị mất trong lúc mất điện.",
+  "source": "ETS 2026 · Test 2 · câu 111",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "During Mr. Nagahori's tenure as CEO at Unten Properties, the company has grown -------.",
+  "options": [
+   "signify",
+   "significance",
+   "significant",
+   "significantly"
+  ],
+  "answer": 3,
+  "explain": "Bổ nghĩa cho động từ \"has grown\" cần trạng từ → significantly.",
+  "vi": "Trong nhiệm kỳ CEO của ông Nagahori tại Unten Properties, công ty đã phát triển đáng kể.",
+  "source": "ETS 2026 · Test 2 · câu 112",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Safety must always be the top ------- in each step of the glassblowing process.",
+  "options": [
+   "surface",
+   "material",
+   "priority",
+   "position"
+  ],
+  "answer": 2,
+  "explain": "\"top priority\" = ưu tiên hàng đầu.",
+  "vi": "An toàn luôn phải là ưu tiên hàng đầu ở mỗi bước của quá trình thổi thủy tinh.",
+  "source": "ETS 2026 · Test 2 · câu 113",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Central Science Museum hosts online seminars by experts who ------- topics related to information technology.",
+  "options": [
+   "are covered",
+   "covering",
+   "to cover",
+   "cover"
+  ],
+  "answer": 3,
+  "explain": "Mệnh đề quan hệ \"who ...\" cần động từ chia; chuyên gia \"trình bày\" chủ đề, có tân ngữ \"topics\" → chủ động cover.",
+  "vi": "Bảo tàng Khoa học Trung tâm tổ chức hội thảo trực tuyến của các chuyên gia trình bày về chủ đề công nghệ thông tin.",
+  "source": "ETS 2026 · Test 2 · câu 114",
+  "topicId": "passive"
+ },
+ {
+  "q": "Conradia Computers ------- changed the direction of its marketing strategy last week.",
+  "options": [
+   "thickly",
+   "abruptly",
+   "formerly",
+   "frequently"
+  ],
+  "answer": 1,
+  "explain": "\"abruptly changed\" = thay đổi đột ngột. \"frequently\" không hợp với một sự việc \"last week\".",
+  "vi": "Tuần trước, Conradia Computers đã đột ngột thay đổi hướng chiến lược tiếp thị.",
+  "source": "ETS 2026 · Test 2 · câu 115",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Because of an abundance of ------- candidates, Xaniper Industries may take longer than expected to name a new CEO.",
+  "options": [
+   "qualify",
+   "qualifier",
+   "qualified",
+   "qualifies"
+  ],
+  "answer": 2,
+  "explain": "Trước danh từ \"candidates\" cần tính từ → qualified (đủ năng lực).",
+  "vi": "Vì có quá nhiều ứng viên đủ năng lực, Xaniper Industries có thể mất nhiều thời gian hơn dự kiến để chọn CEO mới.",
+  "source": "ETS 2026 · Test 2 · câu 116",
+  "topicId": "word-form"
+ },
+ {
+  "q": "All of our tablet computers come with a one-year warranty ------- includes hardware repairs and replacements.",
+  "options": [
+   "that",
+   "who",
+   "what",
+   "it"
+  ],
+  "answer": 0,
+  "explain": "Đại từ quan hệ thay cho vật \"warranty\", làm chủ ngữ cho \"includes\" → that.",
+  "vi": "Tất cả máy tính bảng của chúng tôi đều có bảo hành một năm, bao gồm sửa chữa và thay thế phần cứng.",
+  "source": "ETS 2026 · Test 2 · câu 117",
+  "topicId": "relative"
+ },
+ {
+  "q": "The Exprite Foundation Board of Directors is ------- of nine members who are elected annually by the public.",
+  "options": [
+   "expected",
+   "described",
+   "composed",
+   "announced"
+  ],
+  "answer": 2,
+  "explain": "\"be composed of\" = gồm có.",
+  "vi": "Hội đồng quản trị Quỹ Exprite gồm chín thành viên được công chúng bầu mỗi năm.",
+  "source": "ETS 2026 · Test 2 · câu 118",
+  "topicId": "passive"
+ },
+ {
+  "q": "Mortgage brokers generally prefer to review all the financial documents ------- meeting with a new client.",
+  "options": [
+   "toward",
+   "further",
+   "lately",
+   "before"
+  ],
+  "answer": 3,
+  "explain": "\"before + V-ing\" = trước khi làm gì.",
+  "vi": "Các nhà môi giới thế chấp thường muốn xem xét toàn bộ giấy tờ tài chính trước khi gặp khách hàng mới.",
+  "source": "ETS 2026 · Test 2 · câu 119",
+  "topicId": "prepositions"
+ },
+ {
+  "q": "Management ------- candidates for promotion by the end of the month.",
+  "options": [
+   "identify",
+   "identifying",
+   "will identify",
+   "to identify"
+  ],
+  "answer": 2,
+  "explain": "Câu thiếu động từ chính; \"by the end of the month\" chỉ tương lai → will identify.",
+  "vi": "Ban quản lý sẽ xác định các ứng viên được thăng chức trước cuối tháng.",
+  "source": "ETS 2026 · Test 2 · câu 120",
+  "topicId": "tenses"
+ },
+ {
+  "q": "While we typically charge $25 for missed appointments, we understand that ------- circumstances may arise.",
+  "options": [
+   "unforeseen",
+   "excessive",
+   "approximate",
+   "acclaimed"
+  ],
+  "answer": 0,
+  "explain": "\"unforeseen circumstances\" = tình huống bất ngờ.",
+  "vi": "Dù chúng tôi thường thu 25 đô la cho mỗi cuộc hẹn bị lỡ, chúng tôi hiểu rằng có thể xảy ra những tình huống bất ngờ.",
+  "source": "ETS 2026 · Test 2 · câu 121",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "At Blu Hedge, clients receive 1 percent interest, pay no account fees, and can make unlimited -------.",
+  "options": [
+   "transfer",
+   "transfers",
+   "transferred",
+   "transferring"
+  ],
+  "answer": 1,
+  "explain": "Sau tính từ \"unlimited\" cần danh từ; \"make transfers\" (danh từ đếm được, số nhiều vì không có mạo từ) → transfers.",
+  "vi": "Tại Blu Hedge, khách hàng được lãi 1%, không phải trả phí tài khoản và có thể chuyển khoản không giới hạn.",
+  "source": "ETS 2026 · Test 2 · câu 122",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Farist Bakery, which specializes in dessert catering, is located ------- the Liverpool Convention Complex.",
+  "options": [
+   "near",
+   "without",
+   "since",
+   "following"
+  ],
+  "answer": 0,
+  "explain": "Chỉ vị trí → near (gần).",
+  "vi": "Tiệm bánh Farist, chuyên cung cấp món tráng miệng cho tiệc, nằm gần Khu hội nghị Liverpool.",
+  "source": "ETS 2026 · Test 2 · câu 123",
+  "topicId": "prepositions"
+ },
+ {
+  "q": "The presentations were ------- than we expected, so there was ample time left for questions.",
+  "options": [
+   "brief",
+   "briefly",
+   "briefer",
+   "briefest"
+  ],
+  "answer": 2,
+  "explain": "Có \"than\" → so sánh hơn → briefer.",
+  "vi": "Các bài thuyết trình ngắn hơn chúng tôi dự kiến, nên còn nhiều thời gian để hỏi đáp.",
+  "source": "ETS 2026 · Test 2 · câu 124",
+  "topicId": "comparison"
+ },
+ {
+  "q": "According to our -------, your order will arrive in three days or we will refund 50 percent of the cost.",
+  "options": [
+   "distribution",
+   "guarantee",
+   "exception",
+   "discount"
+  ],
+  "answer": 1,
+  "explain": "Cam kết giao trong 3 ngày nếu không thì hoàn tiền → guarantee (bảo đảm).",
+  "vi": "Theo cam kết của chúng tôi, đơn hàng của bạn sẽ đến trong ba ngày, nếu không chúng tôi sẽ hoàn 50% chi phí.",
+  "source": "ETS 2026 · Test 2 · câu 125",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Several Seoul-based companies have ------- redesigned their workplaces to be more colorful and comfortable.",
+  "options": [
+   "note",
+   "noted",
+   "notable",
+   "notably"
+  ],
+  "answer": 3,
+  "explain": "Giữa \"have\" và V3 \"redesigned\" cần trạng từ → notably (đáng chú ý là).",
+  "vi": "Đáng chú ý, nhiều công ty ở Seoul đã thiết kế lại nơi làm việc cho nhiều màu sắc và thoải mái hơn.",
+  "source": "ETS 2026 · Test 2 · câu 126",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The employee picnic will be postponed until next Friday because of the ------- cold temperatures this week.",
+  "options": [
+   "deceptively",
+   "unnecessarily",
+   "irresponsibly",
+   "unseasonably"
+  ],
+  "answer": 3,
+  "explain": "\"unseasonably cold\" = lạnh bất thường so với mùa.",
+  "vi": "Buổi dã ngoại của nhân viên sẽ hoãn đến thứ Sáu tới vì tuần này lạnh bất thường so với mùa.",
+  "source": "ETS 2026 · Test 2 · câu 127",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "The accounting department is in first place in the office fund-raising challenge, ------- just two more days to go.",
+  "options": [
+   "against",
+   "namely",
+   "with",
+   "else"
+  ],
+  "answer": 2,
+  "explain": "\"with + thời gian + to go\" = khi chỉ còn … nữa.",
+  "vi": "Phòng kế toán đang dẫn đầu cuộc thi gây quỹ của công ty, khi chỉ còn hai ngày nữa.",
+  "source": "ETS 2026 · Test 2 · câu 128",
+  "topicId": "prepositions"
+ },
+ {
+  "q": "Pink Geranium Coffee has struggled to ------- its new bottled espresso from similar beverages on the market.",
+  "options": [
+   "participate",
+   "distinguish",
+   "overturn",
+   "revoke"
+  ],
+  "answer": 1,
+  "explain": "\"distinguish A from B\" = làm A khác biệt với B.",
+  "vi": "Pink Geranium Coffee gặp khó khăn trong việc làm cho espresso đóng chai mới của mình khác biệt với đồ uống tương tự trên thị trường.",
+  "source": "ETS 2026 · Test 2 · câu 129",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "------- it is occasionally inconvenient, Mr. Ohtani expects all team members to attend his weekly meeting.",
+  "options": [
+   "Though",
+   "As soon as",
+   "Because",
+   "When"
+  ],
+  "answer": 0,
+  "explain": "Hai vế đối lập (bất tiện nhưng vẫn yêu cầu dự) → Though (mặc dù).",
+  "vi": "Dù đôi khi bất tiện, ông Ohtani vẫn yêu cầu mọi thành viên dự cuộc họp hằng tuần của ông.",
+  "source": "ETS 2026 · Test 2 · câu 130",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "Despite ------- youth, Ms. Cho is already quite popular on social media.",
+  "options": [
+   "she",
+   "her",
+   "hers",
+   "herself"
+  ],
+  "answer": 1,
+  "explain": "Trước danh từ \"youth\" cần tính từ sở hữu → her.",
+  "vi": "Dù còn trẻ, cô Cho đã khá nổi tiếng trên mạng xã hội.",
+  "source": "ETS 2026 · Test 3 · câu 101",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "Most of the materials distributed at last month's accounting conference are now ------- online.",
+  "options": [
+   "available",
+   "intended",
+   "comparable",
+   "decisive"
+  ],
+  "answer": 0,
+  "explain": "\"available online\" = có sẵn trên mạng.",
+  "vi": "Hầu hết tài liệu phát tại hội nghị kế toán tháng trước giờ đã có trên mạng.",
+  "source": "ETS 2026 · Test 3 · câu 102",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "A full-scale ------- will be conducted by the accounting department.",
+  "options": [
+   "reviewer",
+   "review",
+   "reviewed",
+   "reviews"
+  ],
+  "answer": 1,
+  "explain": "Sau \"A full-scale\" cần danh từ số ít chỉ việc (không phải người, vì \"be conducted\") → review.",
+  "vi": "Phòng kế toán sẽ tiến hành một cuộc rà soát toàn diện.",
+  "source": "ETS 2026 · Test 3 · câu 103",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Poshy Shoes vice president Lucille Jeris has been ------- to president of the company.",
+  "options": [
+   "provided",
+   "decorated",
+   "promoted",
+   "responded"
+  ],
+  "answer": 2,
+  "explain": "\"be promoted to + chức vụ\" = được thăng chức lên.",
+  "vi": "Phó chủ tịch Poshy Shoes Lucille Jeris đã được thăng chức lên chủ tịch công ty.",
+  "source": "ETS 2026 · Test 3 · câu 104",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "The report found that employees who take regular breaks are more ------- than those who take no breaks.",
+  "options": [
+   "production",
+   "productively",
+   "productivity",
+   "productive"
+  ],
+  "answer": 3,
+  "explain": "Sau \"are more ... than\" cần tính từ so sánh hơn → more productive.",
+  "vi": "Báo cáo cho thấy nhân viên nghỉ giải lao đều đặn làm việc hiệu quả hơn những người không nghỉ.",
+  "source": "ETS 2026 · Test 3 · câu 105",
+  "topicId": "comparison"
+ },
+ {
+  "q": "Customers of Twins Photocopiers are encouraged to contact a ------- if their machines need repairs.",
+  "options": [
+   "replacement",
+   "technician",
+   "renewal",
+   "structure"
+  ],
+  "answer": 1,
+  "explain": "Máy cần sửa → liên hệ \"kỹ thuật viên\" (technician).",
+  "vi": "Khách hàng của Twins Photocopiers nên liên hệ kỹ thuật viên nếu máy cần sửa chữa.",
+  "source": "ETS 2026 · Test 3 · câu 106",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "The heavy traffic on the way to the airport ------- caused Ms. Ikeda to miss her flight.",
+  "options": [
+   "nearly",
+   "near",
+   "nears",
+   "nearness"
+  ],
+  "answer": 0,
+  "explain": "Trạng từ bổ nghĩa cho động từ \"caused\" → nearly (suýt).",
+  "vi": "Giao thông đông đúc trên đường ra sân bay suýt khiến bà Ikeda lỡ chuyến bay.",
+  "source": "ETS 2026 · Test 3 · câu 107",
+  "topicId": "word-form"
+ },
+ {
+  "q": "A news source suggested that the merger will ------- take place next year.",
+  "options": [
+   "originally",
+   "probably",
+   "regularly",
+   "thoughtfully"
+  ],
+  "answer": 1,
+  "explain": "Dự đoán từ nguồn tin → probably (có lẽ).",
+  "vi": "Một nguồn tin cho biết vụ sáp nhập có lẽ sẽ diễn ra vào năm sau.",
+  "source": "ETS 2026 · Test 3 · câu 108",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "The Seaborne Inn has ------- beautiful guest rooms that can be booked on a monthly basis.",
+  "options": [
+   "various",
+   "among",
+   "throughout",
+   "itself"
+  ],
+  "answer": 0,
+  "explain": "Trước cụm danh từ số nhiều \"beautiful guest rooms\" cần từ hạn định → various (nhiều loại).",
+  "vi": "Nhà trọ Seaborne có nhiều phòng nghỉ đẹp có thể đặt theo tháng.",
+  "source": "ETS 2026 · Test 3 · câu 109",
+  "topicId": "quantifiers"
+ },
+ {
+  "q": "Ahearn Accessories' retail shop is located ------- Gordon Avenue and Hutch Street.",
+  "options": [
+   "until",
+   "against",
+   "at",
+   "aside from"
+  ],
+  "answer": 2,
+  "explain": "Góc giao của hai con đường dùng \"at\" (at A and B).",
+  "vi": "Cửa hàng bán lẻ của Ahearn Accessories nằm ở giao lộ đại lộ Gordon và phố Hutch.",
+  "source": "ETS 2026 · Test 3 · câu 110",
+  "topicId": "prepositions"
+ },
+ {
+  "q": "A majority of the city's residents rated its transportation app as -------.",
+  "options": [
+   "acceptability",
+   "acceptable",
+   "acceptance",
+   "accepting"
+  ],
+  "answer": 1,
+  "explain": "\"rate something as + tính từ\" = đánh giá là … → acceptable.",
+  "vi": "Đa số cư dân thành phố đánh giá ứng dụng giao thông của thành phố là chấp nhận được.",
+  "source": "ETS 2026 · Test 3 · câu 111",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Dr. Cheung ------- Silk Valley Hospital at next weekend's medical fair.",
+  "options": [
+   "represent",
+   "did represent",
+   "is representing",
+   "had represented"
+  ],
+  "answer": 2,
+  "explain": "\"next weekend\" → kế hoạch tương lai đã định, dùng hiện tại tiếp diễn → is representing.",
+  "vi": "Bác sĩ Cheung sẽ đại diện cho bệnh viện Silk Valley tại hội chợ y tế cuối tuần tới.",
+  "source": "ETS 2026 · Test 3 · câu 112",
+  "topicId": "tenses"
+ },
+ {
+  "q": "Frankie's Boutique had a financially ------- quarter after taking measures to reduce costs.",
+  "options": [
+   "plain",
+   "profitable",
+   "full",
+   "additional"
+  ],
+  "answer": 1,
+  "explain": "Sau khi cắt giảm chi phí → quý \"có lãi\" (profitable).",
+  "vi": "Frankie's Boutique đã có một quý có lãi sau khi áp dụng các biện pháp cắt giảm chi phí.",
+  "source": "ETS 2026 · Test 3 · câu 113",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Because it submitted the lowest bid, Deb's Gifting has been chosen as the ------- of this year's holiday cards.",
+  "options": [
+   "supply",
+   "supplier",
+   "supplies",
+   "supplying"
+  ],
+  "answer": 1,
+  "explain": "Sau \"the\" cần danh từ chỉ đơn vị (Deb's Gifting là công ty) → supplier (nhà cung cấp).",
+  "vi": "Vì đưa ra giá thầu thấp nhất, Deb's Gifting được chọn làm nhà cung cấp thiệp mừng lễ năm nay.",
+  "source": "ETS 2026 · Test 3 · câu 114",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The Whitetail Institute is the only ------- that tracks deer populations in rapidly expanding suburban areas.",
+  "options": [
+   "leadership",
+   "neighborhood",
+   "official",
+   "organization"
+  ],
+  "answer": 3,
+  "explain": "Viện Whitetail là một \"tổ chức\" (organization).",
+  "vi": "Viện Whitetail là tổ chức duy nhất theo dõi quần thể hươu ở các vùng ngoại ô đang mở rộng nhanh.",
+  "source": "ETS 2026 · Test 3 · câu 115",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "The committee members ------- attended the meeting are listed in the appendix.",
+  "options": [
+   "who",
+   "they",
+   "when",
+   "some"
+  ],
+  "answer": 0,
+  "explain": "Mệnh đề quan hệ bổ nghĩa cho người \"members\", làm chủ ngữ → who.",
+  "vi": "Các thành viên ủy ban đã dự cuộc họp được liệt kê trong phụ lục.",
+  "source": "ETS 2026 · Test 3 · câu 116",
+  "topicId": "relative"
+ },
+ {
+  "q": "Our new app is ------- designed to provide data-driven insights to investment professionals.",
+  "options": [
+   "specify",
+   "specific",
+   "specificity",
+   "specifically"
+  ],
+  "answer": 3,
+  "explain": "Bổ nghĩa cho phân từ \"designed\" cần trạng từ → specifically (đặc biệt, chuyên để).",
+  "vi": "Ứng dụng mới của chúng tôi được thiết kế riêng để cung cấp thông tin dựa trên dữ liệu cho giới chuyên gia đầu tư.",
+  "source": "ETS 2026 · Test 3 · câu 117",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The results of the study suggest that more people ------- with night driving than previously believed.",
+  "options": [
+   "struggles",
+   "struggling",
+   "to struggle",
+   "struggle"
+  ],
+  "answer": 3,
+  "explain": "Mệnh đề \"that\" cần động từ chia; chủ ngữ số nhiều \"more people\" → struggle.",
+  "vi": "Kết quả nghiên cứu cho thấy nhiều người gặp khó khăn khi lái xe ban đêm hơn so với trước đây người ta nghĩ.",
+  "source": "ETS 2026 · Test 3 · câu 118",
+  "topicId": "agreement"
+ },
+ {
+  "q": "Each department has been asked to develop an action plan in ------- to the budget cuts announced last week.",
+  "options": [
+   "response",
+   "effect",
+   "apology",
+   "confirmation"
+  ],
+  "answer": 0,
+  "explain": "Cụm cố định \"in response to\" = để đáp lại.",
+  "vi": "Mỗi phòng ban được yêu cầu xây dựng kế hoạch hành động để ứng phó với đợt cắt giảm ngân sách công bố tuần trước.",
+  "source": "ETS 2026 · Test 3 · câu 119",
+  "topicId": "prepositions"
+ },
+ {
+  "q": "Our popular online training materials have ------- been shown to improve job seekers' skills.",
+  "options": [
+   "consistently",
+   "emotionally",
+   "spaciously",
+   "randomly"
+  ],
+  "answer": 0,
+  "explain": "\"consistently shown\" = liên tục được chứng minh.",
+  "vi": "Tài liệu đào tạo trực tuyến được ưa chuộng của chúng tôi đã liên tục được chứng minh là cải thiện kỹ năng của người tìm việc.",
+  "source": "ETS 2026 · Test 3 · câu 120",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Ms. Yamada, ------- director of the Midlands Chamber of Commerce, was recently appointed to the state trade commission.",
+  "options": [
+   "formed",
+   "former",
+   "formalize",
+   "formality"
+  ],
+  "answer": 1,
+  "explain": "Trước danh từ \"director\" cần tính từ → former (cựu, trước đây).",
+  "vi": "Bà Yamada, cựu giám đốc Phòng Thương mại Midlands, vừa được bổ nhiệm vào ủy ban thương mại của bang.",
+  "source": "ETS 2026 · Test 3 · câu 121",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The software uses computer memory efficiently, allowing users to open ------- five files simultaneously.",
+  "options": [
+   "far from",
+   "as for",
+   "up to",
+   "out of"
+  ],
+  "answer": 2,
+  "explain": "\"up to + số lượng\" = tối đa.",
+  "vi": "Phần mềm dùng bộ nhớ hiệu quả, cho phép người dùng mở tối đa năm tập tin cùng lúc.",
+  "source": "ETS 2026 · Test 3 · câu 122",
+  "topicId": "quantifiers"
+ },
+ {
+  "q": "A monthly newsletter is an excellent way to ------- your group's activities and events.",
+  "options": [
+   "realize",
+   "propose",
+   "observe",
+   "promote"
+  ],
+  "answer": 3,
+  "explain": "\"promote activities\" = quảng bá hoạt động.",
+  "vi": "Bản tin hằng tháng là cách tuyệt vời để quảng bá các hoạt động và sự kiện của nhóm bạn.",
+  "source": "ETS 2026 · Test 3 · câu 123",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "------- the hotel does not have a restaurant on site, there are many dining options nearby.",
+  "options": [
+   "While",
+   "Such as",
+   "Unless",
+   "Without"
+  ],
+  "answer": 0,
+  "explain": "Hai vế đối lập, sau chỗ trống là mệnh đề → While (trong khi/mặc dù).",
+  "vi": "Dù khách sạn không có nhà hàng riêng, gần đó có rất nhiều chỗ ăn uống.",
+  "source": "ETS 2026 · Test 3 · câu 124",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "------- a slight decline in revenue from the previous quarter, Blakely Components is moving forward with its expansion plan.",
+  "options": [
+   "Aside",
+   "Despite",
+   "Becoming",
+   "Often"
+  ],
+  "answer": 1,
+  "explain": "Sau chỗ trống là cụm danh từ, ý nhượng bộ → Despite.",
+  "vi": "Dù doanh thu giảm nhẹ so với quý trước, Blakely Components vẫn tiếp tục kế hoạch mở rộng.",
+  "source": "ETS 2026 · Test 3 · câu 125",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "Abelia Dairy Company has undergone several changes in leadership ------- the past ten years.",
+  "options": [
+   "over",
+   "into",
+   "since",
+   "beside"
+  ],
+  "answer": 0,
+  "explain": "\"over the past + khoảng thời gian\" đi với hiện tại hoàn thành. \"since\" cần mốc thời gian.",
+  "vi": "Công ty sữa Abelia đã trải qua nhiều lần thay đổi lãnh đạo trong mười năm qua.",
+  "source": "ETS 2026 · Test 3 · câu 126",
+  "topicId": "prepositions"
+ },
+ {
+  "q": "Opal City's Community Theater is holding ------- for its spring production during the first week of December.",
+  "options": [
+   "to audition",
+   "auditioned",
+   "auditions",
+   "audition"
+  ],
+  "answer": 2,
+  "explain": "\"hold auditions\" = tổ chức thử vai; sau \"holding\" cần danh từ, không có mạo từ → số nhiều auditions.",
+  "vi": "Nhà hát cộng đồng thành phố Opal tổ chức thử vai cho vở diễn mùa xuân trong tuần đầu tháng 12.",
+  "source": "ETS 2026 · Test 3 · câu 127",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Mr. Kane said he packed so ------- this morning that he forgot to bring a suit and tie for tomorrow's dinner.",
+  "options": [
+   "enormously",
+   "briefly",
+   "hastily",
+   "mysteriously"
+  ],
+  "answer": 2,
+  "explain": "Quên mang đồ vì xếp đồ \"vội vàng\" → hastily.",
+  "vi": "Ông Kane nói sáng nay ông xếp đồ vội đến nỗi quên mang bộ vest và cà vạt cho bữa tối mai.",
+  "source": "ETS 2026 · Test 3 · câu 128",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Long before the training program began, Ms. Morris ------- the schedule to allow her team to attend.",
+  "options": [
+   "was revised",
+   "is revising",
+   "had revised",
+   "has to revise"
+  ],
+  "answer": 2,
+  "explain": "Hành động xảy ra trước một hành động quá khứ khác (began) → quá khứ hoàn thành had revised.",
+  "vi": "Từ lâu trước khi chương trình đào tạo bắt đầu, bà Morris đã điều chỉnh lịch để nhóm của bà có thể tham gia.",
+  "source": "ETS 2026 · Test 3 · câu 129",
+  "topicId": "tenses"
+ },
+ {
+  "q": "Mr. Swan will return to the planning meeting ------- the interns have arrived.",
+  "options": [
+   "once",
+   "unlike",
+   "whereas",
+   "regarding"
+  ],
+  "answer": 0,
+  "explain": "Sau chỗ trống là mệnh đề chỉ thời gian → once (ngay khi).",
+  "vi": "Ông Swan sẽ quay lại cuộc họp kế hoạch ngay khi các thực tập sinh đến.",
+  "source": "ETS 2026 · Test 3 · câu 130",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "Ms. Chiu recently announced that ------- is planning to retire in September.",
+  "options": [
+   "her",
+   "hers",
+   "herself",
+   "she"
+  ],
+  "answer": 3,
+  "explain": "Mệnh đề \"that\" thiếu chủ ngữ cho \"is planning\" → đại từ chủ ngữ she.",
+  "vi": "Bà Chiu vừa thông báo rằng bà dự định nghỉ hưu vào tháng 9.",
+  "source": "ETS 2026 · Test 4 · câu 101",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "Mr. Kashnitz will interview the applicants ------- the holiday.",
+  "options": [
+   "above",
+   "before",
+   "among",
+   "along"
+  ],
+  "answer": 1,
+  "explain": "Chỉ thời gian trước một sự kiện → before.",
+  "vi": "Ông Kashnitz sẽ phỏng vấn các ứng viên trước kỳ nghỉ lễ.",
+  "source": "ETS 2026 · Test 4 · câu 102",
+  "topicId": "prepositions"
+ },
+ {
+  "q": "The real estate agent may ------- a buyer with a neighborhood analysis upon request.",
+  "options": [
+   "providing",
+   "provide",
+   "provided",
+   "provides"
+  ],
+  "answer": 1,
+  "explain": "Sau động từ khuyết thiếu \"may\" dùng động từ nguyên mẫu → provide (provide sb with sth).",
+  "vi": "Nhân viên bất động sản có thể cung cấp cho người mua bản phân tích khu dân cư khi được yêu cầu.",
+  "source": "ETS 2026 · Test 4 · câu 103",
+  "topicId": "verb-forms"
+ },
+ {
+  "q": "The city's development committee is looking for a ------- to plant a community garden.",
+  "options": [
+   "flower",
+   "topic",
+   "location",
+   "show"
+  ],
+  "answer": 2,
+  "explain": "Tìm \"địa điểm\" để trồng vườn cộng đồng → location.",
+  "vi": "Ủy ban phát triển thành phố đang tìm một địa điểm để làm vườn cộng đồng.",
+  "source": "ETS 2026 · Test 4 · câu 104",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "We hope our customer service team has answered your questions in a ------- manner.",
+  "options": [
+   "satisfy",
+   "satisfactory",
+   "satisfaction",
+   "satisfactorily"
+  ],
+  "answer": 1,
+  "explain": "Giữa \"a\" và danh từ \"manner\" cần tính từ → satisfactory.",
+  "vi": "Chúng tôi hy vọng đội ngũ chăm sóc khách hàng đã trả lời câu hỏi của bạn một cách thỏa đáng.",
+  "source": "ETS 2026 · Test 4 · câu 105",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Mr. Hanley expressed interest in the position ------- held by Ms. Akello.",
+  "options": [
+   "previously",
+   "slowly",
+   "widely",
+   "loosely"
+  ],
+  "answer": 0,
+  "explain": "\"previously held by\" = trước đây do … đảm nhiệm.",
+  "vi": "Ông Hanley bày tỏ quan tâm đến vị trí trước đây do bà Akello đảm nhiệm.",
+  "source": "ETS 2026 · Test 4 · câu 106",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Once Ms. Jeong ------- the contract, she will sign and return it to Allory Pharmaceuticals.",
+  "options": [
+   "to receive",
+   "receives",
+   "was received",
+   "receiving"
+  ],
+  "answer": 1,
+  "explain": "Mệnh đề thời gian \"Once ...\" nói về tương lai nhưng chia hiện tại đơn → receives.",
+  "vi": "Ngay khi nhận được hợp đồng, bà Jeong sẽ ký và gửi lại cho Allory Pharmaceuticals.",
+  "source": "ETS 2026 · Test 4 · câu 107",
+  "topicId": "tenses"
+ },
+ {
+  "q": "Ten board members plan to attend, which is just ------- to approve the proposal.",
+  "options": [
+   "enough",
+   "several",
+   "most",
+   "those"
+  ],
+  "answer": 0,
+  "explain": "\"enough to + V\" = đủ để làm gì.",
+  "vi": "Mười thành viên hội đồng dự kiến tham dự, vừa đủ để thông qua đề xuất.",
+  "source": "ETS 2026 · Test 4 · câu 108",
+  "topicId": "quantifiers"
+ },
+ {
+  "q": "Mr. Aziz is often alone in the shop while his partner is out making a -------.",
+  "options": [
+   "deliver",
+   "delivery",
+   "delivered",
+   "delivering"
+  ],
+  "answer": 1,
+  "explain": "Sau mạo từ \"a\" cần danh từ; \"make a delivery\" = đi giao hàng.",
+  "vi": "Ông Aziz thường ở một mình trong cửa hàng khi người cộng sự đi giao hàng.",
+  "source": "ETS 2026 · Test 4 · câu 109",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The Pacific Coast Sunset Run has been ------- to August 31 because of bad weather.",
+  "options": [
+   "canceled",
+   "combined",
+   "rescheduled",
+   "administered"
+  ],
+  "answer": 2,
+  "explain": "\"rescheduled to + ngày\" = dời lịch sang. \"canceled\" không đi với \"to August 31\".",
+  "vi": "Giải chạy Pacific Coast Sunset Run đã được dời sang ngày 31 tháng 8 vì thời tiết xấu.",
+  "source": "ETS 2026 · Test 4 · câu 110",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Graber hair and nail growth supplements come in ------- pill and liquid form.",
+  "options": [
+   "these",
+   "both",
+   "almost",
+   "likely"
+  ],
+  "answer": 1,
+  "explain": "Cặp liên từ \"both A and B\" = cả A và B.",
+  "vi": "Thực phẩm bổ sung giúp mọc tóc và móng Graber có cả dạng viên và dạng lỏng.",
+  "source": "ETS 2026 · Test 4 · câu 111",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "The posters must be completed soon ------- they can be put up in advance of the gala.",
+  "options": [
+   "so that",
+   "despite",
+   "whenever",
+   "as if"
+  ],
+  "answer": 0,
+  "explain": "Mệnh đề chỉ mục đích → so that (để mà).",
+  "vi": "Áp phích phải hoàn thành sớm để có thể treo lên trước buổi dạ tiệc.",
+  "source": "ETS 2026 · Test 4 · câu 112",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "Mr. Olivero praised the film in his review, even though he ------- disliked its aesthetic style.",
+  "options": [
+   "personal",
+   "personally",
+   "personals",
+   "person"
+  ],
+  "answer": 1,
+  "explain": "Bổ nghĩa cho động từ \"disliked\" cần trạng từ → personally (cá nhân ông).",
+  "vi": "Ông Olivero khen bộ phim trong bài đánh giá, dù cá nhân ông không thích phong cách thẩm mỹ của nó.",
+  "source": "ETS 2026 · Test 4 · câu 113",
+  "topicId": "word-form"
+ },
+ {
+  "q": "------- weeks of record-setting rain, expect only blue skies this weekend.",
+  "options": [
+   "After",
+   "Besides",
+   "Opposite",
+   "Alongside"
+  ],
+  "answer": 0,
+  "explain": "Sau nhiều tuần mưa kỷ lục thì cuối tuần trời quang → After.",
+  "vi": "Sau nhiều tuần mưa kỷ lục, cuối tuần này trời sẽ chỉ có nắng xanh.",
+  "source": "ETS 2026 · Test 4 · câu 114",
+  "topicId": "prepositions"
+ },
+ {
+  "q": "The Serenica dining table comes with levelers ------- its stability on uneven surfaces.",
+  "options": [
+   "ensure",
+   "ensures",
+   "to ensure",
+   "to be ensured"
+  ],
+  "answer": 2,
+  "explain": "Câu đã có động từ chính \"comes\"; chỉ mục đích dùng to V, có tân ngữ \"its stability\" → to ensure.",
+  "vi": "Bàn ăn Serenica có kèm chân cân bằng để đảm bảo bàn vững trên mặt sàn không phẳng.",
+  "source": "ETS 2026 · Test 4 · câu 115",
+  "topicId": "verb-forms"
+ },
+ {
+  "q": "Applicants to any open position at Allcrest Engineering can expect a ------- within three business days.",
+  "options": [
+   "degree",
+   "raise",
+   "change",
+   "response"
+  ],
+  "answer": 3,
+  "explain": "Ứng viên chờ \"phản hồi\" trong ba ngày làm việc → response.",
+  "vi": "Ứng viên cho bất kỳ vị trí nào đang tuyển tại Allcrest Engineering sẽ nhận được phản hồi trong vòng ba ngày làm việc.",
+  "source": "ETS 2026 · Test 4 · câu 116",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "------- prepares the patient's medical records is required to maintain confidentiality.",
+  "options": [
+   "Whoever",
+   "Who",
+   "Whose",
+   "What"
+  ],
+  "answer": 0,
+  "explain": "Cần mệnh đề danh từ làm chủ ngữ, chỉ người bất kỳ → Whoever (bất kỳ ai).",
+  "vi": "Bất kỳ ai chuẩn bị hồ sơ bệnh án của bệnh nhân đều phải giữ bí mật.",
+  "source": "ETS 2026 · Test 4 · câu 117",
+  "topicId": "relative"
+ },
+ {
+  "q": "Because of the high demand for our services, our office was ------- expanded last year.",
+  "options": [
+   "significantly",
+   "tightly",
+   "remotely",
+   "identically"
+  ],
+  "answer": 0,
+  "explain": "\"significantly expanded\" = mở rộng đáng kể.",
+  "vi": "Do nhu cầu dịch vụ cao, văn phòng của chúng tôi đã được mở rộng đáng kể vào năm ngoái.",
+  "source": "ETS 2026 · Test 4 · câu 118",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "The Terry Hoig Prize for ------- architecture was awarded to Ms. Helblon on Tuesday.",
+  "options": [
+   "sustain",
+   "sustainable",
+   "sustainer",
+   "sustains"
+  ],
+  "answer": 1,
+  "explain": "Trước danh từ \"architecture\" cần tính từ → sustainable (bền vững).",
+  "vi": "Giải thưởng Terry Hoig về kiến trúc bền vững đã được trao cho bà Helblon vào thứ Ba.",
+  "source": "ETS 2026 · Test 4 · câu 119",
+  "topicId": "word-form"
+ },
+ {
+  "q": "We have been ------- problems with the thermostat in the western end of the warehouse.",
+  "options": [
+   "experiencing",
+   "regarding",
+   "repurposing",
+   "establishing"
+  ],
+  "answer": 0,
+  "explain": "\"experience problems\" = gặp sự cố.",
+  "vi": "Chúng tôi đang gặp sự cố với bộ điều nhiệt ở đầu phía tây nhà kho.",
+  "source": "ETS 2026 · Test 4 · câu 120",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Two students from Wrisley University worked ------- on the design of the new library in Lorth Park.",
+  "options": [
+   "collaborate",
+   "collaborative",
+   "collaboratively",
+   "collaborated"
+  ],
+  "answer": 2,
+  "explain": "Bổ nghĩa cho động từ \"worked\" cần trạng từ → collaboratively (cùng hợp tác).",
+  "vi": "Hai sinh viên Đại học Wrisley đã cùng hợp tác thiết kế thư viện mới ở công viên Lorth.",
+  "source": "ETS 2026 · Test 4 · câu 121",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The images displayed on our gallery's Web site may not reflect the ------- colors of the artwork for sale.",
+  "options": [
+   "loyal",
+   "smart",
+   "close",
+   "exact"
+  ],
+  "answer": 3,
+  "explain": "\"exact colors\" = màu chính xác.",
+  "vi": "Hình ảnh trên trang web của phòng tranh có thể không thể hiện đúng màu sắc chính xác của tác phẩm được bán.",
+  "source": "ETS 2026 · Test 4 · câu 122",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "At Beautyvale Cosmetics, our representatives answer customers' ------- within 24 hours of receipt.",
+  "options": [
+   "inquirers",
+   "inquired",
+   "to inquire",
+   "inquiries"
+  ],
+  "answer": 3,
+  "explain": "Sau sở hữu cách \"customers'\" cần danh từ; trả lời \"câu hỏi\" (không phải người hỏi) → inquiries.",
+  "vi": "Tại Beautyvale Cosmetics, nhân viên của chúng tôi trả lời thắc mắc của khách hàng trong vòng 24 giờ kể từ khi nhận.",
+  "source": "ETS 2026 · Test 4 · câu 123",
+  "topicId": "word-form"
+ },
+ {
+  "q": "We would like to attend the retreat, but ------- we are unavailable on that date.",
+  "options": [
+   "regrettably",
+   "scarcely",
+   "exceptionally",
+   "annually"
+  ],
+  "answer": 0,
+  "explain": "\"regrettably\" = thật đáng tiếc, hợp với lời từ chối lịch sự.",
+  "vi": "Chúng tôi rất muốn tham dự buổi nghỉ dưỡng, nhưng tiếc là hôm đó chúng tôi bận.",
+  "source": "ETS 2026 · Test 4 · câu 124",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "In celebration of Ms. Tseng's promotion, tea and cookies will be served ------- the meeting.",
+  "options": [
+   "later",
+   "as soon as",
+   "following",
+   "in case of"
+  ],
+  "answer": 2,
+  "explain": "Trước cụm danh từ \"the meeting\" cần giới từ chỉ thời gian → following (sau).",
+  "vi": "Để mừng bà Tseng được thăng chức, trà và bánh quy sẽ được phục vụ sau cuộc họp.",
+  "source": "ETS 2026 · Test 4 · câu 125",
+  "topicId": "prepositions"
+ },
+ {
+  "q": "Beginning next month, all employees at Sartson Analytics will have the ------- of working from home two days per week.",
+  "options": [
+   "place",
+   "combination",
+   "range",
+   "option"
+  ],
+  "answer": 3,
+  "explain": "\"have the option of + V-ing\" = được lựa chọn làm gì.",
+  "vi": "Từ tháng sau, tất cả nhân viên Sartson Analytics được chọn làm việc tại nhà hai ngày mỗi tuần.",
+  "source": "ETS 2026 · Test 4 · câu 126",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "The accounting department's new policy outlines the ------- process for the procurement of office equipment.",
+  "options": [
+   "preferring",
+   "preferably",
+   "preferred",
+   "preferability"
+  ],
+  "answer": 2,
+  "explain": "Trước danh từ \"process\" cần tính từ; quy trình \"được ưu tiên\" → preferred.",
+  "vi": "Chính sách mới của phòng kế toán nêu quy trình ưu tiên để mua sắm thiết bị văn phòng.",
+  "source": "ETS 2026 · Test 4 · câu 127",
+  "topicId": "word-form"
+ },
+ {
+  "q": "All documents ------- to the company merger will become available to the public within one year.",
+  "options": [
+   "assigning",
+   "facilitating",
+   "pertaining",
+   "embarking"
+  ],
+  "answer": 2,
+  "explain": "\"pertaining to\" = liên quan đến.",
+  "vi": "Mọi tài liệu liên quan đến vụ sáp nhập công ty sẽ được công khai trong vòng một năm.",
+  "source": "ETS 2026 · Test 4 · câu 128",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Granta Hospital has added several pediatric nurses to its staff as part of its new ------- with the Friel School of Nursing.",
+  "options": [
+   "affiliation",
+   "affiliated",
+   "affiliating",
+   "affiliates"
+  ],
+  "answer": 0,
+  "explain": "Sau \"its new\" cần danh từ; \"affiliation with\" = sự liên kết với.",
+  "vi": "Bệnh viện Granta đã tuyển thêm vài y tá nhi khoa trong khuôn khổ hợp tác mới với Trường Điều dưỡng Friel.",
+  "source": "ETS 2026 · Test 4 · câu 129",
+  "topicId": "word-form"
+ },
+ {
+  "q": "During checkout, cashiers must be able to scan purchased items accurately ------- field questions from customers.",
+  "options": [
+   "but",
+   "for instance",
+   "although",
+   "as well as"
+  ],
+  "answer": 3,
+  "explain": "Nối hai động từ nguyên mẫu \"scan ... field\" với nghĩa bổ sung → as well as.",
+  "vi": "Khi thanh toán, thu ngân phải quét hàng chính xác và đồng thời trả lời câu hỏi của khách.",
+  "source": "ETS 2026 · Test 4 · câu 130",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "Mr. Choi, who recently joined the advisory board, is an experienced accountant ------- investor.",
+  "options": [
+   "but",
+   "that",
+   "and",
+   "yet"
+  ],
+  "answer": 2,
+  "explain": "Nối hai danh từ cùng chức năng, nghĩa bổ sung → and.",
+  "vi": "Ông Choi, người vừa gia nhập ban cố vấn, là một kế toán và nhà đầu tư giàu kinh nghiệm.",
+  "source": "ETS 2026 · Test 5 · câu 101",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "The first 150 visitors to the new fitness park will each receive a complimentary water -------.",
+  "options": [
+   "bottle",
+   "bottled",
+   "bottling",
+   "to bottle"
+  ],
+  "answer": 0,
+  "explain": "Sau \"a complimentary water\" cần danh từ → water bottle (bình nước).",
+  "vi": "150 khách đầu tiên đến công viên thể dục mới sẽ mỗi người nhận một bình nước miễn phí.",
+  "source": "ETS 2026 · Test 5 · câu 102",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Operating instructions for the printer will be e-mailed to employees -------.",
+  "options": [
+   "short",
+   "shortly",
+   "shorter",
+   "shortening"
+  ],
+  "answer": 1,
+  "explain": "Bổ nghĩa cho động từ \"will be e-mailed\" cần trạng từ → shortly (sắp, chẳng bao lâu nữa).",
+  "vi": "Hướng dẫn sử dụng máy in sẽ sớm được gửi qua e-mail cho nhân viên.",
+  "source": "ETS 2026 · Test 5 · câu 103",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Dozens of ------- customers have posted positive reviews of Stellenbosch Cycle Works.",
+  "options": [
+   "satisfy",
+   "satisfied",
+   "satisfaction",
+   "satisfies"
+  ],
+  "answer": 1,
+  "explain": "Trước danh từ \"customers\" cần tính từ; khách hàng \"hài lòng\" → satisfied.",
+  "vi": "Hàng chục khách hàng hài lòng đã đăng đánh giá tốt về Stellenbosch Cycle Works.",
+  "source": "ETS 2026 · Test 5 · câu 104",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Ms. Lim's best-selling novel has been ------- praised.",
+  "options": [
+   "respectively",
+   "tightly",
+   "unhappily",
+   "widely"
+  ],
+  "answer": 3,
+  "explain": "\"widely praised\" = được khen ngợi rộng rãi.",
+  "vi": "Cuốn tiểu thuyết bán chạy của bà Lim đã được khen ngợi rộng rãi.",
+  "source": "ETS 2026 · Test 5 · câu 105",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "The marketing manager, Ms. Abyola, plans to meet with the press following ------- meeting with the vice president.",
+  "options": [
+   "her",
+   "she",
+   "hers",
+   "herself"
+  ],
+  "answer": 0,
+  "explain": "Trước danh từ \"meeting\" cần tính từ sở hữu → her.",
+  "vi": "Trưởng phòng tiếp thị, bà Abyola, dự định gặp báo chí sau cuộc họp của bà với phó chủ tịch.",
+  "source": "ETS 2026 · Test 5 · câu 106",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "Last weekend, Terriville Community Center held a ------- game night for neighborhood children.",
+  "options": [
+   "removable",
+   "plentiful",
+   "lively",
+   "current"
+  ],
+  "answer": 2,
+  "explain": "\"lively game night\" = đêm trò chơi sôi nổi.",
+  "vi": "Cuối tuần trước, trung tâm cộng đồng Terriville đã tổ chức một đêm trò chơi sôi nổi cho trẻ em trong khu phố.",
+  "source": "ETS 2026 · Test 5 · câu 107",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Mr. Lenthe will distribute ------- of the workshop agenda to all managers by Tuesday morning.",
+  "options": [
+   "copies",
+   "copier",
+   "copy",
+   "copying"
+  ],
+  "answer": 0,
+  "explain": "Sau động từ \"distribute\" cần danh từ; phát cho nhiều quản lý, không có mạo từ → copies (các bản sao).",
+  "vi": "Ông Lenthe sẽ phát bản sao chương trình hội thảo cho tất cả quản lý trước sáng thứ Ba.",
+  "source": "ETS 2026 · Test 5 · câu 108",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Employees are eligible for more vacation time ------- they have been employed for five years.",
+  "options": [
+   "after",
+   "neither",
+   "so",
+   "thus"
+  ],
+  "answer": 0,
+  "explain": "Sau chỗ trống là mệnh đề chỉ thời gian → after (sau khi).",
+  "vi": "Nhân viên được hưởng thêm ngày nghỉ phép sau khi đã làm việc đủ năm năm.",
+  "source": "ETS 2026 · Test 5 · câu 109",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "Managers at Afton Accounting are urged to provide ------- feedback to employees on a regular basis.",
+  "options": [
+   "construct",
+   "constructor",
+   "constructive",
+   "construction"
+  ],
+  "answer": 2,
+  "explain": "Trước danh từ \"feedback\" cần tính từ → constructive feedback (góp ý mang tính xây dựng).",
+  "vi": "Các quản lý tại Afton Accounting được khuyến khích thường xuyên góp ý mang tính xây dựng cho nhân viên.",
+  "source": "ETS 2026 · Test 5 · câu 110",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Many farmers markets operate on a seasonal -------, opening in spring and closing in late autumn.",
+  "options": [
+   "topic",
+   "basis",
+   "root",
+   "sum"
+  ],
+  "answer": 1,
+  "explain": "\"on a seasonal basis\" = theo mùa.",
+  "vi": "Nhiều chợ nông sản hoạt động theo mùa, mở cửa vào mùa xuân và đóng cửa vào cuối thu.",
+  "source": "ETS 2026 · Test 5 · câu 111",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "------- in the housing market has continued to drag down real estate profits.",
+  "options": [
+   "Weak",
+   "Weakly",
+   "Weakness",
+   "Weakened"
+  ],
+  "answer": 2,
+  "explain": "Chủ ngữ của câu cần danh từ → Weakness (sự yếu kém).",
+  "vi": "Sự suy yếu của thị trường nhà ở tiếp tục kéo lợi nhuận bất động sản đi xuống.",
+  "source": "ETS 2026 · Test 5 · câu 112",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The sudden merger of Alvy Brothers and Craford Enterprises ------- most financial analysts.",
+  "options": [
+   "enabled",
+   "arranged",
+   "surprised",
+   "suspected"
+  ],
+  "answer": 2,
+  "explain": "Vụ sáp nhập \"đột ngột\" → làm các nhà phân tích bất ngờ (surprised).",
+  "vi": "Vụ sáp nhập đột ngột giữa Alvy Brothers và Craford Enterprises đã khiến hầu hết các nhà phân tích tài chính bất ngờ.",
+  "source": "ETS 2026 · Test 5 · câu 113",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Of all the mistakes people make in the office, not proofreading their e-mails is one of the -------.",
+  "options": [
+   "commoners",
+   "most common",
+   "in common",
+   "more commonly"
+  ],
+  "answer": 1,
+  "explain": "\"one of the + so sánh nhất\" → most common.",
+  "vi": "Trong mọi lỗi người ta mắc ở văn phòng, không đọc lại e-mail là một trong những lỗi phổ biến nhất.",
+  "source": "ETS 2026 · Test 5 · câu 114",
+  "topicId": "comparison"
+ },
+ {
+  "q": "Cayfair Global's ------- mission is to transport and deliver client goods in a timely manner.",
+  "options": [
+   "prompt",
+   "primary",
+   "bright",
+   "nearest"
+  ],
+  "answer": 1,
+  "explain": "\"primary mission\" = sứ mệnh chính.",
+  "vi": "Sứ mệnh chính của Cayfair Global là vận chuyển và giao hàng cho khách đúng hạn.",
+  "source": "ETS 2026 · Test 5 · câu 115",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "The department supervisor is ------- for ensuring that all safety gear is stowed properly at the end of the shift.",
+  "options": [
+   "responsibilities",
+   "responsibility",
+   "responsibly",
+   "responsible"
+  ],
+  "answer": 3,
+  "explain": "\"be responsible for\" = chịu trách nhiệm về; sau \"is\" cần tính từ.",
+  "vi": "Trưởng bộ phận chịu trách nhiệm đảm bảo mọi đồ bảo hộ được cất đúng chỗ khi hết ca.",
+  "source": "ETS 2026 · Test 5 · câu 116",
+  "topicId": "word-form"
+ },
+ {
+  "q": "A three-year project deepened the -------, allowing it to accommodate the largest cargo ships.",
+  "options": [
+   "tide",
+   "boat",
+   "harbor",
+   "island"
+  ],
+  "answer": 2,
+  "explain": "Nạo vét sâu \"bến cảng\" để đón tàu hàng lớn nhất → harbor.",
+  "vi": "Một dự án kéo dài ba năm đã nạo sâu bến cảng, giúp nơi đây đón được những tàu hàng lớn nhất.",
+  "source": "ETS 2026 · Test 5 · câu 117",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "The experiment's initial results were ------- different from what was expected.",
+  "options": [
+   "wild",
+   "wildest",
+   "wildly",
+   "wildness"
+  ],
+  "answer": 2,
+  "explain": "Bổ nghĩa cho tính từ \"different\" cần trạng từ → wildly (hoàn toàn, cực kỳ).",
+  "vi": "Kết quả ban đầu của thí nghiệm khác hẳn so với dự kiến.",
+  "source": "ETS 2026 · Test 5 · câu 118",
+  "topicId": "word-form"
+ },
+ {
+  "q": "------- critical reviews, the movie was a great success at the box office.",
+  "options": [
+   "During",
+   "About",
+   "Despite",
+   "Over"
+  ],
+  "answer": 2,
+  "explain": "Nhượng bộ, sau chỗ trống là cụm danh từ → Despite.",
+  "vi": "Bất chấp những lời phê bình, bộ phim vẫn rất thành công về doanh thu phòng vé.",
+  "source": "ETS 2026 · Test 5 · câu 119",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "The spray-on sealant ------- as a protective layer that keeps your tiles from getting scratched.",
+  "options": [
+   "acts",
+   "acting",
+   "action",
+   "actively"
+  ],
+  "answer": 0,
+  "explain": "Câu thiếu động từ chính; chủ ngữ số ít \"sealant\" → acts (act as = đóng vai trò như).",
+  "vi": "Chất phủ dạng xịt hoạt động như một lớp bảo vệ giúp gạch không bị trầy xước.",
+  "source": "ETS 2026 · Test 5 · câu 120",
+  "topicId": "agreement"
+ },
+ {
+  "q": "The contract for the renovation of the park will not be awarded ------- all bids have been submitted.",
+  "options": [
+   "nor",
+   "next",
+   "until",
+   "because"
+  ],
+  "answer": 2,
+  "explain": "\"not ... until\" = không … cho đến khi.",
+  "vi": "Hợp đồng cải tạo công viên sẽ chưa được trao cho đến khi tất cả hồ sơ dự thầu đã nộp.",
+  "source": "ETS 2026 · Test 5 · câu 121",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "A recent study showed that substituting refined sugars with maple syrup may have some important ------- benefits.",
+  "options": [
+   "only",
+   "full",
+   "legal",
+   "health"
+  ],
+  "answer": 3,
+  "explain": "\"health benefits\" = lợi ích sức khỏe.",
+  "vi": "Một nghiên cứu gần đây cho thấy thay đường tinh luyện bằng siro phong có thể mang lại một số lợi ích sức khỏe quan trọng.",
+  "source": "ETS 2026 · Test 5 · câu 122",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Margie Fung was ------- the winners at Sternetz Institute's art competition.",
+  "options": [
+   "from",
+   "upon",
+   "among",
+   "beyond"
+  ],
+  "answer": 2,
+  "explain": "\"be among + nhóm\" = là một trong số.",
+  "vi": "Margie Fung là một trong những người thắng cuộc thi nghệ thuật của Viện Sternetz.",
+  "source": "ETS 2026 · Test 5 · câu 123",
+  "topicId": "prepositions"
+ },
+ {
+  "q": "Posting updates too infrequently on social media can cause small businesses ------- by their customers.",
+  "options": [
+   "forgets",
+   "to forget",
+   "been forgotten",
+   "to be forgotten"
+  ],
+  "answer": 3,
+  "explain": "\"cause sb to V\"; doanh nghiệp \"bị khách quên\", có \"by their customers\" → bị động to be forgotten.",
+  "vi": "Đăng bài quá thưa trên mạng xã hội có thể khiến các doanh nghiệp nhỏ bị khách hàng lãng quên.",
+  "source": "ETS 2026 · Test 5 · câu 124",
+  "topicId": "passive"
+ },
+ {
+  "q": "Ideal for conference rooms, our soundproof panels have been specially designed to ------- unwanted background noise.",
+  "options": [
+   "compete",
+   "absorb",
+   "surpass",
+   "remain"
+  ],
+  "answer": 1,
+  "explain": "Tấm cách âm \"hấp thụ\" tiếng ồn → absorb.",
+  "vi": "Lý tưởng cho phòng họp, tấm cách âm của chúng tôi được thiết kế đặc biệt để hấp thụ tiếng ồn nền không mong muốn.",
+  "source": "ETS 2026 · Test 5 · câu 125",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Mr. Sato will call into the meeting ------- the hotel's wireless network.",
+  "options": [
+   "used",
+   "using",
+   "use",
+   "had used"
+  ],
+  "answer": 1,
+  "explain": "Câu đã có động từ chính \"will call\"; diễn tả cách thức chủ động → V-ing using.",
+  "vi": "Ông Sato sẽ gọi vào cuộc họp bằng mạng không dây của khách sạn.",
+  "source": "ETS 2026 · Test 5 · câu 126",
+  "topicId": "verb-forms"
+ },
+ {
+  "q": "Not only has Mr. Ogbu ------- worked on the project, but he has also trained Ms. Jeong to continue the work.",
+  "options": [
+   "accessibly",
+   "diligently",
+   "eventfully",
+   "completely"
+  ],
+  "answer": 1,
+  "explain": "\"diligently worked\" = làm việc chăm chỉ.",
+  "vi": "Ông Ogbu không chỉ làm việc chăm chỉ cho dự án mà còn đào tạo cô Jeong để tiếp tục công việc.",
+  "source": "ETS 2026 · Test 5 · câu 127",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Belker Auto offers a ten-year warranty for ------- who want greater peace of mind.",
+  "options": [
+   "this",
+   "those",
+   "somebody",
+   "everyone"
+  ],
+  "answer": 1,
+  "explain": "\"those who\" = những người mà; động từ \"want\" số nhiều.",
+  "vi": "Belker Auto có gói bảo hành mười năm cho những ai muốn yên tâm hơn.",
+  "source": "ETS 2026 · Test 5 · câu 128",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "After months of planning, the Lanton Bookstore school reading program will finally ------- in October.",
+  "options": [
+   "observe",
+   "represent",
+   "commence",
+   "access"
+  ],
+  "answer": 2,
+  "explain": "Chương trình \"bắt đầu\" → commence (nội động từ, không cần tân ngữ).",
+  "vi": "Sau nhiều tháng chuẩn bị, chương trình đọc sách cho trường học của hiệu sách Lanton cuối cùng sẽ bắt đầu vào tháng 10.",
+  "source": "ETS 2026 · Test 5 · câu 129",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Independent consultants can be a valuable source of ------- advice to new entrepreneurs.",
+  "options": [
+   "unfulfilled",
+   "indefinite",
+   "obedient",
+   "impartial"
+  ],
+  "answer": 3,
+  "explain": "Chuyên gia \"độc lập\" đưa ra lời khuyên \"khách quan\" → impartial.",
+  "vi": "Các chuyên gia tư vấn độc lập có thể là nguồn lời khuyên khách quan quý giá cho những người mới khởi nghiệp.",
+  "source": "ETS 2026 · Test 5 · câu 130",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "On Saturday, the Edbridge Orchestra will ------- a new work by local composer Nina Borstein.",
+  "options": [
+   "make",
+   "operate",
+   "perform",
+   "fulfill"
+  ],
+  "answer": 2,
+  "explain": "Dàn nhạc \"biểu diễn\" một tác phẩm → perform.",
+  "vi": "Thứ Bảy này, dàn nhạc Edbridge sẽ biểu diễn một tác phẩm mới của nhà soạn nhạc địa phương Nina Borstein.",
+  "source": "ETS 2026 · Test 6 · câu 101",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "It is important to be especially ------- when in the company of new clients.",
+  "options": [
+   "polite",
+   "politely",
+   "politest",
+   "politeness"
+  ],
+  "answer": 0,
+  "explain": "Sau \"be\" (và trạng từ \"especially\") cần tính từ → polite.",
+  "vi": "Điều quan trọng là phải đặc biệt lịch sự khi ở cùng khách hàng mới.",
+  "source": "ETS 2026 · Test 6 · câu 102",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Although Ms. Endou was not chosen for an award, ------- achievements were praised.",
+  "options": [
+   "she",
+   "her",
+   "hers",
+   "herself"
+  ],
+  "answer": 1,
+  "explain": "Trước danh từ \"achievements\" cần tính từ sở hữu → her.",
+  "vi": "Dù bà Endou không được chọn trao giải, những thành tích của bà vẫn được khen ngợi.",
+  "source": "ETS 2026 · Test 6 · câu 103",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "At the end of the year, organizations face pressure to achieve their financial -------.",
+  "options": [
+   "procedure",
+   "goals",
+   "season",
+   "bills"
+  ],
+  "answer": 1,
+  "explain": "\"achieve financial goals\" = đạt mục tiêu tài chính.",
+  "vi": "Vào cuối năm, các tổ chức chịu áp lực phải đạt được mục tiêu tài chính.",
+  "source": "ETS 2026 · Test 6 · câu 104",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Online ordering is ------- on Naito Café's Web site.",
+  "options": [
+   "called",
+   "printed",
+   "capable",
+   "available"
+  ],
+  "answer": 3,
+  "explain": "\"be available on\" = có sẵn trên.",
+  "vi": "Có thể đặt hàng trực tuyến trên trang web của quán Naito.",
+  "source": "ETS 2026 · Test 6 · câu 105",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Mayor Park plans to meet with his campaign staff ------- the televised debate.",
+  "options": [
+   "following",
+   "beside",
+   "from",
+   "under"
+  ],
+  "answer": 0,
+  "explain": "\"following + sự kiện\" = sau.",
+  "vi": "Thị trưởng Park dự định gặp đội ngũ vận động tranh cử sau buổi tranh luận trên truyền hình.",
+  "source": "ETS 2026 · Test 6 · câu 106",
+  "topicId": "prepositions"
+ },
+ {
+  "q": "Mr. Suh has requested that a more ------- copy machine be purchased for the finance department.",
+  "options": [
+   "reliably",
+   "relying",
+   "relied",
+   "reliable"
+  ],
+  "answer": 3,
+  "explain": "Sau \"a more\" và trước danh từ \"copy machine\" cần tính từ → reliable.",
+  "vi": "Ông Suh đã đề nghị mua một máy photocopy đáng tin cậy hơn cho phòng tài chính.",
+  "source": "ETS 2026 · Test 6 · câu 107",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Mr. Aponte's photograph of the autumn foliage will be featured on the front ------- of Outward Expansion Magazine.",
+  "options": [
+   "cover",
+   "coverage",
+   "covered",
+   "coverable"
+  ],
+  "answer": 0,
+  "explain": "\"front cover\" = trang bìa.",
+  "vi": "Bức ảnh lá mùa thu của ông Aponte sẽ xuất hiện trên trang bìa tạp chí Outward Expansion.",
+  "source": "ETS 2026 · Test 6 · câu 108",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Handi Office Supplies' new desk organizers serve ------- practical and stylish additions to any office workstation.",
+  "options": [
+   "of",
+   "as",
+   "out",
+   "until"
+  ],
+  "answer": 1,
+  "explain": "\"serve as\" = đóng vai trò là.",
+  "vi": "Các khay sắp xếp bàn làm việc mới của Handi Office Supplies là món bổ sung vừa tiện dụng vừa đẹp cho mọi bàn làm việc.",
+  "source": "ETS 2026 · Test 6 · câu 109",
+  "topicId": "prepositions"
+ },
+ {
+  "q": "The efficient redesign of the airline terminal led to ------- flight delays.",
+  "options": [
+   "friendlier",
+   "accurate",
+   "previous",
+   "fewer"
+  ],
+  "answer": 3,
+  "explain": "Thiết kế lại hiệu quả → \"ít\" chuyến bay trễ hơn; \"fewer\" đi với danh từ đếm được số nhiều.",
+  "vi": "Việc thiết kế lại nhà ga hiệu quả đã giúp giảm số chuyến bay bị trễ.",
+  "source": "ETS 2026 · Test 6 · câu 110",
+  "topicId": "quantifiers"
+ },
+ {
+  "q": "Mr. Ogbu's editor appreciated his ability to approach the subject matter -------.",
+  "options": [
+   "objects",
+   "objectivity",
+   "objectively",
+   "objected"
+  ],
+  "answer": 2,
+  "explain": "Bổ nghĩa cho động từ \"approach\" cần trạng từ → objectively (một cách khách quan).",
+  "vi": "Biên tập viên của ông Ogbu đánh giá cao khả năng tiếp cận chủ đề một cách khách quan của ông.",
+  "source": "ETS 2026 · Test 6 · câu 111",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Mr. Nakayama was named Employee of the Year, ------- being new to the company.",
+  "options": [
+   "despite",
+   "unless",
+   "prior to",
+   "whether"
+  ],
+  "answer": 0,
+  "explain": "Nhượng bộ, theo sau là V-ing → despite.",
+  "vi": "Ông Nakayama được bầu là Nhân viên của năm dù mới vào công ty.",
+  "source": "ETS 2026 · Test 6 · câu 112",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "For the ------- selection of premium paints and art-making supplies anywhere, visit your nearest Painters' Best store.",
+  "options": [
+   "widen",
+   "widening",
+   "widest",
+   "widely"
+  ],
+  "answer": 2,
+  "explain": "\"the ... anywhere\" → so sánh nhất → widest.",
+  "vi": "Để có lựa chọn sơn cao cấp và dụng cụ mỹ thuật phong phú nhất, hãy đến cửa hàng Painters' Best gần nhất.",
+  "source": "ETS 2026 · Test 6 · câu 113",
+  "topicId": "comparison"
+ },
+ {
+  "q": "The Stallmain Corporation's latest survey was intended to ------- employee satisfaction in several key categories.",
+  "options": [
+   "overcome",
+   "prolong",
+   "deserve",
+   "determine"
+  ],
+  "answer": 3,
+  "explain": "Khảo sát nhằm \"xác định\" mức độ hài lòng → determine.",
+  "vi": "Khảo sát mới nhất của tập đoàn Stallmain nhằm xác định mức độ hài lòng của nhân viên ở một số hạng mục chính.",
+  "source": "ETS 2026 · Test 6 · câu 114",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Garza's Restaurant is ------- decorated with paintings and photographs of southern Mexico.",
+  "options": [
+   "elaborately",
+   "elaborating",
+   "elaborates",
+   "elaboration"
+  ],
+  "answer": 0,
+  "explain": "Bổ nghĩa cho phân từ \"decorated\" cần trạng từ → elaborately (công phu).",
+  "vi": "Nhà hàng Garza được trang trí công phu bằng tranh và ảnh về miền nam Mexico.",
+  "source": "ETS 2026 · Test 6 · câu 115",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Mr. Brighton's first ------- at Glynn Engineering was in the materials testing group.",
+  "options": [
+   "assign",
+   "assigned",
+   "assigning",
+   "assignment"
+  ],
+  "answer": 3,
+  "explain": "Sau \"Mr. Brighton's first\" cần danh từ → assignment (nhiệm vụ được giao).",
+  "vi": "Nhiệm vụ đầu tiên của ông Brighton tại Glynn Engineering là ở nhóm kiểm định vật liệu.",
+  "source": "ETS 2026 · Test 6 · câu 116",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The installation of new benches throughout Haverford Park will cost ------- €5,000.",
+  "options": [
+   "briefly",
+   "roughly",
+   "correctly",
+   "generously"
+  ],
+  "answer": 1,
+  "explain": "\"roughly + con số\" = khoảng chừng.",
+  "vi": "Việc lắp đặt ghế dài mới khắp công viên Haverford sẽ tốn khoảng 5.000 euro.",
+  "source": "ETS 2026 · Test 6 · câu 117",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "------- who is unable to attend the quarterly stakeholder meeting is welcome to appoint a representative.",
+  "options": [
+   "Such",
+   "Whichever",
+   "Anyone",
+   "Those"
+  ],
+  "answer": 2,
+  "explain": "\"Anyone who + động từ số ít (is)\" = bất kỳ ai. \"Those\" cần động từ số nhiều.",
+  "vi": "Bất kỳ ai không thể dự cuộc họp cổ đông hằng quý đều có thể cử người đại diện.",
+  "source": "ETS 2026 · Test 6 · câu 118",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "Singer Maria Stanley ------- today that she is scheduling a world tour.",
+  "options": [
+   "reveal",
+   "revealed",
+   "to reveal",
+   "revealing"
+  ],
+  "answer": 1,
+  "explain": "Câu thiếu động từ chính; việc tiết lộ đã xảy ra hôm nay → revealed.",
+  "vi": "Hôm nay ca sĩ Maria Stanley đã tiết lộ cô đang lên lịch cho một chuyến lưu diễn thế giới.",
+  "source": "ETS 2026 · Test 6 · câu 119",
+  "topicId": "tenses"
+ },
+ {
+  "q": "Biographer Amber Bowen has been recognized for her distinctive writing -------.",
+  "options": [
+   "styleless",
+   "styled",
+   "stylish",
+   "style"
+  ],
+  "answer": 3,
+  "explain": "Sau tính từ \"distinctive writing\" cần danh từ → writing style (văn phong).",
+  "vi": "Nhà viết tiểu sử Amber Bowen được công nhận nhờ văn phong đặc sắc.",
+  "source": "ETS 2026 · Test 6 · câu 120",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The award-winning stationery created by the artists at Paperi Designs is of ------- quality.",
+  "options": [
+   "comfortable",
+   "exceptional",
+   "hospitable",
+   "ambitious"
+  ],
+  "answer": 1,
+  "explain": "\"of exceptional quality\" = có chất lượng vượt trội.",
+  "vi": "Văn phòng phẩm từng đoạt giải do các nghệ sĩ của Paperi Designs tạo ra có chất lượng vượt trội.",
+  "source": "ETS 2026 · Test 6 · câu 121",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "During the past quarter, ------- all of Renafy Technology's sales came from one region.",
+  "options": [
+   "between",
+   "nearly",
+   "somewhat",
+   "next to"
+  ],
+  "answer": 1,
+  "explain": "\"nearly all\" = gần như tất cả.",
+  "vi": "Trong quý vừa qua, gần như toàn bộ doanh số của Renafy Technology đến từ một khu vực.",
+  "source": "ETS 2026 · Test 6 · câu 122",
+  "topicId": "quantifiers"
+ },
+ {
+  "q": "Commercial property insurance covers the ------- associated with repairing or rebuilding a business property after certain events.",
+  "options": [
+   "expenses",
+   "symptoms",
+   "challenges",
+   "opportunities"
+  ],
+  "answer": 0,
+  "explain": "Bảo hiểm chi trả \"chi phí\" sửa chữa → expenses.",
+  "vi": "Bảo hiểm tài sản thương mại chi trả các chi phí sửa chữa hoặc xây lại cơ sở kinh doanh sau một số sự cố nhất định.",
+  "source": "ETS 2026 · Test 6 · câu 123",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "The first-aid class usually fills up quickly, so prompt ------- is recommended.",
+  "options": [
+   "registration",
+   "detection",
+   "information",
+   "certification"
+  ],
+  "answer": 0,
+  "explain": "Lớp nhanh đầy → nên \"đăng ký\" sớm.",
+  "vi": "Lớp sơ cứu thường nhanh kín chỗ, vì vậy nên đăng ký sớm.",
+  "source": "ETS 2026 · Test 6 · câu 124",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Manufacturing all its products in-house allows Long Bridge Steel Corp. to ------- every aspect of the production process.",
+  "options": [
+   "expect",
+   "impress",
+   "remain",
+   "control"
+  ],
+  "answer": 3,
+  "explain": "Tự sản xuất → \"kiểm soát\" mọi khâu.",
+  "vi": "Tự sản xuất toàn bộ sản phẩm giúp Long Bridge Steel kiểm soát mọi khía cạnh của quy trình sản xuất.",
+  "source": "ETS 2026 · Test 6 · câu 125",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "------- its use on home-cooking shows, consumer demand for Silvershine Cookware has doubled.",
+  "options": [
+   "Moreover",
+   "For example",
+   "Even though",
+   "Because of"
+  ],
+  "answer": 3,
+  "explain": "Chỉ nguyên nhân, theo sau là cụm danh từ → Because of.",
+  "vi": "Nhờ được dùng trong các chương trình nấu ăn tại gia, nhu cầu với dụng cụ nấu Silvershine đã tăng gấp đôi.",
+  "source": "ETS 2026 · Test 6 · câu 126",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "Artists at Cavin Graphics work ------- with clients through all stages of the design process to ensure satisfaction.",
+  "options": [
+   "collaborative",
+   "collaboratively",
+   "collaborates",
+   "collaborators"
+  ],
+  "answer": 1,
+  "explain": "Bổ nghĩa cho động từ \"work\" cần trạng từ → collaboratively.",
+  "vi": "Các họa sĩ của Cavin Graphics phối hợp chặt chẽ với khách hàng ở mọi giai đoạn thiết kế để đảm bảo sự hài lòng.",
+  "source": "ETS 2026 · Test 6 · câu 127",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Brile Construction's contract for the mall development project has finally been ------- by the city supervisor.",
+  "options": [
+   "verifying",
+   "verifiably",
+   "verified",
+   "verification"
+  ],
+  "answer": 2,
+  "explain": "\"has been + V3\" (bị động, có \"by\") → verified.",
+  "vi": "Hợp đồng dự án trung tâm thương mại của Brile Construction cuối cùng đã được giám sát viên thành phố xác nhận.",
+  "source": "ETS 2026 · Test 6 · câu 128",
+  "topicId": "passive"
+ },
+ {
+  "q": "------- 4,000 Urivac trash removal systems are in use in the eastern region.",
+  "options": [
+   "Always",
+   "Quite",
+   "Almost",
+   "Closely"
+  ],
+  "answer": 2,
+  "explain": "\"almost + con số\" = gần.",
+  "vi": "Gần 4.000 hệ thống xử lý rác Urivac đang được sử dụng ở khu vực phía đông.",
+  "source": "ETS 2026 · Test 6 · câu 129",
+  "topicId": "quantifiers"
+ },
+ {
+  "q": "The conference schedule will be posted online ------- mailed to attendees.",
+  "options": [
+   "in order that",
+   "as soon as",
+   "in case",
+   "rather than"
+  ],
+  "answer": 3,
+  "explain": "\"A rather than B\" = A thay vì B; nối hai phân từ posted / mailed.",
+  "vi": "Lịch hội nghị sẽ được đăng trực tuyến thay vì gửi qua bưu điện cho người tham dự.",
+  "source": "ETS 2026 · Test 6 · câu 130",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "After Ms. Takido finishes ------- presentation, the audience will be permitted to ask questions.",
+  "options": [
+   "her",
+   "she",
+   "hers",
+   "herself"
+  ],
+  "answer": 0,
+  "explain": "Trước danh từ \"presentation\" cần tính từ sở hữu → her.",
+  "vi": "Sau khi bà Takido kết thúc bài thuyết trình, khán giả sẽ được đặt câu hỏi.",
+  "source": "ETS 2026 · Test 7 · câu 101",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "Mike's Café offers a free ------- with every meal on Tuesdays from 11 A.M. to 7 P.M.",
+  "options": [
+   "table",
+   "drink",
+   "price",
+   "menu"
+  ],
+  "answer": 1,
+  "explain": "Quán tặng \"đồ uống\" miễn phí kèm bữa ăn → drink.",
+  "vi": "Quán Mike's tặng một đồ uống miễn phí kèm mỗi bữa ăn vào thứ Ba từ 11 giờ sáng đến 7 giờ tối.",
+  "source": "ETS 2026 · Test 7 · câu 102",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Mr. Ozawa generally prefers ------- to work by train instead of by car.",
+  "options": [
+   "commute",
+   "to commute",
+   "having commuted",
+   "is commuting"
+  ],
+  "answer": 1,
+  "explain": "\"prefer to V\" = thích làm gì hơn.",
+  "vi": "Ông Ozawa thường thích đi làm bằng tàu hỏa hơn là bằng ô tô.",
+  "source": "ETS 2026 · Test 7 · câu 103",
+  "topicId": "verb-forms"
+ },
+ {
+  "q": "------- the new branch office was understaffed, more workers were hired.",
+  "options": [
+   "Because",
+   "Having",
+   "Usually",
+   "Following"
+  ],
+  "answer": 0,
+  "explain": "Hai mệnh đề, vế đầu là nguyên nhân → Because.",
+  "vi": "Vì văn phòng chi nhánh mới thiếu người nên đã tuyển thêm nhân viên.",
+  "source": "ETS 2026 · Test 7 · câu 104",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "Dumbbells, also known as free weights, are ------- for keeping fit at home.",
+  "options": [
+   "use",
+   "using",
+   "to use",
+   "useful"
+  ],
+  "answer": 3,
+  "explain": "Sau \"are\" cần tính từ → useful (hữu ích).",
+  "vi": "Tạ tay, còn gọi là tạ tự do, rất hữu ích để giữ dáng tại nhà.",
+  "source": "ETS 2026 · Test 7 · câu 105",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The scheduled completion date was September 4, but the job was ------- finished two weeks ahead of schedule.",
+  "options": [
+   "additionally",
+   "rarely",
+   "extremely",
+   "actually"
+  ],
+  "answer": 3,
+  "explain": "Đối lập với dự kiến: \"but ... actually\" = nhưng thực tế.",
+  "vi": "Ngày hoàn thành theo kế hoạch là 4 tháng 9, nhưng thực tế công việc đã xong sớm hai tuần.",
+  "source": "ETS 2026 · Test 7 · câu 106",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Please click on the ------- below to subscribe to our monthly newsletter.",
+  "options": [
+   "link",
+   "linker",
+   "linking",
+   "linkage"
+  ],
+  "answer": 0,
+  "explain": "Sau \"the\" cần danh từ; \"click on the link\" = bấm vào đường liên kết.",
+  "vi": "Vui lòng bấm vào đường liên kết bên dưới để đăng ký nhận bản tin hằng tháng.",
+  "source": "ETS 2026 · Test 7 · câu 107",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Candidates for the entry-level marketing position need to have a ------- understanding of consumer behavior.",
+  "options": [
+   "proud",
+   "basic",
+   "short",
+   "considerate"
+  ],
+  "answer": 1,
+  "explain": "Vị trí mới vào nghề → hiểu biết \"cơ bản\" (basic).",
+  "vi": "Ứng viên cho vị trí tiếp thị mới vào nghề cần có hiểu biết cơ bản về hành vi người tiêu dùng.",
+  "source": "ETS 2026 · Test 7 · câu 108",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Ms. Person was able to respond ------- to government leaders about their concerns regarding the funding plan.",
+  "options": [
+   "directly",
+   "direct",
+   "directions",
+   "directed"
+  ],
+  "answer": 0,
+  "explain": "Bổ nghĩa cho động từ \"respond\" cần trạng từ → directly.",
+  "vi": "Bà Person đã có thể trả lời trực tiếp các lãnh đạo chính phủ về mối lo ngại của họ đối với kế hoạch tài trợ.",
+  "source": "ETS 2026 · Test 7 · câu 109",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Leigh Ainsley, the featured soloist in tonight's performance, began taking violin lessons ------- the age of five.",
+  "options": [
+   "on",
+   "at",
+   "with",
+   "along"
+  ],
+  "answer": 1,
+  "explain": "Cụm cố định \"at the age of\" = ở tuổi.",
+  "vi": "Leigh Ainsley, nghệ sĩ độc tấu chính trong buổi diễn tối nay, bắt đầu học violin từ năm 5 tuổi.",
+  "source": "ETS 2026 · Test 7 · câu 110",
+  "topicId": "prepositions"
+ },
+ {
+  "q": "From among the seven candidates for the management position, the hiring committee must choose only -------.",
+  "options": [
+   "one",
+   "either",
+   "such",
+   "other"
+  ],
+  "answer": 0,
+  "explain": "Chọn \"một\" người trong bảy → one. \"either\" chỉ dùng cho hai.",
+  "vi": "Trong bảy ứng viên cho vị trí quản lý, hội đồng tuyển dụng chỉ được chọn một người.",
+  "source": "ETS 2026 · Test 7 · câu 111",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "GT International Foods sells unique products that are difficult to find -------.",
+  "options": [
+   "aside",
+   "instead",
+   "likewise",
+   "elsewhere"
+  ],
+  "answer": 3,
+  "explain": "\"difficult to find elsewhere\" = khó tìm ở nơi khác.",
+  "vi": "GT International Foods bán những sản phẩm độc đáo khó tìm ở nơi khác.",
+  "source": "ETS 2026 · Test 7 · câu 112",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Contact the hotel's main office ------- you wish to receive daily linen service.",
+  "options": [
+   "moreover",
+   "besides",
+   "if",
+   "also"
+  ],
+  "answer": 2,
+  "explain": "Nối mệnh đề điều kiện → if.",
+  "vi": "Hãy liên hệ văn phòng chính của khách sạn nếu bạn muốn được thay khăn trải giường hằng ngày.",
+  "source": "ETS 2026 · Test 7 · câu 113",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "Please ------- yourself with the company's tuition-reimbursement policy before enrolling in any classes.",
+  "options": [
+   "organize",
+   "identify",
+   "consider",
+   "familiarize"
+  ],
+  "answer": 3,
+  "explain": "\"familiarize oneself with\" = làm quen, tìm hiểu kỹ.",
+  "vi": "Vui lòng tìm hiểu kỹ chính sách hoàn học phí của công ty trước khi đăng ký bất kỳ lớp học nào.",
+  "source": "ETS 2026 · Test 7 · câu 114",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "The proposed purchase agreement is ------- being evaluated by officials at Corlan Tech.",
+  "options": [
+   "active",
+   "actively",
+   "activity",
+   "activate"
+  ],
+  "answer": 1,
+  "explain": "Bổ nghĩa cho \"being evaluated\" cần trạng từ → actively.",
+  "vi": "Thỏa thuận mua bán được đề xuất đang được các lãnh đạo Corlan Tech tích cực đánh giá.",
+  "source": "ETS 2026 · Test 7 · câu 115",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Another ------- option for getting to the airport will be available once the subway station at the international terminal is completed.",
+  "options": [
+   "convenient",
+   "receptive",
+   "fortunate",
+   "traditional"
+  ],
+  "answer": 0,
+  "explain": "\"convenient option\" = lựa chọn thuận tiện.",
+  "vi": "Sẽ có thêm một lựa chọn thuận tiện để đến sân bay khi ga tàu điện ngầm ở nhà ga quốc tế hoàn thành.",
+  "source": "ETS 2026 · Test 7 · câu 116",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Given the forecast for rain on Saturday, the ceremony ------- indoors at the Raheen Gallery.",
+  "options": [
+   "is held",
+   "was held",
+   "will be held",
+   "had been held"
+  ],
+  "answer": 2,
+  "explain": "Buổi lễ \"được tổ chức\" (bị động); thứ Bảy sắp tới → will be held.",
+  "vi": "Vì dự báo có mưa vào thứ Bảy, buổi lễ sẽ được tổ chức trong nhà tại phòng trưng bày Raheen.",
+  "source": "ETS 2026 · Test 7 · câu 117",
+  "topicId": "passive"
+ },
+ {
+  "q": "As Mr. Rzayev requested, the extra wood pallets have been stacked ------- the old warehouse.",
+  "options": [
+   "between",
+   "across",
+   "over",
+   "behind"
+  ],
+  "answer": 3,
+  "explain": "Chỉ vị trí so với một tòa nhà → behind (phía sau). \"between\" cần hai đối tượng.",
+  "vi": "Theo yêu cầu của ông Rzayev, các pa-lét gỗ dư đã được xếp chồng phía sau nhà kho cũ.",
+  "source": "ETS 2026 · Test 7 · câu 118",
+  "topicId": "prepositions"
+ },
+ {
+  "q": "Professor McNamara has published books on a ------- range of topics.",
+  "options": [
+   "diversion",
+   "diversely",
+   "diverse",
+   "diversify"
+  ],
+  "answer": 2,
+  "explain": "Giữa \"a\" và danh từ \"range\" cần tính từ → diverse.",
+  "vi": "Giáo sư McNamara đã xuất bản sách về nhiều chủ đề đa dạng.",
+  "source": "ETS 2026 · Test 7 · câu 119",
+  "topicId": "word-form"
+ },
+ {
+  "q": "A ------- of clearly defined milestones was likely why the software development project failed.",
+  "options": [
+   "consent",
+   "break",
+   "lack",
+   "complex"
+  ],
+  "answer": 2,
+  "explain": "\"a lack of\" = sự thiếu.",
+  "vi": "Việc thiếu các mốc tiến độ rõ ràng có lẽ là lý do dự án phát triển phần mềm thất bại.",
+  "source": "ETS 2026 · Test 7 · câu 120",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Rosemont Department Store employees are said to be very well-informed, ------- and responsive.",
+  "options": [
+   "person",
+   "personably",
+   "personify",
+   "personable"
+  ],
+  "answer": 3,
+  "explain": "Liệt kê các tính từ sau \"be\" → personable (dễ mến).",
+  "vi": "Nhân viên cửa hàng bách hóa Rosemont được cho là rất am hiểu, dễ mến và nhanh nhạy.",
+  "source": "ETS 2026 · Test 7 · câu 121",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The security officer at the front gate will ------- delivery drivers as to where to drop off packages.",
+  "options": [
+   "invite",
+   "instruct",
+   "provide",
+   "present"
+  ],
+  "answer": 1,
+  "explain": "\"instruct sb as to where ...\" = hướng dẫn ai về việc ở đâu.",
+  "vi": "Nhân viên bảo vệ ở cổng trước sẽ hướng dẫn tài xế giao hàng nơi để gói hàng.",
+  "source": "ETS 2026 · Test 7 · câu 122",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "------- some tickets to the concert are still available, all the best seats have already been taken.",
+  "options": [
+   "Although",
+   "Except",
+   "Notice",
+   "After"
+  ],
+  "answer": 0,
+  "explain": "Hai mệnh đề đối lập → Although.",
+  "vi": "Dù vẫn còn một số vé cho buổi hòa nhạc, tất cả chỗ ngồi đẹp nhất đã hết.",
+  "source": "ETS 2026 · Test 7 · câu 123",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "Visitors must park in the designated parking area ------- risk having their vehicle towed.",
+  "options": [
+   "or",
+   "but",
+   "yet",
+   "and"
+  ],
+  "answer": 0,
+  "explain": "\"or\" = nếu không thì.",
+  "vi": "Khách phải đỗ xe ở khu vực quy định, nếu không xe có thể bị kéo đi.",
+  "source": "ETS 2026 · Test 7 · câu 124",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "When Ms. Liu was hired, the ------- was to train her to work in the chemistry lab.",
+  "options": [
+   "intend",
+   "intention",
+   "intended",
+   "intentional"
+  ],
+  "answer": 1,
+  "explain": "Sau \"the\" làm chủ ngữ cần danh từ → intention (ý định).",
+  "vi": "Khi bà Liu được tuyển, dự định là đào tạo bà làm việc trong phòng thí nghiệm hóa học.",
+  "source": "ETS 2026 · Test 7 · câu 125",
+  "topicId": "word-form"
+ },
+ {
+  "q": "A ------- effect of increased tourism in our city has been rapid growth in the number of hospitality-related jobs.",
+  "options": [
+   "tentative",
+   "negotiable",
+   "favorable",
+   "perceptive"
+  ],
+  "answer": 2,
+  "explain": "Tăng việc làm là tác động \"tích cực\" → favorable.",
+  "vi": "Một tác động tích cực của việc du lịch tăng trưởng ở thành phố chúng tôi là số việc làm ngành dịch vụ lưu trú tăng nhanh.",
+  "source": "ETS 2026 · Test 7 · câu 126",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "The new payroll system will send an e-mail to employees ------- a manager edits their time sheet.",
+  "options": [
+   "now that",
+   "or else",
+   "despite",
+   "whenever"
+  ],
+  "answer": 3,
+  "explain": "\"whenever\" = bất cứ khi nào.",
+  "vi": "Hệ thống tính lương mới sẽ gửi e-mail cho nhân viên mỗi khi quản lý chỉnh sửa bảng chấm công của họ.",
+  "source": "ETS 2026 · Test 7 · câu 127",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "The order of the speakers has been changed ------- Mr. Chen arrives late.",
+  "options": [
+   "so",
+   "as of",
+   "during",
+   "in case"
+  ],
+  "answer": 3,
+  "explain": "\"in case\" = phòng khi.",
+  "vi": "Thứ tự diễn giả đã được thay đổi phòng khi ông Chen đến muộn.",
+  "source": "ETS 2026 · Test 7 · câu 128",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "Even though the fuel container can hold up to a ------- of ten liters, the manufacturer recommends putting in only nine.",
+  "options": [
+   "maximum",
+   "potential",
+   "greatness",
+   "collection"
+  ],
+  "answer": 0,
+  "explain": "\"up to a maximum of\" = tối đa là.",
+  "vi": "Dù bình nhiên liệu chứa được tối đa 10 lít, nhà sản xuất khuyên chỉ đổ 9 lít.",
+  "source": "ETS 2026 · Test 7 · câu 129",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Ever since the Unicycle Café opened for business last May, it ------- weekly live music events.",
+  "options": [
+   "to have hosted",
+   "has been hosting",
+   "was hosted",
+   "will be hosting"
+  ],
+  "answer": 1,
+  "explain": "\"Ever since + mốc quá khứ\" → hiện tại hoàn thành (tiếp diễn) → has been hosting.",
+  "vi": "Kể từ khi khai trương vào tháng 5 năm ngoái, quán Unicycle đã liên tục tổ chức các buổi nhạc sống hằng tuần.",
+  "source": "ETS 2026 · Test 7 · câu 130",
+  "topicId": "tenses"
+ },
+ {
+  "q": "Sydney Fashion Week drew thousands of ------- visitors to the city last week.",
+  "options": [
+   "excite",
+   "excited",
+   "excites",
+   "excitement"
+  ],
+  "answer": 1,
+  "explain": "Trước danh từ \"visitors\" cần tính từ; người \"hào hứng\" → excited (V-ed chỉ cảm xúc của người).",
+  "vi": "Tuần lễ thời trang Sydney đã thu hút hàng nghìn du khách hào hứng đến thành phố vào tuần trước.",
+  "source": "ETS 2026 · Test 8 · câu 101",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Ms. Choi was pleased to learn that ------- is a finalist in the technology competition.",
+  "options": [
+   "she",
+   "her",
+   "hers",
+   "herself"
+  ],
+  "answer": 0,
+  "explain": "Mệnh đề \"that\" thiếu chủ ngữ → she.",
+  "vi": "Bà Choi vui mừng khi biết mình lọt vào chung kết cuộc thi công nghệ.",
+  "source": "ETS 2026 · Test 8 · câu 102",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "All visitors to the factory should use the ------- on the north side of the building.",
+  "options": [
+   "enter",
+   "entrance",
+   "entering",
+   "entered"
+  ],
+  "answer": 1,
+  "explain": "Sau \"the\" cần danh từ → entrance (lối vào).",
+  "vi": "Tất cả khách đến nhà máy nên dùng lối vào ở phía bắc tòa nhà.",
+  "source": "ETS 2026 · Test 8 · câu 103",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Unfortunately, we cannot provide an ------- time for the delivery of the new laptops.",
+  "options": [
+   "exact",
+   "obvious",
+   "absent",
+   "inspirational"
+  ],
+  "answer": 0,
+  "explain": "\"exact time\" = thời gian chính xác; \"an\" hợp với nguyên âm \"exact\".",
+  "vi": "Rất tiếc, chúng tôi không thể đưa ra thời gian chính xác giao những chiếc laptop mới.",
+  "source": "ETS 2026 · Test 8 · câu 104",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Tourists visiting Star Island are asked ------- the privacy of residents.",
+  "options": [
+   "respects",
+   "have respected",
+   "to respect",
+   "will respect"
+  ],
+  "answer": 2,
+  "explain": "\"be asked to V\" = được yêu cầu làm gì.",
+  "vi": "Du khách đến đảo Star được yêu cầu tôn trọng sự riêng tư của cư dân.",
+  "source": "ETS 2026 · Test 8 · câu 105",
+  "topicId": "verb-forms"
+ },
+ {
+  "q": "Rivlyn, Inc., has recycled ------- 11 million kilograms of paper waste over the past decade.",
+  "options": [
+   "firmly",
+   "nearly",
+   "closely",
+   "freely"
+  ],
+  "answer": 1,
+  "explain": "\"nearly + con số\" = gần.",
+  "vi": "Công ty Rivlyn đã tái chế gần 11 triệu kg giấy thải trong thập kỷ qua.",
+  "source": "ETS 2026 · Test 8 · câu 106",
+  "topicId": "quantifiers"
+ },
+ {
+  "q": "The new Dorvale 500 exercise machine is significantly heavier and sturdier than the previous -------.",
+  "options": [
+   "time",
+   "model",
+   "weight",
+   "class"
+  ],
+  "answer": 1,
+  "explain": "So sánh máy mới với \"mẫu\" trước → model.",
+  "vi": "Máy tập Dorvale 500 mới nặng và chắc chắn hơn hẳn mẫu trước.",
+  "source": "ETS 2026 · Test 8 · câu 107",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Beachside Inn is the perfect place to ------- an event for your corporate clients.",
+  "options": [
+   "entertain",
+   "gather",
+   "host",
+   "stay"
+  ],
+  "answer": 2,
+  "explain": "\"host an event\" = tổ chức sự kiện.",
+  "vi": "Beachside Inn là nơi lý tưởng để tổ chức sự kiện cho khách hàng doanh nghiệp của bạn.",
+  "source": "ETS 2026 · Test 8 · câu 108",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "------- in cloud computing have transformed the gaming industry in many ways.",
+  "options": [
+   "Advance",
+   "Advancing",
+   "Advancement",
+   "Advancements"
+  ],
+  "answer": 3,
+  "explain": "Động từ \"have\" số nhiều → chủ ngữ danh từ số nhiều Advancements (những tiến bộ).",
+  "vi": "Những tiến bộ trong điện toán đám mây đã thay đổi ngành công nghiệp game theo nhiều cách.",
+  "source": "ETS 2026 · Test 8 · câu 109",
+  "topicId": "agreement"
+ },
+ {
+  "q": "To provide feedback ------- your recent dental appointment, please respond to this brief survey.",
+  "options": [
+   "about",
+   "below",
+   "near",
+   "onto"
+  ],
+  "answer": 0,
+  "explain": "\"feedback about\" = phản hồi về.",
+  "vi": "Để góp ý về lần khám răng gần đây, vui lòng trả lời khảo sát ngắn này.",
+  "source": "ETS 2026 · Test 8 · câu 110",
+  "topicId": "prepositions"
+ },
+ {
+  "q": "If your company computer is not ------- functional, please call the IT Department at extension 12.",
+  "options": [
+   "complete",
+   "completed",
+   "completely",
+   "completing"
+  ],
+  "answer": 2,
+  "explain": "Bổ nghĩa cho tính từ \"functional\" cần trạng từ → completely.",
+  "vi": "Nếu máy tính công ty của bạn không hoạt động hoàn toàn bình thường, hãy gọi phòng IT số máy lẻ 12.",
+  "source": "ETS 2026 · Test 8 · câu 111",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The ------- of electric buses to our current fleet has made commuting much more pleasant.",
+  "options": [
+   "replacement",
+   "addition",
+   "substitution",
+   "building"
+  ],
+  "answer": 1,
+  "explain": "\"the addition of A to B\" = việc bổ sung A vào B.",
+  "vi": "Việc bổ sung xe buýt điện vào đội xe hiện tại đã khiến việc đi lại dễ chịu hơn nhiều.",
+  "source": "ETS 2026 · Test 8 · câu 112",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "The Zwick Air Wave generates a powerful blast to cool your workspace -------.",
+  "options": [
+   "quickness",
+   "quicken",
+   "quickens",
+   "quickly"
+  ],
+  "answer": 3,
+  "explain": "Bổ nghĩa cho động từ \"cool\" cần trạng từ → quickly.",
+  "vi": "Máy Zwick Air Wave tạo luồng gió mạnh để làm mát nhanh chỗ làm việc của bạn.",
+  "source": "ETS 2026 · Test 8 · câu 113",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The Oak Hill Art Museum offers several ------- exhibits and a series of limited-time exhibits.",
+  "options": [
+   "previous",
+   "permanent",
+   "inevitable",
+   "entire"
+  ],
+  "answer": 1,
+  "explain": "Đối lập với \"limited-time\" → permanent (thường trực).",
+  "vi": "Bảo tàng Nghệ thuật Oak Hill có nhiều khu trưng bày thường trực và một loạt triển lãm có thời hạn.",
+  "source": "ETS 2026 · Test 8 · câu 114",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Any remote employees wanting an additional computer monitor should ------- Ms. Suzuki.",
+  "options": [
+   "participate",
+   "activate",
+   "convene",
+   "notify"
+  ],
+  "answer": 3,
+  "explain": "\"notify sb\" = báo cho ai.",
+  "vi": "Nhân viên làm việc từ xa nào muốn có thêm màn hình máy tính nên báo cho bà Suzuki.",
+  "source": "ETS 2026 · Test 8 · câu 115",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Customer loyalty programs are ------- for many retail businesses.",
+  "options": [
+   "profited",
+   "profitable",
+   "profitably",
+   "profitability"
+  ],
+  "answer": 1,
+  "explain": "Sau \"are\" cần tính từ → profitable (có lợi nhuận).",
+  "vi": "Chương trình khách hàng thân thiết mang lại lợi nhuận cho nhiều doanh nghiệp bán lẻ.",
+  "source": "ETS 2026 · Test 8 · câu 116",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Prompt submission of travel vouchers ------- the accounts department will expedite refunds.",
+  "options": [
+   "to",
+   "as",
+   "on",
+   "up"
+  ],
+  "answer": 0,
+  "explain": "\"submission of A to B\" = nộp A cho B.",
+  "vi": "Nộp phiếu công tác cho phòng kế toán sớm sẽ giúp hoàn tiền nhanh hơn.",
+  "source": "ETS 2026 · Test 8 · câu 117",
+  "topicId": "prepositions"
+ },
+ {
+  "q": "After extensively ------- our hiring policies, the consultant recommended a simpler process.",
+  "options": [
+   "be reviewing",
+   "reviewed",
+   "reviewing",
+   "reviews"
+  ],
+  "answer": 2,
+  "explain": "Sau giới từ \"After\" dùng V-ing → reviewing.",
+  "vi": "Sau khi xem xét kỹ chính sách tuyển dụng của chúng tôi, chuyên gia tư vấn đã đề xuất một quy trình đơn giản hơn.",
+  "source": "ETS 2026 · Test 8 · câu 118",
+  "topicId": "verb-forms"
+ },
+ {
+  "q": "Under the ------- of Ms. Kenu, the historical society's fund-raiser went very well this year.",
+  "options": [
+   "cover",
+   "field",
+   "direction",
+   "summary"
+  ],
+  "answer": 2,
+  "explain": "\"under the direction of\" = dưới sự chỉ đạo của.",
+  "vi": "Dưới sự chỉ đạo của bà Kenu, buổi gây quỹ của hội lịch sử năm nay diễn ra rất tốt.",
+  "source": "ETS 2026 · Test 8 · câu 119",
+  "topicId": "prepositions"
+ },
+ {
+  "q": "The company decided to proceed ------- with plans to expand into new sales territories.",
+  "options": [
+   "caution",
+   "cautionary",
+   "cautious",
+   "cautiously"
+  ],
+  "answer": 3,
+  "explain": "Bổ nghĩa cho động từ \"proceed\" cần trạng từ → cautiously.",
+  "vi": "Công ty quyết định thận trọng tiến hành kế hoạch mở rộng sang các thị trường bán hàng mới.",
+  "source": "ETS 2026 · Test 8 · câu 120",
+  "topicId": "word-form"
+ },
+ {
+  "q": "------- access the building, enter the code listed on the tenant directory.",
+  "options": [
+   "In order to",
+   "For instance",
+   "Due to",
+   "As a result of"
+  ],
+  "answer": 0,
+  "explain": "Sau chỗ trống là động từ nguyên mẫu, chỉ mục đích → In order to.",
+  "vi": "Để vào tòa nhà, hãy nhập mã ghi trên bảng danh sách người thuê.",
+  "source": "ETS 2026 · Test 8 · câu 121",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "Mr. Davis ------- the marketing department will attend Monday's meeting with the client.",
+  "options": [
+   "when",
+   "into",
+   "so",
+   "from"
+  ],
+  "answer": 3,
+  "explain": "\"Mr. Davis from + bộ phận\" = ông Davis của phòng …",
+  "vi": "Ông Davis bên phòng tiếp thị sẽ dự cuộc họp với khách hàng vào thứ Hai.",
+  "source": "ETS 2026 · Test 8 · câu 122",
+  "topicId": "prepositions"
+ },
+ {
+  "q": "Several ------- reviews helped make the debut novel a best seller.",
+  "options": [
+   "pending",
+   "resolved",
+   "outstanding",
+   "equivalent"
+  ],
+  "answer": 2,
+  "explain": "\"outstanding reviews\" = những bài đánh giá xuất sắc.",
+  "vi": "Nhiều bài đánh giá xuất sắc đã giúp cuốn tiểu thuyết đầu tay trở thành sách bán chạy.",
+  "source": "ETS 2026 · Test 8 · câu 123",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Please ------- us in welcoming Dr. Sito, who brings ten years of experience in the aerospace industry to his new position.",
+  "options": [
+   "join",
+   "joins",
+   "joining",
+   "joined"
+  ],
+  "answer": 0,
+  "explain": "Câu mệnh lệnh: Please + V nguyên mẫu → join.",
+  "vi": "Xin mời mọi người cùng chúng tôi chào đón Tiến sĩ Sito, người mang mười năm kinh nghiệm trong ngành hàng không vũ trụ đến vị trí mới.",
+  "source": "ETS 2026 · Test 8 · câu 124",
+  "topicId": "verb-forms"
+ },
+ {
+  "q": "A survey of new car buyers asked them to ------- features in order from most to least important.",
+  "options": [
+   "opt",
+   "turn",
+   "rank",
+   "guide"
+  ],
+  "answer": 2,
+  "explain": "\"rank in order\" = xếp hạng theo thứ tự.",
+  "vi": "Một khảo sát yêu cầu người mua ô tô mới xếp hạng các tính năng từ quan trọng nhất đến ít quan trọng nhất.",
+  "source": "ETS 2026 · Test 8 · câu 125",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "As head of the Poels Museum, Mr. Ahuja oversaw the ------- of several significant works of art.",
+  "options": [
+   "acquires",
+   "acquired",
+   "acquisition",
+   "acquisitional"
+  ],
+  "answer": 2,
+  "explain": "Giữa \"the\" và \"of\" cần danh từ → acquisition (việc mua lại).",
+  "vi": "Với vai trò giám đốc bảo tàng Poels, ông Ahuja đã giám sát việc mua lại một số tác phẩm nghệ thuật quan trọng.",
+  "source": "ETS 2026 · Test 8 · câu 126",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Later today, we will hold a meeting to discuss changes to protocols ------- they go into effect next month.",
+  "options": [
+   "rather than",
+   "as well as",
+   "despite",
+   "before"
+  ],
+  "answer": 3,
+  "explain": "Mệnh đề thời gian → before (trước khi có hiệu lực).",
+  "vi": "Cuối ngày hôm nay, chúng tôi sẽ họp để thảo luận về các thay đổi quy trình trước khi chúng có hiệu lực vào tháng sau.",
+  "source": "ETS 2026 · Test 8 · câu 127",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "Customer service representatives can be reached ------- calling 800-555-0121 between 8:00 A.M. and 4:00 P.M.",
+  "options": [
+   "by",
+   "because",
+   "ever",
+   "at"
+  ],
+  "answer": 0,
+  "explain": "\"by + V-ing\" = bằng cách.",
+  "vi": "Có thể liên hệ nhân viên chăm sóc khách hàng bằng cách gọi số 800-555-0121 từ 8 giờ sáng đến 4 giờ chiều.",
+  "source": "ETS 2026 · Test 8 · câu 128",
+  "topicId": "prepositions"
+ },
+ {
+  "q": "Collaboration between multiple agencies is ------- challenging, but our project-based consulting can simplify the process for you.",
+  "options": [
+   "well",
+   "often",
+   "deliberately",
+   "finally"
+  ],
+  "answer": 1,
+  "explain": "\"is often challenging\" = thường khó khăn.",
+  "vi": "Việc phối hợp giữa nhiều cơ quan thường đầy thử thách, nhưng dịch vụ tư vấn theo dự án của chúng tôi có thể đơn giản hóa quy trình cho bạn.",
+  "source": "ETS 2026 · Test 8 · câu 129",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "The desserts we had at Giovanni's Bistro were not as delicious as ------- we enjoyed at Monteverdi's Taverna.",
+  "options": [
+   "whose",
+   "those",
+   "which",
+   "them"
+  ],
+  "answer": 1,
+  "explain": "Thay cho danh từ số nhiều \"desserts\" đã nhắc → those.",
+  "vi": "Món tráng miệng ở Giovanni's Bistro không ngon bằng những món chúng tôi đã ăn ở Monteverdi's Taverna.",
+  "source": "ETS 2026 · Test 8 · câu 130",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "Our ------- indicate that your company car is due for regular service next month.",
+  "options": [
+   "records",
+   "recording",
+   "recorded",
+   "recordable"
+  ],
+  "answer": 0,
+  "explain": "Sau \"Our\" cần danh từ; động từ \"indicate\" số nhiều → records (hồ sơ).",
+  "vi": "Hồ sơ của chúng tôi cho thấy xe công ty của bạn đến hạn bảo dưỡng định kỳ vào tháng tới.",
+  "source": "ETS 2026 · Test 9 · câu 101",
+  "topicId": "agreement"
+ },
+ {
+  "q": "The ------- entrance to our office building will be closed on Tuesday because of construction.",
+  "options": [
+   "next",
+   "main",
+   "sure",
+   "early"
+  ],
+  "answer": 1,
+  "explain": "\"main entrance\" = lối vào chính.",
+  "vi": "Lối vào chính của tòa nhà văn phòng sẽ đóng cửa vào thứ Ba do thi công.",
+  "source": "ETS 2026 · Test 9 · câu 102",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Any document marked \"Confidential\" must be handled and stored -------.",
+  "options": [
+   "careful",
+   "carefully",
+   "carefulness",
+   "more careful"
+  ],
+  "answer": 1,
+  "explain": "Bổ nghĩa cho động từ \"be handled and stored\" cần trạng từ → carefully.",
+  "vi": "Mọi tài liệu ghi \"Mật\" phải được xử lý và lưu trữ cẩn thận.",
+  "source": "ETS 2026 · Test 9 · câu 103",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The new technology ------- trains to switch quickly between electric and diesel modes.",
+  "options": [
+   "rides",
+   "forms",
+   "allows",
+   "conducts"
+  ],
+  "answer": 2,
+  "explain": "\"allow sb/sth to V\" = cho phép.",
+  "vi": "Công nghệ mới cho phép tàu chuyển nhanh giữa chế độ chạy điện và diesel.",
+  "source": "ETS 2026 · Test 9 · câu 104",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "The Chocobonne Corporation says it plans to open 28 new ------- in the next three years.",
+  "options": [
+   "stores",
+   "storing",
+   "store",
+   "storage"
+  ],
+  "answer": 0,
+  "explain": "Sau \"28 new\" cần danh từ số nhiều → stores (cửa hàng).",
+  "vi": "Tập đoàn Chocobonne cho biết dự định mở 28 cửa hàng mới trong ba năm tới.",
+  "source": "ETS 2026 · Test 9 · câu 105",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The Lofstrom Shopping Center is ------- new tenants to rent vacant retail space.",
+  "options": [
+   "seeking",
+   "growing",
+   "facing",
+   "relating"
+  ],
+  "answer": 0,
+  "explain": "\"seek tenants\" = tìm người thuê.",
+  "vi": "Trung tâm mua sắm Lofstrom đang tìm khách thuê mới cho các mặt bằng bán lẻ còn trống.",
+  "source": "ETS 2026 · Test 9 · câu 106",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "The painter Marion Settimi developed ------- distinctive style during the years she lived in Indonesia.",
+  "options": [
+   "herself",
+   "hers",
+   "her",
+   "she"
+  ],
+  "answer": 2,
+  "explain": "Trước cụm danh từ \"distinctive style\" cần tính từ sở hữu → her.",
+  "vi": "Họa sĩ Marion Settimi đã hình thành phong cách riêng của mình trong những năm sống ở Indonesia.",
+  "source": "ETS 2026 · Test 9 · câu 107",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "The company picnic at Floral Park will begin at noon on Saturday and end ------- 4:00 P.M.",
+  "options": [
+   "around",
+   "until",
+   "outside",
+   "within"
+  ],
+  "answer": 0,
+  "explain": "\"end around + giờ\" = kết thúc vào khoảng. \"until\" không đi với \"end\".",
+  "vi": "Buổi dã ngoại của công ty ở công viên Floral sẽ bắt đầu lúc trưa thứ Bảy và kết thúc khoảng 4 giờ chiều.",
+  "source": "ETS 2026 · Test 9 · câu 108",
+  "topicId": "prepositions"
+ },
+ {
+  "q": "Last Monday, the department ------- Mr. Okada's recent promotion to manager.",
+  "options": [
+   "will be celebrating",
+   "celebrated",
+   "is celebrating",
+   "celebrates"
+  ],
+  "answer": 1,
+  "explain": "\"Last Monday\" → quá khứ đơn celebrated.",
+  "vi": "Thứ Hai tuần trước, cả phòng đã ăn mừng việc ông Okada vừa được thăng chức quản lý.",
+  "source": "ETS 2026 · Test 9 · câu 109",
+  "topicId": "tenses"
+ },
+ {
+  "q": "Ms. Xuan's ------- for reducing the company's energy consumption is worth considering.",
+  "options": [
+   "revision",
+   "attention",
+   "meaning",
+   "proposal"
+  ],
+  "answer": 3,
+  "explain": "\"proposal for\" = đề xuất cho; \"worth considering\" hợp với đề xuất.",
+  "vi": "Đề xuất giảm tiêu thụ năng lượng của công ty do bà Xuan đưa ra rất đáng cân nhắc.",
+  "source": "ETS 2026 · Test 9 · câu 110",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Dr. Grayston ------- accepted the position of school superintendent.",
+  "options": [
+   "enthusiast",
+   "enthusiastic",
+   "enthusiastically",
+   "enthusiasm"
+  ],
+  "answer": 2,
+  "explain": "Bổ nghĩa cho động từ \"accepted\" cần trạng từ → enthusiastically.",
+  "vi": "Tiến sĩ Grayston đã hào hứng nhận chức giám đốc học khu.",
+  "source": "ETS 2026 · Test 9 · câu 111",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Austina Gallery is located at the northern end of Arch Street, ------- the Verdigris Bistro.",
+  "options": [
+   "opposite",
+   "except",
+   "across",
+   "plus"
+  ],
+  "answer": 0,
+  "explain": "\"opposite + địa điểm\" = đối diện. \"across\" phải là \"across from\".",
+  "vi": "Phòng tranh Austina nằm ở đầu phía bắc phố Arch, đối diện quán Verdigris Bistro.",
+  "source": "ETS 2026 · Test 9 · câu 112",
+  "topicId": "prepositions"
+ },
+ {
+  "q": "Mr. Garcia promised ------- a mentor to Ms. Winston after he retired.",
+  "options": [
+   "became",
+   "becoming",
+   "to become",
+   "had become"
+  ],
+  "answer": 2,
+  "explain": "\"promise to V\" = hứa làm gì.",
+  "vi": "Ông Garcia đã hứa sẽ làm người hướng dẫn cho bà Winston sau khi ông nghỉ hưu.",
+  "source": "ETS 2026 · Test 9 · câu 113",
+  "topicId": "verb-forms"
+ },
+ {
+  "q": "Once considered a specialty product, shoes made from recycled materials are now ------- available.",
+  "options": [
+   "upward",
+   "widely",
+   "enough",
+   "closely"
+  ],
+  "answer": 1,
+  "explain": "\"widely available\" = phổ biến, dễ mua.",
+  "vi": "Từng được coi là sản phẩm đặc biệt, giày làm từ vật liệu tái chế giờ đã được bán rộng rãi.",
+  "source": "ETS 2026 · Test 9 · câu 114",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Yuping University has formed ------- with local businesses to create internship opportunities for its students.",
+  "options": [
+   "partner",
+   "partners",
+   "partnering",
+   "partnerships"
+  ],
+  "answer": 3,
+  "explain": "\"form partnerships with\" = thiết lập quan hệ đối tác với.",
+  "vi": "Đại học Yuping đã hợp tác với các doanh nghiệp địa phương để tạo cơ hội thực tập cho sinh viên.",
+  "source": "ETS 2026 · Test 9 · câu 115",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Our market research shows that buyers with limited ------- of a product often look for information from expert sources.",
+  "options": [
+   "knowledge",
+   "approval",
+   "perception",
+   "consideration"
+  ],
+  "answer": 0,
+  "explain": "\"limited knowledge of\" = hiểu biết hạn chế về.",
+  "vi": "Nghiên cứu thị trường của chúng tôi cho thấy người mua ít hiểu biết về sản phẩm thường tìm thông tin từ chuyên gia.",
+  "source": "ETS 2026 · Test 9 · câu 116",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "------- is preventing the graphic artists from accessing the image files in the main database.",
+  "options": [
+   "Many",
+   "Other",
+   "Something",
+   "Whoever"
+  ],
+  "answer": 2,
+  "explain": "Chủ ngữ số ít, chỉ một điều chưa xác định → Something.",
+  "vi": "Có điều gì đó đang ngăn các họa sĩ đồ họa truy cập tệp hình ảnh trong cơ sở dữ liệu chính.",
+  "source": "ETS 2026 · Test 9 · câu 117",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "------- a delay, Thaintech completed the renovation of its warehouse before the target date of April 7.",
+  "options": [
+   "Although",
+   "Despite",
+   "According to",
+   "However"
+  ],
+  "answer": 1,
+  "explain": "Nhượng bộ, theo sau là cụm danh từ \"a delay\" → Despite.",
+  "vi": "Dù bị chậm trễ, Thaintech vẫn hoàn thành cải tạo nhà kho trước hạn mục tiêu là ngày 7 tháng 4.",
+  "source": "ETS 2026 · Test 9 · câu 118",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "While its credit card system is offline, the Lexler Department Store is ------- closed for business.",
+  "options": [
+   "effect",
+   "effecting",
+   "effective",
+   "effectively"
+  ],
+  "answer": 3,
+  "explain": "Bổ nghĩa cho tính từ \"closed\" cần trạng từ → effectively (coi như là).",
+  "vi": "Trong lúc hệ thống thẻ tín dụng ngừng hoạt động, cửa hàng bách hóa Lexler coi như đóng cửa.",
+  "source": "ETS 2026 · Test 9 · câu 119",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Nearly half of the toy manufacturers surveyed reported increased sales ------- the last two years.",
+  "options": [
+   "onto",
+   "under",
+   "against",
+   "over"
+  ],
+  "answer": 3,
+  "explain": "\"over the last + khoảng thời gian\" = trong suốt.",
+  "vi": "Gần một nửa số nhà sản xuất đồ chơi được khảo sát cho biết doanh số tăng trong hai năm qua.",
+  "source": "ETS 2026 · Test 9 · câu 120",
+  "topicId": "prepositions"
+ },
+ {
+  "q": "Nonprofit groups ------- up to three applications for funding consideration during any given calendar year.",
+  "options": [
+   "be submitted",
+   "submitting",
+   "submits",
+   "may submit"
+  ],
+  "answer": 3,
+  "explain": "Câu thiếu động từ chính, chủ ngữ số nhiều, có tân ngữ → may submit.",
+  "vi": "Các tổ chức phi lợi nhuận có thể nộp tối đa ba hồ sơ xin tài trợ trong mỗi năm dương lịch.",
+  "source": "ETS 2026 · Test 9 · câu 121",
+  "topicId": "verb-forms"
+ },
+ {
+  "q": "Critics reacted ------- to the new musical, praising the exciting design and impressive choreography.",
+  "options": [
+   "intentionally",
+   "favorably",
+   "uncertainly",
+   "continuously"
+  ],
+  "answer": 1,
+  "explain": "Khen ngợi → phản ứng \"tích cực\" (favorably).",
+  "vi": "Giới phê bình phản hồi tích cực về vở nhạc kịch mới, khen thiết kế hấp dẫn và vũ đạo ấn tượng.",
+  "source": "ETS 2026 · Test 9 · câu 122",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Clausen's Notes is well-known ------- writers and publishers for its in-depth reviews of books.",
+  "options": [
+   "owed to",
+   "because",
+   "among",
+   "in between"
+  ],
+  "answer": 2,
+  "explain": "\"well-known among + nhóm người\" = nổi tiếng trong giới.",
+  "vi": "Clausen's Notes nổi tiếng trong giới nhà văn và nhà xuất bản nhờ những bài đánh giá sách chuyên sâu.",
+  "source": "ETS 2026 · Test 9 · câu 123",
+  "topicId": "prepositions"
+ },
+ {
+  "q": "The ongoing shortage of hardwood has caused the price of certain furniture items to -------.",
+  "options": [
+   "drain",
+   "loop",
+   "soar",
+   "fling"
+  ],
+  "answer": 2,
+  "explain": "Thiếu nguyên liệu → giá \"tăng vọt\" (soar).",
+  "vi": "Tình trạng thiếu gỗ cứng kéo dài đã khiến giá một số mặt hàng nội thất tăng vọt.",
+  "source": "ETS 2026 · Test 9 · câu 124",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Attach the ------- tray to any flat steel surface for easy storage of and access to household or automotive tools.",
+  "options": [
+   "magnetic",
+   "magnetize",
+   "magnets",
+   "magnetically"
+  ],
+  "answer": 0,
+  "explain": "Giữa \"the\" và danh từ \"tray\" cần tính từ → magnetic (có nam châm).",
+  "vi": "Gắn khay nam châm lên bất kỳ bề mặt thép phẳng nào để dễ cất và lấy dụng cụ gia đình hoặc dụng cụ sửa xe.",
+  "source": "ETS 2026 · Test 9 · câu 125",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The customer ------- to buy an extended warranty on the dishwasher, so it is not eligible for a free repair.",
+  "options": [
+   "rejected",
+   "neglected",
+   "omitted",
+   "dismissed"
+  ],
+  "answer": 1,
+  "explain": "\"neglect to V\" = quên/bỏ qua không làm. Các động từ còn lại không đi với \"to V\".",
+  "vi": "Khách hàng đã không mua gói bảo hành mở rộng cho máy rửa bát, nên không được sửa miễn phí.",
+  "source": "ETS 2026 · Test 9 · câu 126",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Although much of the material was technical in nature, the audience appeared to remain ------- throughout Ms. Sharma's presentation.",
+  "options": [
+   "engage",
+   "engaged",
+   "engagingly",
+   "engagement"
+  ],
+  "answer": 1,
+  "explain": "\"remain + tính từ\"; khán giả \"chú tâm, cuốn hút\" → engaged.",
+  "vi": "Dù phần lớn nội dung mang tính kỹ thuật, khán giả vẫn có vẻ chăm chú suốt bài thuyết trình của bà Sharma.",
+  "source": "ETS 2026 · Test 9 · câu 127",
+  "topicId": "word-form"
+ },
+ {
+  "q": "------- fresh fruit and vegetables, vendors at the Wattville Farm Market also sell various handmade goods.",
+  "options": [
+   "Compared with",
+   "In addition to",
+   "Rather than",
+   "As a result of"
+  ],
+  "answer": 1,
+  "explain": "Có \"also\" → bổ sung: In addition to (ngoài … ra).",
+  "vi": "Ngoài rau quả tươi, các quầy ở chợ nông sản Wattville còn bán nhiều món đồ thủ công.",
+  "source": "ETS 2026 · Test 9 · câu 128",
+  "topicId": "prepositions"
+ },
+ {
+  "q": "------- route they choose, it should take the management team approximately four hours to drive to the hotel in Antibes.",
+  "options": [
+   "What",
+   "Some",
+   "Somewhere",
+   "Whichever"
+  ],
+  "answer": 3,
+  "explain": "\"Whichever + N\" = dù chọn … nào đi nữa.",
+  "vi": "Dù chọn tuyến đường nào, ban quản lý cũng sẽ mất khoảng bốn giờ lái xe đến khách sạn ở Antibes.",
+  "source": "ETS 2026 · Test 9 · câu 129",
+  "topicId": "relative"
+ },
+ {
+  "q": "All Baraantec Ltd. hand tools undergo ------- inspections to ensure they are free of defects.",
+  "options": [
+   "rigorous",
+   "negotiated",
+   "returnable",
+   "portable"
+  ],
+  "answer": 0,
+  "explain": "\"rigorous inspections\" = kiểm tra nghiêm ngặt.",
+  "vi": "Tất cả dụng cụ cầm tay của Baraantec đều trải qua kiểm tra nghiêm ngặt để đảm bảo không có lỗi.",
+  "source": "ETS 2026 · Test 9 · câu 130",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Sophia Hollinger was commended for ------- work on the Kala account.",
+  "options": [
+   "her",
+   "she",
+   "hers",
+   "herself"
+  ],
+  "answer": 0,
+  "explain": "Trước danh từ \"work\" cần tính từ sở hữu → her.",
+  "vi": "Sophia Hollinger được khen ngợi vì công việc của cô với khách hàng Kala.",
+  "source": "ETS 2026 · Test 10 · câu 101",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "Last summer, jazz musician Jay Deswani ------- on the main concert stage at Waterfront Park.",
+  "options": [
+   "located",
+   "requested",
+   "supplied",
+   "performed"
+  ],
+  "answer": 3,
+  "explain": "Nhạc sĩ \"biểu diễn\" trên sân khấu; \"perform\" là nội động từ, không cần tân ngữ.",
+  "vi": "Mùa hè năm ngoái, nhạc sĩ jazz Jay Deswani đã biểu diễn trên sân khấu chính ở công viên Waterfront.",
+  "source": "ETS 2026 · Test 10 · câu 102",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "The purchasing department ordered six ------- cases of ink toner.",
+  "options": [
+   "add",
+   "additional",
+   "additionally",
+   "adding"
+  ],
+  "answer": 1,
+  "explain": "Trước danh từ \"cases\" cần tính từ → additional (thêm).",
+  "vi": "Phòng mua hàng đã đặt thêm sáu thùng mực in.",
+  "source": "ETS 2026 · Test 10 · câu 103",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Please complete the questionnaire to help our team ------- understand the financial services you are interested in.",
+  "options": [
+   "better",
+   "more",
+   "very",
+   "surely"
+  ],
+  "answer": 0,
+  "explain": "\"help sb better understand\" = giúp ai hiểu rõ hơn; better là trạng từ so sánh hơn của well.",
+  "vi": "Vui lòng hoàn thành bảng câu hỏi để giúp nhóm chúng tôi hiểu rõ hơn các dịch vụ tài chính bạn quan tâm.",
+  "source": "ETS 2026 · Test 10 · câu 104",
+  "topicId": "comparison"
+ },
+ {
+  "q": "------- of the garments will begin two weeks after the contract is signed.",
+  "options": [
+   "Product",
+   "Produce",
+   "Produced",
+   "Production"
+  ],
+  "answer": 3,
+  "explain": "Chủ ngữ chỉ hoạt động \"việc sản xuất\" → Production. \"Product\" là sản phẩm, không thể \"begin\".",
+  "vi": "Việc sản xuất hàng may mặc sẽ bắt đầu hai tuần sau khi ký hợp đồng.",
+  "source": "ETS 2026 · Test 10 · câu 105",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The minutes of last week's board meeting had only three ------- errors.",
+  "options": [
+   "junior",
+   "minor",
+   "soft",
+   "light"
+  ],
+  "answer": 1,
+  "explain": "\"minor errors\" = lỗi nhỏ.",
+  "vi": "Biên bản cuộc họp hội đồng quản trị tuần trước chỉ có ba lỗi nhỏ.",
+  "source": "ETS 2026 · Test 10 · câu 106",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Patrons are asked to silence their phones ------- the show begins.",
+  "options": [
+   "when",
+   "which",
+   "what",
+   "why"
+  ],
+  "answer": 0,
+  "explain": "Mệnh đề thời gian → when.",
+  "vi": "Khán giả được yêu cầu tắt chuông điện thoại khi buổi diễn bắt đầu.",
+  "source": "ETS 2026 · Test 10 · câu 107",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "The majority of the company's employees commute to work ------- train.",
+  "options": [
+   "on",
+   "by",
+   "in",
+   "from"
+  ],
+  "answer": 1,
+  "explain": "\"by + phương tiện\" (không mạo từ) = bằng.",
+  "vi": "Phần lớn nhân viên công ty đi làm bằng tàu hỏa.",
+  "source": "ETS 2026 · Test 10 · câu 108",
+  "topicId": "prepositions"
+ },
+ {
+  "q": "Line 73 is the oldest ------- operating bus line in Raymo City's history.",
+  "options": [
+   "continues",
+   "continued",
+   "continuous",
+   "continuously"
+  ],
+  "answer": 3,
+  "explain": "Bổ nghĩa cho phân từ \"operating\" cần trạng từ → continuously (liên tục).",
+  "vi": "Tuyến 73 là tuyến xe buýt hoạt động liên tục lâu đời nhất trong lịch sử thành phố Raymo.",
+  "source": "ETS 2026 · Test 10 · câu 109",
+  "topicId": "word-form"
+ },
+ {
+  "q": "This message is a ------- to pick up your package at your local post office as soon as possible.",
+  "options": [
+   "promotion",
+   "reminder",
+   "process",
+   "report"
+  ],
+  "answer": 1,
+  "explain": "\"a reminder to V\" = lời nhắc làm gì.",
+  "vi": "Tin nhắn này nhắc bạn đến bưu điện địa phương nhận bưu kiện càng sớm càng tốt.",
+  "source": "ETS 2026 · Test 10 · câu 110",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Pet Orbit customers ------- want receipts delivered by e-mail can opt for this service.",
+  "options": [
+   "whose",
+   "who",
+   "those",
+   "whoever"
+  ],
+  "answer": 1,
+  "explain": "Mệnh đề quan hệ bổ nghĩa cho \"customers\", làm chủ ngữ cho \"want\" → who.",
+  "vi": "Khách hàng của Pet Orbit muốn nhận hóa đơn qua e-mail có thể chọn dịch vụ này.",
+  "source": "ETS 2026 · Test 10 · câu 111",
+  "topicId": "relative"
+ },
+ {
+  "q": "Mr. Takajian may be an entry-level employee, ------- he does not hesitate to take initiative.",
+  "options": [
+   "but",
+   "or",
+   "equally",
+   "accordingly"
+  ],
+  "answer": 0,
+  "explain": "Hai vế đối lập (mới vào nghề / vẫn chủ động) → but.",
+  "vi": "Ông Takajian có thể chỉ là nhân viên mới, nhưng ông không ngần ngại chủ động.",
+  "source": "ETS 2026 · Test 10 · câu 112",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "Carter Department Store allows customers ------- items on hold for up to 24 hours.",
+  "options": [
+   "place",
+   "to place",
+   "placing",
+   "to be placed"
+  ],
+  "answer": 1,
+  "explain": "\"allow sb to V\" → to place; có tân ngữ \"items\" nên chủ động.",
+  "vi": "Cửa hàng bách hóa Carter cho phép khách giữ hàng tối đa 24 giờ.",
+  "source": "ETS 2026 · Test 10 · câu 113",
+  "topicId": "verb-forms"
+ },
+ {
+  "q": "Using unique colors and styles, the decor experts at Mamie's Interiors bring a ------- look to homes.",
+  "options": [
+   "brief",
+   "dependent",
+   "motivational",
+   "fashionable"
+  ],
+  "answer": 3,
+  "explain": "\"fashionable look\" = vẻ ngoài hợp thời trang.",
+  "vi": "Với màu sắc và phong cách độc đáo, các chuyên gia trang trí của Mamie's Interiors mang đến cho ngôi nhà vẻ ngoài hợp thời.",
+  "source": "ETS 2026 · Test 10 · câu 114",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "------- efficient project management, Sparksware's latest software program was released on time.",
+  "options": [
+   "Along with",
+   "Regarding",
+   "Because of",
+   "Subsequent"
+  ],
+  "answer": 2,
+  "explain": "Chỉ nguyên nhân, theo sau là cụm danh từ → Because of.",
+  "vi": "Nhờ quản lý dự án hiệu quả, phần mềm mới nhất của Sparksware đã ra mắt đúng hạn.",
+  "source": "ETS 2026 · Test 10 · câu 115",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "The summer line of outdoor furniture will be available ------- select stores as early as February.",
+  "options": [
+   "until",
+   "at",
+   "over",
+   "before"
+  ],
+  "answer": 1,
+  "explain": "\"available at + cửa hàng\" = có bán tại.",
+  "vi": "Dòng nội thất ngoài trời mùa hè sẽ có bán tại một số cửa hàng chọn lọc sớm nhất từ tháng 2.",
+  "source": "ETS 2026 · Test 10 · câu 116",
+  "topicId": "prepositions"
+ },
+ {
+  "q": "There has been a ------- decrease in requests for customer support this quarter.",
+  "options": [
+   "notice",
+   "noticing",
+   "noticeable",
+   "noticeably"
+  ],
+  "answer": 2,
+  "explain": "Giữa \"a\" và danh từ \"decrease\" cần tính từ → noticeable (đáng kể).",
+  "vi": "Quý này số yêu cầu hỗ trợ khách hàng đã giảm đáng kể.",
+  "source": "ETS 2026 · Test 10 · câu 117",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Bina Dal always wanted to become a diplomat, ------- she studied international relations at university.",
+  "options": [
+   "so",
+   "once",
+   "overall",
+   "whereas"
+  ],
+  "answer": 0,
+  "explain": "Vế sau là kết quả của vế trước → so (vì vậy).",
+  "vi": "Bina Dal luôn muốn trở thành nhà ngoại giao, vì vậy cô đã học ngành quan hệ quốc tế ở đại học.",
+  "source": "ETS 2026 · Test 10 · câu 118",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "Thank you for responding ------- with information about the T-Max 400 printer and scanner.",
+  "options": [
+   "prompt",
+   "promptly",
+   "prompted",
+   "prompts"
+  ],
+  "answer": 1,
+  "explain": "Bổ nghĩa cho động từ \"responding\" cần trạng từ → promptly (nhanh chóng).",
+  "vi": "Cảm ơn bạn đã nhanh chóng phản hồi thông tin về máy in và máy quét T-Max 400.",
+  "source": "ETS 2026 · Test 10 · câu 119",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Owing to the weather, we need to ------- your appointment for tree removal service.",
+  "options": [
+   "reschedule",
+   "borrow",
+   "contain",
+   "reconstruct"
+  ],
+  "answer": 0,
+  "explain": "Vì thời tiết → \"dời lịch\" hẹn (reschedule).",
+  "vi": "Do thời tiết, chúng tôi cần dời lịch hẹn dịch vụ chặt cây của bạn.",
+  "source": "ETS 2026 · Test 10 · câu 120",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "It will require a ------- effort between the two countries to complete the railway line.",
+  "options": [
+   "coordinate",
+   "coordinates",
+   "coordinated",
+   "coordination"
+  ],
+  "answer": 2,
+  "explain": "Giữa \"a\" và danh từ \"effort\" cần tính từ → coordinated (phối hợp).",
+  "vi": "Cần có nỗ lực phối hợp giữa hai nước để hoàn thành tuyến đường sắt.",
+  "source": "ETS 2026 · Test 10 · câu 121",
+  "topicId": "word-form"
+ },
+ {
+  "q": "According to the restaurant's -------, guests must wait to be seated by the front-of-house staff.",
+  "options": [
+   "offerings",
+   "funds",
+   "bill",
+   "policy"
+  ],
+  "answer": 3,
+  "explain": "Quy định chờ được xếp chỗ → \"chính sách\" (policy).",
+  "vi": "Theo quy định của nhà hàng, khách phải chờ nhân viên tiếp đón xếp chỗ ngồi.",
+  "source": "ETS 2026 · Test 10 · câu 122",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Tickets for Saturday's football game sold out on Thursday, much sooner than organizers -------.",
+  "options": [
+   "will anticipate",
+   "had anticipated",
+   "anticipating",
+   "to anticipate"
+  ],
+  "answer": 1,
+  "explain": "Việc dự đoán xảy ra trước việc bán hết vé (quá khứ) → quá khứ hoàn thành had anticipated.",
+  "vi": "Vé trận bóng đá thứ Bảy đã bán hết vào thứ Năm, sớm hơn nhiều so với ban tổ chức dự đoán.",
+  "source": "ETS 2026 · Test 10 · câu 123",
+  "topicId": "tenses"
+ },
+ {
+  "q": "Renewing your auto registration online ------- at the motor vehicle office will save you time.",
+  "options": [
+   "just",
+   "neither",
+   "at any rate",
+   "rather than"
+  ],
+  "answer": 3,
+  "explain": "\"A rather than B\" = A thay vì B (online thay vì tại văn phòng).",
+  "vi": "Gia hạn đăng ký xe trực tuyến thay vì đến văn phòng quản lý phương tiện sẽ giúp bạn tiết kiệm thời gian.",
+  "source": "ETS 2026 · Test 10 · câu 124",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "------- Latoya Model Management's sound reputation, aspiring models can expect a flourishing career.",
+  "options": [
+   "Given",
+   "Ahead of",
+   "Preferably",
+   "Provided that"
+  ],
+  "answer": 0,
+  "explain": "\"Given + N\" = xét đến, nhờ có. \"Provided that\" cần mệnh đề.",
+  "vi": "Với danh tiếng vững chắc của Latoya Model Management, những người mẫu đầy hoài bão có thể kỳ vọng một sự nghiệp thăng hoa.",
+  "source": "ETS 2026 · Test 10 · câu 125",
+  "topicId": "prepositions"
+ },
+ {
+  "q": "Employees are asked to update their contact information ------- the staff directory can be finalized.",
+  "options": [
+   "so that",
+   "as though",
+   "namely",
+   "likewise"
+  ],
+  "answer": 0,
+  "explain": "Mệnh đề chỉ mục đích → so that.",
+  "vi": "Nhân viên được yêu cầu cập nhật thông tin liên lạc để danh bạ nhân viên có thể được hoàn tất.",
+  "source": "ETS 2026 · Test 10 · câu 126",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "Glistonford Manufacturing cautions consumers not to buy inferior ------- of its adjustable desks.",
+  "options": [
+   "imitates",
+   "imitative",
+   "imitated",
+   "imitations"
+  ],
+  "answer": 3,
+  "explain": "Sau tính từ \"inferior\" cần danh từ → imitations (hàng nhái).",
+  "vi": "Glistonford Manufacturing cảnh báo người tiêu dùng không mua hàng nhái kém chất lượng của bàn điều chỉnh độ cao của hãng.",
+  "source": "ETS 2026 · Test 10 · câu 127",
+  "topicId": "word-form"
+ },
+ {
+  "q": "------- the fact that the use of social media is widespread, many people still rely on newspapers for fact-checked information.",
+  "options": [
+   "Opposite",
+   "Without",
+   "Unlike",
+   "Despite"
+  ],
+  "answer": 3,
+  "explain": "\"Despite the fact that\" = mặc dù thực tế là.",
+  "vi": "Dù mạng xã hội được sử dụng rộng rãi, nhiều người vẫn dựa vào báo chí để có thông tin đã được kiểm chứng.",
+  "source": "ETS 2026 · Test 10 · câu 128",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "Citing energy efficiency and cost reductions, the presenter made several ------- arguments for installing solar panels.",
+  "options": [
+   "absent",
+   "affordable",
+   "convincing",
+   "intrigued"
+  ],
+  "answer": 2,
+  "explain": "\"convincing arguments\" = lập luận thuyết phục.",
+  "vi": "Viện dẫn hiệu quả năng lượng và việc giảm chi phí, diễn giả đã đưa ra nhiều lập luận thuyết phục cho việc lắp tấm pin mặt trời.",
+  "source": "ETS 2026 · Test 10 · câu 129",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "After leaving his official government role, Dr. Beasly was ------- Director of the Nanboro Youth Farming Program.",
+  "options": [
+   "hired",
+   "named",
+   "admitted",
+   "established"
+  ],
+  "answer": 1,
+  "explain": "\"be named + chức danh\" = được bổ nhiệm làm.",
+  "vi": "Sau khi rời vị trí trong chính phủ, Tiến sĩ Beasly được bổ nhiệm làm Giám đốc Chương trình Nông nghiệp Thanh niên Nanboro.",
+  "source": "ETS 2026 · Test 10 · câu 130",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Its ------- into Brazil has given Darrow Textiles Ltd. an advantage over much of its competition.",
+  "options": [
+   "expansion",
+   "process",
+   "creation",
+   "action"
+  ],
+  "answer": 0,
+  "explain": "Sau \"Its\" cần danh từ; \"expansion into + nơi chốn\" = sự mở rộng sang. process of / creation of / sb's action không đi với \"into\".",
+  "vi": "Việc mở rộng sang Brazil đã mang lại cho Darrow Textiles lợi thế trước phần lớn đối thủ.",
+  "source": "Đề Ms Hoa TOEIC · câu 1",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Employees at NC Media Co., Ltd. ------- donate to local charities by hosting fund-raising parties.",
+  "options": [
+   "regularity",
+   "regularize",
+   "regularities",
+   "regularly"
+  ],
+  "answer": 3,
+  "explain": "Cần trạng từ bổ nghĩa cho động từ \"donate\" → regularly.",
+  "vi": "Nhân viên công ty NC Media thường xuyên quyên góp cho các tổ chức từ thiện địa phương bằng cách tổ chức tiệc gây quỹ.",
+  "source": "Đề Ms Hoa TOEIC · câu 2",
+  "topicId": "word-form"
+ },
+ {
+  "q": "From winning an Olympic gold medal in 2000 to becoming an NBA champion in 2008, Kevin Garnett has shown ------- to be one of the most talented players.",
+  "options": [
+   "he",
+   "him",
+   "himself",
+   "his"
+  ],
+  "answer": 2,
+  "explain": "Tân ngữ trùng với chủ ngữ (Kevin Garnett tự chứng tỏ mình) → đại từ phản thân himself.",
+  "vi": "Từ huy chương vàng Olympic năm 2000 đến chức vô địch NBA năm 2008, Kevin Garnett đã chứng tỏ mình là một trong những cầu thủ tài năng nhất.",
+  "source": "Đề Ms Hoa TOEIC · câu 3",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "An accurate ------- of surveys is imperative to building a good understanding of customer needs.",
+  "options": [
+   "opportunity",
+   "contract",
+   "destination",
+   "analysis"
+  ],
+  "answer": 3,
+  "explain": "\"analysis of surveys\" = phân tích khảo sát; hợp nghĩa với việc hiểu nhu cầu khách hàng.",
+  "vi": "Phân tích chính xác các cuộc khảo sát là điều bắt buộc để hiểu rõ nhu cầu khách hàng.",
+  "source": "Đề Ms Hoa TOEIC · câu 4",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "QIB will work ------- to maintain sustainable growth and expansion plans.",
+  "options": [
+   "Persisted",
+   "Persistent",
+   "Persistently",
+   "Persistence"
+  ],
+  "answer": 2,
+  "explain": "Sau động từ \"work\" cần trạng từ → persistently (bền bỉ).",
+  "vi": "QIB sẽ làm việc bền bỉ để duy trì tăng trưởng bền vững và các kế hoạch mở rộng.",
+  "source": "Đề Ms Hoa TOEIC · câu 5",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The president has just realized that the launch of our new product must be postponed owing to ------- conditions in the market.",
+  "options": [
+   "unwilling",
+   "unfavorable",
+   "opposing",
+   "reluctant"
+  ],
+  "answer": 1,
+  "explain": "Cần tính từ trước danh từ \"conditions\"; \"unfavorable conditions\" = điều kiện không thuận lợi.",
+  "vi": "Chủ tịch vừa nhận ra rằng việc ra mắt sản phẩm mới phải hoãn lại do điều kiện thị trường không thuận lợi.",
+  "source": "Đề Ms Hoa TOEIC · câu 6",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "A letter ------- by a copy of the press release was mailed to the public relations department yesterday.",
+  "options": [
+   "accompanies",
+   "accompanying",
+   "accompanied",
+   "will accompany"
+  ],
+  "answer": 2,
+  "explain": "Câu đã có động từ chính \"was mailed\" → rút gọn mệnh đề quan hệ bị động (which was accompanied by) → accompanied.",
+  "vi": "Một lá thư kèm bản sao thông cáo báo chí đã được gửi đến phòng quan hệ công chúng hôm qua.",
+  "source": "Đề Ms Hoa TOEIC · câu 7",
+  "topicId": "verb-forms"
+ },
+ {
+  "q": "The announcement of John Stanton's retirement was not well received by most of the staff members, but Leslie, his long-time friend and colleague, was extremely ------- to hear that Mr. Stanton will now be able to enjoy some leisure time.",
+  "options": [
+   "happiest",
+   "happily",
+   "happier",
+   "happy"
+  ],
+  "answer": 3,
+  "explain": "\"extremely + tính từ\" sau \"was\"; không có đối tượng so sánh nên loại happier/happiest → happy.",
+  "vi": "Tin John Stanton nghỉ hưu không được đa số nhân viên đón nhận, nhưng Leslie, bạn và đồng nghiệp lâu năm của ông, lại rất vui khi biết giờ ông có thể tận hưởng thời gian nhàn rỗi.",
+  "source": "Đề Ms Hoa TOEIC · câu 8",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Nevada Jobfind Inc. is planning to host a career fair for college graduates seeking ------- in the healthcare sector.",
+  "options": [
+   "employ",
+   "employment",
+   "employee",
+   "employing"
+  ],
+  "answer": 1,
+  "explain": "\"seek + danh từ\"; sinh viên mới ra trường tìm \"việc làm\" → employment.",
+  "vi": "Nevada Jobfind đang lên kế hoạch tổ chức hội chợ việc làm cho sinh viên mới tốt nghiệp tìm việc trong ngành y tế.",
+  "source": "Đề Ms Hoa TOEIC · câu 9",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The manager has asked Mr. Lim to submit his final report on the sales of the new washing machine ------- April 30th.",
+  "options": [
+   "with",
+   "toward",
+   "between",
+   "by"
+  ],
+  "answer": 3,
+  "explain": "\"by + mốc thời gian\" = trước/không muộn hơn.",
+  "vi": "Quản lý đã yêu cầu ông Lim nộp báo cáo cuối cùng về doanh số máy giặt mới trước ngày 30 tháng 4.",
+  "source": "Đề Ms Hoa TOEIC · câu 10",
+  "topicId": "prepositions"
+ },
+ {
+  "q": "Following the visit to your production facility in Hong Kong next week, we ------- a comprehensive factory automation program to meet your company's needs.",
+  "options": [
+   "will create",
+   "was created",
+   "having created",
+   "had been creating"
+  ],
+  "answer": 0,
+  "explain": "Dấu hiệu \"next week\" → tương lai will create.",
+  "vi": "Sau chuyến thăm cơ sở sản xuất của quý công ty ở Hồng Kông tuần tới, chúng tôi sẽ xây dựng một chương trình tự động hóa nhà máy toàn diện đáp ứng nhu cầu của quý công ty.",
+  "source": "Đề Ms Hoa TOEIC · câu 11",
+  "topicId": "tenses"
+ },
+ {
+  "q": "Any employers or contractors who are found to have ------- safety laws will be subject to a heavy fine.",
+  "options": [
+   "complied",
+   "observed",
+   "breached",
+   "adhered"
+  ],
+  "answer": 2,
+  "explain": "Bị phạt nặng vì \"vi phạm\" luật → breached. (comply/adhere cần \"with/to\", observe = tuân thủ.)",
+  "vi": "Bất kỳ chủ lao động hay nhà thầu nào bị phát hiện vi phạm luật an toàn sẽ bị phạt nặng.",
+  "source": "Đề Ms Hoa TOEIC · câu 12",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Mr. Tanaka decided to resign because a significant drop in customer satisfaction has had an adverse impact on sales -------.",
+  "options": [
+   "grower",
+   "grow",
+   "grown",
+   "growth"
+  ],
+  "answer": 3,
+  "explain": "\"impact on + danh từ\"; \"sales growth\" = tăng trưởng doanh số.",
+  "vi": "Ông Tanaka quyết định từ chức vì mức hài lòng của khách hàng giảm mạnh đã ảnh hưởng xấu đến tăng trưởng doanh số.",
+  "source": "Đề Ms Hoa TOEIC · câu 13",
+  "topicId": "word-form"
+ },
+ {
+  "q": "------- his appointment as our head of accounting services, Paul Robinson was working as a high-powered merchant banker in London.",
+  "options": [
+   "Since",
+   "Prior to",
+   "Except",
+   "Because"
+  ],
+  "answer": 1,
+  "explain": "Theo sau là cụm danh từ; nghĩa \"trước khi\" → Prior to.",
+  "vi": "Trước khi được bổ nhiệm làm trưởng bộ phận kế toán của chúng tôi, Paul Robinson là một chủ ngân hàng thương mại có tầm ảnh hưởng ở London.",
+  "source": "Đề Ms Hoa TOEIC · câu 14",
+  "topicId": "prepositions"
+ },
+ {
+  "q": "We believe that the popularity of ------- products is the result of a combination of beauty and functionality.",
+  "options": [
+   "us",
+   "we",
+   "our",
+   "ours"
+  ],
+  "answer": 2,
+  "explain": "Trước danh từ \"products\" cần tính từ sở hữu → our.",
+  "vi": "Chúng tôi tin rằng sản phẩm của chúng tôi được ưa chuộng nhờ kết hợp giữa vẻ đẹp và tính năng.",
+  "source": "Đề Ms Hoa TOEIC · câu 15",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "------- his falling out with his former employer, Mr. Lee still meets with some of his old co-workers from time to time.",
+  "options": [
+   "Subsequently",
+   "However",
+   "Meanwhile",
+   "Despite"
+  ],
+  "answer": 3,
+  "explain": "Theo sau là cụm danh từ, ý nhượng bộ → Despite.",
+  "vi": "Dù đã bất hòa với chủ cũ, ông Lee thỉnh thoảng vẫn gặp một số đồng nghiệp cũ.",
+  "source": "Đề Ms Hoa TOEIC · câu 16",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "Library users must remove all ------- belongings when they leave the library for more than a half hour.",
+  "options": [
+   "unlimited",
+   "personal",
+   "accurate",
+   "believable"
+  ],
+  "answer": 1,
+  "explain": "\"personal belongings\" = đồ dùng cá nhân.",
+  "vi": "Người dùng thư viện phải mang theo mọi đồ dùng cá nhân khi rời thư viện quá nửa tiếng.",
+  "source": "Đề Ms Hoa TOEIC · câu 17",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Personnel changes within the marketing department ------- no surprise, as it completely failed to meet the target on the most recent project.",
+  "options": [
+   "made of",
+   "came as",
+   "spoke of",
+   "came across"
+  ],
+  "answer": 1,
+  "explain": "Cụm cố định \"come as no surprise\" = chẳng có gì đáng ngạc nhiên.",
+  "vi": "Việc thay đổi nhân sự ở phòng tiếp thị chẳng có gì đáng ngạc nhiên, vì phòng này hoàn toàn không đạt chỉ tiêu ở dự án gần nhất.",
+  "source": "Đề Ms Hoa TOEIC · câu 18",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "------- anyone wish to access information about the status of his or her order, the password should be entered.",
+  "options": [
+   "If",
+   "Should",
+   "Whether",
+   "As though"
+  ],
+  "answer": 1,
+  "explain": "Động từ \"wish\" ở dạng nguyên mẫu → đảo ngữ câu điều kiện loại 1: Should + S + V.",
+  "vi": "Nếu ai muốn xem thông tin về tình trạng đơn hàng của mình thì cần nhập mật khẩu.",
+  "source": "Đề Ms Hoa TOEIC · câu 19",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "The latest training ------- contains tips on teaching a second language to international students.",
+  "options": [
+   "method",
+   "guide",
+   "staff",
+   "role"
+  ],
+  "answer": 1,
+  "explain": "\"training guide\" = tài liệu hướng dẫn đào tạo; chỉ tài liệu mới \"chứa\" mẹo.",
+  "vi": "Tài liệu hướng dẫn đào tạo mới nhất có các mẹo dạy ngôn ngữ thứ hai cho sinh viên quốc tế.",
+  "source": "Đề Ms Hoa TOEIC · câu 20",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "The more time we spent with the sales team, the more ------- we were with their innovative marketing skills.",
+  "options": [
+   "impression",
+   "impress",
+   "impresses",
+   "impressed"
+  ],
+  "answer": 3,
+  "explain": "So sánh kép \"the more ..., the more + tính từ + S + be\"; \"be impressed with\" = ấn tượng với.",
+  "vi": "Càng làm việc với nhóm bán hàng lâu, chúng tôi càng ấn tượng với kỹ năng tiếp thị sáng tạo của họ.",
+  "source": "Đề Ms Hoa TOEIC · câu 21",
+  "topicId": "comparison"
+ },
+ {
+  "q": "------- Mega Foods imports only one kind of cheese now, the company will be importing a total of five varieties by next year.",
+  "options": [
+   "Until",
+   "Once",
+   "Unless",
+   "Although"
+  ],
+  "answer": 3,
+  "explain": "Hai mệnh đề đối lập (bây giờ một loại / năm sau năm loại) → Although.",
+  "vi": "Dù hiện nay Mega Foods chỉ nhập một loại phô mai, đến năm sau công ty sẽ nhập tổng cộng năm loại.",
+  "source": "Đề Ms Hoa TOEIC · câu 22",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "Anyone ------- experiences complications with the new software is encouraged to bring this matter to Mr. Gruber's attention in room 210.",
+  "options": [
+   "who",
+   "which",
+   "whom",
+   "whose"
+  ],
+  "answer": 0,
+  "explain": "\"Anyone\" chỉ người, sau chỗ trống là động từ → đại từ quan hệ chủ ngữ who.",
+  "vi": "Bất kỳ ai gặp trục trặc với phần mềm mới nên báo cho ông Gruber ở phòng 210.",
+  "source": "Đề Ms Hoa TOEIC · câu 23",
+  "topicId": "relative"
+ },
+ {
+  "q": "Fast ------- in computer technology have made it possible for the public to access a second-to-none amount of news and information.",
+  "options": [
+   "Inspections",
+   "Belongings",
+   "Advances",
+   "Commitments"
+  ],
+  "answer": 2,
+  "explain": "\"advances in technology\" = những tiến bộ công nghệ.",
+  "vi": "Những tiến bộ nhanh chóng của công nghệ máy tính đã giúp công chúng tiếp cận lượng tin tức và thông tin chưa từng có.",
+  "source": "Đề Ms Hoa TOEIC · câu 24",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Whether it is ------- to register for a student discount card depends on the needs of the individual.",
+  "options": [
+   "necessary",
+   "necessarily",
+   "necessitate",
+   "necessity"
+  ],
+  "answer": 0,
+  "explain": "Cấu trúc \"it is + tính từ + to V\" → necessary.",
+  "vi": "Có cần đăng ký thẻ giảm giá sinh viên hay không tùy vào nhu cầu của từng người.",
+  "source": "Đề Ms Hoa TOEIC · câu 25",
+  "topicId": "word-form"
+ },
+ {
+  "q": "As space is limited, be sure to contact Bill in the personnel department a minimum of three days in advance to ------- for a workshop.",
+  "options": [
+   "approve",
+   "express",
+   "register",
+   "record"
+  ],
+  "answer": 2,
+  "explain": "\"register for\" = đăng ký tham gia.",
+  "vi": "Vì số chỗ có hạn, hãy liên hệ Bill ở phòng nhân sự trước ít nhất ba ngày để đăng ký hội thảo.",
+  "source": "Đề Ms Hoa TOEIC · câu 26",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Ms. Walters was ------- to make a presentation on how to increase revenue when I entered the room.",
+  "options": [
+   "nearly",
+   "off",
+   "close",
+   "about"
+  ],
+  "answer": 3,
+  "explain": "\"be about to + V\" = sắp sửa làm gì.",
+  "vi": "Bà Walters sắp thuyết trình về cách tăng doanh thu thì tôi bước vào phòng.",
+  "source": "Đề Ms Hoa TOEIC · câu 27",
+  "topicId": "verb-forms"
+ },
+ {
+  "q": "Considering her ability, dedication, and expertise, I am ------- that Ms. Yoko will be the most suitable person for the position of marketing manager.",
+  "options": [
+   "confident",
+   "obvious",
+   "noticeable",
+   "intelligent"
+  ],
+  "answer": 0,
+  "explain": "Chủ ngữ \"I\", \"be confident that\" = tin chắc rằng.",
+  "vi": "Xét năng lực, sự tận tụy và chuyên môn của cô ấy, tôi tin chắc cô Yoko là người phù hợp nhất cho vị trí trưởng phòng tiếp thị.",
+  "source": "Đề Ms Hoa TOEIC · câu 28",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "------- the workload is very high at the moment, all the team members are optimistic that they will be able to finish the required work on time.",
+  "options": [
+   "Even though",
+   "According to",
+   "As if",
+   "In order for"
+  ],
+  "answer": 0,
+  "explain": "Hai vế đối lập, sau chỗ trống là mệnh đề → Even though.",
+  "vi": "Dù hiện tại khối lượng công việc rất lớn, mọi thành viên trong nhóm đều lạc quan sẽ hoàn thành đúng hạn.",
+  "source": "Đề Ms Hoa TOEIC · câu 29",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "Because the store was ------- located, it had a huge advantage in exposing its goods to the public, which had an impact on its increase in sales.",
+  "options": [
+   "center",
+   "central",
+   "centrally",
+   "centered"
+  ],
+  "answer": 2,
+  "explain": "\"be + trạng từ + V3\" → centrally located (ở vị trí trung tâm).",
+  "vi": "Vì cửa hàng nằm ở vị trí trung tâm, nó có lợi thế lớn trong việc giới thiệu hàng hóa đến công chúng, góp phần tăng doanh số.",
+  "source": "Đề Ms Hoa TOEIC · câu 30",
+  "topicId": "word-form"
+ },
+ {
+  "q": "------- the city council has approved the urban renewal project, we need to recruit several new workers.",
+  "options": [
+   "If so",
+   "Rather than",
+   "Owing to",
+   "Given that"
+  ],
+  "answer": 3,
+  "explain": "Sau chỗ trống là mệnh đề, chỉ lý do → Given that (vì, xét rằng).",
+  "vi": "Vì hội đồng thành phố đã phê duyệt dự án chỉnh trang đô thị, chúng tôi cần tuyển thêm vài nhân viên mới.",
+  "source": "Đề Ms Hoa TOEIC · câu 31",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "The technicians ------- tested all air-conditioning units to ensure that the cooling system is running smoothly.",
+  "options": [
+   "systematically",
+   "exceedingly",
+   "increasingly",
+   "lastly"
+  ],
+  "answer": 0,
+  "explain": "\"systematically tested\" = kiểm tra có hệ thống.",
+  "vi": "Các kỹ thuật viên đã kiểm tra có hệ thống tất cả máy điều hòa để đảm bảo hệ thống làm mát chạy trơn tru.",
+  "source": "Đề Ms Hoa TOEIC · câu 32",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "We have ------- confidence in the product's ability to provide unrivaled protection in an exposed blast environment.",
+  "options": [
+   "productive",
+   "eventual",
+   "informative",
+   "absolute"
+  ],
+  "answer": 3,
+  "explain": "\"absolute confidence\" = niềm tin tuyệt đối.",
+  "vi": "Chúng tôi tin tuyệt đối vào khả năng bảo vệ vô song của sản phẩm trong môi trường dễ cháy nổ.",
+  "source": "Đề Ms Hoa TOEIC · câu 33",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "The marketers make an ------- of products that attract a wide variety of potential customers.",
+  "options": [
+   "array",
+   "alleviation",
+   "origin",
+   "extension"
+  ],
+  "answer": 0,
+  "explain": "\"an array of\" = một loạt.",
+  "vi": "Các nhà tiếp thị tạo ra một loạt sản phẩm thu hút nhiều khách hàng tiềm năng khác nhau.",
+  "source": "Đề Ms Hoa TOEIC · câu 34",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Newer branches can be opened worldwide ------- we can properly translate our marketing goals.",
+  "options": [
+   "as soon as",
+   "right away",
+   "promptly",
+   "in time for"
+  ],
+  "answer": 0,
+  "explain": "Nối hai mệnh đề → liên từ as soon as (ngay khi). right away/promptly là trạng từ; in time for + N.",
+  "vi": "Các chi nhánh mới có thể mở trên toàn thế giới ngay khi chúng tôi chuyển tải được đúng mục tiêu tiếp thị.",
+  "source": "Đề Ms Hoa TOEIC · câu 35",
+  "topicId": "conjunctions"
+ },
+ {
+  "q": "Despite the fact that the new ------- was developed by MIN Communications, its parent company received all the credit for it.",
+  "options": [
+   "technology",
+   "technologies",
+   "technological",
+   "technologists"
+  ],
+  "answer": 0,
+  "explain": "Sau \"the new\" cần danh từ chỉ vật; động từ \"was\" số ít → technology.",
+  "vi": "Dù công nghệ mới do MIN Communications phát triển, công ty mẹ lại nhận toàn bộ công lao.",
+  "source": "Đề Ms Hoa TOEIC · câu 36",
+  "topicId": "agreement"
+ },
+ {
+  "q": "Greg O'Leary has been leading research in our laboratories ------- over eighteen years.",
+  "options": [
+   "in",
+   "for",
+   "up",
+   "from"
+  ],
+  "answer": 1,
+  "explain": "Hiện tại hoàn thành + khoảng thời gian → for.",
+  "vi": "Greg O'Leary đã dẫn dắt nghiên cứu trong các phòng thí nghiệm của chúng tôi hơn mười tám năm.",
+  "source": "Đề Ms Hoa TOEIC · câu 37",
+  "topicId": "prepositions"
+ },
+ {
+  "q": "Library and information science majors should be reminded of the seminar beginning ------- at 6:00 P.M. in room 212B.",
+  "options": [
+   "promptly",
+   "prompts",
+   "prompter",
+   "prompted"
+  ],
+  "answer": 0,
+  "explain": "Trạng từ bổ nghĩa cho \"beginning\" → promptly (đúng giờ).",
+  "vi": "Cần nhắc sinh viên ngành thư viện và thông tin rằng hội thảo bắt đầu đúng 6 giờ chiều tại phòng 212B.",
+  "source": "Đề Ms Hoa TOEIC · câu 38",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The meteorological agency recommended that tourists to the region be ------- dressed for frigid conditions.",
+  "options": [
+   "suitable",
+   "suitably",
+   "suitability",
+   "suitableness"
+  ],
+  "answer": 1,
+  "explain": "\"be + trạng từ + V3\" → suitably dressed (ăn mặc phù hợp).",
+  "vi": "Cơ quan khí tượng khuyến cáo du khách đến vùng này nên mặc đồ phù hợp với thời tiết giá rét.",
+  "source": "Đề Ms Hoa TOEIC · câu 39",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The letter from Ms. Win seems to have disappeared without a -------.",
+  "options": [
+   "whisper",
+   "peep",
+   "trace",
+   "flash"
+  ],
+  "answer": 2,
+  "explain": "Thành ngữ \"disappear without a trace\" = biến mất không dấu vết.",
+  "vi": "Lá thư của bà Win dường như đã biến mất không dấu vết.",
+  "source": "Đề Ms Hoa TOEIC · câu 40",
+  "topicId": "vocab-in-context"
+ }
+]

@@ -3,6 +3,7 @@ import { View } from 'react-native';
 import { Icon } from '@/components/Icon';
 import { Button, Card, Screen, SectionTitle, T } from '@/components/ui';
 import { GRAMMAR } from '@/data/grammar';
+import { TOPIC_QUIZ_SIZE } from '@/lib/session';
 import { useStore } from '@/lib/store';
 import { space, useColors } from '@/theme';
 
@@ -14,6 +15,8 @@ export default function GrammarTopic() {
   if (!t) return null;
   const g = state.grammar[t.id];
   const wrongHere = state.wrong.filter((k) => k.startsWith(`${t.id}#`)).length;
+  const exam = t.questions.filter((q) => q.source).length;
+  const n = Math.min(TOPIC_QUIZ_SIZE, t.questions.length);
 
   return (
     <>
@@ -32,11 +35,11 @@ export default function GrammarTopic() {
         <SectionTitle>Luyện tập</SectionTitle>
         <Card style={{ gap: space.md }}>
           <T kind="sub">
-            {t.questions.length} câu
+            {t.questions.length} câu{exam ? ` (${exam} từ đề thật)` : ''}
             {g ? ` · đã làm ${g.answered} lượt · đúng ${Math.round((g.correct / g.answered) * 100)}%` : ''}
             {wrongHere ? ` · ${wrongHere} câu đang sai` : ''}
           </T>
-          <Button title={`Làm ${t.questions.length} câu`} icon="play" onPress={() => router.push(`/learn/quiz?src=topic&topic=${t.id}`)} />
+          <Button title={n < t.questions.length ? `Làm ${n} câu ngẫu nhiên` : `Làm ${n} câu`} icon="play" onPress={() => router.push(`/learn/quiz?src=topic&topic=${t.id}`)} />
         </Card>
       </Screen>
     </>

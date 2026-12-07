@@ -1,0 +1,152 @@
+#SOURCE ETS 2026 · Test 9
+#KEY ABBCAACABDCACBDACBDDDBCCABBBDA
+@101 agreement
+Q: Our ------- indicate that your company car is due for regular service next month.
+O: records | recording | recorded | recordable
+E: Sau "Our" cần danh từ; động từ "indicate" số nhiều → records (hồ sơ).
+V: Hồ sơ của chúng tôi cho thấy xe công ty của bạn đến hạn bảo dưỡng định kỳ vào tháng tới.
+@102 vocab-in-context
+Q: The ------- entrance to our office building will be closed on Tuesday because of construction.
+O: next | main | sure | early
+E: "main entrance" = lối vào chính.
+V: Lối vào chính của tòa nhà văn phòng sẽ đóng cửa vào thứ Ba do thi công.
+@103 word-form
+Q: Any document marked "Confidential" must be handled and stored -------.
+O: careful | carefully | carefulness | more careful
+E: Bổ nghĩa cho động từ "be handled and stored" cần trạng từ → carefully.
+V: Mọi tài liệu ghi "Mật" phải được xử lý và lưu trữ cẩn thận.
+@104 vocab-in-context
+Q: The new technology ------- trains to switch quickly between electric and diesel modes.
+O: rides | forms | allows | conducts
+E: "allow sb/sth to V" = cho phép.
+V: Công nghệ mới cho phép tàu chuyển nhanh giữa chế độ chạy điện và diesel.
+@105 word-form
+Q: The Chocobonne Corporation says it plans to open 28 new ------- in the next three years.
+O: stores | storing | store | storage
+E: Sau "28 new" cần danh từ số nhiều → stores (cửa hàng).
+V: Tập đoàn Chocobonne cho biết dự định mở 28 cửa hàng mới trong ba năm tới.
+@106 vocab-in-context
+Q: The Lofstrom Shopping Center is ------- new tenants to rent vacant retail space.
+O: seeking | growing | facing | relating
+E: "seek tenants" = tìm người thuê.
+V: Trung tâm mua sắm Lofstrom đang tìm khách thuê mới cho các mặt bằng bán lẻ còn trống.
+@107 pronouns
+Q: The painter Marion Settimi developed ------- distinctive style during the years she lived in Indonesia.
+O: herself | hers | her | she
+E: Trước cụm danh từ "distinctive style" cần tính từ sở hữu → her.
+V: Họa sĩ Marion Settimi đã hình thành phong cách riêng của mình trong những năm sống ở Indonesia.
+@108 prepositions
+Q: The company picnic at Floral Park will begin at noon on Saturday and end ------- 4:00 P.M.
+O: around | until | outside | within
+E: "end around + giờ" = kết thúc vào khoảng. "until" không đi với "end".
+V: Buổi dã ngoại của công ty ở công viên Floral sẽ bắt đầu lúc trưa thứ Bảy và kết thúc khoảng 4 giờ chiều.
+@109 tenses
+Q: Last Monday, the department ------- Mr. Okada's recent promotion to manager.
+O: will be celebrating | celebrated | is celebrating | celebrates
+E: "Last Monday" → quá khứ đơn celebrated.
+V: Thứ Hai tuần trước, cả phòng đã ăn mừng việc ông Okada vừa được thăng chức quản lý.
+@110 vocab-in-context
+Q: Ms. Xuan's ------- for reducing the company's energy consumption is worth considering.
+O: revision | attention | meaning | proposal
+E: "proposal for" = đề xuất cho; "worth considering" hợp với đề xuất.
+V: Đề xuất giảm tiêu thụ năng lượng của công ty do bà Xuan đưa ra rất đáng cân nhắc.
+@111 word-form
+Q: Dr. Grayston ------- accepted the position of school superintendent.
+O: enthusiast | enthusiastic | enthusiastically | enthusiasm
+E: Bổ nghĩa cho động từ "accepted" cần trạng từ → enthusiastically.
+V: Tiến sĩ Grayston đã hào hứng nhận chức giám đốc học khu.
+@112 prepositions
+Q: Austina Gallery is located at the northern end of Arch Street, ------- the Verdigris Bistro.
+O: opposite | except | across | plus
+E: "opposite + địa điểm" = đối diện. "across" phải là "across from".
+V: Phòng tranh Austina nằm ở đầu phía bắc phố Arch, đối diện quán Verdigris Bistro.
+@113 verb-forms
+Q: Mr. Garcia promised ------- a mentor to Ms. Winston after he retired.
+O: became | becoming | to become | had become
+E: "promise to V" = hứa làm gì.
+V: Ông Garcia đã hứa sẽ làm người hướng dẫn cho bà Winston sau khi ông nghỉ hưu.
+@114 vocab-in-context
+Q: Once considered a specialty product, shoes made from recycled materials are now ------- available.
+O: upward | widely | enough | closely
+E: "widely available" = phổ biến, dễ mua.
+V: Từng được coi là sản phẩm đặc biệt, giày làm từ vật liệu tái chế giờ đã được bán rộng rãi.
+@115 word-form
+Q: Yuping University has formed ------- with local businesses to create internship opportunities for its students.
+O: partner | partners | partnering | partnerships
+E: "form partnerships with" = thiết lập quan hệ đối tác với.
+V: Đại học Yuping đã hợp tác với các doanh nghiệp địa phương để tạo cơ hội thực tập cho sinh viên.
+@116 vocab-in-context
+Q: Our market research shows that buyers with limited ------- of a product often look for information from expert sources.
+O: knowledge | approval | perception | consideration
+E: "limited knowledge of" = hiểu biết hạn chế về.
+V: Nghiên cứu thị trường của chúng tôi cho thấy người mua ít hiểu biết về sản phẩm thường tìm thông tin từ chuyên gia.
+@117 pronouns
+Q: ------- is preventing the graphic artists from accessing the image files in the main database.
+O: Many | Other | Something | Whoever
+E: Chủ ngữ số ít, chỉ một điều chưa xác định → Something.
+V: Có điều gì đó đang ngăn các họa sĩ đồ họa truy cập tệp hình ảnh trong cơ sở dữ liệu chính.
+@118 conjunctions
+Q: ------- a delay, Thaintech completed the renovation of its warehouse before the target date of April 7.
+O: Although | Despite | According to | However
+E: Nhượng bộ, theo sau là cụm danh từ "a delay" → Despite.
+V: Dù bị chậm trễ, Thaintech vẫn hoàn thành cải tạo nhà kho trước hạn mục tiêu là ngày 7 tháng 4.
+@119 word-form
+Q: While its credit card system is offline, the Lexler Department Store is ------- closed for business.
+O: effect | effecting | effective | effectively
+E: Bổ nghĩa cho tính từ "closed" cần trạng từ → effectively (coi như là).
+V: Trong lúc hệ thống thẻ tín dụng ngừng hoạt động, cửa hàng bách hóa Lexler coi như đóng cửa.
+@120 prepositions
+Q: Nearly half of the toy manufacturers surveyed reported increased sales ------- the last two years.
+O: onto | under | against | over
+E: "over the last + khoảng thời gian" = trong suốt.
+V: Gần một nửa số nhà sản xuất đồ chơi được khảo sát cho biết doanh số tăng trong hai năm qua.
+@121 verb-forms
+Q: Nonprofit groups ------- up to three applications for funding consideration during any given calendar year.
+O: be submitted | submitting | submits | may submit
+E: Câu thiếu động từ chính, chủ ngữ số nhiều, có tân ngữ → may submit.
+V: Các tổ chức phi lợi nhuận có thể nộp tối đa ba hồ sơ xin tài trợ trong mỗi năm dương lịch.
+@122 vocab-in-context
+Q: Critics reacted ------- to the new musical, praising the exciting design and impressive choreography.
+O: intentionally | favorably | uncertainly | continuously
+E: Khen ngợi → phản ứng "tích cực" (favorably).
+V: Giới phê bình phản hồi tích cực về vở nhạc kịch mới, khen thiết kế hấp dẫn và vũ đạo ấn tượng.
+@123 prepositions
+Q: Clausen's Notes is well-known ------- writers and publishers for its in-depth reviews of books.
+O: owed to | because | among | in between
+E: "well-known among + nhóm người" = nổi tiếng trong giới.
+V: Clausen's Notes nổi tiếng trong giới nhà văn và nhà xuất bản nhờ những bài đánh giá sách chuyên sâu.
+@124 vocab-in-context
+Q: The ongoing shortage of hardwood has caused the price of certain furniture items to -------.
+O: drain | loop | soar | fling
+E: Thiếu nguyên liệu → giá "tăng vọt" (soar).
+V: Tình trạng thiếu gỗ cứng kéo dài đã khiến giá một số mặt hàng nội thất tăng vọt.
+@125 word-form
+Q: Attach the ------- tray to any flat steel surface for easy storage of and access to household or automotive tools.
+O: magnetic | magnetize | magnets | magnetically
+E: Giữa "the" và danh từ "tray" cần tính từ → magnetic (có nam châm).
+V: Gắn khay nam châm lên bất kỳ bề mặt thép phẳng nào để dễ cất và lấy dụng cụ gia đình hoặc dụng cụ sửa xe.
+@126 vocab-in-context
+Q: The customer ------- to buy an extended warranty on the dishwasher, so it is not eligible for a free repair.
+O: rejected | neglected | omitted | dismissed
+E: "neglect to V" = quên/bỏ qua không làm. Các động từ còn lại không đi với "to V".
+V: Khách hàng đã không mua gói bảo hành mở rộng cho máy rửa bát, nên không được sửa miễn phí.
+@127 word-form
+Q: Although much of the material was technical in nature, the audience appeared to remain ------- throughout Ms. Sharma's presentation.
+O: engage | engaged | engagingly | engagement
+E: "remain + tính từ"; khán giả "chú tâm, cuốn hút" → engaged.
+V: Dù phần lớn nội dung mang tính kỹ thuật, khán giả vẫn có vẻ chăm chú suốt bài thuyết trình của bà Sharma.
+@128 prepositions
+Q: ------- fresh fruit and vegetables, vendors at the Wattville Farm Market also sell various handmade goods.
+O: Compared with | In addition to | Rather than | As a result of
+E: Có "also" → bổ sung: In addition to (ngoài … ra).
+V: Ngoài rau quả tươi, các quầy ở chợ nông sản Wattville còn bán nhiều món đồ thủ công.
+@129 relative
+Q: ------- route they choose, it should take the management team approximately four hours to drive to the hotel in Antibes.
+O: What | Some | Somewhere | Whichever
+E: "Whichever + N" = dù chọn … nào đi nữa.
+V: Dù chọn tuyến đường nào, ban quản lý cũng sẽ mất khoảng bốn giờ lái xe đến khách sạn ở Antibes.
+@130 vocab-in-context
+Q: All Baraantec Ltd. hand tools undergo ------- inspections to ensure they are free of defects.
+O: rigorous | negotiated | returnable | portable
+E: "rigorous inspections" = kiểm tra nghiêm ngặt.
+V: Tất cả dụng cụ cầm tay của Baraantec đều trải qua kiểm tra nghiêm ngặt để đảm bảo không có lỗi.

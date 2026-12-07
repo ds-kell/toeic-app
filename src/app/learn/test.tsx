@@ -161,6 +161,8 @@ export default function MockTest() {
                       </T>
                     ) : null}
                     <T kind="sub">{q.explain}</T>
+                    {q.vi ? <T kind="sub" style={{ fontStyle: 'italic' }}>{`Dịch: ${q.vi}`}</T> : null}
+                    {q.source ? <T kind="sub" style={{ fontSize: 11 }}>{q.source}</T> : null}
                   </View>
                 ) : null}
               </Card>

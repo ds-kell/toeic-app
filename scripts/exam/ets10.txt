@@ -1,0 +1,152 @@
+#SOURCE ETS 2026 · Test 10
+#KEY ADBADBABDBBABDCBCABACDBDAADDCB
+@101 pronouns
+Q: Sophia Hollinger was commended for ------- work on the Kala account.
+O: her | she | hers | herself
+E: Trước danh từ "work" cần tính từ sở hữu → her.
+V: Sophia Hollinger được khen ngợi vì công việc của cô với khách hàng Kala.
+@102 vocab-in-context
+Q: Last summer, jazz musician Jay Deswani ------- on the main concert stage at Waterfront Park.
+O: located | requested | supplied | performed
+E: Nhạc sĩ "biểu diễn" trên sân khấu; "perform" là nội động từ, không cần tân ngữ.
+V: Mùa hè năm ngoái, nhạc sĩ jazz Jay Deswani đã biểu diễn trên sân khấu chính ở công viên Waterfront.
+@103 word-form
+Q: The purchasing department ordered six ------- cases of ink toner.
+O: add | additional | additionally | adding
+E: Trước danh từ "cases" cần tính từ → additional (thêm).
+V: Phòng mua hàng đã đặt thêm sáu thùng mực in.
+@104 comparison
+Q: Please complete the questionnaire to help our team ------- understand the financial services you are interested in.
+O: better | more | very | surely
+E: "help sb better understand" = giúp ai hiểu rõ hơn; better là trạng từ so sánh hơn của well.
+V: Vui lòng hoàn thành bảng câu hỏi để giúp nhóm chúng tôi hiểu rõ hơn các dịch vụ tài chính bạn quan tâm.
+@105 word-form
+Q: ------- of the garments will begin two weeks after the contract is signed.
+O: Product | Produce | Produced | Production
+E: Chủ ngữ chỉ hoạt động "việc sản xuất" → Production. "Product" là sản phẩm, không thể "begin".
+V: Việc sản xuất hàng may mặc sẽ bắt đầu hai tuần sau khi ký hợp đồng.
+@106 vocab-in-context
+Q: The minutes of last week's board meeting had only three ------- errors.
+O: junior | minor | soft | light
+E: "minor errors" = lỗi nhỏ.
+V: Biên bản cuộc họp hội đồng quản trị tuần trước chỉ có ba lỗi nhỏ.
+@107 conjunctions
+Q: Patrons are asked to silence their phones ------- the show begins.
+O: when | which | what | why
+E: Mệnh đề thời gian → when.
+V: Khán giả được yêu cầu tắt chuông điện thoại khi buổi diễn bắt đầu.
+@108 prepositions
+Q: The majority of the company's employees commute to work ------- train.
+O: on | by | in | from
+E: "by + phương tiện" (không mạo từ) = bằng.
+V: Phần lớn nhân viên công ty đi làm bằng tàu hỏa.
+@109 word-form
+Q: Line 73 is the oldest ------- operating bus line in Raymo City's history.
+O: continues | continued | continuous | continuously
+E: Bổ nghĩa cho phân từ "operating" cần trạng từ → continuously (liên tục).
+V: Tuyến 73 là tuyến xe buýt hoạt động liên tục lâu đời nhất trong lịch sử thành phố Raymo.
+@110 vocab-in-context
+Q: This message is a ------- to pick up your package at your local post office as soon as possible.
+O: promotion | reminder | process | report
+E: "a reminder to V" = lời nhắc làm gì.
+V: Tin nhắn này nhắc bạn đến bưu điện địa phương nhận bưu kiện càng sớm càng tốt.
+@111 relative
+Q: Pet Orbit customers ------- want receipts delivered by e-mail can opt for this service.
+O: whose | who | those | whoever
+E: Mệnh đề quan hệ bổ nghĩa cho "customers", làm chủ ngữ cho "want" → who.
+V: Khách hàng của Pet Orbit muốn nhận hóa đơn qua e-mail có thể chọn dịch vụ này.
+@112 conjunctions
+Q: Mr. Takajian may be an entry-level employee, ------- he does not hesitate to take initiative.
+O: but | or | equally | accordingly
+E: Hai vế đối lập (mới vào nghề / vẫn chủ động) → but.
+V: Ông Takajian có thể chỉ là nhân viên mới, nhưng ông không ngần ngại chủ động.
+@113 verb-forms
+Q: Carter Department Store allows customers ------- items on hold for up to 24 hours.
+O: place | to place | placing | to be placed
+E: "allow sb to V" → to place; có tân ngữ "items" nên chủ động.
+V: Cửa hàng bách hóa Carter cho phép khách giữ hàng tối đa 24 giờ.
+@114 vocab-in-context
+Q: Using unique colors and styles, the decor experts at Mamie's Interiors bring a ------- look to homes.
+O: brief | dependent | motivational | fashionable
+E: "fashionable look" = vẻ ngoài hợp thời trang.
+V: Với màu sắc và phong cách độc đáo, các chuyên gia trang trí của Mamie's Interiors mang đến cho ngôi nhà vẻ ngoài hợp thời.
+@115 conjunctions
+Q: ------- efficient project management, Sparksware's latest software program was released on time.
+O: Along with | Regarding | Because of | Subsequent
+E: Chỉ nguyên nhân, theo sau là cụm danh từ → Because of.
+V: Nhờ quản lý dự án hiệu quả, phần mềm mới nhất của Sparksware đã ra mắt đúng hạn.
+@116 prepositions
+Q: The summer line of outdoor furniture will be available ------- select stores as early as February.
+O: until | at | over | before
+E: "available at + cửa hàng" = có bán tại.
+V: Dòng nội thất ngoài trời mùa hè sẽ có bán tại một số cửa hàng chọn lọc sớm nhất từ tháng 2.
+@117 word-form
+Q: There has been a ------- decrease in requests for customer support this quarter.
+O: notice | noticing | noticeable | noticeably
+E: Giữa "a" và danh từ "decrease" cần tính từ → noticeable (đáng kể).
+V: Quý này số yêu cầu hỗ trợ khách hàng đã giảm đáng kể.
+@118 conjunctions
+Q: Bina Dal always wanted to become a diplomat, ------- she studied international relations at university.
+O: so | once | overall | whereas
+E: Vế sau là kết quả của vế trước → so (vì vậy).
+V: Bina Dal luôn muốn trở thành nhà ngoại giao, vì vậy cô đã học ngành quan hệ quốc tế ở đại học.
+@119 word-form
+Q: Thank you for responding ------- with information about the T-Max 400 printer and scanner.
+O: prompt | promptly | prompted | prompts
+E: Bổ nghĩa cho động từ "responding" cần trạng từ → promptly (nhanh chóng).
+V: Cảm ơn bạn đã nhanh chóng phản hồi thông tin về máy in và máy quét T-Max 400.
+@120 vocab-in-context
+Q: Owing to the weather, we need to ------- your appointment for tree removal service.
+O: reschedule | borrow | contain | reconstruct
+E: Vì thời tiết → "dời lịch" hẹn (reschedule).
+V: Do thời tiết, chúng tôi cần dời lịch hẹn dịch vụ chặt cây của bạn.
+@121 word-form
+Q: It will require a ------- effort between the two countries to complete the railway line.
+O: coordinate | coordinates | coordinated | coordination
+E: Giữa "a" và danh từ "effort" cần tính từ → coordinated (phối hợp).
+V: Cần có nỗ lực phối hợp giữa hai nước để hoàn thành tuyến đường sắt.
+@122 vocab-in-context
+Q: According to the restaurant's -------, guests must wait to be seated by the front-of-house staff.
+O: offerings | funds | bill | policy
+E: Quy định chờ được xếp chỗ → "chính sách" (policy).
+V: Theo quy định của nhà hàng, khách phải chờ nhân viên tiếp đón xếp chỗ ngồi.
+@123 tenses
+Q: Tickets for Saturday's football game sold out on Thursday, much sooner than organizers -------.
+O: will anticipate | had anticipated | anticipating | to anticipate
+E: Việc dự đoán xảy ra trước việc bán hết vé (quá khứ) → quá khứ hoàn thành had anticipated.
+V: Vé trận bóng đá thứ Bảy đã bán hết vào thứ Năm, sớm hơn nhiều so với ban tổ chức dự đoán.
+@124 conjunctions
+Q: Renewing your auto registration online ------- at the motor vehicle office will save you time.
+O: just | neither | at any rate | rather than
+E: "A rather than B" = A thay vì B (online thay vì tại văn phòng).
+V: Gia hạn đăng ký xe trực tuyến thay vì đến văn phòng quản lý phương tiện sẽ giúp bạn tiết kiệm thời gian.
+@125 prepositions
+Q: ------- Latoya Model Management's sound reputation, aspiring models can expect a flourishing career.
+O: Given | Ahead of | Preferably | Provided that
+E: "Given + N" = xét đến, nhờ có. "Provided that" cần mệnh đề.
+V: Với danh tiếng vững chắc của Latoya Model Management, những người mẫu đầy hoài bão có thể kỳ vọng một sự nghiệp thăng hoa.
+@126 conjunctions
+Q: Employees are asked to update their contact information ------- the staff directory can be finalized.
+O: so that | as though | namely | likewise
+E: Mệnh đề chỉ mục đích → so that.
+V: Nhân viên được yêu cầu cập nhật thông tin liên lạc để danh bạ nhân viên có thể được hoàn tất.
+@127 word-form
+Q: Glistonford Manufacturing cautions consumers not to buy inferior ------- of its adjustable desks.
+O: imitates | imitative | imitated | imitations
+E: Sau tính từ "inferior" cần danh từ → imitations (hàng nhái).
+V: Glistonford Manufacturing cảnh báo người tiêu dùng không mua hàng nhái kém chất lượng của bàn điều chỉnh độ cao của hãng.
+@128 conjunctions
+Q: ------- the fact that the use of social media is widespread, many people still rely on newspapers for fact-checked information.
+O: Opposite | Without | Unlike | Despite
+E: "Despite the fact that" = mặc dù thực tế là.
+V: Dù mạng xã hội được sử dụng rộng rãi, nhiều người vẫn dựa vào báo chí để có thông tin đã được kiểm chứng.
+@129 vocab-in-context
+Q: Citing energy efficiency and cost reductions, the presenter made several ------- arguments for installing solar panels.
+O: absent | affordable | convincing | intrigued
+E: "convincing arguments" = lập luận thuyết phục.
+V: Viện dẫn hiệu quả năng lượng và việc giảm chi phí, diễn giả đã đưa ra nhiều lập luận thuyết phục cho việc lắp tấm pin mặt trời.
+@130 vocab-in-context
+Q: After leaving his official government role, Dr. Beasly was ------- Director of the Nanboro Youth Farming Program.
+O: hired | named | admitted | established
+E: "be named + chức danh" = được bổ nhiệm làm.
+V: Sau khi rời vị trí trong chính phủ, Tiến sĩ Beasly được bổ nhiệm làm Giám đốc Chương trình Nông nghiệp Thanh niên Nanboro.
