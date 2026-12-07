@@ -1,0 +1,468 @@
+#SOURCE Ms Hoa TOEIC
+
+@SET 41-43 6
+P: A long time ago, this part of the town used to be a place where people came to relax and get away from their stress. Although this was [41] a shelter for people to escape, it has now become a chaotic and noisy market area.
+P: Up until a few years ago, it wasn't as bad as it is now. Although it is true that some people in the neighborhood supported the expansion of the market a few years ago, now most of them [42] that it has gotten out of control and created many serious problems for the area. [43], it might have already gotten too far out of control. What we really need right now is not a mere intervention by civilians but strong action from the mayor's office.
+@41
+O: just | once | such | likely
+A: B
+E: Đối lập "ngày trước" và "bây giờ" (now) → once = đã từng.
+V: Dù nơi đây từng là chốn trú ẩn cho mọi người, giờ nó đã thành khu chợ hỗn loạn, ồn ào.
+@42
+O: would have agreed | would agree | has agree | were agreeing
+A: B
+E: Có "now" → không dùng điều kiện loại 3 (A); "most of them" số nhiều → loại C; agree không dùng tiếp diễn → would agree.
+V: Giờ thì hầu hết họ sẽ đồng ý rằng nó đã vượt tầm kiểm soát.
+@43
+O: In fact | In spite of | On the other hand | Even though
+A: A
+E: Câu sau bổ sung, nhấn mạnh ý trước → In fact. In spite of + N; Even though cần hai mệnh đề; On the other hand chỉ đối lập.
+V: Thực tế, có lẽ nó đã vượt quá tầm kiểm soát rồi.
+
+@SET 44-46 6
+P: Want to discover the latest trends in International Business? Sign up for our free workshops, to be held October 2-6. Register now online! Starting Sept. 1, employees will be able to access a new workshop registration system at www.employeetraining.com. To enter the site, a staff ID number and password are required. If you don't already have these, contact your immediate supervisor.
+P: Employees are encouraged to sign up early for workshops, as the number of participants is [44] to 50 per session. Provided that seats remain available, employees can easily register for sessions. If a session is [45], however, staff can request that they be contacted if a space opens up.
+P: The upcoming sessions [46] on the 5th floor of the Stafford Suite building.
+@44
+O: limiting | limited | limitedly | limitation
+A: B
+E: Sau "is" cần tính từ/V3; số người "được giới hạn" → bị động limited (to 50).
+V: Hãy đăng ký sớm vì số người tham gia được giới hạn 50 người mỗi buổi.
+@45
+O: valid | full | finished | over
+A: B
+E: "however" đối lập với "seats remain available" → full (hết chỗ).
+V: Tuy nhiên, nếu buổi học đã kín chỗ, nhân viên có thể yêu cầu được báo khi có chỗ trống.
+@46
+O: have been held | will be held | are being held | were being held
+A: B
+E: "upcoming" (sắp tới) → tương lai, bị động → will be held. (Đáp án gốc ghi A nhưng lời giải gốc cũng lập luận "tương lai".)
+V: Các buổi sắp tới sẽ được tổ chức ở tầng 5 tòa Stafford Suite.
+
+@SET 47-49 6
+P: With the expansion of the Wellness Recreation Center, projected to open Fall 2011, the Recreational Sports Department will be able to build on our current tradition of offering students a wide [47] of healthy activities at all ability levels. [48], of the many activities we currently offer, the City of Laredo and TAMIU community are planning to participate in an array of youth activities beginning Summer 2010. These 2- to 3-week-long activities promote health and wellness while providing fun and safe activities to the youth of Laredo and TAMIU.
+P: Activities would include softball, soccer, basketball, and other recreational events. If you are interested in [49] your son/daughter for our youth camp, please contact us at 326-3015 for more information.
+@47
+O: part | extension | variety | limit
+A: C
+E: "a wide variety of + N số nhiều" = rất nhiều loại.
+V: Chúng tôi có thể tiếp nối truyền thống mang đến cho sinh viên rất nhiều hoạt động lành mạnh.
+@48
+O: Beside | Or else | And then | Accordingly
+A: D
+E: Cần trạng từ nối đầu câu → Accordingly (do đó). Beside là giới từ; Or else = nếu không thì.
+V: Theo đó, thành phố Laredo và cộng đồng TAMIU dự định tham gia một loạt hoạt động thanh thiếu niên.
+@49
+O: registering | joining | agreeing | running
+A: A
+E: "register sb for sth" = đăng ký cho ai tham gia gì.
+V: Nếu bạn muốn đăng ký cho con tham gia trại hè, hãy gọi 326-3015.
+
+@SET 50-52 6
+P: Security Inc. is the most trusted name in the sales and service of financial equipment and automated teller machines. Offering a degree of personal yet professional service that is unrivaled in the financial industry today, all employees at Security Inc. are [50] to customer service and your complete satisfaction.
+P: We offer flexibility not found anywhere else in the financial services industry. Security Inc. can assemble a unique financial equipment package across multiple manufacturers' product lines or tailor a financial equipment service program to [51] your specific business needs.
+P: We offer the widest array of financial equipment products, services and supplies. This diversity in product and service offerings, combined with our unrivaled knowledge in the sale and service of automated teller machines, provides a [52] edge and real value for our customers.
+@50
+O: dedicated | using | instructed | dependent
+A: A
+E: "be dedicated to + N" = tận tâm với. dependent đi với "on".
+V: Mọi nhân viên Security Inc. đều tận tâm với dịch vụ khách hàng và sự hài lòng của bạn.
+@51
+O: hope | tend | make up | meet
+A: D
+E: "meet one's needs" = đáp ứng nhu cầu.
+V: ...hoặc thiết kế chương trình dịch vụ đáp ứng nhu cầu kinh doanh riêng của bạn.
+@52
+O: excellent | competitive | comparable | commensurate
+A: B
+E: "competitive edge" = lợi thế cạnh tranh (cụm cố định).
+V: ...mang lại lợi thế cạnh tranh và giá trị thực cho khách hàng.
+
+@SET 53-54 7
+P: RICH TO APPEAR AS THE FIRST GUEST ON THE RACHEL RATIGAN SHOW
+P: Adrienne Rich, who is an alumna of Jackson Madison High School, will be appearing on the BBC's new talk show, The Rachel Ratigan Show, this Saturday night. The Rachel Ratigan Show is premiering this week and Rich is honored to be the first guest on the show. She will be interviewed about her second novel, A Woman Observed, which depicts a 35-year-old divorced woman living in a city as observed through the eyes of other characters. The book has hit No. 14 on the New York Times Bestseller List and has been praised by critics as the most commercially successful feminist novel this year. To watch the show, tune in to channel 4 at 9 P.M. this Saturday.
+@53
+Q: What is the purpose of the announcement?
+O: To criticize a feminist novel | To describe a guest of a television show | To introduce a newly launched television program | To raise sales of a novel
+A: B
+E: Câu đầu giới thiệu Adrienne Rich — khách mời của chương trình tối thứ Bảy.
+V: Mục đích của thông báo? → Giới thiệu khách mời của một chương trình truyền hình.
+@54
+Q: What can be inferred about Adrienne Rich?
+O: She has written a geography book. | She hasn't yet graduated from high school. | Her writing is fictional. | Her book has been strictly criticized.
+A: C
+E: Bà viết tiểu thuyết (novel) → hư cấu. (B) sai: là cựu học sinh; (D) sai: được khen ngợi.
+V: Có thể suy ra gì về Adrienne Rich? → Tác phẩm của bà là hư cấu.
+
+@SET 55-56 7
+P: Beginning this year, Renaissance Strategy Inc. will provide financial aid to full-time employees with children in school. Financial aid is available to candidates from elementary school to college, but homeschooling is not included. There are also certain requirements that you must meet in order to be eligible for financial aid. Eligible candidates must be enrolled as full-time students and maintain passing grades. Candidates must also submit a copy of proof of enrollment along with application forms which you can find at the front of the administration division. How much aid your child receives will depend on your financial need and on the amount of other aid you receive. Aid will be paid directly to the school on a yearly basis. If you need more information or have any questions about the program, please call 123-5656.
+@55
+Q: What is the announcement intended for?
+O: Giving information on government financial aid | Motivating employees to pursue an academic career | Strengthening the scholarship eligibility requirements | Supporting the children of employees
+A: D
+E: Công ty hỗ trợ tài chính cho nhân viên có con đang đi học.
+V: Thông báo nhằm mục đích gì? → Hỗ trợ con của nhân viên.
+@56
+Q: What is NOT indicated about applying for financial aid?
+O: The sum of financial support received is determined by a recipient's performance. | Candidates must be full-time students. | A certificate to show status of enrollment is essential. | Candidates who are homeschooled are not eligible.
+A: A
+E: Số tiền phụ thuộc vào nhu cầu tài chính và các khoản hỗ trợ khác, không phải thành tích học tập. B, C, D đều có trong bài. (Đáp án gốc ghi D nhưng D được nêu rõ: "homeschooling is not included".)
+V: Điều gì KHÔNG được nêu? → Số tiền hỗ trợ phụ thuộc vào thành tích của người nhận.
+
+@SET 57-60 7
+P: Dear Sirs,
+P: Four months ago, I signed up for a premium membership at Fitness First at a monthly fee of $55. When I signed up, I was told that I was free to cancel my membership at any time, for any reason, with no extra payment.
+P: Since I joined, I have been extremely disappointed in Fitness First's facilities and staff. The locker rooms and swimming pools are poorly maintained and extremely dirty. The Jacuzzi has been out of order for more than a month and repairs on it have not even begun. The Pilates class schedule has been changed several times, without notice, and the instructor never seemed to be fully devoted to the class.
+P: I telephoned Fitness First and was told that—contrary to what I was told verbally when signing up—I would have to pay a "processing fee" of $75 to end my membership. One week later, I received a bill in the mail saying I still owed the processing fee. I refuse to pay this fee.
+P: If you continue billing me, I will be discussing the matter with my lawyer. In addition, I will be filing formal complaints with the City Business Bureau and the Health Department about the unsanitary condition of your facilities. I suggest you discuss the matter with your billing department immediately.
+P: Julia Londale
+@57
+Q: What is the main point of this letter?
+O: To discuss a membership upgrade | To suggest improvement of the facilities | To inform a health club of disapproval about a cancellation fee | To ask the gym to accept a refund request
+A: C
+E: "I refuse to pay this fee" — phản đối phí hủy thẻ hội viên.
+V: Ý chính của thư? → Bày tỏ sự phản đối phí hủy với câu lạc bộ.
+@58
+Q: Why is Ms. Londale unhappy with her club membership?
+O: The gym didn't provide enough information initially. | The club facilities are poorly managed and maintained. | The fee has been increased unexpectedly. | The receptionist was very rude to her.
+A: B
+E: Phòng thay đồ, hồ bơi bẩn, bồn sục hỏng hơn một tháng.
+V: Vì sao bà Londale không hài lòng? → Cơ sở vật chất bị quản lý và bảo trì kém.
+@59
+Q: How does Ms. Londale feel about being charged the processing fee?
+O: She understands that it is part of the contract. | She is happy that the fee wasn't as high as she expected. | She is angry that she was told differently when she joined. | She felt that it was not an important matter.
+A: C
+E: "contrary to what I was told verbally when signing up" + dọa nhờ luật sư → tức giận.
+V: Bà cảm thấy thế nào về phí xử lý? → Tức giận vì lúc đăng ký được nói khác.
+@60
+Q: What is Ms. Londale least likely to do if she gets a request for the processing fee again?
+O: Consult a lawyer | Make a formal complaint | Report it to the Health Department | Pay the processing fee
+A: D
+E: A, B, C đều là việc bà tuyên bố sẽ làm; bà từ chối trả phí.
+V: Bà Londale ít có khả năng làm gì nhất? → Trả phí xử lý.
+
+@SET 61-63 7
+P: Following up its successful Sushi Workshop in July, the Japan-America Society of Greater Long Island presents sushi chef Maksui from Kenichi for an advanced sushi workshop on Sunday, October 25th at the Tri-fold Clubhouse (410 Guadalupe St.) from 1:30 p.m. to 3:30 p.m. This workshop will allow attendees of the previous workshop to build on their sushi-making skills. This is not a free event. The cost for current JGA members is $35. If you're a nonmember, the cost is $40 (please bring exact change in cash). Although the cost includes all the ingredients necessary to make sushi, you will need to bring your own knife and a towel or cloth of some sort. Please note that registration is required in order to attend this class. Space is limited. Send a registration request to jga-events@jga.org by Thursday, October 22. 48 hours' notice is required in order to cancel.
+@61
+Q: What is the main purpose of the notice?
+O: To inform readers of a useful website | To describe the Japan-America Society of Greater Long Island | To instruct people how to write poetry | To announce an upcoming workshop
+A: D
+E: Thông báo một buổi workshop làm sushi nâng cao sắp diễn ra.
+V: Mục đích chính của thông báo? → Thông báo một workshop sắp tới.
+@62
+Q: What information is NOT given in the notice?
+O: The workshop instructor's name | Late registration instructions | Cancellation instructions | Things to bring to the workshop
+A: B
+E: Có tên đầu bếp Maksui, quy định hủy 48 giờ, đồ cần mang; không có hướng dẫn đăng ký muộn.
+V: Thông tin nào KHÔNG có? → Hướng dẫn đăng ký muộn.
+@63
+Q: According to the notice, who is the workshop tailored to?
+O: Intermediate sushi chefs | Beginner sushi chefs | New JGA members | All JGA members
+A: A
+E: Workshop nâng cao dành cho người đã học buổi trước để phát triển kỹ năng → trình độ trung cấp.
+V: Workshop dành cho ai? → Người làm sushi trình độ trung cấp.
+
+@SET 64-67 7
+P: LBA — Local Businesses of Albany · 121 S. Main St., Albany, NY 12019 · November 9
+P: Dear Ms. LeChevre,
+P: We would like to invite you to participate in our upcoming meeting, to be held on Wednesday, November 17 at 6:00 p.m. at the Hilton Suites. During this meeting we plan to hold an election for the next LBA president, who will serve for the coming year. Past presidents will be present to explain the importance of the position and to help facilitate the voting process. This year we have four members interested in running for this position; please note that their professional profiles are attached. Make sure to review these profiles prior to the meeting. There will be a question-and-answer session with this year's candidates before voting begins.
+P: We are anticipating a large turnout at this year's election, and hope that you will be able to join us on this important day. If, for some reason, you are unable to attend, we ask that you send in your vote using the attached mail-in ballot. You can send the form to Local Businesses of Albany, 121 S. Main St., Albany, NY 12019. Please make sure that your ballot arrives by November 17.
+P: Our bylaws state that a majority of the LBA's members must vote in the upcoming election in order for us to officially inaugurate a new president. Because of this, we ask that you make voting a priority and either attend the meeting or send in your ballot by mail.
+P: Sincerely, David Smith
+@64
+Q: Why is the LBA holding a meeting?
+O: To review its bylaws | To revise its voting procedures | To inspire new members to join | To choose a new president
+A: D
+E: "we plan to hold an election for the next LBA president".
+V: Vì sao LBA tổ chức họp? → Để bầu chủ tịch mới.
+@65
+Q: If Ms. LeChevre cannot attend the meeting, what should she do?
+O: Complete a mail-in ballot | Send an apology letter to the president | Make a financial contribution to the LBA | Run for president
+A: A
+E: "send in your vote using the attached mail-in ballot".
+V: Nếu không dự được, bà LeChevre nên làm gì? → Điền phiếu bầu gửi qua bưu điện.
+@66
+Q: What is attached to the letter?
+O: LBA's budget status | An annual calendar of events | Profiles of those running for president | A directory of small businesses
+A: C
+E: "their professional profiles are attached" (và phiếu bầu).
+V: Gì được đính kèm thư? → Hồ sơ các ứng cử viên chủ tịch.
+@67
+Q: What can be inferred about Ms. LeChevre?
+O: She wants to be president. | She works for the president. | She takes charge of counting the ballots. | She is a member of the LBA.
+A: D
+E: Đa số thành viên LBA phải bỏ phiếu → bà được kêu gọi bầu → bà là thành viên.
+V: Có thể suy ra gì về bà LeChevre? → Bà là thành viên LBA.
+
+@SET 68-70 7
+P: RESERVATIONS
+P: To ensure a table at SkyCity, at the top of Seattle's Space Needle, reservations are recommended. To make a reservation call: 206-905-2100 or 800-938-9582.
+P: Groups are welcome but must be scheduled in advance and are limited to no more than 21 guests. Parties of 10 or more cannot be accommodated May 31 through September 3.
+P: Your elevator ride and Observation Deck visit are complimentary with your reservation at SkyCity. Reservations are available for seating during the following hours:
+P: Lunch — Monday–Friday — 11:00am–3:00pm · Brunch — Saturday & Sunday — 10:00am–3:00pm · Dinner — Sunday–Thursday — 5:00pm–9:00pm · Dinner — Friday & Saturday — 5:00pm–10:00pm
+@68
+Q: What kind of place is SkyCity?
+O: A restaurant | A ship | A museum | A theme park
+A: A
+E: Đặt bàn (table), các bữa trưa/tối → nhà hàng.
+V: SkyCity là nơi nào? → Một nhà hàng.
+@69
+Q: When could you go with a party of 12 people?
+O: February 2nd, without needing a reservation | June 24th, with a reservation | May 3rd, with a reservation | You cannot go with a group of 12 people
+A: C
+E: Nhóm phải đặt trước; nhóm ≥10 người không phục vụ từ 31/5 đến 3/9 → 3/5 có đặt trước.
+V: Khi nào có thể đi nhóm 12 người? → Ngày 3/5, có đặt chỗ.
+@70
+Q: What time on Friday can you NOT reserve a table?
+O: 10am | 2pm | 9pm | 10pm
+A: A
+E: Thứ Sáu: trưa 11:00–15:00, tối 17:00–22:00. 10 giờ sáng chỉ có brunch cuối tuần.
+V: Thứ Sáu giờ nào KHÔNG đặt bàn được? → 10 giờ sáng.
+
+@SET 71-74 7
+P: Intersil Corp., manufacturer of high-performance wireless networking solutions, announced today that it will relocate its corporate headquarters from Irvine, Calif. to Milpitas, effective December 1, 2010. The company plans to accommodate the expanding operation with the relocation of the finance, human resources, IT and sales operations facilities.
+P: Intersil Corp. cited Milpitas' skilled work force, good access to an international airport, the generous tax incentives offered by the state government and the cost-effective environment as the main reasons for choosing the city for its new head office.
+P: The move is expected to generate up to 90 new high-paying jobs for local residents. With an average annual salary of $10,000, Intersil's annual payroll for workers in Milpitas will surpass $4 million. This is good news for the city.
+P: "Our attractiveness as a place to live and work makes this city an excellent home for Intersil where they can prosper and grow well into the future. Also, Intersil's impressive salaries will significantly impact the local economy," said Mayor Ronald Lopez.
+P: Although the relocation will cost Intersil Corp. a significant amount of money, executives feel it is a worthwhile investment. "We can continue to execute our plan towards profitability, while building our company for the future in the new site," CEO Adriana Cruz said in a press statement.
+@71
+Q: What is the article mainly about?
+O: The state of a city's local economy | The rise of the employment rate | The relocation of a company | The improvement of an existing tax law
+A: C
+E: Câu đầu: Intersil chuyển trụ sở từ Irvine đến Milpitas.
+V: Bài báo chủ yếu nói về gì? → Việc di dời của một công ty.
+@72
+Q: What is indicated about Intersil Corp?
+O: The existing headquarters is in Milpitas. | Its business is expanding. | It has a cost-effective environment. | It has highly skilled workers.
+A: B
+E: "accommodate the expanding operation" → hoạt động đang mở rộng. C, D là đặc điểm của thành phố Milpitas.
+V: Điều gì được nêu về Intersil? → Hoạt động kinh doanh đang mở rộng.
+@73
+Q: The word "surpass" in paragraph 3, line 3, is closest in meaning to
+O: exceed | include | develop | accelerate
+A: A
+E: "payroll will surpass $4 million" = vượt quá.
+V: "surpass" gần nghĩa nhất với → exceed (vượt quá).
+@74
+Q: How does the CEO feel about the company's plan?
+O: anxious | angry | depressed | confident
+A: D
+E: "We can continue to execute our plan towards profitability..." → tự tin, tích cực.
+V: CEO cảm thấy thế nào về kế hoạch? → Tự tin.
+
+@SET 75-76 7
+P: Looking for Cozy House?
+P: Looking for roommates who want to live in a cozy 3-bedroom apartment starting on March 1st. The location is great and very convenient, only a short walk to bus stops. The interior is quite charming with large windows and high ceilings. The apartment includes a sizeable kitchen, living room, and two full bathrooms. Trash collection and water are included in monthly rent; all other utilities are split evenly. There is no parking included, but there is a garage across the street that offers monthly rental. For more information, call 250-356-2368.
+@75
+Q: What is the purpose of the notice?
+O: Inform residents of an increase in utility fees | Advertise a room for rent | Update new regulations for tenants | Recruit a manager for an apartment building
+A: B
+E: Tìm bạn cùng thuê căn hộ 3 phòng ngủ → quảng cáo cho thuê phòng.
+V: Mục đích của thông báo? → Quảng cáo phòng cho thuê.
+@76
+Q: What is included in the notice?
+O: All utilities are included in the rent | The kitchen is not spacious | It is close to public transportation | Onsite parking is available
+A: C
+E: "only a short walk to bus stops" → gần phương tiện công cộng. Chỉ có rác và nước trong tiền thuê; bếp rộng; không có chỗ đỗ xe.
+V: Thông báo có thông tin gì? → Gần phương tiện công cộng.
+
+@SET 77-80 7
+P: Hillside Hotel International · 798 Blackstone St. · Salt Lake City, UT
+P: Kimberly Law Firm Co. · 356 Brooks Ave.
+P: Dear Mr. Morris,
+P: In our meeting last week with you, you expressed an interest in reserving our largest banquet hall for your annual meeting on September 20. At the time, I made a tentative reservation and sent a contract to you. I requested that the contract be signed and returned to my attention within ten business days. As of this morning, I have not yet received the executed contract.
+P: I need to know if you still intend to make use of our facilities as soon as possible. If not, we have another company that is interested in the same banquet hall and is prepared to make a deposit. If I do not hear from you within the next 48 hours, I'm going to assume that you're no longer interested and will cancel the reservation. If you want to keep the reservation, please contact me as soon as possible. Should you no longer have the original contract, I would be more than happy to send you another copy. I look forward to your response.
+P: John Bates, Front Desk Manager
+@77
+Q: Why is this letter written?
+O: To invite an employee to attend a wedding | To apologize for a clerical mistake | To request a response from a customer | To complain about poor service
+A: C
+E: Chưa nhận được hợp đồng đã ký, cần khách phản hồi trong 48 giờ.
+V: Vì sao thư được viết? → Để yêu cầu khách hàng phản hồi.
+@78
+Q: What does the letter suggest about Mr. Bates?
+O: He has cancelled a reservation. | He works for a law firm. | He has spoken to Mr. Morris previously. | He forgot to send the contract.
+A: C
+E: "In our meeting last week with you" → đã gặp và nói chuyện trước đó.
+V: Điều gì được ngụ ý về ông Bates? → Ông đã nói chuyện với ông Morris trước đó.
+@79
+Q: The word "intend" in paragraph 2, line 1, is closest in meaning to
+O: complete | plan | reserve | announce
+A: B
+E: "still intend to make use of" = vẫn dự định sử dụng.
+V: "intend" gần nghĩa nhất với → plan (dự định).
+@80
+Q: What is Mr. Morris asked to do?
+O: Contact Mr. Bates | Refund the deposit money | Make a new reservation | Choose a different date
+A: A
+E: "please contact me as soon as possible".
+V: Ông Morris được yêu cầu làm gì? → Liên hệ ông Bates.
+
+@SET 81-85 7
+P: TO: AGP8X Employees · FROM: Sylvie Hamm, Director, Human Relations
+P: Dear Colleagues,
+P: AGP8X Corporation recognizes the importance of having a first-rate employee exercise facility on the premises. For the past three years, we have worked very hard to improve the employee exercise facility. We purchased new exercise equipment, renovated locker rooms and began offering a new safety training course.
+P: A month ago, you responded enthusiastically to the survey about the fitness center. Based on your recommendations, new changes will be planned. They will take effect on January 2. Finally, the employee fitness center will be open three extra hours Monday through Thursday. Also, long-time members will surely be pleased to hear that the popular personal trainer Tony Stumpo will be promoted to manager of the fitness center.
+P: We encourage more employees to take advantage of what the center has to offer. Memberships will continue to be subsidized and remain at $20 per month. And for a limited time only, we offer a special rate for new members. Members who sign up before December 31 will be charged only $15 per month for their first year. Contact Tony Stumpo to sign up at this reduced rate.
+P: ---
+P: AGP8X EMPLOYEES FITNESS CENTER — NEW SCHEDULE — Reminders
+P: 1. Please do not use equipment for more than 30 minutes if other members are waiting to use it.
+P: 2. Members may bring a guest per visit. Guests under 18 should be accompanied by a member at all times.
+P: 3. Registration is not required for class but class size is limited to 10 participants. Please arrive early to secure a place. Coats and bags should be left in the locker room so that other participants have plenty of space.
+P: 4. New members are required to complete an orientation class before they use equipment. Members must carry a membership card at all times while they are in the center.
+@81
+Q: What is the purpose of this message?
+O: To notify employees of the closure of the fitness center | To inform employees of current changes at a fitness center | To ask for suggestions about classes | To complain about a trainer
+A: B
+E: Thông báo những thay đổi ở phòng tập (thêm giờ mở cửa, quản lý mới, giá ưu đãi).
+V: Mục đích của thông điệp? → Thông báo các thay đổi ở phòng tập.
+@82
+Q: What is TRUE based on this e-mail?
+O: Tony Stumpo will be manager of the fitness center. | Sylvie Hamm is a new employee of the company. | AGP8X Corporation employees requested weekend hours for operation of the fitness center. | AGP8X Corporation employees attend free fitness classes.
+A: A
+E: "Tony Stumpo will be promoted to manager of the fitness center". (C) sai: thêm giờ thứ Hai–thứ Năm; (D) sai: phí $20/tháng.
+V: Điều gì ĐÚNG? → Tony Stumpo sẽ làm quản lý phòng tập.
+@83
+Q: What will happen from January 2?
+O: Employees can attend free fitness classes. | The new equipment will be delivered. | The fitness center will be open extra hours. | The fitness center will be closed for renovations.
+A: C
+E: Thay đổi có hiệu lực từ 2/1: mở thêm 3 giờ từ thứ Hai đến thứ Năm.
+V: Từ 2/1 điều gì sẽ diễn ra? → Phòng tập mở cửa thêm giờ.
+@84
+Q: Who is asked NOT to use the equipment?
+O: People who need it for an hour | Women | People under 18 years old | Seniors
+A: A
+E: Không dùng thiết bị quá 30 phút nếu có người chờ → người cần dùng cả tiếng.
+V: Ai được yêu cầu KHÔNG dùng thiết bị? → Người cần dùng trong một giờ.
+@85
+Q: What must a newcomer do to use this facility?
+O: See their doctor | Take the orientation session first | Register for fitness classes | Pay for one-year membership
+A: B
+E: "New members are required to complete an orientation class before they use equipment."
+V: Người mới phải làm gì? → Tham gia buổi định hướng trước.
+
+@SET 86-90 7
+P: Raymond Paycheck · 433 1st St. · Detroit, MI 48303
+P: Dear Mr. Paycheck,
+P: We appreciate your request a few days ago to increase your credit limit on your Visa Card from $7,500 to $10,000. National Bank has carefully reviewed your overall credit rating, your current bank balances, and your payment history for the debts you carry on your Visa Card, and we are afraid to tell you that we are not able to accept your request at this time. However, we could review your case again after the 1st of January, taking into account your further payment history and any new credit information you may wish to provide. Please submit another written request if you wish us to do so.
+P: Mr. Paycheck, you are a valued customer to us. If you have any questions or concerns, please give me a call by telephone. We are always willing to do the best we can for you.
+P: Sincerely, Jason Notts, Chief Credit Card Officer, National Banking Visa, 1-899-433-4444
+P: ---
+P: Dear Mr. Notts,
+P: Thank you for your kindness in at least considering raising my credit card limit, although unfortunately you were not able to accept my request. Yes, I do admit that my credit card payments have not been consistent and are sometimes late. But I really need the expansion of my credit card limit, therefore I do wish that you will consider my case again on the 1st of January. And I hope that by then my credit rating will be better so that you will accept my request.
+P: Sincerely, Bill
+@86
+Q: From which of the bank departments was this letter sent?
+O: Analysis or Statistical | Country Bank Account | Paying Teller's | Credit
+A: D
+E: Người gửi là Chief Credit Card Officer → bộ phận tín dụng.
+V: Thư được gửi từ bộ phận nào? → Bộ phận tín dụng.
+@87
+Q: What is the purpose of the letter?
+O: His credit card no longer exists. | His application for a new credit card has been approved. | His credit card balance is too high and it needs to be cleared. | His wish to raise his credit line has been declined.
+A: D
+E: Yêu cầu tăng hạn mức từ $7.500 lên $10.000 bị từ chối. (Lời giải gốc của đề cho câu 86–90 thuộc một bài khác, nên đáp án ở đây được suy từ chính văn bản.)
+V: Mục đích của thư? → Thông báo yêu cầu tăng hạn mức tín dụng bị từ chối.
+@88
+Q: What should Mr. Paycheck do in order to get answers for any questions he has?
+O: Send an email to Mr. Notts. | Call his personal credit card officer. | Leave a message on the Bank's website. | Fax to the Customer Service employee.
+A: B
+E: "If you have any questions or concerns, please give me a call by telephone" — ông Notts là cán bộ thẻ tín dụng.
+V: Ông Paycheck nên làm gì nếu có thắc mắc? → Gọi điện cho cán bộ thẻ tín dụng phụ trách.
+@89
+Q: What is the main reason the bank declined Mr. Paycheck's request?
+O: He carries a large balance in his checking account. | He has taken too many loans from the bank. | He has not been a customer of the bank long enough. | He has been late many times in paying his credit payment.
+A: D
+E: Ngân hàng xét lịch sử thanh toán; thư trả lời thừa nhận "payments have not been consistent and are sometimes late".
+V: Lý do chính ngân hàng từ chối? → Ông nhiều lần trả nợ thẻ muộn.
+@90
+Q: What will Mr. Paycheck probably do next?
+O: He will try to make a new account in a different bank. | He will try to get rid of all the balances on his credit card. | He will pay for all of his loan interests consistently and not late. | He will pay for his credit card debts regularly.
+A: D
+E: Ông muốn được xét lại ngày 1/1 và mong điểm tín dụng tốt hơn → sẽ trả nợ thẻ đều đặn.
+V: Ông Paycheck có lẽ sẽ làm gì tiếp? → Trả nợ thẻ tín dụng đều đặn.
+
+@SET 91-95 7
+P: Business Fashions — Fall Catalog p. 35
+P: Men's Dress Shirts. Solid color. Item #387 — These comfortable yet elegant shirts are made of 100% combed cotton. Colors: white, cream, light blue, light green. Sizes S M L XL. $55
+P: Men's Dress Shirts. Striped. Item #387A — Same as above, but with a thin stripe over a solid background color. Colors: red on white, blue on white, green on cream, brown on cream. Sizes S M L XL. $65
+P: Striped Ties. Item #765 — These stylish ties with a jaunty stripe are made of imported silk. Colors: burgundy red/navy blue, moss green/navy blue, moss green/golden yellow, black/bright red. $30
+P: Cashmere Sweaters. Item #521 — You'll feel oh-so-comfortable in these sweaters made of 100% genuine cashmere with a chic V neck. Colors: burgundy red, charcoal gray, midnight black. $150
+P: ---
+P: ORDER FORM (Description — Color — Size — Item No. — Quantity — Price)
+P: men's dress shirt-striped — blue/white — L — 387A — 2 — $110
+P: silk tie — red/blue — — 765 — 3 — $90
+P: cashmere sweater — black — L — 521 — — $150
+P: Subtotal: $350 · Shipping: ____ · Total: ____
+P: Payment Method*: [X] check [ ] credit card · Credit card number: ________
+P: Shipping Charges: for orders up to $200: $12.50 · for orders up to $400: $20.00 · for orders over $400: no charge. Please allow six weeks for delivery. *Cash and money orders not accepted.
+P: Send Order to: Bill Simpson, P.O. Box 78, Ardmore, IL
+@91
+Q: Which item is available in only three colors?
+O: Solid color men's dress shirts | Striped men's dress shirts | Striped sweaters | Sweaters
+A: D
+E: Áo len cashmere có 3 màu; hai loại áo sơ mi có 4 màu; không có áo len kẻ sọc.
+V: Món nào chỉ có ba màu? → Áo len.
+@92
+Q: What mistake did Mr. Simpson make with his shirt order?
+O: He forgot to specify a size. | He didn't write the item number. | He ordered a color that isn't available. | He wrote the wrong price.
+A: D
+E: 2 áo sơ mi kẻ × $65 = $130, nhưng ghi $110.
+V: Ông Simpson sai gì khi đặt áo sơ mi? → Ghi sai giá.
+@93
+Q: How many ties did Mr. Simpson order?
+O: 1 | 2 | 3 | 4
+A: C
+E: Cột Quantity của silk tie: 3.
+V: Ông Simpson đặt bao nhiêu cà vạt? → 3.
+@94
+Q: How much should Mr. Simpson pay for shipping?
+O: $20 | $12.50 | $22.50 | $0
+A: A
+E: Tổng đúng: $130 + $90 + $150 = $370 (dưới $400) → phí ship $20.
+V: Ông Simpson phải trả phí ship bao nhiêu? → $20.
+@95
+Q: How will Mr. Simpson pay for his order?
+O: Check | Debit card | Money order | Cash
+A: A
+E: Ô "check" được đánh dấu X; tiền mặt và lệnh chuyển tiền không được chấp nhận. (Đáp án gốc ghi B nhưng đơn hàng đánh dấu séc.)
+V: Ông Simpson thanh toán bằng gì? → Séc.
+
+@SET 96-100 7
+P: EZ Network Communications — Billed from Oct. 1 to Oct. 31
+P: As of December 15, our records indicate that the amount shown under 'Outstanding Balance' is now more than 30 days past due. To avoid a surcharge and possible disconnection of service, payment must be received within 24 days of the 'Payment Due Date'.
+P: If payment has already been made, please ignore this notice, and thank you for your payment. For billing questions, please call our office during regular working hours. Regular working hours are Monday through Friday, from 9 a.m. to 6 p.m. They are 9 a.m. to noon on Saturdays. Because of the small parking lot, we advise visitors to use public transportation rather than their own vehicles. The subway and bus stations are approximately 5 minutes away.
+P: ---
+P: Dec. 22, 2006 · Mr. Mark Foster · EZ Network Communications · 23232 Greens Lane · Reston, VA 22096
+P: Dear Mr. Foster:
+P: I went to the bank today and paid the bill, but I remitted an amount bigger than the bill. The bill was 89.95, but I sent you 899.50. May I please have the remainder of the money I have sent returned to my bank account? Or may I use the money to pay my bills for the rest of the year? I had to pay 4 bills that were overdue today, so I figured I'd pay this bill also and was in a rush and made this one-digit mistake. Please call me back at 555-8821 for assistance on this matter. If there is no call, I will stop by myself to see what's happening. Thank you.
+@96
+Q: When was the service received?
+O: December | November | October | September
+A: C
+E: Hóa đơn ghi kỳ tính cước 1/10–31/10 → tháng Mười.
+V: Dịch vụ được sử dụng khi nào? → Tháng Mười.
+@97
+Q: What action is suggested if payment has already been made?
+O: Demand a refund in writing | Acknowledge receipt of the bill | Return the invoice | Disregard the notice
+A: D
+E: "If payment has already been made, please ignore this notice".
+V: Nếu đã thanh toán thì nên làm gì? → Bỏ qua thông báo.
+@98
+Q: According to the notice, how late is the payment?
+O: 24 days | 5 minutes | About one month | 16 days
+A: C
+E: "more than 30 days past due" → khoảng một tháng.
+V: Khoản thanh toán trễ bao lâu? → Khoảng một tháng.
+@99
+Q: What mistake did the man make?
+O: He paid too much for his bill. | He forgot to pay the overdue bills. | He went to the bank when it didn't work. | He transferred the money into the wrong account.
+A: A
+E: Hóa đơn 89,95 nhưng gửi 899,50 → trả quá nhiều.
+V: Người đàn ông mắc lỗi gì? → Trả quá số tiền hóa đơn.
+@100
+Q: Why did he make a mistake?
+O: The ATM machine was out of order. | He got the bill confused. | He was in a rush for lunch. | He was busy paying other bills.
+A: D
+E: "I had to pay 4 bills that were overdue today... was in a rush" → bận trả nhiều hóa đơn khác.
+V: Vì sao ông mắc lỗi? → Ông bận trả các hóa đơn khác.
