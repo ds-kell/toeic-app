@@ -1,0 +1,501 @@
+#SOURCE ETS 2026 · Test 5
+#KEY AACCDCBCCAADACABCCADBDDACDDCABCDBDDBDACDBDACBCBCDBACDBCADCABADCCDBBDDC
+
+@SET 131-134
+P: To: Creative Team · From: Camille Patel · Date: December 9 · Re: Colleague departure
+P: Dear Team Members,
+P: As many of you have recently learned, Claudia Hoffman will end her tenure as art director on Monday, December 30. After ten years in this [131], she will be taking on a new professional challenge in Paris. [132], she will join the leadership team at a top advertising agency. Marcos Molina from Spencer Design will become our new art director. [133]
+P: I would like to personally thank Ms. Hoffman for her tremendous leadership. She [134] a key factor in our agency's success. Please join me in celebrating her achievements at a farewell dinner after work hours on Friday, December 27. The details will be forthcoming.
+P: Sincerely, Camille Patel, Human Resources Officer
+@131
+O: role | school | production | warehouse
+E: "ten years in this role" = mười năm ở vị trí này (giám đốc nghệ thuật).
+V: Sau mười năm ở vị trí này, cô ấy sẽ nhận một thử thách nghề nghiệp mới ở Paris.
+@132
+O: There | Instead | Otherwise | Afterward
+E: "There" = ở đó (Paris), cô sẽ gia nhập ban lãnh đạo một hãng quảng cáo hàng đầu.
+V: Tại đó, cô ấy sẽ gia nhập ban lãnh đạo của một công ty quảng cáo hàng đầu.
+@133
+O: Let him know if you would like to apply. | The salary levels are more competitive. | He will be joining us on January 12. | Spencer Design has lost revenue over the last two years.
+E: Vừa nói Marcos Molina sẽ là giám đốc nghệ thuật mới → thông tin ngày anh ấy đến.
+V: Anh ấy sẽ bắt đầu làm việc cùng chúng ta từ ngày 12/1.
+@134
+O: will be | could be | has been | would have been
+E: Cô đã là nhân tố chủ chốt suốt thời gian qua (vẫn đang làm đến 30/12) → hiện tại hoàn thành has been.
+V: Cô ấy luôn là nhân tố chủ chốt trong thành công của công ty.
+
+@SET 135-138
+P: The Tominos Team Leadership Seminar
+P: Your success [135] a team leader depends on your ability to consistently inspire your team members to perform at the highest level. Good leaders know how to find viable solutions to workplace problems and implement them accordingly. [136] How can you gain these skills?
+P: In this seminar, you [137] how to better align your team members' performance with your organization's goals. [138] in the seminar acquire proven tools and techniques for successfully directing a team in today's fast-paced business environment.
+@135
+O: where | therefore | for | as
+E: "success as a team leader" = thành công với vai trò trưởng nhóm. "as" = với tư cách.
+V: Thành công của bạn với vai trò trưởng nhóm phụ thuộc vào khả năng truyền cảm hứng liên tục cho các thành viên.
+@136
+O: One common problem is employee tardiness. | Our seminars cost £120 per session. | They communicate with their team regularly to keep them informed. | Sign up now and receive a ten percent discount on the registration fee.
+E: Tiếp tục mô tả "nhà lãnh đạo giỏi" (They = Good leaders), sau đó hỏi "làm sao có những kỹ năng này?".
+V: Họ trao đổi thường xuyên với nhóm để mọi người luôn nắm được thông tin.
+@137
+O: learned | will learn | had learned | will have learned
+E: Giới thiệu nội dung hội thảo sắp tham gia → will learn.
+V: Trong hội thảo này, bạn sẽ học cách gắn hiệu quả làm việc của nhóm với mục tiêu của tổ chức.
+@138
+O: Authorities | Candidates | Participants | Subscribers
+E: Người "in the seminar" = người tham gia (Participants).
+V: Người tham gia hội thảo sẽ có được những công cụ và kỹ thuật đã được kiểm chứng để dẫn dắt đội nhóm.
+
+@SET 139-142
+P: To: Kana Inoue <kana.inoue@mymail.co.uk>
+P: From: Brian Halstan <bhalstan@impressionise.co.uk>
+P: Date: 9 May · Subject: Free consultation offer
+P: Dear Ms. Inoue,
+P: I am writing on behalf of Impressionise. We are a design firm specialising in medical facilities: waiting rooms, offices, and examination and therapy rooms. Our research indicates that you are planning to open a physiotherapy practice in Queen's Point [139] the next few months. No doubt, you want your facilities to be comfortable and calming while enhancing your professional practice and conforming to your brand image. [140] We would love to work with you to create an inviting [141] that you can be proud of. You can view photographs of our [142] projects at www.impressionise.co.uk/portfolio. If interested, please reply to this e-mail to schedule a free consultation.
+P: Sincerely, Brian Halstan, Sales Manager, Impressionise
+@139
+O: either | perhaps | within | since
+E: "within the next few months" = trong vài tháng tới.
+V: …chị đang dự định mở phòng vật lý trị liệu ở Queen's Point trong vài tháng tới.
+@140
+O: Let us help you achieve these objectives. | Ask us about potential tax advantages. | Our software makes booking appointments easy. | A well-trained staff is all you need to succeed.
+E: Câu trước liệt kê mong muốn (thoải mái, chuyên nghiệp, hợp thương hiệu) → "để chúng tôi giúp chị đạt các mục tiêu này".
+V: Hãy để chúng tôi giúp chị đạt được những mục tiêu này.
+@141
+O: space | event | signal | moment
+E: Công ty thiết kế cơ sở y tế → tạo "không gian" hấp dẫn (inviting space).
+V: Chúng tôi rất muốn cùng chị tạo nên một không gian thu hút mà chị có thể tự hào.
+@142
+O: educational | residential | preventive | previous
+E: Xem ảnh các dự án đã làm trước đây → previous projects.
+V: Chị có thể xem ảnh các dự án trước đây của chúng tôi tại…
+
+@SET 143-146
+P: Digital Chicory is a monthly magazine that provides resources and tutorials for Web designers. Digital Chicory accepts informative and well-written articles of 800 to 1,200 words. [143] If you have an idea for an article, please send your pitch to writer@digitalchicory.org. [144], be sure to spend some time reading our publication so that you can develop an understanding of our audience and general writing style. [145] respond promptly to article proposals, which should be submitted as single-page outlines. Full-length [146] are typically discouraged at the proposal stage. However, if you are a new writer for our magazine, please include samples of previously published writing.
+@143
+O: Lengthier articles are sometimes considered as well. | The editorial staff has won numerous awards. | Subscribe now and receive a free tote bag. | Please allow four to six weeks for delivery.
+E: Tiếp nối ý độ dài bài 800–1.200 từ → bài dài hơn đôi khi cũng được xem xét.
+V: Đôi khi các bài dài hơn cũng được cân nhắc.
+@144
+O: In any event | If you cannot | Before you do | On the contrary
+E: "Before you do (gửi đề xuất), hãy dành thời gian đọc tạp chí".
+V: Trước khi gửi, hãy dành thời gian đọc tạp chí để hiểu độc giả và phong cách viết của chúng tôi.
+@145
+O: We | They | Some | These
+E: Tòa soạn (chúng tôi) phản hồi nhanh các đề xuất → We.
+V: Chúng tôi phản hồi nhanh các đề xuất bài viết, vốn nên được gửi dưới dạng dàn ý một trang.
+@146
+O: forms | drafts | contracts | schedules
+E: Ở giai đoạn đề xuất chỉ cần dàn ý, không khuyến khích gửi bản nháp đầy đủ (full-length drafts).
+V: Bản nháp hoàn chỉnh thường không được khuyến khích ở giai đoạn đề xuất.
+
+@SET 147-148
+P: Your Business Gets Noticed When You Advertise Here!
+P: Prime advertising space is available with sizes ranging from a quarter column to a full page. The Clearpoint Times reaches thousands of your neighbors each week. Use the Clearpoint Times to spread the word about your business. It works! For rates and additional information, call us at 515-555-0130.
+@147
+Q: What is the main purpose of the information?
+O: To announce the opening of a new business | To publicize storage spaces available for rent | To attract people who want to promote their businesses | To encourage people to buy newspaper subscriptions
+E: Mời doanh nghiệp mua chỗ quảng cáo → thu hút người muốn quảng bá kinh doanh.
+V: Mục đích chính của thông tin là gì? → Thu hút những người muốn quảng bá doanh nghiệp.
+@148
+Q: What is suggested about the Clearpoint Times?
+O: It is currently for sale. | It is a real estate magazine. | It is a local weekly publication. | It is a national daily newspaper.
+E: "reaches thousands of your neighbors each week" → ấn phẩm địa phương ra hằng tuần.
+V: Có thể suy ra gì về Clearpoint Times? → Đó là một ấn phẩm địa phương ra hằng tuần.
+
+@SET 149-150
+P: To: Donna Witt; Jack Witt · From: David Paltz <dpaltz@emeraldglen.com> · Date: August 5 · Subject: Barkley Drive patio project
+P: Hello, Donna and Jack,
+P: I am just checking in as I finalize my schedule for the upcoming months. I would like to schedule a time to revisit your property and discuss your landscaping project in more detail. To get started, it would be helpful if the two of you could brainstorm some of your design expectations and overall vision for the project. Your ideas will help me better determine the materials and time needed. I can then give a more accurate price estimate.
+P: David Paltz, Emerald Glen Landscaping
+@149
+Q: What is the purpose of the e-mail?
+O: To request a meeting | To confirm a recent price change | To apologize for a scheduling delay | To seek additional staff for some work
+E: "I would like to schedule a time to revisit your property and discuss" → đề nghị một buổi gặp.
+V: Mục đích của email là gì? → Đề nghị một buổi gặp.
+@150
+Q: What does Mr. Paltz ask Mr. and Ms. Witt to do?
+O: Submit a payment | Reschedule a work project | Avoid parking near a job site | Provide him with landscaping ideas
+E: "brainstorm some of your design expectations and overall vision" → cung cấp ý tưởng cảnh quan.
+V: Ông Paltz đề nghị vợ chồng Witt làm gì? → Cung cấp cho ông ý tưởng về cảnh quan.
+
+@SET 151-152
+P: Cavalina Hotel — Blue Globe Magazine's "Best Hotel" Award Winner!
+P: Cavalina Hotel is a breathtaking sanctuary where guests can escape the hectic bustle of city life. Located 50 kilometers from the international airport in Jeel City, the hotel faces the beautiful Sea Mariner Bay. Windsurfing, paddleboarding, and several hiking and biking trails are all a short walk from our front door. Our knowledgeable staff are happy to arrange a kayaking excursion or a fishing trip to one of the nearby lakes. After a good night's sleep in one of our comfortable rooms, you'll be eager to explore the region right after breakfast!
+P: Property Amenities: free parking, swimming pool, bicycle rental, fitness center, two restaurants
+P: Room Types: single room, two-room suite with balcony, two-room suite with kitchen
+@151
+Q: For whom is the advertisement most likely intended?
+O: People who want to tour Jeel City | People who enjoy outdoor activities | Business conference organizers | Hotel industry professionals
+E: Lướt ván, đạp xe, đi bộ đường dài, chèo kayak, câu cá → người thích hoạt động ngoài trời.
+V: Quảng cáo nhiều khả năng dành cho ai? → Những người thích hoạt động ngoài trời.
+@152
+Q: What is suggested about some of the rooms at Cavalina Hotel?
+O: They contain antique furniture. | They have recently been updated. | Guests can view them online. | Guests can prepare food in them.
+E: "two-room suite with kitchen" → có thể nấu ăn trong phòng.
+V: Có thể suy ra gì về một số phòng? → Khách có thể nấu ăn trong phòng.
+
+@SET 153-154
+P: Paul Cho (9:47 A.M.): Hi, Marisol. I wanted to let you know that I was talking to the director of Yadav Digital Marketing, Elise Mayer. There's an open position there, and I mentioned you. She says you should definitely apply.
+P: Marisol Rosetti (9:49 A.M.): That's wonderful to hear! Thanks for passing my name along.
+P: Paul Cho (9:50 A.M.): I know you'd be a great fit. You check all the boxes.
+P: Marisol Rosetti (9:51 A.M.): Do you think Ms. Mayer would want to see a cover letter in addition to my résumé?
+P: Paul Cho (9:52 A.M.): I wouldn't bother. Elise and I have been friends for years. Just make sure your résumé is up to date and reflects your relevant experience.
+P: Marisol Rosetti (9:53 A.M.): I'll do that. Thank you so much, Paul. I really appreciate it!
+@153
+Q: At 9:50 A.M., what does Mr. Cho most likely mean when he writes, "I know you'd be a great fit"?
+O: He would like to hire Ms. Rosetti. | He has worked at Yadav Digital Marketing for a long time. | He thinks Yadav Digital Marketing needs a new director. | He thinks Ms. Rosetti is a good candidate for a job.
+E: "a great fit" + "You check all the boxes" → cô rất phù hợp với vị trí đang tuyển.
+V: Lúc 9:50, ông Cho muốn nói gì khi viết "Tôi biết cô sẽ rất hợp"? → Ông nghĩ cô Rosetti là ứng viên tốt cho công việc.
+@154
+Q: What is indicated about Mr. Cho?
+O: He has known Ms. Mayer for a long time. | He works at the same company as Ms. Mayer. | He will help Ms. Rosetti write a cover letter. | He is a director at a marketing firm.
+E: "Elise and I have been friends for years".
+V: Điều gì được nêu về ông Cho? → Ông quen bà Mayer đã lâu.
+
+@SET 155-157
+P: Product Launch Delayed
+P: Covered Bridge Industries has delayed the launch of its new Balmy Breeze soft drink. The company had planned to release the product in June to take advantage of the higher sales demand during the summer months. The company said the delay was caused by a shortage of one of the drink's main components, mango extract, which led to the postponement of quality testing until August.
+P: Covered Bridge now hopes to complete all quality testing by November so that it can launch the product the following month. While sales will likely be weaker than originally hoped, the company will promote Balmy Breeze as an excellent choice for winter holiday celebrations.
+@155
+Q: What kind of company most likely is Covered Bridge Industries?
+O: An ice cream producer | An advertising agency | A beverage manufacturer | A maker of electric fans
+E: Ra mắt "soft drink" (nước ngọt) → nhà sản xuất đồ uống.
+V: Covered Bridge Industries nhiều khả năng là loại công ty nào? → Nhà sản xuất đồ uống.
+@156
+Q: Why did the leaders of Covered Bridge Industries not follow their original plan?
+O: They wanted to wait for more favorable market conditions. | Quality tests revealed several problems. | Their advertising campaign was not ready on time. | An essential ingredient was unavailable.
+E: "a shortage of one of the drink's main components, mango extract" → thiếu một nguyên liệu chính.
+V: Vì sao công ty không làm theo kế hoạch ban đầu? → Một nguyên liệu thiết yếu không có sẵn.
+@157
+Q: During what month will Covered Bridge Industries most likely launch a new product?
+O: In June | In August | In November | In December
+E: Kiểm tra xong vào tháng 11, ra mắt "the following month" → tháng 12.
+V: Công ty nhiều khả năng ra mắt sản phẩm vào tháng nào? → Tháng 12.
+
+@SET 158-160
+P: MEMO — From: Leah Achen, Head of Technology Resources · To: All Employees · Date: June 28 · Subject: Video-editing software change
+P: Effective July 20, employees will no longer have access to the Zipvid app for creating animated videos. [1] We will instead be using Curtain Call, which we trust will prove to be a more reliable program that is less likely to crash. [2] Employees who need to convert their videos from the format Zipvid uses to a format compatible with Curtain Call should install the converter utility to their work computers. This utility can be found in our company's online software library. [3] For assistance with this process, please contact Manuel Costa in Technology Support. [4]
+@158
+Q: Why is the Zipvid app no longer being used?
+O: It is more expensive than similar programs. | It was used by only a few employees. | It malfunctioned too frequently. | It is not compatible with new computers.
+E: Curtain Call "more reliable ... less likely to crash" → Zipvid hay bị lỗi.
+V: Vì sao Zipvid không còn được dùng? → Nó bị lỗi quá thường xuyên.
+@159
+Q: According to the memo, what can Mr. Costa help employees do?
+O: Convert videos | Recover lost data | Order software | Complete a form
+E: "For assistance with this process (chuyển đổi định dạng video), please contact Manuel Costa".
+V: Ông Costa có thể giúp nhân viên làm gì? → Chuyển đổi video.
+@160
+Q: In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "It has already been installed on all work computers, so you can begin using it immediately."
+O: [1] | [2] | [3] | [4]
+E: "It" = Curtain Call vừa giới thiệu → [2]. Không thể ở [3] vì công cụ chuyển đổi phải tự cài.
+V: Câu "Phần mềm đã được cài trên tất cả máy tính công ty, bạn có thể dùng ngay" hợp nhất ở vị trí nào? → [2].
+
+@SET 161-164
+P: Local Businesses Thriving
+P: GREENWOOD (July 6)—Why a particular business succeeds is often a mystery, but a couple of local shops appear to have learned the secret. Two years after opening their doors, A Thousand Stories and Rosier's Garden Center are flourishing.
+P: "There was a lot of trial and error at the outset, but we finally figured it out," said Liz Ohtani, who, together with Sandra Rivera, owns A Thousand Stories. "I manage the stock, and Sandra handles the public-facing part, including special events with authors."
+P: Ms. Rivera added, "We make a fantastic team. But I think our strongest asset is our supportive neighborhood. People here love books and reading, and they visit us regularly. We also have an active social media presence, and that helps too."
+P: Louie Rosier, owner of Rosier's Garden Center, agreed that getting a business up and running takes effort and patience.
+P: Mr. Rosier, whose store specializes in native plants and flowers, admitted that his first year with the garden center was tough. He recalled, "It took a long time to turn a profit. Sometimes I considered shutting it all down and going back to my former job."
+P: Despite the difficult start, Mr. Rosier persevered. Now that the business is doing well, he is exploring opening another store. "I'd like to reach customers beyond the Greenwood area," he said. "I'm currently looking at Morganville to see if that would be the best location for a second store."
+@161
+Q: What type of business do Ms. Ohtani and Ms. Rivera most likely operate?
+O: A real estate office | An event planning service | A bookshop | A media company
+E: "special events with authors", "People here love books and reading" → hiệu sách.
+V: Bà Ohtani và bà Rivera nhiều khả năng kinh doanh gì? → Một hiệu sách.
+@162
+Q: What is one similarity between A Thousand Stories and Rosier's Garden Center?
+O: Both are operated by co-owners. | Both serve customers worldwide. | Both advertise primarily online. | Both struggled when they first opened.
+E: Hiệu sách: "a lot of trial and error at the outset"; Rosier: "first year ... was tough" → cả hai đều khó khăn lúc đầu. (A) sai: Rosier chỉ có một chủ.
+V: Điểm giống nhau giữa hai cửa hàng là gì? → Cả hai đều gặp khó khăn khi mới mở.
+@163
+Q: The word "turn" in paragraph 5, line 4, is closest in meaning to
+O: join | gain | change | reverse
+E: "turn a profit" = bắt đầu có lãi → gain.
+V: Từ "turn" gần nghĩa nhất với → gain (thu được).
+@164
+Q: According to the article, what will Mr. Rosier most likely do soon?
+O: He will write a book about his experience. | He will move his home to Morganville. | He will return to his previous career. | He will open another garden center.
+E: "he is exploring opening another store ... a second store".
+V: Ông Rosier nhiều khả năng sắp làm gì? → Mở thêm một cửa hàng cây cảnh.
+
+@SET 165-167
+P: Important Information Regarding Employee Safety
+P: All employees are expected to follow the guidelines in the employee manual as well as posted safety rules. Certain jobs require employees to follow the additional safety guidelines provided by their supervisors. Because we take safety seriously, we urge any employee who becomes aware of a breach of these protocols to contact a supervisor or the safety coordinator. Further, any employee who has concerns about these protocols or would like to propose additional measures should contact the safety coordinator directly.
+P: Additionally, contact information for employees who are trained in first aid can be found in the employee manual. Free first aid training and certification are available twice yearly to all employees. For more information about when trainings are held, please contact Lynn Schneider at lschneider@rinckindustry.com.
+@165
+Q: What responsibility of a supervisor is mentioned in the notice?
+O: Distributing employee manuals | Overseeing the work of the safety coordinator | Regularly updating the posted safety rules | Providing safety guidelines for specific jobs
+E: "Certain jobs require ... additional safety guidelines provided by their supervisors".
+V: Trách nhiệm nào của người giám sát được nêu? → Đưa ra hướng dẫn an toàn cho các công việc cụ thể.
+@166
+Q: The word "measures" in paragraph 1, line 6, is closest in meaning to
+O: amounts | procedures | dimensions | penalties
+E: "propose additional measures" = đề xuất thêm biện pháp → procedures.
+V: Từ "measures" gần nghĩa nhất với → procedures (quy trình, biện pháp).
+@167
+Q: According to the notice, why should employees contact Ms. Schneider?
+O: To apply for a new position | To update their contact information | To suggest additional safety rules | To request a training schedule
+E: "For more information about when trainings are held, please contact Lynn Schneider".
+V: Vì sao nhân viên nên liên hệ bà Schneider? → Để hỏi lịch đào tạo.
+
+@SET 168-171
+P: Dora County Department of Transportation — Division of Administrative Services
+P: HIGHWAY SUPERVISOR
+P: The highway supervisor oversees all tasks related to the construction and maintenance of road-related structures throughout Dora County, including creating work objectives for all emergency program activities. Key responsibilities include the organization of all snow-removal operations and construction projects. [1] Therefore, the supervisor must also be able to perform construction and maintenance work as needed and possess an appropriate level of skill in operating the relevant equipment.
+P: [2] The supervisor assists in the hiring and training of subordinates and works with division leaders to conduct evaluations and yearly performance reviews of crew members. Crucially, the supervisor instructs crew members in safety procedures and monitors the safety of works in progress. The supervisor informs the division director of major personnel problems; the director will recommend an appropriate course of action in all instances. [3] Significant concerns raised by employees are brought to the attention of division leaders by the supervisor, who functions as a liaison between crew members and the Division of Administrative Services.
+P: Managing the division's designated budget is a critical aspect of the position. The supervisor shows proficiency in the use of computers to keep track of the budget each month. [4] The supervisor prepares expenditure reports and time sheets as well as statistical and narrative reports related to maintenance and repair activities, being sure to record the amount of time, number of employees, and materials used for each activity.
+@168
+Q: What is suggested about Dora County?
+O: It gets cold enough to snow there. | It has a large population. | It purchases equipment from local vendors. | It has many four-lane highways.
+E: "the organization of all snow-removal operations" → ở đó có tuyết rơi.
+V: Có thể suy ra gì về hạt Dora? → Nơi đó lạnh đến mức có tuyết.
+@169
+Q: According to the job description, what should the highway supervisor do if a serious problem with a crew member arises?
+O: Suggest a replacement worker. | Restrict the crew member's activities. | Notify the division director of the issue. | Designate a liaison to explain the matter to management.
+E: "The supervisor informs the division director of major personnel problems".
+V: Khi có vấn đề nghiêm trọng với một nhân viên, người giám sát nên làm gì? → Báo cho giám đốc bộ phận.
+@170
+Q: What is NOT a responsibility of the highway supervisor?
+O: Operating construction equipment | Conducting yearly performance reviews | Managing the monthly budget | Negotiating crew member salaries
+E: Có: vận hành thiết bị, đánh giá hằng năm, quản lý ngân sách. Không nhắc đến thương lượng lương.
+V: Việc nào KHÔNG thuộc trách nhiệm của người giám sát? → Thương lượng lương cho nhân viên.
+@171
+Q: In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "The position features several duties related to staff management."
+O: [1] | [2] | [3] | [4]
+E: Câu mở đầu đoạn 2 — đoạn nói về tuyển dụng, đào tạo, đánh giá nhân viên → [2].
+V: Câu "Vị trí này có nhiều nhiệm vụ liên quan đến quản lý nhân sự" hợp nhất ở vị trí nào? → [2].
+
+@SET 172-175
+P: Marcus Gollancz (3:18 P.M.): Jennifer, can you be at the Browns' house at 7:00 A.M. tomorrow to remove the furnace ductwork? Arthur's foundation-repair crew will need to access that area of the crawl space under the house.
+P: Jennifer Kaluza (3:20 P.M.): OK, it should take me about an hour. That's 210 Leon Drive, right?
+P: Marcus Gollancz (3:20 P.M.): That's right.
+P: Arthur Gruyter (3:21 P.M.): My crew will be there to start work shortly after 8:00 A.M. tomorrow. Our work patching and waterproofing the foundation will likely take three or four days. It's an unusually large job.
+P: Jennifer Kaluza (3:22 P.M.): So, when would you like me to come back to reinstall the ductwork?
+P: Marcus Gollancz (3:23 P.M.): The Browns are away on vacation, so I think Friday afternoon should be fine.
+P: Jennifer Kaluza (3:23 P.M.): I'm scheduled to work at Mr. Amadi's apartment on Friday—can the Browns' ductwork wait until Monday?
+P: Marcus Gollancz (3:24 P.M.): Sure. Early on Monday would work.
+P: Jennifer Kaluza (3:25 P.M.): You got it, Marcus.
+@172
+Q: What is the purpose of the conversation?
+O: To inform a homeowner about a construction project | To explain why a repair cannot be completed on time | To discuss the timing of a public event | To coordinate a work schedule
+E: Sắp xếp giờ tháo/lắp ống dẫn và giờ đội sửa móng → điều phối lịch làm việc.
+V: Mục đích cuộc trò chuyện là gì? → Điều phối lịch làm việc.
+@173
+Q: What can be concluded about 210 Leon Drive?
+O: It is a private home. | It is an office building. | It is an apartment complex. | It is an industrial warehouse.
+E: 210 Leon Drive là "the Browns' house" → nhà riêng.
+V: Có thể kết luận gì về 210 Leon Drive? → Đó là một ngôi nhà riêng.
+@174
+Q: What is suggested about the members of Mr. Gruyter's work crew?
+O: They have added Ms. Kaluza to their group. | They are repairing Mr. Gollancz' office. | They usually complete jobs in fewer than three days. | They have already begun work on Mr. Amadi's apartment.
+E: "will likely take three or four days. It's an unusually large job" → thường họ làm xong dưới ba ngày.
+V: Có thể suy ra gì về đội của ông Gruyter? → Họ thường hoàn thành công việc trong chưa đến ba ngày.
+@175
+Q: At 3:25 P.M., what does Ms. Kaluza most likely mean when she writes, "You got it"?
+O: She wants to confirm that Mr. Gollancz understands her. | She will be at 210 Leon Drive early Monday morning. | She will send Mr. Gruyter a bill for some work. | She hopes Mr. Gollancz will contact the Brown family.
+E: Đáp lại "Early on Monday would work" → đồng ý sẽ đến nhà Brown sáng sớm thứ Hai.
+V: Lúc 3:25, bà Kaluza muốn nói gì khi viết "Được thôi"? → Bà sẽ có mặt ở 210 Leon Drive sáng sớm thứ Hai.
+
+@SET 176-180
+P: JJ's Home and Garden Suppliers — Cement Mixers
+P: HCC-TX Easy Star: 2 cubic feet, 1 hp · In-store pickup only · $189
+P: CVY-XU Mr. Buddy*: 2 cubic feet, 5 hp · Delivery only, 1–2 weeks · $359
+P: PIT-RX Concretizer: 4 cubic feet, 3 hp · In-store pickup and 5-day delivery · $499
+P: HTK-LM Big Mix: 5 cubic feet, 5 hp · In-store pickup only · $629
+P: PPP-HT Max for Pros: 6 cubic feet, 7 hp · Delivery only, 2–4 weeks · $949
+P: *Out of stock until July 26
+P: ---
+P: To: Customer Service <customerservice@jjshomeandgarden.com> · From: Marshall Weaver <weaver01@gomail.net> · Date: June 25 · Subject: Delayed order
+P: Dear Customer Service Representative:
+P: I received a confirmation e-mail on June 15 that my 4-cubic-foot cement mixer would be delivered one week ago from JJ's Home and Garden Suppliers. I have a small business and am dependent on my equipment. I have not yet received the product, and I have already left several unanswered phone messages. If the cement mixer is not at my business by the end of the day today, I can still pick it up at either the New Gralen or the Paloner store if I have to, as I need it for a job tomorrow afternoon. If one is not available by tomorrow, I ask that you cancel my order and provide me with a full refund. I will instead buy a Mr. Buddy from Alliance Hardware Store, a small, local store where it is currently in stock (and at your same price).
+P: Please advise me on the status of my order immediately. I hope that my order with you will arrive today and that no further action will be needed by either of us.
+P: Sincerely, Marshall Weaver
+@176
+Q: What is indicated on the Web page?
+O: Big Mix is currently not available. | Mr. Buddy is the best-selling item. | Some items cannot be delivered. | All cement mixers have been discounted.
+E: Easy Star và Big Mix "In-store pickup only" → một số mặt hàng không giao tận nơi. (A) sai: Mr. Buddy mới hết hàng.
+V: Trang web cho biết điều gì? → Một số mặt hàng không thể giao tận nơi.
+@177
+Q: What item did Mr. Weaver order from JJ's Home and Garden Suppliers?
+O: Easy Star | Concretizer | Big Mix | Max for Pros
+E: Ông đặt máy 4 feet khối; bảng: Concretizer là loại 4 cubic feet. (Câu nối 2 văn bản.)
+V: Ông Weaver đã đặt mặt hàng nào? → Concretizer.
+@178
+Q: In the e-mail, the word "full" in paragraph 1, line 7, is closest in meaning to
+O: supplied | occupied | complete | abundant
+E: "a full refund" = hoàn tiền toàn bộ → complete.
+V: Từ "full" gần nghĩa nhất với → complete (toàn bộ).
+@179
+Q: What is suggested about JJ's Home and Garden Suppliers?
+O: It specializes in the sale of large construction equipment. | It sells most of its products online. | It offers free delivery on all products. | It has stores in more than one location.
+E: "pick it up at either the New Gralen or the Paloner store" → có nhiều cửa hàng.
+V: Có thể suy ra gì về JJ's? → Công ty có cửa hàng ở nhiều nơi.
+@180
+Q: What is the cost of a model CVY-XU cement mixer at Alliance Hardware Store?
+O: $189 | $359 | $499 | $629
+E: CVY-XU = Mr. Buddy giá $359 ở JJ's; email: Alliance bán "at your same price" → $359.
+V: Máy CVY-XU ở Alliance giá bao nhiêu? → 359 đô la.
+
+@SET 181-185
+P: www.collingswoodglobal.com/about
+P: The international trade business can be complicated, especially if you are unfamiliar with the steps and documentation involved. Guidelines vary from country to country, and special licenses and permits may be needed.
+P: Let the experienced consultants at Collingswood Global help! First, you will complete our short questionnaire about your business. Once we assess your needs, we will match you with one of our team members, listed below. • Margaret Giordano: agricultural products • Jonah Woodrow: household appliances • Felicity Wong: precious stones • Malik Fadel: automotive parts
+P: We offer a single introductory session for $329 per hour. Your consultant will determine the rates for any subsequent sessions based on your needs. If you would like to receive guidance regularly, you would pay a monthly retainer at a cost to be negotiated during the introductory session.
+P: ---
+P: To: contact@collingswoodglobal.com · From: Sanjeev Yadav <sanjeev.yadav@isvaraniltd.com> · Date: December 12 · Subject: Preconsultation questionnaire follow-up
+P: To Whom It May Concern:
+P: I filled out the questionnaire on your Web page, but I am not sure that my form went through. I never got a confirmation e-mail. As I mentioned in the form, we are a five-year-old company specializing in high-end washers and dryers. We sell our machines to stores all along the East Coast of the United States and are well-informed about domestic cargo procedures. However, we want to venture into international trade, particularly throughout Europe, and we would like ongoing support in this endeavor.
+P: Please contact me to discuss Isvarani Ltd.'s needs in more detail.
+P: Many thanks, Sanjeev Yadav, Owner, Isvarani Ltd.
+@181
+Q: What does the Web page indicate about guidelines for international trade?
+O: They are different for each country. | They often serve multiple purposes. | They are updated on a regular basis. | They are stricter than they once were.
+E: "Guidelines vary from country to country".
+V: Trang web nói gì về quy định thương mại quốc tế? → Mỗi nước một khác.
+@182
+Q: What does the Web page mention about the cost of a monthly retainer?
+O: It cannot be negotiated. | It costs $329 per month. | It is set during an initial meeting. | It may be waived based on client needs.
+E: "a monthly retainer at a cost to be negotiated during the introductory session" → định giá tại buổi đầu.
+V: Trang web nói gì về phí tư vấn hằng tháng? → Được thỏa thuận trong buổi gặp đầu tiên.
+@183
+Q: Why does Mr. Yadav provide information about his company in the e-mail?
+O: He is responding to a request from a prospective colleague. | He forgot to include the information on a form. | He is following an established process. | He is unsure whether a questionnaire he completed was received.
+E: "I am not sure that my form went through" → nhắc lại thông tin vì không chắc phiếu đã được nhận.
+V: Vì sao ông Yadav cung cấp thông tin công ty trong email? → Ông không chắc phiếu khảo sát đã được nhận.
+@184
+Q: Who will Mr. Yadav most likely work with?
+O: Ms. Giordano | Mr. Woodrow | Ms. Wong | Mr. Fadel
+E: Công ty bán máy giặt, máy sấy (đồ gia dụng) → Jonah Woodrow phụ trách household appliances. (Câu nối 2 văn bản.)
+V: Ông Yadav nhiều khả năng làm việc với ai? → Ông Woodrow.
+@185
+Q: What is mentioned in the e-mail about Isvarani Ltd.?
+O: It wants its suppliers to remain confidential. | It violated an international policy by accident. | It has plans to expand its operations. | It needs more information about domestic cargo requirements.
+E: "we want to venture into international trade, particularly throughout Europe" → kế hoạch mở rộng.
+V: Email nói gì về Isvarani Ltd.? → Công ty có kế hoạch mở rộng hoạt động.
+
+@SET 186-190
+P: Customers' Corner
+P: Customers' Corner is a recurring feature in Atlas Financial Review (AFR) about customer-centric trends in Africa's banking industry. This installment of the series discusses Sonfaya Mutual's business advantage savings account (BASA).
+P: Sonfaya Mutual's BASA has an annual percentage yield of 2.2 percent, which is 1.6 percent higher than the yield of the business savings account offered by its nearest competitor. Moreover, it comes with a range of customer privileges, including yearly tax preparation with a certified tax accountant, one-on-one consultations with a dedicated account manager, and financial education programmes, both in-person and online. Except for the assistance with tax paperwork, these offerings are provided at no expense to BASA holders.
+P: A minimum deposit of FRW 100,000 is required to open a BASA, while a monthly administration fee of FRW 1,500 is charged. For new BASA holders, the monthly cost is waived for the first six months. For more details, go to www.sonfayamutual.com/basa.
+P: Sonfaya Mutual is headquartered in Kigali, Rwanda, with offices in the countries of Tanzania, Uganda, and Zambia. An in-depth article about Sonfaya Mutual's origins, growth, and milestones was published in AFR's January issue. Previous issues are at www.atlasfinancialreview.com/archives. Send questions about archived matters to archivist@atlasfinancialreview.com.
+P: ---
+P: To: archivist@atlasfinancialreview.com · From: ochabinga@mesuradobankofliberia.com.lr · Date: 1 November · Subject: Missing AFR issue
+P: To Whom It May Concern:
+P: I read the article on Sonfaya Mutual's BASA in the most recent issue of AFR with interest. Subsequently, I visited your Web site, looking for the previous AFR issue referenced in the article. Unfortunately, I could not locate it on the archival page. Please advise on how I can obtain it.
+P: Sincerely, Odette Chabinga, Vice President, Mesurado Bank of Liberia
+P: ---
+P: 23 November — Ms. Julienne Nirere, B.P. 2581, KIGALI
+P: Dear Ms. Nirere,
+P: Thank you for being a valued checking account holder with Sonfaya Mutual for fifteen years. We are, furthermore, pleased that you strengthened your relationship with us by opening a business advantage savings account (BASA).
+P: Your checking and savings accounts are now joined, enabling you to transfer money from one account to the other online. Moreover, if you wish to withdraw funds from your BASA, you can use your debit card at any of our ATMs.
+P: Finally, our recently launched online stock-trading platform, available to you at no charge, is excellent for allowing investors to manage their finances at their own pace. Contact our Wealth Management Department for details.
+P: Sincerely, Philbert Akamanzi, Senior Accounts Manager
+@186
+Q: What is mentioned about Sonfaya Mutual's financial education programs?
+O: They are offered for free. | They are held once a month. | They are led by account managers. | They are held in partnership with AFR.
+E: "Except for the assistance with tax paperwork, these offerings are provided at no expense" → miễn phí.
+V: Điều gì được nhắc đến về chương trình giáo dục tài chính? → Chúng được cung cấp miễn phí.
+@187
+Q: What is indicated in the article about Sonfaya Mutual?
+O: It raised the amount for opening a BASA. | It will continue to add customer privileges. | It updated its Web site recently. | It is an international company.
+E: Trụ sở ở Rwanda, có văn phòng ở Tanzania, Uganda, Zambia → công ty quốc tế.
+V: Bài báo cho biết gì về Sonfaya Mutual? → Đây là một công ty quốc tế.
+@188
+Q: Why is Ms. Chabinga looking for a previous AFR issue?
+O: To learn about the offerings of Sonfaya Mutual's competitors | To know more about current customer-centric trends | To learn about the history of Sonfaya Mutual | To know more about Sonfaya Mutual's BASA
+E: Số báo cũ được nhắc trong bài là số tháng 1 viết về "Sonfaya Mutual's origins, growth, and milestones" → tìm hiểu lịch sử công ty. (Câu nối 2 văn bản.)
+V: Vì sao bà Chabinga tìm số AFR cũ? → Để tìm hiểu lịch sử của Sonfaya Mutual.
+@189
+Q: What is suggested about Ms. Nirere?
+O: She will not have to pay the BASA monthly fee for six months. | She did not receive her debit card in a timely fashion. | She is a new Sonfaya Mutual customer. | She met with Mr. Akamanzi recently.
+E: Thư: bà vừa mở BASA; bài báo: chủ BASA mới được miễn phí tháng trong 6 tháng đầu. (C) sai: đã là khách 15 năm.
+V: Có thể suy ra gì về bà Nirere? → Bà không phải trả phí BASA hằng tháng trong sáu tháng.
+@190
+Q: What is a purpose of the letter?
+O: To explain the benefits of investing | To describe the options for managing funds | To explain how online stock trading works | To provide a department's contact information
+E: Thư nêu các cách quản lý tiền: chuyển khoản online giữa hai tài khoản, rút tiền ATM, sàn giao dịch chứng khoán.
+V: Một mục đích của bức thư là gì? → Mô tả các lựa chọn quản lý tiền.
+
+@SET 191-195
+P: To: Valley Road Bed and Breakfast <info@valleyroadbandb.com> · From: Maya Rodriguez <m.rodriguez@intermountaingraphics.com> · Date: March 30 · Subject: Breakfast schedule
+P: Hello,
+P: I have a reservation to stay at your bed and breakfast next week. I wanted to inquire about breakfast times. I need to leave before 7 A.M. on Saturday morning, April 11, for my conference at the Ivor Hotel and Conference Center. Will breakfast be available before then? If not, what restaurants near the conference would you recommend that would be open at that time?
+P: Sincerely, Maya Rodriguez
+P: ---
+P: Intermountain Graphics Travel Expense Reimbursement Form
+P: All Intermountain Graphics employees who travel on official company business must fill out a Travel Expense Reimbursement Form and upload their receipts within 30 days of travel in TravelNow, our electronic travel reimbursement system. All forms must be approved and signed by the employee's department manager.
+P: Date: April 28 · Employee: Maya Rodriguez · Purpose of Trip: To attend the Digital Graphic Designers Conference
+P: April 10 Transportation — Flight to/from San Jose International Airport $230.00 · April 10 Transportation — Taxi to Valley Road Bed and Breakfast $31.00 · April 11 Transportation — Taxi to the Ivor Hotel and Conference Center $22.50 · April 11 Meals — Breakfast at Eileen's Diner $23.85 · April 11 Other — Conference Registration $175.00 · April 11 Meals — Dinner at Antonio's $48.67 · April 12 Lodging — Valley Road Bed and Breakfast, two nights $299.00 · April 12 Transportation — Taxi to the San Jose International Airport $31.00
+P: Total amount to be reimbursed: $861.02 · Approved by: Eun Park
+P: ---
+P: Eileen's Diner — Located in the Ivor Hotel and Conference Center — Family-owned and operated for over two decades! — 1000 Mission Rico Blvd., Santa Clara, CA 95054
+P: Saturday, April 11, 6:46 A.M. · Breakfast Sandwich $14.99 · Coffee $3.50 · Subtotal $18.49 · Tax $1.11 · Total owed $19.60 · Tip $4.25 · Total paid $23.85 · Customer Name: Maya Rodriguez
+@191
+Q: What can be concluded about Valley Road Bed and Breakfast?
+O: It does not serve breakfast before 7:00 A.M. | It provides a shuttle service to the conference center. | It is located next to the Ivor Hotel and Conference Center. | It is no longer accepting reservations for April.
+E: Bà hỏi có bữa sáng trước 7 giờ không; hóa đơn cho thấy bà ăn sáng ở Eileen's Diner lúc 6:46 → nhà nghỉ không phục vụ sáng trước 7 giờ. (Câu nối 3 văn bản.)
+V: Có thể kết luận gì về Valley Road B&B? → Nơi này không phục vụ bữa sáng trước 7 giờ.
+@192
+Q: According to the form, what are employees expected to do?
+O: Seek permission to travel from the finance department | Present their work at a conference | E-mail expense reports to a manager | Submit receipts within 30 days of travel
+E: "upload their receipts within 30 days of travel".
+V: Theo biểu mẫu, nhân viên cần làm gì? → Nộp hóa đơn trong vòng 30 ngày sau chuyến đi.
+@193
+Q: What is most likely true about the Digital Graphic Designers Conference?
+O: It lasted three days. | It began on April 28. | It was held in Santa Clara. | It provided meals to participants.
+E: Hội nghị ở Ivor Hotel and Conference Center; hóa đơn: Eileen's Diner nằm trong Ivor Hotel, địa chỉ Santa Clara. (Câu nối 3 văn bản.)
+V: Điều gì nhiều khả năng đúng về hội nghị? → Hội nghị được tổ chức ở Santa Clara.
+@194
+Q: Based on the form, what is true about Ms. Park?
+O: She is a financial analyst. | She organizes conferences. | She is a department manager. | She owns a bed-and-breakfast.
+E: "All forms must be approved and signed by the employee's department manager"; Eun Park ký duyệt → bà là trưởng phòng.
+V: Dựa vào biểu mẫu, điều gì đúng về bà Park? → Bà là trưởng phòng.
+@195
+Q: What is indicated on the receipt about Eileen's Diner?
+O: It is open 24 hours a day. | It offers daily breakfast specials. | It has locations around the country. | It has been in business for more than twenty years.
+E: "Family-owned and operated for over two decades!" → hơn 20 năm.
+V: Hóa đơn cho biết gì về Eileen's Diner? → Quán đã kinh doanh hơn hai mươi năm.
+
+@SET 196-200
+P: To: Jae-Jun Nahm · From: Stacy Landon · Date: May 4 · Subject: Quinar 5000
+P: Jae-Jun,
+P: The Quinar 5000 in Building F is not working properly. It does not run at a steady speed and requires constant attention from line workers. It was checked at the monthly inspection and received an acceptable rating. However, it is now slowing production throughout Building F. I believe it may fail completely unless it is looked at very soon. Please send a technician to check it as soon as possible, since the production schedule will likely need to be adapted because of downtime during the service visit.
+P: Thank you. Stacy Landon, Production Manager
+P: ---
+P: To: Stacy Landon · Cc: Alex Nadiner · From: Jae-Jun Nahm · Date: May 4 · Subject: RE: Quinar 5000
+P: Stacy,
+P: Unfortunately, our internal equipment repair schedule is beyond capacity, so I am bringing on some new technicians next week. Meanwhile, I have authorized Konner Services to send one of their technicians to inspect the machine and make any necessary repairs. We have used this company before, and they are excellent. They will send someone tomorrow between 1:00 and 2:00 P.M. They informed me that the equipment may be down for up to two hours because of testing. Since I know there is a large shipment of product due to Altran Motors next week, I took the liberty of copying Alex Nadiner, who may need to assign some line workers to put in overtime to make up for the delay.
+P: Jae-Jun Nahm, Director of Maintenance
+P: ---
+P: Konner Services Inspection and Repair Report
+P: Machine: Quinar 5000 · Location: Haverford Industries, 837 West Lorrie Street, Building F · Date of inspection: May 5 · Labor charges: 2.5 hours
+P: Results: Test 102: Acceptable · Test 393: Cleaning needed · Test 477: Faulty Baum X33 main switch · Test 488: Worn belts and hoses · Fluid levels: Good · Gauges: Good
+P: Comments: The technician cleaned the machinery and replaced the malfunctioning switch. However, the belts and hoses should be replaced soon, which will require shutting down the line for about four hours. The line manager has been advised of this situation so that personnel can be reassigned accordingly during this repair.
+@196
+Q: What is the purpose of the first e-mail?
+O: To verify an equipment order | To request machinery repair | To report on a monthly inspection | To encourage increased production
+E: "Please send a technician to check it as soon as possible" → yêu cầu sửa máy.
+V: Mục đích email đầu là gì? → Yêu cầu sửa chữa máy móc.
+@197
+Q: What has Mr. Nahm decided to do to solve the problem in Building F?
+O: Employ additional workers | Hire an outside company | Lease a new building | Purchase a new machine
+E: "I have authorized Konner Services to send one of their technicians" → thuê công ty bên ngoài.
+V: Ông Nahm quyết định làm gì để giải quyết vấn đề? → Thuê một công ty bên ngoài.
+@198
+Q: Who most likely is Mr. Nadiner?
+O: The director of maintenance | The lead technician | A line worker | A line manager
+E: Ông Nadiner là người phân công công nhân dây chuyền làm thêm giờ; báo cáo: "The line manager has been advised ... so that personnel can be reassigned" → quản lý dây chuyền.
+V: Ông Nadiner nhiều khả năng là ai? → Quản lý dây chuyền.
+@199
+Q: What company does Ms. Landon most likely work for?
+O: Quinar Machines | Altran Motors | Konner Services | Haverford Industries
+E: Bà là quản lý sản xuất ở Building F; báo cáo: máy đặt tại "Haverford Industries ... Building F".
+V: Bà Landon nhiều khả năng làm cho công ty nào? → Haverford Industries.
+@200
+Q: Based on the report, what test resulted in the replacement of a machine part?
+O: 102 | 393 | 477 | 488
+E: Test 477 phát hiện công tắc chính hỏng → "replaced the malfunctioning switch". Dây curoa (488) chỉ khuyên thay sau.
+V: Bài kiểm tra nào dẫn đến việc thay linh kiện? → 477.
