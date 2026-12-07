@@ -1,0 +1,514 @@
+#SOURCE ETS 2026 · Test 3
+#KEY ADABBBACBDCABCDCDCBDCDACADCCDABDBACCACDCDADBDCBADBBCBADABCDCBDABBABCDD
+
+@SET 131-134
+P: Take advantage of double rewards for a limited time!
+P: Stretch your holiday season's shopping spree into January, and we will reward you with $4 cash back on every [131] of $50 or more. Additionally, cashback rewards will be [132] deposited into a separate Avanti savings account and earn a 3% annual interest rate. Enroll in our double-rewards program on Avanti's mobile or desktop app. [133], stop by an Avanti branch for assistance. [134] On February 1, cashback rewards will return to $2 per $50 transaction.
+@131
+O: purchase | purchaser | purchased | purchasing
+E: Sau "every" cần danh từ đếm được số ít chỉ giao dịch → purchase (lần mua).
+V: Chúng tôi sẽ hoàn cho bạn 4 đô la tiền mặt cho mỗi lần mua từ 50 đô la trở lên.
+@132
+O: automate | automatic | automation | automatically
+E: Bổ nghĩa cho động từ "be deposited" → trạng từ automatically.
+V: Ngoài ra, tiền hoàn sẽ được tự động chuyển vào một tài khoản tiết kiệm Avanti riêng.
+@133
+O: Alternatively | Likewise | Nevertheless | Frequently
+E: Đăng ký qua app, hoặc là đến chi nhánh → Alternatively (hoặc là).
+V: Hoặc bạn có thể ghé một chi nhánh Avanti để được hỗ trợ.
+@134
+O: The use of double rewards is a common practice in the banking industry. | Don't wait—the double-rewards promotion ends on January 31. | Please make sure to check your credit card balance weekly. | Thank you for providing feedback on your recent transaction.
+E: Câu sau "Từ 1/2, tiền hoàn trở lại 2 đô la" → trước đó báo chương trình kết thúc ngày 31/1.
+V: Đừng chần chừ — chương trình thưởng gấp đôi kết thúc vào ngày 31/1.
+
+@SET 135-138
+P: To: Shipping Team · From: Martina West · Date: February 21 · Subject: Exciting news
+P: Dear Team,
+P: I am excited to share the news that Winnie Liu, our longtime team captain, will be moving on. Fortunately, she will not be leaving the company. [135], Winnie will serve as our new regional distribution manager. We are thrilled about her [136].
+P: We would like to show our appreciation for everything Winnie has done for our department, especially for our team. We will be hosting a party for Winnie in the break room at 3:00 P.M. on February 28, her [137] day with us. [138] We look forward to seeing you there.
+P: Best, Martina West, Shipping Manager, Croce Company
+@135
+O: Originally | Instead | Regardless | Moreover
+E: Không rời công ty, "thay vào đó" sẽ làm quản lý phân phối khu vực → Instead.
+V: Thay vào đó, Winnie sẽ đảm nhận vị trí quản lý phân phối khu vực mới.
+@136
+O: availability | promotion | cooperation | generosity
+E: Từ đội trưởng lên quản lý khu vực → thăng chức (promotion).
+V: Chúng tôi rất vui mừng về việc cô ấy được thăng chức.
+@137
+O: final | finalize | finalized | finally
+E: Trước danh từ "day" cần tính từ → final (ngày cuối cùng).
+V: …vào ngày 28/2, ngày làm việc cuối cùng của cô ấy với chúng ta.
+@138
+O: Our day will start at 8:00 A.M., as usual. | She was the best candidate for the job. | Please join us for coffee and cake. | The break room is currently closed for maintenance.
+E: Đang nói về bữa tiệc, câu sau "mong gặp mọi người ở đó" → mời đến dùng cà phê và bánh.
+V: Mời mọi người đến cùng thưởng thức cà phê và bánh ngọt.
+
+@SET 139-142
+P: How to Pitch Your Start-up to a Potential Investor
+P: When planning a presentation for potential investors, do not keep them in suspense. [139] This has the added benefit of grabbing investors' attention. Your company's young, dynamic team may be its greatest asset. On the other hand, if your team has years of valuable experience together and this is [140] to the product or service you offer, mention that early as well. Finally, if [141] sets your company apart is its unique vision, make it your leading statement.
+P: If you can convince your audience that your company's product or service is destined for success, you will likely acquire the [142] you seek.
+@139
+O: Investors often expect a share of ownership. | Reveal your company's greatest strength from the outset. | Make sure to cite any sources you quote during your presentation. | An infusion of cash is often necessary for growth.
+E: "Đừng để nhà đầu tư phải chờ đợi" → nêu điểm mạnh nhất ngay từ đầu; các câu sau đưa ví dụ điểm mạnh (đội ngũ, kinh nghiệm, tầm nhìn).
+V: Hãy nêu điểm mạnh lớn nhất của công ty ngay từ đầu.
+@140
+O: capable | progressive | first | relevant
+E: "relevant to" = liên quan đến sản phẩm/dịch vụ.
+V: Nếu đội ngũ có nhiều năm kinh nghiệm quý giá cùng nhau và điều này liên quan đến sản phẩm bạn cung cấp, hãy nhắc sớm.
+@141
+O: it | that | what | anything
+E: Mệnh đề danh từ làm chủ ngữ "what sets your company apart" (điều làm công ty khác biệt).
+V: Cuối cùng, nếu điều làm công ty bạn khác biệt là tầm nhìn độc đáo, hãy nói điều đó đầu tiên.
+@142
+O: funding | property | materials | awards
+E: Thuyết phục nhà đầu tư → nhận được vốn (funding).
+V: …bạn nhiều khả năng sẽ nhận được nguồn vốn mình tìm kiếm.
+
+@SET 143-146
+P: To: Botswana Mining Staff
+P: From: Phildah Ramogapi, Human Resources Director
+P: Date: 4 April · Subject: Payroll portal upgrade
+P: Good morning,
+P: Botswana Mining's online payroll portal will be unavailable between 8 and 12 April to allow for a software upgrade. Please refrain from accessing the [143] over these five days.
+P: The updated site [144] users to perform advanced operations, including setting up and managing direct deposit preferences and accessing tax documents. It will also feature a live-chat function so that users can directly contact a human resources team member when needed. [145]
+P: If you need to access your payroll and benefits details [146] the period mentioned above, please send an e-mail to hr@botswanamining.co.bw or visit our office in room 107 of the Ujima Tower.
+P: Regards, Phildah Ramogapi, Human Resources Director
+@143
+O: course | system | account | plan
+E: Thứ không được truy cập trong lúc nâng cấp là cổng/hệ thống → system.
+V: Vui lòng không truy cập hệ thống trong năm ngày này.
+@144
+O: enabled | enabling | will enable | would have enabled
+E: Trang web sau nâng cấp (tương lai) → will enable.
+V: Trang web mới sẽ cho phép người dùng thực hiện các thao tác nâng cao.
+@145
+O: This gathering will promote innovation among our employees. | Our shareholders will be pleased with this new product. | Productivity reductions will likely occur next month. | This function will optimize the services offered by the department.
+E: "This function" = tính năng chat trực tiếp vừa nêu → giúp tối ưu dịch vụ của phòng nhân sự.
+V: Tính năng này sẽ giúp tối ưu các dịch vụ do phòng cung cấp.
+@146
+O: apart from | along with | during | toward
+E: "during the period mentioned above" = trong khoảng thời gian nói trên.
+V: Nếu cần xem thông tin lương và phúc lợi trong khoảng thời gian trên, vui lòng gửi email…
+
+@SET 147-148
+P: Sumner Auto Supply — Service Special $29.95
+P: Service includes: • Conventional oil change • Premium oil filter change • Complimentary car inspection
+P: This offer is valid only at our Smithville and Parkertown locations through August 31. Customers must present this coupon at the time of service. Limit one coupon per customer.
+@147
+Q: What service is NOT included with the special?
+O: An oil change | A filter change | A car inspection | A car wash
+E: Gói gồm thay dầu, thay lọc dầu, kiểm tra xe miễn phí; không có rửa xe.
+V: Dịch vụ nào KHÔNG có trong gói ưu đãi? → Rửa xe.
+@148
+Q: What is indicated about the coupon?
+O: It can be used at all Sumner Auto Supply locations. | It is available only to first-time customers. | It must be used before the end of August. | It can be used multiple times.
+E: "valid ... through August 31" → phải dùng trước cuối tháng 8.
+V: Điều gì được nêu về phiếu giảm giá? → Phải dùng trước cuối tháng 8.
+
+@SET 149-150
+P: Melbury Daily News Briefs
+P: (2 February)—Commuters are relieved that the River Avenue Railway Station is finally going to be renovated. The 100-year-old station is one of the busiest in the city, and it is in desperate need of repair.
+P: At its 31 January meeting, the city council gave final approval to renovation plans submitted by the municipal engineering department, including a new entrance and roof. Also planned are murals for the station's interior walls. Local artists have been commissioned to submit proposals in March.
+P: Work will begin in two weeks and take approximately eight months to complete. The station will remain open throughout.
+@149
+Q: What is the main purpose of the article?
+O: To report on the closure of a railway station | To publicize the start of a renovation project | To describe the significance of a historic building | To emphasize the important role of local artists
+E: Hội đồng duyệt kế hoạch cải tạo, "Work will begin in two weeks" → thông báo khởi động dự án cải tạo. (A) sai: nhà ga vẫn mở.
+V: Mục đích chính của bài báo là gì? → Thông báo việc bắt đầu một dự án cải tạo.
+@150
+Q: According to the article, what will happen in March?
+O: Service on a new railway line will begin. | A railway station's roof will be replaced. | The city council will vote on a parking plan for River Avenue. | Artists will deliver wall decoration ideas.
+E: "Local artists have been commissioned to submit proposals in March" (đề xuất tranh tường).
+V: Điều gì sẽ diễn ra vào tháng 3? → Các nghệ sĩ sẽ nộp ý tưởng trang trí tường.
+
+@SET 151-152
+P: To: Tom Sanchez <tsanchez65@mailcurrent.net>
+P: From: Jun Osman <josman@oregonartmuseum.org>
+P: Date: September 19 · Subject: New museum wing opening
+P: Dear Mr. Sanchez:
+P: Your presence is requested at the official opening of the Oregon Art Museum's Prosner Wing. The ceremony will be held on November 3 at 6:00 P.M. Appetizers and drinks will be served. Our first featured artist, Taro Mifune, will be on hand to mingle with the crowd and discuss his exhibit, Oregonian Reflections.
+P: This private celebration is limited to invaluable museum members like you. You may bring one guest to the event. To ensure we have an accurate count of attendees, please respond no later than October 20.
+P: Sincerely, Jun Osman, Director, Oregon Art Museum
+@151
+Q: What is the purpose of the e-mail?
+O: To request that Mr. Sanchez pay for a painting | To recruit a celebrity to act as master of ceremonies | To invite Mr. Sanchez to an event | To announce the opening of a new museum
+E: "Your presence is requested at the official opening" → mời dự sự kiện. (D) sai: khai trương một khu mới chứ không phải bảo tàng mới.
+V: Mục đích của email là gì? → Mời ông Sanchez dự một sự kiện.
+@152
+Q: What is indicated about Mr. Sanchez?
+O: He will cater an event at a museum. | He is employed at the Oregon Art Museum. | He displays his art throughout Oregon. | He has a membership at an art museum.
+E: "limited to invaluable museum members like you" → ông là hội viên bảo tàng.
+V: Điều gì được nêu về ông Sanchez? → Ông là hội viên của một bảo tàng nghệ thuật.
+
+@SET 153-154
+P: Avani Mehta (8:57 A.M.): Hi, Ed. I'm on the bus on my way to the warehouse. Remember that mobile app I told you about—the one for finding available storage locations? I'm using it now, and I think I've found something for us at 10 Maple Street.
+P: Ed Beiger (8:59 A.M.): Great. Are you sure it's not just an event space?
+P: Avani Mehta (9:01 A.M.): The description says it's ideal for retailers needing storage space, and it offers temporary rental terms.
+P: Ed Beiger (9:02 A.M.): That could work. Let's check out the particulars together later today after we complete our inventory work.
+P: Avani Mehta (9:04 A.M.): Sure. Our van is already loaded with our overstocked items. You could drive it over. If the location turns out to be a good fit, we can use the app to book the space and unload the van right there and then.
+P: Ed Beiger (9:05 A.M.): That's exactly what I was thinking.
+P: Avani Mehta (9:06 A.M.): Wonderful. See you soon.
+@153
+Q: What are the writers mainly discussing?
+O: Renting a temporary space | Hiring seasonal workers | Planning a sales event | Developing a mobile phone app
+E: Tìm kho chứa đồ "offers temporary rental terms" → thuê chỗ tạm thời.
+V: Hai người chủ yếu bàn về điều gì? → Thuê một không gian tạm thời.
+@154
+Q: At 9:05 A.M., what does Mr. Beiger most likely mean when he writes, "That's exactly what I was thinking"?
+O: He will be at a warehouse by the time Ms. Mehta arrives. | He will load a van with overstocked items. | He is willing to drive a van to a location. | He will download a mobile phone app.
+E: Đáp lại đề nghị "You could drive it over" → đồng ý lái xe tải đến địa điểm. (B) sai: xe đã chất hàng sẵn.
+V: Lúc 9:05, ông Beiger muốn nói gì khi viết "Đúng y như tôi nghĩ"? → Ông sẵn lòng lái xe tải đến địa điểm đó.
+
+@SET 155-157
+P: Dannla Brothers can help you make the most of your screen time.
+P: Computers are an important part of our lives, and laptops in particular have become the default type of computer in the workplace. They enable users to work not only from home or the office but virtually anywhere. No matter where you choose to work, Dannla Brothers has products to maximize your productivity in front of the screen. We manufacture ergonomic laptop stands, comfortable chairs, and adjustable standing desks, among other products.
+P: Because you use our products all day every business day, we constantly strive to improve their design. Built to last, every item we sell is backed by a ten-year guarantee on construction and finish. We invite you to visit our Testimonials page to review independent assessments of our products by noted business and technology publications.
+P: To view our offerings and their features, visit our Products page. Note that we offer free standard shipping on all orders over $150. Expedited delivery is available for an extra fee. If you represent a business organization seeking to provide ergonomic solutions to your entire staff, we can offer a substantial volume discount. To receive a free price quote for a bulk order, please e-mail us at info@dannlabrothers.com. We will respond to your inquiry within 24 hours.
+@155
+Q: What kind of business is Dannla Brothers?
+O: A maker of computer furniture | A provider of Internet service | A seller of used computer equipment | A distributor of computer components
+E: "We manufacture ergonomic laptop stands, comfortable chairs, and adjustable standing desks" → nhà sản xuất đồ nội thất dùng với máy tính.
+V: Dannla Brothers là loại doanh nghiệp gì? → Nhà sản xuất nội thất dùng cho máy tính.
+@156
+Q: What are visitors to the Web page encouraged to do?
+O: Purchase an extended warranty | Submit photos of their workspace | Attend technology seminars | Read product reviews
+E: "visit our Testimonials page to review independent assessments of our products" → đọc đánh giá sản phẩm.
+V: Khách truy cập được khuyến khích làm gì? → Đọc đánh giá sản phẩm.
+@157
+Q: According to the Web page, why should someone send an e-mail?
+O: To schedule a tour of a facility | To learn about faster delivery options | To obtain a price quote for a large order | To receive product assembly information
+E: "To receive a free price quote for a bulk order, please e-mail us".
+V: Theo trang web, vì sao nên gửi email? → Để nhận báo giá cho đơn hàng lớn.
+
+@SET 158-160
+P: MEMO — To: All Staff · From: Joan Paulsen, CEO, Osmond Microtronics Ltd. · Date: 19 May · Subject: Follow-up
+P: It was a pleasure to see so many of you at our company-wide meeting last week. Let me congratulate you again on our sales increase as well as the launch of our newest products, which are already regaining significant market share from our competitors.
+P: I would like to announce that several executive positions have been filled. Frank Gruen will be our chief financial officer, Patricia Lesner will serve as vice president of research and development, Lana Avon will be our director of marketing, and product designer Lewis Sung will now oversee his department as director of product design.
+P: One position remains open: director of human resources. Although Marcus Bromley's executive assignment was intended to remain unchanged, he recently decided to retire. We shall miss his analytical skills and bright sense of humour. Mr. Bromley plans to settle permanently in his native Pretoria in June. We all wish him a well-deserved happy future.
+@158
+Q: What did Ms. Paulsen do at a recent meeting?
+O: She discussed the merger of some competitors. | She shared upcoming plans for marketing new products. | She congratulated staff on the latest sales figures. | She introduced some newly hired executives.
+E: "Let me congratulate you again on our sales increase" — "again" cho thấy tại cuộc họp bà đã chúc mừng doanh số.
+V: Bà Paulsen đã làm gì tại cuộc họp gần đây? → Chúc mừng nhân viên về doanh số mới nhất.
+@159
+Q: Who received a job promotion from within Osmond Microtronics Ltd.?
+O: Mr. Gruen | Ms. Lesner | Ms. Avon | Mr. Sung
+E: "product designer Lewis Sung will now oversee his department" → từ nhân viên thiết kế lên giám đốc.
+V: Ai được thăng chức nội bộ? → Ông Sung.
+@160
+Q: Why does Ms. Paulsen mention Pretoria?
+O: A colleague is planning to move there. | Osmond Microtronics Ltd. will be relocating there. | Most competitors are headquartered there. | The company's products are now available there.
+E: "Mr. Bromley plans to settle permanently in his native Pretoria" → đồng nghiệp sắp chuyển đến đó.
+V: Vì sao bà Paulsen nhắc đến Pretoria? → Một đồng nghiệp định chuyển đến đó sống.
+
+@SET 161-163
+P: To: Henry Able <henryable@bormaninstitute.edu>
+P: From: Martha McGrath <mmcgrath@delahuntgreene.com>
+P: Date: December 2 · Subject: Your presentation
+P: Dear Dr. Able:
+P: [1] Thank you for leading a professional development seminar at Delahunt, Greene, and Associates (DGA) last week. We appreciate new perspectives, particularly from individuals who work in academia. Our public relations staff was impressed with your insights into effective cross-cultural communication. We were particularly intrigued by your study on the importance of word choice in international communication. [2] Would you mind providing us with a copy of the article you referenced?
+P: DGA would like to explore additional ways we could partner with you or other researchers at the Borman Institute. [3] Please suggest a convenient time when I could call you to discuss how we can work together in the future. Until then, thanks again for sharing your time and thoughts with us. [4]
+P: All the best, Martha McGrath, DGA Public Relations Director
+@161
+Q: What is most likely true about Dr. Able?
+O: He does consulting work for government agencies. | He conducts research at an institution. | He has spoken at DGA on other occasions in the past. | He has vast experience as a corporate executive.
+E: Ông làm trong giới học thuật, có "your study", "other researchers at the Borman Institute" → nghiên cứu tại một viện.
+V: Điều gì nhiều khả năng đúng về TS. Able? → Ông làm nghiên cứu tại một viện.
+@162
+Q: What does Ms. McGrath indicate that she would like to do in the future?
+O: Teach at the Borman Institute | Give a presentation at a seminar | Offer Dr. Able a position at DGA | Collaborate with Dr. Able's team
+E: "explore additional ways we could partner with you or other researchers" → hợp tác.
+V: Bà McGrath muốn làm gì trong tương lai? → Hợp tác với nhóm của TS. Able.
+@163
+Q: In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "We would love to read your complete research report."
+O: [1] | [2] | [3] | [4]
+E: [2] nằm sau câu nhắc đến nghiên cứu của ông và trước lời xin bản sao bài viết → hợp lý.
+V: Câu "Chúng tôi rất muốn đọc toàn bộ báo cáo nghiên cứu của ông" hợp nhất ở vị trí nào? → [2].
+
+@SET 164-167
+P: Report Reviewer
+P: Neveck Associates is looking to hire a report reviewer to join our New York regional team. This is a work-from-home position that involves collaborating with engineers to review and revise their technical reports. The regular work hours for this full-time position are Monday through Friday, 9:00 A.M. to 5:00 P.M. Salary is commensurate with experience. [1]
+P: The job involves editing engineering reports to ensure they meet quality specifications and comply with industry standards. [2] The report reviewer will also need to track edits and discuss feedback patterns with authors at internal weekly meetings. [3] Strong interpersonal skills and the ability to communicate across company departments are essential.
+P: [4] Applicants must have a bachelor's degree and at least two years of work experience in a relevant area. Formal training in technical writing would be a plus. Interested applicants should send a cover letter and résumé to hiringmanager@neveckassociates.com.
+@164
+Q: What is indicated about the available position?
+O: It is a remote position. | It is a managerial role. | It is a part-time job. | It is a trainee position.
+E: "This is a work-from-home position" → làm từ xa.
+V: Điều gì được nêu về vị trí tuyển dụng? → Đây là vị trí làm việc từ xa.
+@165
+Q: What is listed as a job requirement?
+O: A background in engineering | Three years of editorial experience | Good communication skills | Previous experience at Neveck Associates
+E: "Strong interpersonal skills and the ability to communicate ... are essential".
+V: Yêu cầu nào được nêu? → Kỹ năng giao tiếp tốt.
+@166
+Q: What does the job posting NOT mention?
+O: The job responsibilities | The work schedule | The starting date | The education requirements
+E: Có nêu nhiệm vụ, giờ làm, bằng cử nhân; không nêu ngày bắt đầu làm việc.
+V: Tin tuyển dụng KHÔNG nhắc đến điều gì? → Ngày bắt đầu làm việc.
+@167
+Q: In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "Health insurance and retirement benefits are included."
+O: [1] | [2] | [3] | [4]
+E: Sau câu về lương ("Salary is commensurate with experience") → nói tiếp về phúc lợi ở [1].
+V: Câu "Bao gồm bảo hiểm y tế và chế độ hưu trí" hợp nhất ở vị trí nào? → [1].
+
+@SET 168-171
+P: New Garden Coming Soon to Raxford Park
+P: ELBART CITY (March 30)—Local community group Friends of Green Spaces (FGS) is raising funds to build a new garden in Raxford Park. The group, which relies entirely on donations, collaborates with the city parks department on restoration and enhancement. It also offers guided nature tours and other educational programs.
+P: "The goal of the current project," said FGS director Carol Reynoso, "is to create an attractive space to draw in more of the region's abundant birdlife."
+P: Ms. Reynoso, a 25-year member of the FGS, is a lifelong resident of Elbart City. She is especially enthusiastic about the project because the city's elementary school borders the park. This means that the schoolchildren will be able to enjoy the garden every day.
+P: Ms. Reynoso said that enough funds have already been secured to enable the FGS to begin garden construction in mid-April. The selection of plants will be made by Elbart University faculty. FGS volunteers will do the planting after parks department crews have laid fresh topsoil on the area designated for the garden. An opening ceremony is planned for May.
+@168
+Q: What is mentioned about the FGS?
+O: It was established ten years ago. | It has discontinued its guided walks. | It offers nature-related courses. | It is funded by the city government.
+E: "It also offers guided nature tours and other educational programs" → có các khóa học về thiên nhiên. (D) sai: hoàn toàn dựa vào quyên góp.
+V: Điều gì được nhắc đến về FGS? → Tổ chức có các khóa học liên quan đến thiên nhiên.
+@169
+Q: Why does the FGS want to build a garden in Raxford Park?
+O: To display flowers native to the region | To grow vegetables for school lunches | To create an outdoor nature laboratory | To attract a wide variety of birds
+E: "to draw in more of the region's abundant birdlife".
+V: Vì sao FGS muốn xây khu vườn? → Để thu hút nhiều loài chim.
+@170
+Q: Who will select the plants for the new garden?
+O: Ms. Reynoso | Members of the local community | University professors | Schoolchildren and their teachers
+E: "The selection of plants will be made by Elbart University faculty" → giảng viên đại học.
+V: Ai sẽ chọn cây cho khu vườn? → Các giảng viên đại học.
+@171
+Q: What work will be done by Elbart City employees?
+O: Raising funds | Organizing an opening ceremony | Purchasing supplies | Preparing the ground for planting
+E: "parks department crews have laid fresh topsoil" — nhân viên sở công viên của thành phố trải đất → chuẩn bị mặt bằng trồng cây.
+V: Nhân viên thành phố sẽ làm việc gì? → Chuẩn bị đất để trồng cây.
+
+@SET 172-175
+P: Eva Parkin [3:00 P.M.]: Hi, all. Thanks for meeting to discuss our presentation to the board of directors next Friday. We'll only have a few minutes to make our case, so we must be prepared.
+P: Nijad Naifeh [3:01 P.M.]: I heard there's a possibility that the board won't increase our budget. I thought they believed in aggressive marketing.
+P: Eva Parkin [3:02 P.M.]: They do, but they have questions about our product. They are concerned about our recent sales downturn.
+P: Nijad Naifeh [3:03 P.M.]: But this has been a trend in the industry as a whole. Sales usually slow down this time of year.
+P: Eva Parkin [3:04 P.M.]: That's a great point. Could you send me any related data?
+P: Nijad Naifeh [3:05 P.M.]: I have the details onscreen right now. Give me a minute.
+P: Eva Parkin [3:06 P.M.]: The board will also ask why our proposed marketing budget focuses on social media rather than newspapers or radio. Lili, can you help with that?
+P: Lili Tuan [3:07 P.M.]: Sure. What would you like me to talk about?
+P: Eva Parkin [3:08 P.M.]: They wonder whether we have enough experience in this kind of advertising. Since this was your specialty at your last job, could you talk about possible strategies we could use here?
+P: Lili Tuan [3:09 P.M.]: Yes, no problem. I can list a few at the meeting.
+@172
+Q: What does Ms. Parkin want the board of directors to do?
+O: Increase her team's marketing budget | Adopt a more aggressive pay scale | Approve a new organizational structure | Support a product-development strategy
+E: Lo hội đồng "won't increase our budget"; họ chuẩn bị thuyết trình về ngân sách marketing đề xuất → muốn được tăng ngân sách.
+V: Bà Parkin muốn hội đồng quản trị làm gì? → Tăng ngân sách marketing cho nhóm.
+@173
+Q: What do the writers indicate about their product?
+O: It needs to be updated. | It is sold only in retail stores. | It is not as popular as competitors' products. | It does not sell well at a certain time of year.
+E: "Sales usually slow down this time of year".
+V: Họ cho biết gì về sản phẩm? → Sản phẩm bán chậm vào một thời điểm trong năm.
+@174
+Q: At 3:05 P.M., what does Mr. Naifeh imply when he writes, "I have the details onscreen right now"?
+O: He can correct some data errors. | He can fulfill Ms. Parkin's request. | He has been taking thorough notes. | He will share information on a competitor's product.
+E: Bà Parkin xin dữ liệu liên quan → ông có sẵn trên màn hình, gửi được ngay.
+V: Lúc 3:05, ông Naifeh ngụ ý gì khi viết "Tôi đang có số liệu trên màn hình"? → Ông có thể đáp ứng yêu cầu của bà Parkin.
+@175
+Q: What kind of advertising did Ms. Tuan focus on at her previous job?
+O: Radio | Television | Newspaper | Social media
+E: "this kind of advertising" = quảng cáo mạng xã hội; "this was your specialty at your last job".
+V: Bà Tuan chuyên về loại quảng cáo nào ở công việc trước? → Mạng xã hội.
+
+@SET 176-180
+P: www.branxleycycles.com.my/about — About Our Products
+P: We make three-wheeled cargo bicycles for commercial and personal use. All our bicycles are made by hand in our production facility in Kuala Lumpur with parts made by local craftspeople. For more than 40 years, we have been building high-quality, eco-friendly bicycles that are good for the health of both people and the planet. We are proud of our products, and we invite our customers to take photos of their Branxley bicycles in action and share the images via social media.
+P: Update—30 August: We have experienced a dramatic surge in orders. Even with our staff working overtime to catch up, it may take longer than usual for customers to receive their bicycles. Currently, we are expecting a delivery time of 10 to 12 weeks for all bicycles ordered on or after August 15. We appreciate your understanding in this matter.
+P: ---
+P: www.consumerreviewsplus.com.my — Review of Branxley Cycles
+P: I have been a cycling enthusiast most of my life. Recently, I decided I needed a bicycle to bring bulky items home from stores. I searched online and inquired at local shops, but no one had quite what I wanted. After talking with a coworker, I learned about Branxley Cycles. I contacted the company via e-mail, and all my questions were answered promptly and thoroughly. I ordered a three-wheeled cargo bicycle from them on August 20 that was delivered in only two weeks. Branxley Cycles cargo bicycles have become very popular with area businesses; I see them everywhere now. It is hard to believe the company can meet the demand, but they manage to do it. I am very happy with my Branxley Cycles purchase, and I recommend it to everybody that comments on it as I ride it around town.
+P: —Jason Stewart, September 20
+@176
+Q: According to the Web page, what is true about Branxley Cycles?
+O: It is under new management. | It has just opened a showroom. | It makes its products with locally sourced parts. | It has won several awards for its products.
+E: "with parts made by local craftspeople" → linh kiện có nguồn gốc địa phương.
+V: Theo trang web, điều gì đúng về Branxley Cycles? → Sản phẩm làm từ linh kiện trong nước/địa phương.
+@177
+Q: What does Branxley Cycles encourage its customers to do?
+O: Participate in group rides | Post photos online | Visit a manufacturing facility | Attend a sales event
+E: "take photos ... and share the images via social media".
+V: Branxley khuyến khích khách hàng làm gì? → Đăng ảnh lên mạng.
+@178
+Q: According to the review, how did Mr. Stewart learn about Branxley Cycles?
+O: By talking to a colleague at work | By visiting a local store | By searching online | By traveling around the country
+E: "After talking with a coworker, I learned about Branxley Cycles".
+V: Ông Stewart biết đến Branxley bằng cách nào? → Nói chuyện với đồng nghiệp.
+@179
+Q: What can be concluded about the reviewer?
+O: He works as a delivery person in his hometown. | He likes to build bicycles as a hobby. | He was given a personal tour of a bicycle factory. | He received his order sooner than he expected.
+E: Đặt ngày 20/8 (sau 15/8 → dự kiến 10–12 tuần theo trang web) nhưng nhận sau 2 tuần → nhận sớm hơn dự kiến. (Câu nối 2 văn bản.)
+V: Có thể kết luận gì về người viết đánh giá? → Ông nhận hàng sớm hơn dự kiến.
+@180
+Q: In the review, the word "meet" in paragraph 1, line 8, is closest in meaning to
+O: reach | satisfy | encounter | connect
+E: "meet the demand" = đáp ứng nhu cầu → satisfy.
+V: Từ "meet" gần nghĩa nhất với → satisfy (đáp ứng).
+
+@SET 181-185
+P: EDINBURGH (2 July)—Jackson Milne says being part of a family business feels good. He jokes that he has a prime seat in his organisation—and, in a way, he does. The century-old company Milne Associates designs and supplies seats to theatres here in Edinburgh as well as in London and New York. It was founded by his great-grandfather Angus Milne. Jackson Milne has worked in every area of the business, from the factory floor to the executive suite. He became the company's director of design last year.
+P: "Making these seats can be quite challenging, especially ones for older buildings," said Mr. Milne, who designed the seats for the 135-year-old Wolff Theatre. That is where the hit musical Skyscraping is now playing to packed houses most nights.
+P: "Our priority is creating pieces that are functional and in harmony with their surroundings," he said. "We try to balance aesthetics, practicality, and convenience."
+P: ---
+P: City Travel Review: Plenty to See and Do in Edinburgh
+P: I had a delightful day in Edinburgh last week. I hadn't been to the city in quite a while—more than 25 years—and so much has changed! One day was not enough to see everything, so I'm already planning another trip for later in the summer.
+P: My friend and I took the train there, and our first order of business was a guided tour of Old Town. It was marvellous! We had lunch at the Red Rose Café, which I highly recommend to anyone who appreciates delicious food at a reasonable price.
+P: The day's highlight was attending a performance of Skyscraping. It was wonderful! I enjoyed everything about it—the acting, the story, and the songs. The Wolff Theatre is a lovely historical venue. After our long day around town, we were grateful for the theatre's new, comfortable seating.
+P: —Punam Nandi, 15 July
+@181
+Q: What is the purpose of the article?
+O: To report on the opening of a family-owned store | To profile a successful local business | To discuss changes in seating designs | To promote a current theater production
+E: Bài viết giới thiệu công ty gia đình trăm tuổi Milne Associates và người điều hành → giới thiệu một doanh nghiệp địa phương thành công.
+V: Mục đích của bài báo là gì? → Giới thiệu một doanh nghiệp địa phương thành công.
+@182
+Q: What is indicated in the article about Angus Milne?
+O: He used to travel to New York every year. | He moved his firm from London to Edinburgh. | He created a company 100 years ago. | He wrote a popular musical.
+E: Công ty "century-old" (trăm tuổi) do Angus Milne sáng lập → ông lập công ty cách đây 100 năm.
+V: Bài báo cho biết gì về Angus Milne? → Ông thành lập một công ty cách đây 100 năm.
+@183
+Q: What does Ms. Nandi mention in her review?
+O: She went on a tour with her family in early July. | She wants to return to Edinburgh. | She has seen Skyscraping multiple times. | She used to live in Edinburgh's Old Town.
+E: "I'm already planning another trip for later in the summer" → muốn quay lại.
+V: Bà Nandi nhắc đến điều gì? → Bà muốn quay lại Edinburgh.
+@184
+Q: In the review, the word "appreciates" in paragraph 2, line 3, is closest in meaning to
+O: values | increases | comprehends | knows
+E: "anyone who appreciates delicious food" = người coi trọng/thích đồ ăn ngon → values.
+V: Từ "appreciates" gần nghĩa nhất với → values (trân trọng, coi trọng).
+@185
+Q: What can be concluded about Ms. Nandi?
+O: She was not looking forward to her trip to Edinburgh. | She thinks the Red Rose Café is overpriced. | She frequently sees shows at the Wolff Theatre. | She had a good experience with a product from Milne Associates.
+E: Bà khen ghế mới thoải mái ở Wolff Theatre; bài báo: ghế ở đó do Milne Associates thiết kế → trải nghiệm tốt với sản phẩm của Milne. (Câu nối 2 văn bản.)
+V: Có thể kết luận gì về bà Nandi? → Bà có trải nghiệm tốt với một sản phẩm của Milne Associates.
+
+@SET 186-190
+P: www.orvalenaturalhistorymuseum.org/upcomingevents
+P: The Orvale Natural History Museum's monthly lecture series will continue on October 18 with a lecture by resident archaeologist Dr. Maria Fiallo. The lecture, titled "Earthenware Relics from the Central Prairie," will take place at 7:00 P.M. in the Chovey Community Room near the north entrance of the museum. Dr. Fiallo will discuss last month's unearthing of several pottery pieces in the Central Prairie region, marking the first find of its kind in this area. "Surprisingly," said Dr. Fiallo, "the site was literally stumbled upon by a farmer digging a well on his land. Thankfully, he alerted our museum's research team as soon as he spotted the pieces."
+P: Audiences will get to see some of the earthenware up close at the event, as well as other types of everyday objects. However, many of the pieces will be shown in photographs, as they are too delicate to be moved around. Dr. Fiallo says she is looking forward to sharing this latest discovery. "The findings give us a glimpse into how people went about their daily lives over 800 years ago," she said.
+P: The lecture is free and open to the public.
+P: ---
+P: To: Richard Choi · From: Deborah Voll · Date: October 11 · Subject: Lecture series
+P: Hi, Richard,
+P: I was just contacted by Professor Allen Whitford from Orvale University's archaeology department. He would like to bring two of his classes to Dr. Fiallo's lecture on October 18. Both classes are studying how to identify and analyze historical artifacts, so he was very happy with the topic of our lecture this month. What's more, Professor Whitford is a former research colleague of Dr. Fiallo. I am inclined to indicate my support, but I just want to make sure we can accommodate the approximately 30 students he is planning to bring—in addition, of course, to members of the public who attend. We will need more than 75 seats, so let's discuss moving the lecture to another location in the museum. There are a couple of alternative spaces, right? I would like to reply to Professor Whitford as soon as possible.
+P: Thanks! Deb
+P: ---
+P: To: Maria Fiallo <mfiallo@orvalenaturalhistorymuseum.org> · From: Allen Whitford <awhitford@orvaleuniversity.edu> · Date: October 19 · Subject: Lecture
+P: Dear Dr. Fiallo,
+P: Thanks so much for your informative lecture yesterday evening. My students were thrilled to see some of the pottery up close on the display table. They were especially impressed by the stone tools included among the items. That these artifacts were so close by all this time was truly amazing for my students to contemplate. I am so glad the pieces are safe at the Orvale Natural History Museum, which I know to be a good steward of such treasures.
+P: I hope you will consider my invitation to collaborate with my team and me here at Orvale University on some exciting research projects we have planned. Let me know if you are interested, and I will forward the details.
+P: Sincerely, Allen Whitford
+@186
+Q: According to the Web page, who made a recent discovery?
+O: A farmer | An archaeologist | A historian | A photographer
+E: "the site was literally stumbled upon by a farmer digging a well".
+V: Theo trang web, ai đã có phát hiện gần đây? → Một người nông dân.
+@187
+Q: Why are some objects unavailable to see in person during a lecture?
+O: They are being cleaned. | They are too fragile. | They are too large. | They are at a different location.
+E: "too delicate to be moved around" → quá dễ vỡ.
+V: Vì sao một số hiện vật không được xem trực tiếp? → Chúng quá dễ vỡ.
+@188
+Q: What is suggested about the Chovey Community Room?
+O: It opens daily at 7:00 P.M. | It requires a special pass to enter. | It seats no more than 75 people. | It is near the museum's south entrance.
+E: Buổi nói chuyện dự kiến ở phòng Chovey; email: "We will need more than 75 seats, so let's discuss moving the lecture" → phòng không đủ quá 75 chỗ. (Câu nối 2 văn bản.)
+V: Có thể suy ra gì về phòng Chovey? → Phòng chứa không quá 75 người.
+@189
+Q: According to the second e-mail, what does Professor Whitford want Dr. Fiallo to do?
+O: Set up a meeting with him at the museum | Bring some artifacts to his classroom | Repeat her lecture at a university | Collaborate on research projects
+E: "consider my invitation to collaborate with my team ... on some exciting research projects".
+V: Giáo sư Whitford muốn TS. Fiallo làm gì? → Cùng hợp tác trong các dự án nghiên cứu.
+@190
+Q: What is suggested about the tools that Professor Whitford's students looked at?
+O: They will be donated to the university for research purposes. | They were under glass in a display case. | They are more than 800 years old. | They are still in use.
+E: Công cụ đá nằm trong số hiện vật được phát hiện; trang web: hiện vật cho thấy đời sống "over 800 years ago" → hơn 800 năm tuổi. (B) sai: được bày trên bàn.
+V: Có thể suy ra gì về các công cụ sinh viên đã xem? → Chúng có niên đại hơn 800 năm.
+
+@SET 191-195
+P: Calendar — JUNE
+P: Monday 7: 10:00 A.M.–3:00 P.M. Out of office (traveling from eyewear seminar in Boston)
+P: Tuesday 8: 10:00 A.M. Budget meeting · 1:00 P.M. Applicant interviews
+P: Wednesday 9: 9:00 A.M. Data security training · 10:00 A.M. E-mail review and cleanup · 1:00 P.M. Human resources meeting
+P: Thursday 10: 9:00 A.M. Out of office (personal appointments) · 1:00 P.M. Sales review meeting
+P: Friday 11: 9:00 A.M. Weekly planning and review · 2:00 P.M. Technology updates
+P: ---
+P: To: Cindy Weaver · From: Sarah Moreland · Subject: Delayed return
+P: Hi, Cindy,
+P: My return flight has just been canceled, and the next available one is tomorrow morning. I expect to return to the office just in time for the data security training, but I need your help rearranging my calendar.
+P: • The budget meeting needs to occur this week, so please contact the team to schedule another time. You can use my Friday morning planning time but not my personal time on Thursday morning.
+P: • I'd like to interview our selected applicants later this week, maybe on Friday afternoon if the candidates are amenable; please call them to check. In connection with this, I need to meet with human resources staff only after all the interviews are done; please reschedule that meeting to sometime early next week.
+P: • I have some important news for the marketing team about new eyewear promoted at the seminar. Could you see if they can meet on Wednesday afternoon?
+P: Many thanks, Sarah Moreland
+P: ---
+P: To: Sarah Moreland · From: Cindy Weaver · Date: June 7, 2:31 P.M. · Subject: Re: Delayed return
+P: Good afternoon, Ms. Moreland,
+P: I have been working on your calendar per your request. I have rescheduled your budget meeting for 10:00 A.M. on Friday. Eric Kim says that he has no critical new information to share with you at his 2:00 P.M. meeting with you on Friday, so I can postpone that. Fortunately, all job candidates have agreed to have their interviews on Friday afternoon, and I have moved your human resources meeting to 9:00 A.M. next Monday.
+P: I have been unable to get through to every marketing team member to set up a meeting to discuss the new eyewear. I will keep trying.
+P: Best regards, Cindy
+@191
+Q: When will Ms. Moreland return to the office?
+O: On Tuesday | On Wednesday | On Thursday | On Friday
+E: Bà về kịp buổi "data security training"; theo lịch, buổi này vào thứ Tư 9 giờ sáng.
+V: Khi nào bà Moreland quay lại văn phòng? → Thứ Tư.
+@192
+Q: Who most likely is Ms. Weaver?
+O: A travel agent | An eyewear salesperson | An accountant | An executive assistant
+E: Sắp xếp lịch làm việc, gọi ứng viên, dời các cuộc họp cho bà Moreland → trợ lý điều hành.
+V: Bà Weaver nhiều khả năng là ai? → Trợ lý điều hành.
+@193
+Q: According to the first e-mail, what will likely be discussed during the human resources meeting?
+O: The results of some interviews | Revisions to a budget | The need for new scheduling software | New eyewear models
+E: "I need to meet with human resources staff only after all the interviews are done" → bàn về kết quả phỏng vấn.
+V: Theo email đầu, cuộc họp với nhân sự nhiều khả năng bàn về gì? → Kết quả các buổi phỏng vấn.
+@194
+Q: What is the subject of Ms. Moreland's meeting with Mr. Kim?
+O: Human resources policies | Technology updates | Weekly planning | Marketing strategies
+E: Ông Kim họp lúc 2 giờ chiều thứ Sáu; lịch: thứ Sáu 2:00 P.M. là "Technology updates". (Câu nối 2 văn bản.)
+V: Cuộc họp với ông Kim về chủ đề gì? → Cập nhật công nghệ.
+@195
+Q: What does Ms. Weaver indicate she will do?
+O: Reserve an additional night at a hotel | Attempt to contact some marketing team members | Place a new eyewear order | Check that Ms. Moreland's office has been cleaned
+E: "I have been unable to get through to every marketing team member ... I will keep trying".
+V: Bà Weaver cho biết sẽ làm gì? → Tiếp tục liên lạc với các thành viên nhóm marketing.
+
+@SET 196-200
+P: www.musiclinkplus.ie/home
+P: Music Link Plus (MLP) supports job seekers and recruiters in the music industry.
+P: For Job Seekers: Start by creating a free MLP profile. You will then receive full access to employment opportunities on our Job Listings page. Our Resources page provides sheet music and singers' recordings to help you prepare for an audition. The page also features complete instructions on how to create and upload a video recording to our Web site if a recruiter requests a video sample from you.
+P: For Recruiters: Begin by opening an account by paying an initial fee of €300, after which you will be charged €150 annually. Your account entitles you to list unlimited job postings. You will also be able to select the pieces you want your candidates to perform from a wide menu that we provide. Candidates will be able to upload their audition videos right on this Web site.
+P: ---
+P: To: Janice Trapani, Choir Director · From: Kevin Ellis, General Manager · Subject: Planning for autumn
+P: Hello, Janice,
+P: I need to update you on a couple of issues affecting our autumn schedule.
+P: • The arts commission has asked our Gradey City Choir to debut a special piece of music in November, the oratorio By the Meadow by Gradey City's own Jeffrey Stolartz. It is such an honour to be selected to perform this composition! This addition to our schedule completes our autumn lineup.
+P: • Unfortunately, I learned late last week that two singers need to be replaced before rehearsals begin in August. Since we are already one week into July, I opened an account with Music Link Plus (MLP) this morning to expedite our search. Tomorrow, I plan to post our positions on their Job Listings page. Using this Web site will allow us to reach countless potential applicants. Additionally, MLP gives us the option of having candidates audition by providing video recordings. Given our time constraints, we should consider having auditions done this way. However, if you feel that in-person auditions are necessary, please let me know by the end of the day today.
+P: Kevin
+P: ---
+P: www.musiclinkplus.ie/joblistings — Vocalist Positions (Gradey City Choir)
+P: Posted on: 8 July · Application deadline: 21 July
+P: Gradey City Choir seeks two singers for its autumn season: an alto and a tenor. Successful candidates will join our dynamic choir under the direction of Janice Trapani and will be expected to report to Neufried Auditorium on 11 August for rehearsals.
+P: Applicants must supply an audition video. Simply follow the instructions on the Resources page. We have selected a portion from Franka Berman's Still Waters Cantata for candidates to sing. Hiring decision notifications will be sent to your personal e-mail address on 4 August.
+@196
+Q: What is indicated about Mr. Stolartz?
+O: He is originally from Gradey City. | He will lead choir performances. | He used to sing in the Gradey City Choir. | He is a former choir director.
+E: "by Gradey City's own Jeffrey Stolartz" → người con của Gradey City (xuất thân từ đây).
+V: Điều gì được nêu về ông Stolartz? → Ông xuất thân từ Gradey City.
+@197
+Q: According to the e-mail, what is Mr. Ellis concerned about?
+O: Promoting autumn performances | Hiring singers at short notice | Learning parts of By the Meadow | Training a new choir director
+E: Cần thay hai ca sĩ trước khi tập vào tháng 8, "Given our time constraints" → lo tuyển ca sĩ gấp.
+V: Ông Ellis lo lắng về điều gì? → Tuyển ca sĩ trong thời gian gấp.
+@198
+Q: What is one thing Mr. Ellis did on July 7?
+O: He asked MLP for a discount. | He scheduled two auditions. | He paid MLP a €300 fee. | He contacted Mr. Stolartz.
+E: Tin đăng ngày 8/7 (= "Tomorrow" trong email) → email viết ngày 7/7, sáng đó ông "opened an account with MLP"; trang MLP: mở tài khoản phải trả phí ban đầu €300. (Câu nối 3 văn bản.)
+V: Ông Ellis đã làm gì vào ngày 7/7? → Trả cho MLP khoản phí 300 euro.
+@199
+Q: When do practice sessions for the autumn performances begin?
+O: On July 8 | On July 21 | On August 4 | On August 11
+E: "report to Neufried Auditorium on 11 August for rehearsals".
+V: Khi nào bắt đầu các buổi tập? → Ngày 11/8.
+@200
+Q: What do applicants need to do to audition for the Gradey City Choir?
+O: Sing a musical selection with a member of the Gradey City Choir | Request an interview appointment | Choose a piece of music they would like to perform | Visit the Resources page to upload a video recording
+E: "Applicants must supply an audition video. Simply follow the instructions on the Resources page" → vào trang Resources để tải video lên. (C) sai: bài hát do dàn hợp xướng chọn sẵn.
+V: Ứng viên cần làm gì để thử giọng? → Vào trang Resources để tải video lên.
