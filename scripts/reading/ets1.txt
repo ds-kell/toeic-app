@@ -1,0 +1,523 @@
+#SOURCE ETS 2026 · Test 1
+#KEY DCABDCBAACBDCCBACDBCDCBCDCBDBCCDBBBABCBBADABCADCDCDDACBBABADDBBAABADCA
+
+@SET 131-134
+P: Look to Riessler Landscaping for your Garden Needs
+P: Riessler Landscaping has everything you need to create your dream garden. We will listen to your ideas and offer suggestions that match your gardening desires. [131] The nursery here at Riessler Landscaping includes plants of many varieties and sizes that burst with eye-catching colors year-round. You are guaranteed to find something that will add [132] to your garden. We are [133] equipped to construct small ponds or other water features. And as our name suggests, we can take on more ambitious landscaping projects—whatever you need! With more than 40 years in the landscape-design business, [134] expertise is unmatched.
+@131
+O: Staff members have written articles for the local newspaper. | Installing lights can enhance the effect of a well-designed garden. | Local competitors cannot beat the prices we charge. | Riessler Landscaping's goal is to make your vision a reality.
+E: Câu trước: "lắng nghe ý tưởng của bạn và gợi ý theo mong muốn của bạn" → nối tiếp tự nhiên: mục tiêu là biến ý tưởng của bạn thành hiện thực.
+V: Mục tiêu của Riessler Landscaping là biến hình dung của bạn thành hiện thực.
+@132
+O: years | space | beauty | moisture
+E: Cây cối "rực rỡ sắc màu" → thêm vẻ đẹp (add beauty) cho khu vườn.
+V: Bạn chắc chắn sẽ tìm được thứ gì đó làm khu vườn thêm đẹp.
+@133
+O: also | rarely | somehow | nevertheless
+E: Liệt kê thêm một dịch vụ nữa (ao nhỏ, tiểu cảnh nước) → also (cũng).
+V: Chúng tôi cũng có đủ thiết bị để xây ao nhỏ hoặc các tiểu cảnh nước khác.
+@134
+O: its | our | others | their
+E: Công ty đang nói về chính mình ("We") → our expertise.
+V: Với hơn 40 năm trong ngành thiết kế cảnh quan, chuyên môn của chúng tôi là không ai sánh bằng.
+
+@SET 135-138
+P: 10 January
+P: Cindy Mulligan, 88 Manchester Road, HARROGATE HG82 2MJ
+P: Dear Ms. Mulligan,
+P: We are delighted to celebrate your 30th anniversary with Brandrix Distribution Centre. [135] Your dedication, loyalty, and hard work have contributed greatly to our success over the years. We appreciate your commitment to excellence. Over the years, you [136] great initiative, creativity, and leadership.
+P: You will [137] be receiving a commemorative plaque by post. We hope this token of our gratitude reminds you how much you mean to us.
+P: Congratulations on reaching this [138]. Thank you for being part of our Brandrix family.
+P: Sincerely, Lance Powar, Vice President of Human Resources, Brandrix Distribution Centre
+@135
+O: We especially value our long-term customers. | Please join our holiday celebration. | Our annual report will be released soon. | You have been a valuable member of our team.
+E: Thư gửi nhân viên kỷ niệm 30 năm làm việc, câu sau khen sự cống hiến → "Chị là thành viên quý giá của đội ngũ". (A) sai vì chị là nhân viên, không phải khách hàng.
+V: Chị là một thành viên quý giá trong đội ngũ của chúng tôi.
+@136
+O: will show | must show | have shown | are showing
+E: "Over the years" (trong suốt những năm qua) → hiện tại hoàn thành have shown.
+V: Trong suốt những năm qua, chị đã thể hiện tinh thần chủ động, sáng tạo và khả năng lãnh đạo tuyệt vời.
+@137
+O: then | soon | instead | likewise
+E: "will soon be receiving" = sắp nhận được.
+V: Chị sẽ sớm nhận được một tấm bảng kỷ niệm qua đường bưu điện.
+@138
+O: milestone | consensus | destination | understanding
+E: Kỷ niệm 30 năm là một cột mốc → milestone.
+V: Chúc mừng chị đã đạt được cột mốc này.
+
+@SET 139-142
+P: To: Kay Berman <kberman@xmail.com>
+P: From: Ali Chaleby <achaleby@ralenciadesign.com>
+P: Date: August 21 · Subject: Plans for living room · Attachment: Samples
+P: Dear Ms. Berman,
+P: My design team is in the process of [139] the plans for your living room. Based on our last conversation, I have chosen different paints for the walls and borders. Please review the attached file and decide whether you like those new [140]. If not, it is not too late to make a change. [141] Your review will help us refine the design before we start.
+P: Please let [142] know if you have any questions. I look forward to hearing from you.
+P: Kind regards, Ali Chaleby, Ralencia Design
+@139
+O: finalizing | finalize | finalized | finalizes
+E: Sau giới từ "of" dùng V-ing → finalizing.
+V: Nhóm thiết kế của tôi đang trong quá trình hoàn thiện bản thiết kế phòng khách của chị.
+@140
+O: organizations | schedules | colors | times
+E: Câu trước nói chọn sơn khác cho tường và viền → những màu mới (colors).
+V: Vui lòng xem tệp đính kèm và quyết định xem chị có thích những màu mới đó không.
+@141
+O: I have already begun drawing up plans for your kitchen. | We are not planning to begin work for another two weeks. | Your living room is particularly spacious and airy. | We have not yet received your current payment.
+E: Câu trước "vẫn chưa quá muộn để thay đổi", câu sau "trước khi chúng tôi bắt đầu" → còn hai tuần nữa mới khởi công.
+V: Chúng tôi chưa định bắt đầu thi công trong hai tuần tới.
+@142
+O: them | ours | his | me
+E: Người viết là "I" → let me know.
+V: Vui lòng cho tôi biết nếu chị có bất kỳ câu hỏi nào.
+
+@SET 143-146
+P: To: Marsha Zalen <mzalen@mansfield.com>
+P: From: Kaymar PCP <info@kaymarpcp.com>
+P: Date: September 8 · Subject: Your recent office visit
+P: Dear Ms. Zalen,
+P: Thank you for your recent visit to Kaymar Primary Care Practice. We hope you found our services [143], and we welcome suggestions for improvement.
+P: We have posted a [144] of your consultation on our portal. Please take a moment to go through it and let us know if you have any questions.
+P: As a reminder, you can log in to the portal for various activities. [145], you can make appointments and payments, view your medical history, review lab results, and request medication refills. [146] Rest assured that your personal information is safe and secure.
+P: We thank you for your business and look forward to serving you again.
+P: Kaymar Primary Care Practice
+@143
+O: satisfied | satisfaction | satisfactory | satisfactorily
+E: Cấu trúc "find + O + tính từ": tìm thấy dịch vụ thế nào → satisfactory (vừa ý). "satisfied" dùng cho người.
+V: Chúng tôi hy vọng chị thấy dịch vụ của chúng tôi hài lòng.
+@144
+O: photo | lecture | summary | schedule
+E: Thứ đăng lên cổng thông tin để bệnh nhân đọc lại sau buổi khám → bản tóm tắt (summary).
+V: Chúng tôi đã đăng bản tóm tắt buổi khám của chị lên cổng thông tin.
+@145
+O: To repeat | For instance | Otherwise | Consequently
+E: Câu trước nói "nhiều hoạt động", câu sau liệt kê ví dụ → For instance.
+V: Ví dụ, chị có thể đặt lịch hẹn, thanh toán, xem tiền sử bệnh, xem kết quả xét nghiệm và yêu cầu cấp lại thuốc.
+@146
+O: We hope you will use this resource to manage your health-care needs. | The staff will close the office early on Friday afternoons. | Please be sure to come to our office fifteen minutes in advance. | We apologize for any confusion about your appointment time.
+E: Đoạn văn giới thiệu các tiện ích của cổng thông tin → mong chị sử dụng công cụ này.
+V: Chúng tôi hy vọng chị sẽ dùng công cụ này để quản lý nhu cầu chăm sóc sức khỏe của mình.
+
+@SET 147-148
+P: Dear High View Apartments Resident,
+P: Riverside Paving Company is coming to High View Apartments on May 3 and 4 to resurface the parking area. All vehicles must be removed by 8 A.M. on May 3 for the work to commence. Residents may use the parking area again starting on May 5 at 8 A.M. We realize that trying to find another place to park is inconvenient, but it is necessary for the job to be completed in the two days scheduled. Note that all parking spaces will be widened, and some spaces could be moved during the work. You will receive an e-mail if your parking space is moved more than 20 meters from your previous one.
+P: Thank you for your cooperation, Judith Alvarez, Property Manager
+@147
+Q: What is the purpose of the notice?
+O: To invite residents to a meeting on May 3 | To request feedback about parking facilities | To inform residents of an upcoming project | To announce an increase in parking fees
+E: Thông báo việc trải lại mặt bãi đỗ xe vào ngày 3–4/5 → báo trước một dự án sắp diễn ra.
+V: Mục đích của thông báo là gì? → Thông báo cho cư dân về một dự án sắp tới.
+@148
+Q: What is suggested about High View Apartments?
+O: It charges residents a monthly maintenance fee. | It recently hired a new property manager. | It has the parking area repaved every year. | It assigns tenants specific parking spots.
+E: "if your parking space is moved more than 20 meters from your previous one" → mỗi cư dân có chỗ đỗ riêng.
+V: Có thể suy ra gì về High View Apartments? → Mỗi người thuê được phân một chỗ đỗ xe cố định.
+
+@SET 149-150
+P: Carol Barger (10:45 A.M.): Hello, Ms. Seang.
+P: Leakhena Seang (10:55 A.M.): Good morning!
+P: Carol Barger (11:15 A.M.): We have fifteen participants enrolled in your mosaic workshop tomorrow. That is five more than last summer. Your workshops get more popular every year! Do you have enough materials on hand for that many participants?
+P: Leakhena Seang (11:23 A.M.): I have plenty to go around. We'll be creating mosaic designs using bits of sea glass I collected on my vacation last summer. They are pieces of brown, green, and blue bottles that have washed up on the beach. The sand has smoothed all the sharp edges, so they're perfectly safe for everyone to use.
+P: Carol Barger (11:30 A.M.): Sounds good. See you tomorrow at breakfast.
+@149
+Q: What most likely is Ms. Seang's job?
+O: Glassmaker | Art instructor | Beach lifeguard | Program administrator
+E: "your mosaic workshop", "Your workshops get more popular" → bà Seang dạy lớp làm tranh ghép (mosaic) → giáo viên mỹ thuật.
+V: Công việc của bà Seang nhiều khả năng là gì? → Giáo viên dạy mỹ thuật.
+@150
+Q: At 11:23 A.M., what does Ms. Seang imply when she writes, "I have plenty to go around"?
+O: She intends to create an extra-large mosaic. | She has been collecting sea glass for many years. | She can share her sea glass with all the workshop participants. | She does not think she will use much of her sea glass.
+E: Trả lời câu hỏi "có đủ vật liệu cho ngần ấy học viên không?" → "dư dả để chia cho mọi người".
+V: Lúc 11:23, bà Seang ngụ ý gì khi viết "tôi có thừa đủ cho mọi người"? → Bà có thể chia thủy tinh biển cho tất cả học viên.
+
+@SET 151-152
+P: To: Sales Team · From: Laura Correa · Date: 5 October · Subject: Updates
+P: Dear Team,
+P: As announced in the Brighter Sails September newsletter, our performance has been consistently strong this year. This is an accomplishment we can all be proud of. Please take a moment to congratulate each other. We will continue to dream up new and exciting plans for the future!
+P: In other news, Jasen Norton will transfer to our Kingston headquarters next month. We are sad to lose Mr. Norton, but we gratefully acknowledge his excellent work and wish him continued success in his new role.
+P: There will be a farewell luncheon for Mr. Norton on 28 October at 1:00 P.M. in the second-floor conference room. Bring your good cheer and perhaps a story to share. The company will supply lunch, a cake, and decorations. Let me know by 12 October whether you will be able to attend.
+P: Sincerely, Laura Correa, Sales Manager, Brighter Sails Ltd.
+@151
+Q: What is mentioned about Mr. Norton?
+O: He will be attending a sales conference. | He sent Ms. Correa an office supply request. | He wrote an article in the September newsletter. | He will be moving to another company location.
+E: "Jasen Norton will transfer to our Kingston headquarters" → chuyển sang một địa điểm khác của công ty.
+V: Điều gì được nhắc đến về ông Norton? → Ông sẽ chuyển sang một chi nhánh khác của công ty.
+@152
+Q: What does Ms. Correa ask members of the sales team to do?
+O: Send her stories for a newsletter | Give her names of potential new hires | Inform her of plans to attend an event | Help her decorate the office
+E: "Let me know by 12 October whether you will be able to attend" → báo cho bà biết có tham dự tiệc chia tay không.
+V: Bà Correa yêu cầu nhóm bán hàng làm gì? → Báo cho bà biết họ có dự định tham dự sự kiện không.
+
+@SET 153-154
+P: Refurbished Theater Gives Town a Boost
+P: BEACHVILLE (February 24)—Beachville residents and tourists have a good reason to celebrate. The 40-year-old Crown Coastal Theater is scheduled to reopen in June. Many were saddened when the former theater owners decided to close the venue over a year ago. Fortunately, the theater has new owners who have spent the last year updating the interior and the projection system.
+P: Christine Lafferty said that she and her childhood friend Morgan Flanagan spent plenty of time at the theater while growing up. "Going to the movies is the thing to do on a rainy day in a seaside town. We were sorry to see it close." The friends, who also own the popular Blue Bay Bistro, decided to buy the theater and make the necessary repairs to keep it a thriving business. For more information about the theater and its upcoming events, visit www.crowncoastaltheater.com.
+@153
+Q: What is the purpose of the article?
+O: To report on beach conditions | To announce a business reopening | To promote a movie premiere | To advertise a new restaurant
+E: "The 40-year-old Crown Coastal Theater is scheduled to reopen in June" → thông báo rạp chiếu phim mở cửa lại.
+V: Mục đích của bài báo là gì? → Thông báo một cơ sở kinh doanh mở cửa trở lại.
+@154
+Q: Who is Ms. Flanagan?
+O: A town council member | An event coordinator | Ms. Lafferty's business partner | The writer of the article
+E: Hai người bạn cùng sở hữu Blue Bay Bistro và cùng mua lại rạp → đối tác kinh doanh của bà Lafferty.
+V: Bà Flanagan là ai? → Đối tác kinh doanh của bà Lafferty.
+
+@SET 155-157
+P: To: Randi Longfellow <rlongfellow@sapphiremail.com.au>
+P: From: Deon Welman <deonwelman@skyviewscopes.com.au>
+P: Date: 27 March · Subject: Makatasi model METX-33948
+P: Dear Ms. Longfellow,
+P: Thank you for ordering the Makatasi ETX-Triple Refracting Telescope, model METX-33948. Unfortunately, the item you requested is on back order. [1] If you would prefer not to wait, we have a similar telescope made by another manufacturer, Belter Telescopes. Like the Makatasi model you ordered, the Belter BTR-1483 has a 120 mm aperture and a retractable lens hood. [2] In addition, all Belter telescopes include a padded carrying case. The Belter BTR-1483 costs $200 less than the Makatasi METX-33948.
+P: If you wish to revise your order, simply reply to this e-mail within 48 hours or go to our Web site to chat with a representative at http://www.skyviewscopes.com.au. We will then change your order, refund $200 to your credit card, and ship your new telescope overnight at no extra charge. [3] Otherwise, we will notify you when the Makatasi model METX-33948 is back in stock and provide delivery information at that point. [4]
+P: Best regards, Deon Welman, Sales Representative, Skyview Scopes
+@155
+Q: What is the purpose of the e-mail?
+O: To request payment | To provide operating instructions | To advertise a new product | To offer a substitute item
+E: Hàng đặt đang hết, công ty giới thiệu kính thiên văn Belter tương tự để thay thế.
+V: Mục đích của email là gì? → Đề xuất một sản phẩm thay thế.
+@156
+Q: What is mentioned about the Belter BTR-1483 telescope?
+O: It can only be ordered online. | It will ship directly from the manufacturer. | It includes a protective case. | It is the most expensive telescope of its type.
+E: "all Belter telescopes include a padded carrying case" → có túi đựng bảo vệ.
+V: Điều gì được nhắc đến về kính Belter BTR-1483? → Có kèm túi bảo vệ.
+@157
+Q: In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "You can see a full list of specifications on our Web site."
+O: [1] | [2] | [3] | [4]
+E: Vị trí [2] ngay sau phần mô tả thông số (khẩu độ 120 mm, loa che ống kính) → "xem đầy đủ thông số trên website".
+V: Câu "Bạn có thể xem toàn bộ thông số kỹ thuật trên website của chúng tôi" phù hợp nhất ở vị trí nào? → [2].
+
+@SET 158-160
+P: To: Sun-Hi Myo <shmyo@sunmail.co.nz>
+P: From: Jan Delpit <jdelpit@hamerkoptech.co.nz>
+P: Date: 8 March · Subject: RE: Inquiry about job opening
+P: Hello,
+P: Thank you for your e-mail. I am currently on holiday and will return to the office on 15 March. I will respond to your message as soon as possible after I return.
+P: If you require general assistance during my absence or have questions about the open position in our sales department, please contact my assistant Sita Viswan at 04 555 0193 or sviswan@hamerkoptech.co.nz. For questions about specific Hamerkoptech software products, contact the customer service department at customerservice@hamerkoptech.co.nz.
+P: Additionally, I am happy to announce that our new graphic design software program will be released on 2 April. You can read more about the program at Hamerkoptech's newly redesigned Web site, www.hamerkoptech.co.nz. There, you may also sign up to receive our weekly newsletter by following the instructions on the home page.
+P: Sincerely, Jan Delpit
+@158
+Q: What is one purpose of the e-mail?
+O: To explain how to use a software program | To request Ms. Myo's assistance with a project | To introduce a new staff member | To indicate that Mr. Delpit is out of the office
+E: Email trả lời tự động: "I am currently on holiday and will return on 15 March" → báo đang vắng mặt.
+V: Một mục đích của email là gì? → Cho biết ông Delpit đang không có mặt ở văn phòng.
+@159
+Q: What will happen on April 2?
+O: A job opening will be filled. | A product will be launched. | A client meeting will take place. | A Web site redesign will begin.
+E: "our new graphic design software program will be released on 2 April" → ra mắt sản phẩm.
+V: Điều gì sẽ diễn ra vào ngày 2/4? → Một sản phẩm sẽ được ra mắt.
+@160
+Q: How can people subscribe to a newsletter?
+O: By calling Ms. Viswan | By replying to Mr. Delpit's e-mail | By visiting Hamerkoptech's Web site | By contacting the customer service department
+E: "There (trên website), you may also sign up to receive our weekly newsletter" → vào website.
+V: Làm sao để đăng ký nhận bản tin? → Truy cập website của Hamerkoptech.
+
+@SET 161-163
+P: Vimalo Brands Enters a New Era — By Yvette Maurer
+P: VANCOUVER (2 August)—Vimalo Brands, the large consumer goods company that markets popular nutritional-support and personal-care products, including Powerburst breakfast drinks and Honeysoft soaps and lotions, will soon offer something new for its customers: frozen foods. "Our new Nutridinna line is not just about convenience," CEO Danitza Martens said during a press conference earlier today. "Frozen foods are not a new concept, but our method of flash-freezing fresh produce and meats ensures that our products retain their texture and flavour as well as their healthy vitamins and minerals. Now our customers can enjoy the convenience of frozen food without sacrificing quality."
+P: Vimalo Brands has partnered with Vancouver-area farms to obtain produce and meat for the Nutridinna line. "By keeping our operations local, we avoid shipping delays and can flash-freeze freshly harvested vegetables at their peak of ripeness," Martens said. "Our customers benefit further, since our products can be kept in the freezer for up to six months." Nutridinna foods will be available in supermarkets beginning in November. Frozen fish and other seafood will be added early next year.
+@161
+Q: What is one purpose of the article?
+O: To discuss a cooking technique | To report on a corporate merger | To announce a new product line | To introduce a recently hired executive
+E: "will soon offer something new for its customers: frozen foods ... our new Nutridinna line" → giới thiệu dòng sản phẩm mới.
+V: Một mục đích của bài báo là gì? → Công bố một dòng sản phẩm mới.
+@162
+Q: The word "just" in paragraph 1, line 8, is closest in meaning to
+O: recently | exactly | slightly | only
+E: "not just about convenience" = không chỉ là sự tiện lợi → just = only.
+V: Từ "just" gần nghĩa nhất với → only (chỉ).
+@163
+Q: What does Ms. Martens suggest about flash-frozen food?
+O: It is less expensive than fresh food. | It is as nutritious as fresh food. | It is as easy to ship as fresh food. | It is less flavorful than fresh food.
+E: Cấp đông nhanh giúp giữ "healthy vitamins and minerals", "without sacrificing quality" → bổ dưỡng như đồ tươi.
+V: Bà Martens ngụ ý gì về thực phẩm cấp đông nhanh? → Nó bổ dưỡng như thực phẩm tươi.
+
+@SET 164-167
+P: Are you ready to work hard as part of a team of like-minded individuals? Are you willing to put your education, your experience, and your imagination to great use? If so, then we have the job for you. Karning Creative Designs is expanding, and with our success comes your opportunity.
+P: Karning Creative Designs began ten years ago as a two-person operation set up in the home of our current CEO and founder Shirin Navani. Now located in a beautiful loft in downtown Hollinson, our firm currently employs 25 full-time staff members. At Karning, we design paper-based brochures, catalogs, ads, and posters for our clients. We are currently seeking qualified designers and artists who will shine in a fast-paced, collaborative environment.
+P: The ideal candidate: • Holds a degree in design, advertising, or graphic art—although several years of direct experience may substitute for a degree • Demonstrates a strong ability to work closely with colleagues • Maintains a critical eye for detail and precision • Consistently meets deadlines and can flourish under pressure
+P: Graphic design or related experience is a plus but not strictly necessary. If you are ready to join our team, we want to meet you! Contact Salvador Tomassin at 608-555-0144 for further details. All applications must be received by March 31.
+@164
+Q: According to the advertisement, who most likely is Ms. Navani?
+O: A Karning Creative Designs client | A business owner | A photographer | A real estate agent
+E: "our current CEO and founder Shirin Navani" → chủ doanh nghiệp.
+V: Theo quảng cáo, bà Navani nhiều khả năng là ai? → Một chủ doanh nghiệp.
+@165
+Q: What is indicated about Karning Creative Designs?
+O: Its primary focus is Web design. | It initially employed two people. | It was founded by Mr. Tomassin. | Its staff are permitted to work from home.
+E: "began ten years ago as a two-person operation" → ban đầu có hai người.
+V: Điều gì được nêu về Karning Creative Designs? → Ban đầu công ty có hai người.
+@166
+Q: What is required of job applicants?
+O: Skill in working with others | Previous design experience | A willingness to work on weekends | An ability to use certain software applications
+E: "Demonstrates a strong ability to work closely with colleagues"; kinh nghiệm thiết kế chỉ là điểm cộng.
+V: Ứng viên cần có gì? → Kỹ năng làm việc với người khác.
+@167
+Q: What will happen on March 31?
+O: A project will begin. | A deadline will occur. | A graphic designer will relocate. | An application form will be made available.
+E: "All applications must be received by March 31" → hạn chót nộp hồ sơ.
+V: Điều gì sẽ diễn ra vào ngày 31/3? → Đến hạn chót.
+
+@SET 168-171
+P: NEW HAVEN (June 1)—Marco's Italian Restaurant on Frontage Road will be reopening in late June. It closed three months ago after a water leak caused extensive damage to the kitchen. A significant amount of work needed to be done in the kitchen and dining areas. [1] The restaurant will accommodate larger parties when it reopens.
+P: During the past three months, many of the restaurant's employees were able to work at Marco's Italian Market, which is located on the opposite side of the street. [2] "The leak happened right before the market's busy season started," said Tom Marco, who owns both businesses. "We needed to add staff there temporarily, and I was happy to keep my restaurant crew employed." Most of those employees have now returned to work in the restaurant. [3]
+P: Mr. Marco has planned a grand reopening for June 25. Guests will enjoy live music and a new tasting menu. [4] Reservations are required for the day of the celebration and can be made by calling 203-555-0124. "We are excited to be able to prepare our traditional dishes and welcome the community back again," stated Mr. Marco.
+@168
+Q: What does the article mention about Marco's Italian Restaurant?
+O: It is the oldest restaurant in New Haven. | It is looking for a chef who can cook traditional dishes. | It needed major renovations. | It opened in a new location.
+E: "A significant amount of work needed to be done in the kitchen and dining areas" → cần cải tạo lớn.
+V: Bài báo nói gì về nhà hàng Marco's Italian? → Nhà hàng cần cải tạo lớn.
+@169
+Q: What is indicated about Marco's Italian Market?
+O: It supplies ingredients to Marco's Italian Restaurant. | It occasionally hires temporary workers. | It is scheduled to close in three months. | It is located next door to Marco's Italian Restaurant.
+E: "We needed to add staff there temporarily" vào mùa cao điểm → thỉnh thoảng thuê nhân viên tạm thời. (D) sai: chợ ở bên kia đường chứ không phải ngay cạnh.
+V: Điều gì được nêu về Marco's Italian Market? → Đôi khi thuê nhân viên tạm thời.
+@170
+Q: What will happen during the event on June 25?
+O: The restaurant will reduce its menu prices. | The restaurant will offer special menu items. | Mr. Marco will celebrate his retirement. | The New Haven business community will honor Mr. Marco.
+E: "Guests will enjoy live music and a new tasting menu" → có thực đơn đặc biệt.
+V: Điều gì sẽ diễn ra trong sự kiện ngày 25/6? → Nhà hàng sẽ phục vụ các món đặc biệt.
+@171
+Q: In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "During repairs, some additional dining space was added."
+O: [1] | [2] | [3] | [4]
+E: [1] nằm giữa "cần sửa nhà bếp và khu ăn uống" và "sẽ phục vụ được nhóm khách lớn hơn" → thêm không gian ăn uống giải thích lý do.
+V: Câu "Trong quá trình sửa chữa, nhà hàng đã có thêm không gian ăn uống" hợp nhất ở vị trí nào? → [1].
+
+@SET 172-175
+P: Marlys Barry (10:17 A.M.): This is Ms. Barry from the data analysis department. I have included my colleague, Ms. Choi. We're contacting you about your data request for the e-mail addresses of all account holders, sorted by age.
+P: Alexander Kubelski (10:17 A.M.): Yes, how soon can you complete the request?
+P: Marlys Barry (10:18 A.M.): I have a question for you first. Do you really need the e-mail addresses of all account holders? That would be a huge file. Or do you need the e-mail addresses of account holders only within a certain age-group?
+P: Alexander Kubelski (10:19 A.M.): I see what you mean. I want to e-mail account holders aged 55 to 65 to invite them to meet with a retirement planning expert. Do I have to submit a new project request form?
+P: Bora Choi (10:21 A.M.): That's not necessary, Mr. Kubelski. We can update your current request form for you. You do not want to lose your place in the queue.
+P: Alexander Kubelski (10:21 A.M.): Great, thank you! Is it possible for you to get me that list right away?
+P: Marlys Barry (10:22 A.M.): There are several projects ahead of yours.
+P: Alexander Kubelski (10:23 A.M.): I was hoping to send out the e-mail invitations tomorrow.
+P: Marlys Barry (10:24 A.M.): We will get to it as soon as we can.
+@172
+Q: Why did Ms. Barry begin an online chat with Mr. Kubelski?
+O: To refer him to a different department | To decline an invitation | To issue an apology | To ask for clarification about a request
+E: Bà Barry hỏi lại: có thật cần email của tất cả chủ tài khoản hay chỉ một nhóm tuổi → làm rõ yêu cầu.
+V: Vì sao bà Barry bắt đầu cuộc trò chuyện? → Để hỏi rõ về một yêu cầu.
+@173
+Q: Who will receive an e-mail from Mr. Kubelski?
+O: Account holders in one age-group | Data analysis team members | Financial planners | All Mr. Kubelski's clients
+E: "I want to e-mail account holders aged 55 to 65".
+V: Ai sẽ nhận email từ ông Kubelski? → Chủ tài khoản thuộc một nhóm tuổi.
+@174
+Q: What does Ms. Choi offer to do?
+O: Write an e-mail | Make a change to a form | Open an account | Revise a policy
+E: "We can update your current request form for you" → sửa phiếu yêu cầu.
+V: Bà Choi đề nghị làm gì? → Thay đổi một biểu mẫu.
+@175
+Q: At 10:22 A.M., what does Ms. Barry most likely mean when she writes, "There are several projects ahead of yours"?
+O: Ms. Barry will move Mr. Kubelski's request to the end of the queue. | Ms. Barry will not be able to send out the invitations for Mr. Kubelski. | Mr. Kubelski's request will not be the first job Ms. Barry completes. | Mr. Kubelski will need to assist with other projects first.
+E: Trả lời câu "có lấy danh sách ngay được không?" → còn vài dự án xếp trước, nên không làm ngay được.
+V: Lúc 10:22, bà Barry muốn nói gì khi viết "Có vài dự án xếp trước của anh"? → Yêu cầu của ông Kubelski sẽ không phải việc đầu tiên bà làm.
+
+@SET 176-180
+P: Tips for designing a Web site for a food-truck business
+P: Owners of food trucks move from place to place, within and between cities, as they carry out their business, so they often rely on word of mouth or social media to attract customers. As a result, they may not build a Web site of their own. But in fact, by the very nature of their business, it is crucial that food truck owners have a fixed place for the public to learn about them, order from them, contact them, etc. Furthermore, market research shows that a Web site can help build a loyal customer base. So, here are some tips for developing a great Web site for your food truck.
+P: The Home page should have bold graphics with your food truck's name. The text must prominently display key information, such as your truck's locations and operating hours. Online forms with fields to fill out, such as reservation requests for special events or services, give new visitors too much visual information. They are better incorporated as links or pop-up windows.
+P: The Food Menu page needs attractive, high-definition images along with vivid and precise text that describes each menu item in detail. Remember that your photos should be big enough to look appealing on larger computer monitors.
+P: The About Us page should include some text explaining your food truck's theme and concept, and some biographical data detailing your background in the food industry.
+P: The News page can include text informing visitors about seasonal food items and upcoming promotions or special events such as food festivals.
+P: ---
+P: To: Doug Abruzzo <dabruzzo@dzacreative.com>
+P: From: Ed Vale <evale@saffronmail.com>
+P: Date: March 29 · Subject: Feedback
+P: Dear Mr. Abruzzo,
+P: Thank you again for creating the prototype Web site for my food-truck business. I just wanted to reiterate that it has gotten positive feedback from customers who have tested it. I am so glad we followed the advice in that article you sent me about Web site design for food trucks!
+P: As we discussed in our phone call yesterday, we will move forward with the prototype Web site and launch it as the official site on April 5. However, I still do not see the information I sent about our new promotion that will begin in mid-April, a free dessert with any sandwich purchase. Please be sure to add this important information before we launch the site.
+P: Regards, Ed
+@176
+Q: According to the article, what is one way that food truck owners traditionally attract customers?
+O: By word of mouth | From highway billboards | Through newspaper advertisements | From signs at food festivals
+E: "they often rely on word of mouth or social media to attract customers".
+V: Theo bài báo, chủ xe bán đồ ăn thường thu hút khách bằng cách nào? → Truyền miệng.
+@177
+Q: According to the article, what information does not need to appear on the Home page?
+O: Truck locations | Hours of operation | Company name | Seasonal food items
+E: Trang chủ cần tên xe, địa điểm, giờ hoạt động; món theo mùa thuộc trang News.
+V: Theo bài báo, thông tin nào không cần có trên trang chủ? → Món ăn theo mùa.
+@178
+Q: In what field does Mr. Abruzzo most likely work?
+O: Market research | Catering | Web design | Package delivery
+E: "Thank you again for creating the prototype Web site" → làm thiết kế web.
+V: Ông Abruzzo nhiều khả năng làm trong lĩnh vực nào? → Thiết kế web.
+@179
+Q: In which section of the Web site will information most likely be added?
+O: The Home page | The Food Menu page | The About Us page | The News page
+E: Cần thêm thông tin khuyến mãi (tặng tráng miệng); theo bài báo, khuyến mãi sắp tới đặt ở trang News. (Câu nối 2 văn bản.)
+V: Thông tin nhiều khả năng sẽ được thêm vào mục nào? → Trang News.
+@180
+Q: According to the e-mail, when will the Web site launch?
+O: On March 28 | On March 29 | On April 5 | On April 15
+E: "launch it as the official site on April 5".
+V: Theo email, khi nào website ra mắt? → Ngày 5/4.
+
+@SET 181-185
+P: To: Manny Green <mgreen@rhba.com>
+P: From: John LaRose <jlarose@rilamore.edu>
+P: Date: May 18 · Subject: Drilling notice
+P: Dear Mr. Green:
+P: As a courtesy, I am writing to you at the Red Hills Business Association, asking you to help me get the word out to your membership. It was announced in last month's Daily Gazette that Rilamore University is moving forward with its Net Zero Initiative. Within three years, we expect to have geothermal wells installed and operational for the heating and cooling of our entire campus. Limiting the institution's reliance on fossil fuels has long been a goal, and the new system is a significant step toward achieving that goal.
+P: Over the next month, we will conduct test drilling in several campus locations. If all goes according to schedule, the crew will be drilling adjacent to the Red Hills Business District and Oak Street Apartments starting Wednesday, June 5. We want to tell business owners and residents near the campus to expect a higher-than-usual noise level during the two weeks we estimate it will take to complete the work. The work hours for the drilling crew are 10 A.M. to 3 P.M. each day, Monday through Friday.
+P: We apologize in advance for the inconvenience this may cause to our neighbors. Any questions or concerns should be directed to me at 813-555-0123.
+P: John LaRose, Community Liaison, Rilamore University Office of Communications
+P: ---
+P: FOR IMMEDIATE RELEASE — Contact: Manny Green, mgreen@rhba.com
+P: RED HILLS (May 25)—The Red Hills Business Association is shifting the dates of its much-anticipated Lunch Hour Concert Series. Normally presented each Thursday in June, the four free concerts will instead take place each Thursday in July. The lineup of artists remains unchanged—the Jaystone Jazz Trio will open the series on July 4, followed on successive Thursdays by Joss and the Jaybirds, Ray Starform, and the Barklay Bass Quintet.
+P: As usual, all three blocks of Oak Street will be closed to traffic, restaurants will serve lunch at outdoor tables, and local arts-and-crafts vendors will display their work on the lawn of the Cultural Center. It is a beautiful celebration in the heart of a popular Red Hills neighborhood. We hope to see you there!
+@181
+Q: What is indicated about the Net Zero Initiative?
+O: It is being funded by the Red Hills Business Association. | It was inspired by similar initiatives in other cities. | It will use geothermal energy to power a city. | It will change the way an institution heats its buildings.
+E: Giếng địa nhiệt dùng "for the heating and cooling of our entire campus" → thay đổi cách trường đại học sưởi ấm. (C) sai: cho khuôn viên trường, không phải cả thành phố.
+V: Điều gì được nêu về sáng kiến Net Zero? → Nó sẽ thay đổi cách một tổ chức sưởi ấm các tòa nhà.
+@182
+Q: In the e-mail, the word "conduct" in paragraph 2, line 1, is closest in meaning to
+O: behave | accompany | transmit | carry out
+E: "conduct test drilling" = tiến hành khoan thử → carry out.
+V: Từ "conduct" gần nghĩa nhất với → carry out (tiến hành).
+@183
+Q: What can be concluded about the Red Hills Business District?
+O: It is located near a university campus. | It hosts an arts festival every July. | It includes the Oak Street Apartments. | It is home to the offices of the Daily Gazette.
+E: Khoan "adjacent to the Red Hills Business District" trong khuôn viên trường → khu này gần trường đại học.
+V: Có thể kết luận gì về Khu kinh doanh Red Hills? → Nó nằm gần khuôn viên một trường đại học.
+@184
+Q: Why most likely did the Red Hills Business Association change the dates of its concert series?
+O: To take advantage of a new power source | To accommodate students' schedules | To avoid noise from nearby construction | To prevent a conflict with a similar event
+E: Khoan gây ồn từ 5/6 trong khoảng 2 tuần, 10h–15h các ngày thường → hòa nhạc trưa thứ Năm tháng 6 được dời sang tháng 7 để tránh tiếng ồn. (Câu nối 2 văn bản.)
+V: Vì sao hiệp hội dời lịch hòa nhạc? → Để tránh tiếng ồn từ công trình gần đó.
+@185
+Q: What is mentioned in the press release about the Cultural Center?
+O: It will provide lunch for musicians. | It will have artwork for sale on its property. | It will offer arts-and-crafts workshops. | It will provide the stage for performers.
+E: "local arts-and-crafts vendors will display their work on the lawn of the Cultural Center" → có tác phẩm được bày bán trên khuôn viên.
+V: Thông cáo báo chí nói gì về Trung tâm Văn hóa? → Sẽ có tác phẩm nghệ thuật được bày bán trong khuôn viên.
+
+@SET 186-190
+P: Lawal Home Service: Serving Southern California for over 40 years
+P: Lawal Home Service provides roofing and solar solutions for Southern California residents in Inglewood and the surrounding areas. In addition to roof replacement, we offer a wide array of services, from attic insulation and gutter restoration to fixing leaks and installing solar panels.
+P: Lawal Home Service prides itself on transparent communication and attention to detail. Our project supervisors are always on-site to answer client questions, provide updates, and ensure a safe and clean worksite. To request a free roofing diagnosis, visit www.lawalhomeservice.com or call our booking agent at 310-555-0108.
+P: ---
+P: Lawal Home Service Contact Form
+P: Trust the experts at Lawal Home Service to diagnose your roofing needs promptly and professionally. Please take a few minutes to complete the form with as much detail as possible. Remember, all roofs installed by Lawal have a 25-year warranty.
+P: Name: Drew Gerson · Date: December 12 · E-mail: dgerson95@onyxmail.com · Phone: 310-555-0192 · Address: 820 North Acacia Street, Inglewood, CA 90301
+P: How may we help you? During last week's windstorm, several roof shingles were torn loose and need replacing. I am considering replacing the entire roof as it is over 30 years old, and water has begun to drip through the section over the patio. I would appreciate talking to someone who could tell me my options and provide an estimate.
+P: ---
+P: Neighborhood Reviews: Lawal Home Service ★★★★★
+P: "I was very pleased with the thoroughness of their work."
+P: I left a description of my problem with Lawal Home Service, and one of the company's estimators came to inspect my roof the very next day. After I decided to replace the roof, the Lawal Home Service crew was able to get to work the following week. Diana Perez was on-site for the whole job as promised and answered all my questions. Work was started on December 19, and it was finished on December 20. Once the roofing was finished, the crew did a great job cleaning up. They used two magnetic devices resembling lawnmowers and swept over my entire lawn to find any dropped roofing nails. I had never seen anything like that! I was very pleased with the thoroughness of their work.
+P: — Drew Gerson, Inglewood, CA
+@186
+Q: According to the advertisement, what is one type of work performed by Lawal Home Service?
+O: Planting trees | Repairing gutters | Building home additions | Replacing heating systems
+E: "gutter restoration" = sửa máng xối.
+V: Theo quảng cáo, một loại công việc Lawal làm là gì? → Sửa máng xối.
+@187
+Q: What does Mr. Gerson indicate on the form about his roof?
+O: It has developed a leak. | It was recently replaced. | It was not expensive to install. | It is under warranty for 30 years.
+E: "water has begun to drip through the section over the patio" → mái bị dột.
+V: Ông Gerson cho biết gì về mái nhà trên phiếu? → Mái đã bị dột.
+@188
+Q: When did Lawal Home Service inspect Mr. Gerson's roof?
+O: On December 12 | On December 13 | On December 19 | On December 20
+E: Gửi phiếu ngày 12/12 (form), nhân viên đến kiểm tra "the very next day" (review) → 13/12.
+V: Lawal kiểm tra mái nhà ông Gerson khi nào? → Ngày 13/12.
+@189
+Q: Who most likely is Ms. Perez?
+O: A project supervisor | A roofing estimator | An interior decorator | A booking agent
+E: Quảng cáo: "project supervisors are always on-site to answer client questions"; review: Perez "was on-site for the whole job as promised and answered all my questions" → giám sát dự án.
+V: Bà Perez nhiều khả năng là ai? → Giám sát dự án.
+@190
+Q: According to the review, what surprised Mr. Gerson about the crew from Lawal Home Service?
+O: The price they charged | The warranty they offered | The quality of their materials | The tools they used for a job
+E: Thiết bị nam châm giống máy cắt cỏ để nhặt đinh: "I had never seen anything like that!" → dụng cụ họ dùng.
+V: Theo bài đánh giá, điều gì làm ông Gerson ngạc nhiên? → Dụng cụ họ dùng cho công việc.
+
+@SET 191-195
+P: To: Omar Balaji <obalaji@darbourycompany.com>
+P: From: Juanita Pereira <jpereira@bunbunbooks.com>
+P: Date: May 10 · Subject: Notebook inquiry
+P: Dear Mr. Balaji,
+P: We are expanding our office supply section at Bun Bun Books and would like to offer a selection of blank notebooks with lined pages. We would like your help creating the following cover designs.
+P: • Great Thoughts — Lightbulb, lightning bolt, and star icons — Blue background • World Suitcase — Suitcase with country name travel stickers — Black background • Lavender Bouquet — Large bunch of lavender on tall, pale green stems — Yellow background • Sail Away — Sun setting in the sky above a sailboat on a lake — White background
+P: We need to have notebooks in stock in time for our annual sale starting August 1. After approving the sample covers, when would we need to place our order?
+P: Thank you, Juanita Pereira
+P: ---
+P: To: Juanita Pereira · From: Omar Balaji · Date: May 25 · Subject: Re: Notebook inquiry
+P: Hello, Ms. Pereira,
+P: I have shipped some sample notebook covers for your inspection. Unfortunately, I was not able to include one of the designs for your approval because it needed a late-stage change to the background color. The sticker art did not show up well against the original black background. We are testing a light-beige color, and I will send the updated sample cover to you after it has been approved internally.
+P: I should have the last sample to you by the end of this week. As long as you send your approval of all covers by June 11, we will be able to ship your entire order of bound notebooks before July 20. You will have everything before your sale that begins on August 1. Please contact me if you have any questions.
+P: Best regards, Omar Balaji, Darboury Company
+P: ---
+P: Darboury Company Order Form — Customer: Bun Bun Books · Ship by: July 15 · Shipping method: Standard · Requested delivery date: July 20
+P: N3-GT: Standard-size spiral notebook — Great Thoughts — 200 · N3-WS: Standard-size spiral notebook — World Suitcase — 200 · H3-LB: Small hardbound journal notebook — Lavender Bouquet — 150 · H3-SA: Small hardbound journal notebook — Sail Away — 150 · D1: Large metal display rack (holds standard-size spiral notebooks) — 1
+@191
+Q: What is one service that Darboury Company most likely provides?
+O: Travel booking | Textbook publishing | Flower delivery | Graphic design
+E: Bun Bun Books nhờ Darboury "creating the following cover designs" → thiết kế đồ họa.
+V: Darboury nhiều khả năng cung cấp dịch vụ gì? → Thiết kế đồ họa.
+@192
+Q: What sample was delayed?
+O: Great Thoughts | World Suitcase | Lavender Bouquet | Sail Away
+E: Mẫu bị chậm có hình sticker trên nền đen → World Suitcase (vali dán sticker, nền đen). (Câu nối 2 văn bản.)
+V: Mẫu nào bị chậm? → World Suitcase.
+@193
+Q: When is the deadline for Ms. Pereira to approve samples?
+O: May 25 | June 11 | July 20 | August 1
+E: "As long as you send your approval of all covers by June 11".
+V: Hạn chót để bà Pereira duyệt mẫu là khi nào? → Ngày 11/6.
+@194
+Q: What does the form indicate about the Bun Bun Books order?
+O: It will include a display stand. | It will ship overnight. | It will be paid upon delivery. | It will arrive late.
+E: Phiếu đặt hàng có mục D1 "Large metal display rack" → có kèm giá trưng bày.
+V: Phiếu cho biết gì về đơn hàng? → Đơn hàng có kèm giá trưng bày.
+@195
+Q: What is the background color on the cover of item N3-GT?
+O: Blue | Black | Yellow | White
+E: N3-GT = Great Thoughts (phiếu đặt hàng); email đầu: Great Thoughts nền xanh dương (Blue).
+V: Bìa của mã hàng N3-GT có nền màu gì? → Xanh dương.
+
+@SET 196-200
+P: To: Managers · From: Charlotte Black · Date: August 16 · Subject: Employee of the month
+P: Dear Managers,
+P: It is time to vote for the Wilson Autos Employee of the Month for September. Here are the nominees.
+P: Erica Boyd has been with us for only a few months but has already shown great promise and is eager to learn new things.
+P: Lauren Almahdi is very proactive. If something needs to be done, she will point it out to a manager and volunteer to take care of it herself.
+P: Nick Salehi found a glitch in our computer system and stopped us from incorrectly ordering unnecessary inventory (thus saving us money).
+P: Max Rhodes has been especially helpful with training new hires. He is calm and patient and explains our procedures well.
+P: Please respond to this e-mail by Friday with your vote. The winner must receive at least three votes. The winner will be posted at our front desk and on our Web site next Monday.
+P: Charlotte Black, General Manager, Wilson Autos
+P: ---
+P: www.westchesterreviews.com — Wilson Autos (Westchester) ★★★★★
+P: My wife and I just bought a new Excelera truck at the Wilson Autos Westchester location with the help of Erica Boyd. Even though she was new, she was very knowledgeable about all the trucks on the lot that we wanted to test drive. The few questions she was unable to answer were quickly addressed by her mentor, Max. We were very pleased with the customer service and even more delighted when the general manager agreed to sell us the Excelera for the same price that a competing dealership was advertising. I highly recommend Wilson Autos if you are in the market for a new vehicle!
+P: —Henry Riggs, August 22
+P: ---
+P: The employee of the month for September is ERICA BOYD!
+P: In her three months at Wilson Autos, Erica has picked up new skills quickly and is always trying to learn more. She has become very knowledgeable about our inventory and is able to share her knowledge with customers to complete sales. She has also been instrumental in encouraging satisfied customers to post comments on our social media pages. We received more great reviews in the past month than we did in the four previous months combined!
+P: Erica has received a $50 gift card to Alonzo's Restaurant as a thank-you for her excellent work. Congratulations, Erica!
+@196
+Q: What is the purpose of the e-mail?
+O: To share a list of job candidates | To ask for opinions from managers | To summarize a managers' meeting | To nominate a manager for an award
+E: "It is time to vote ... Please respond to this e-mail by Friday with your vote" → xin ý kiến (bầu chọn) của các quản lý.
+V: Mục đích của email là gì? → Xin ý kiến của các quản lý.
+@197
+Q: According to the e-mail, who identified a technical problem?
+O: Mr. Salehi | Ms. Almahdi | Mr. Rhodes | Ms. Black
+E: "Nick Salehi found a glitch in our computer system".
+V: Theo email, ai phát hiện ra lỗi kỹ thuật? → Ông Salehi.
+@198
+Q: What can be concluded about Mr. Riggs?
+O: His previous vehicle was an Excelera. | He is a neighbor of Ms. Boyd's. | He has purchased a vehicle from Wilson Autos in the past. | He negotiated with Ms. Black for a lower price.
+E: Review: "the general manager agreed to sell us the Excelera for the same price..."; email: Charlotte Black là General Manager → ông đã thương lượng giá với bà Black. (Câu nối 2 văn bản.)
+V: Có thể kết luận gì về ông Riggs? → Ông đã thương lượng với bà Black để có giá thấp hơn.
+@199
+Q: What is indicated in the notice about Ms. Boyd?
+O: She eats regularly at Alonzo's Restaurant. | She manages social media sites for Wilson Autos. | She is responsible for an increase in customer feedback. | She recently completed a sales training course.
+E: "instrumental in encouraging satisfied customers to post comments ... more great reviews in the past month" → cô góp phần làm tăng phản hồi của khách.
+V: Thông báo cho biết gì về cô Boyd? → Cô là người giúp tăng lượng phản hồi của khách hàng.
+@200
+Q: What is most likely true about Ms. Boyd?
+O: She received votes from at least three managers. | She was the top salesperson in August. | She has years of experience in the auto industry. | She was hired by Wilson Autos in April.
+E: Email: "The winner must receive at least three votes"; thông báo: Boyd thắng → cô nhận ít nhất 3 phiếu. (D) sai: 3 tháng tính đến tháng 8–9 là khoảng tháng 5–6.
+V: Điều gì nhiều khả năng đúng về cô Boyd? → Cô nhận được phiếu bầu từ ít nhất ba quản lý.
