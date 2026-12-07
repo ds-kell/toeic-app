@@ -13,6 +13,7 @@ App học TOEIC miễn phí cho **iPhone/iPad và Android**. Chạy offline hoà
 
 - **Từ vựng:** 753 từ TOEIC, 54 chủ đề (138 từ lấy từ đề thật 2026, kèm câu ví dụ trong đề). Flashcard lật 3D, ôn lặp lại ngắt quãng (SM-2 như Anki), 4 kiểu luyện: chọn nghĩa, chọn từ, nghe chọn từ, gõ chính tả.
 - **Ngữ pháp Part 5:** 12 chủ điểm, 554 câu (430 câu trích từ đề thật ETS 2026, Bộ đề TOEIC 2026 và Ms Hoa), giải thích và bản dịch tiếng Việt, chạm vào từ bất kỳ để tra nghĩa. Ôn lại câu sai, **thi thử 30 câu / 15 phút**, phân tích kết quả theo chủ điểm.
+- **Đọc hiểu Part 6 / Part 7:** 264 bài đọc, 970 câu từ đề thật (ETS 2026 Test 1–10, Bộ đề TOEIC 2026 Test 1–3, Ms Hoa): Part 6 có 56 bài / 220 câu, Part 7 có 208 bài / 750 câu, gồm bài đơn, bài kép và bài ba văn bản. Mỗi câu có giải thích và bản dịch tiếng Việt, chạm vào từ trong bài để tra nghĩa.
 - **Từ điển Anh – Việt offline:** hơn 106.000 mục, tra 2 chiều, lưu từ vào "Sổ tay" để ôn.
 - **Động lực học:** XP, level, streak, mục tiêu ngày, heatmap 12 tuần, 12 huy hiệu.
 - **Nhắc học hằng ngày:** thông báo local, không cần server.
@@ -183,6 +184,7 @@ scripts/                 Build Android/iOS, đặt version, sinh dữ liệu + i
 | `assets/dict.db` | [english-vietnamese-dictionary](https://github.com/skypediacode/english-vietnamese-dictionary), CC BY-SA 4.0 | `node scripts/build-dict.mjs <db>`, rồi tăng `DICT_DB_NAME` trong `src/lib/dictionary.ts` |
 | `src/data/grammar.ts`, `grammar-vi.json` | Tự soạn | Thêm câu vào `questions` hoặc `EXTRA` |
 | `src/data/exam-part5.json`, `exam-vocab.json` | Trích từ đề ETS 2026, Bộ đề TOEIC 2026 và Ms Hoa TOEIC (đề gốc để ở `docs/`, không commit): **chỉ dùng cá nhân** | Sửa `scripts/exam/*.txt`, rồi `node scripts/build-exam.mjs` |
+| `src/data/reading.json` | Bài đọc Part 6/7 trích từ cùng các đề trên: **chỉ dùng cá nhân** | Sửa `scripts/reading/*.txt` (định dạng ghi ở đầu `scripts/build-reading.mjs`), rồi `node scripts/build-reading.mjs` |
 | `assets/images/*` | Tự vẽ (SVG) | `node scripts/make-icons.mjs <thư-mục-có-@resvg/resvg-js>` |
 
 ## License
