@@ -1,0 +1,503 @@
+#SOURCE ETS 2026 · Test 9
+#KEY BDACDBABCDADDCAADADBCDBDABBDCBACDCBCDCABCABCDDDABCCADCBBACDBCDCABACACB
+
+@SET 131-134
+P: Retro Crafters focuses on furniture designs from the 1950s through the 1970s. Our products are crafted to highlight the beauty of natural [131]. To us, small knots, tiny nicks, and color variations are not imperfections. [132] Our latest collection features a wall-mounted oak shelving system with narrow rails. The rails can support shelves, cabinets, drawers, and even a desktop to create a customizable system. [133], the wall-mounted design frees up floor space. Our products are carried by furniture [134] in many urban centers around the country. Furniture stores interested in offering our products should contact Nya Fernaut, sales director.
+@131
+O: textiles | wood | environment | light
+E: "small knots" (mắt gỗ), kệ gỗ sồi → vẻ đẹp của gỗ tự nhiên.
+V: Sản phẩm được chế tác để làm nổi bật vẻ đẹp của gỗ tự nhiên.
+@132
+O: They can easily be covered by paint. | They are the result of poor maintenance. | They can reduce the value of an item. | They are what makes each piece unique.
+E: Không phải khuyết điểm → chính chúng làm mỗi món đồ là độc nhất.
+V: Chúng chính là điều làm nên sự độc đáo của mỗi món đồ.
+@133
+O: Moreover | Nevertheless | On the contrary | Regardless
+E: Thêm một ưu điểm nữa (tiết kiệm diện tích sàn) → Moreover.
+V: Hơn nữa, thiết kế gắn tường giúp giải phóng diện tích sàn.
+@134
+O: retail | retailing | retailers | retailed
+E: "furniture retailers" = các nhà bán lẻ đồ nội thất (danh từ số nhiều chỉ người/công ty).
+V: Sản phẩm của chúng tôi được các nhà bán lẻ nội thất ở nhiều đô thị phân phối.
+
+@SET 135-138
+P: Caring for Your Rice Cooker
+P: Before cleaning your rice cooker, detach the power cord from the electrical outlet. Make sure all [135] are completely cooled down. Next, remove the detachable pot and hand-wash it in warm, soapy water, along with the lid and rice paddle. Note that the pot is not dishwasher safe. Note also that its nonstick surface [136] damaged by abrasive cleaners. Rather than scrape off any tough residue, soak the pot in warm, soapy water for ten minutes. [137] The exterior of the rice cooker should never be submerged in water. [138], gently wipe it down with a damp cloth.
+@135
+O: vehicles | appliances | ingredients | components
+E: Các bộ phận của nồi cơm (nồi, nắp...) phải nguội hẳn → components.
+V: Đảm bảo tất cả các bộ phận đã nguội hoàn toàn.
+@136
+O: was | can be | is being | has been
+E: Cảnh báo khả năng: bề mặt chống dính "có thể bị" hỏng → can be.
+V: Lưu ý bề mặt chống dính có thể bị hỏng bởi chất tẩy rửa có hạt mài.
+@137
+O: Then, use a soft brush or sponge to finish cleaning. | Cleaning utensils must be purchased separately. | Finally, place the cooker back in its box. | A light will go on when the rice is cooked.
+E: Sau khi ngâm 10 phút → bước tiếp: dùng bàn chải mềm/miếng bọt biển làm sạch.
+V: Sau đó, dùng bàn chải mềm hoặc miếng bọt biển để làm sạch nốt.
+@138
+O: If not | Instead | Meanwhile | In that case
+E: Không được ngâm nước → "thay vào đó" lau bằng khăn ẩm.
+V: Thay vào đó, hãy lau nhẹ bằng khăn ẩm.
+
+@SET 139-142
+P: To: Britta Gehring <bgehring@gehringaccounting.com> · From: Mikel Zubiondo <mikel@zubiondodesign.com> · Date: December 12 · Subject: Logo sketches · Attachment: Gehring_sketches
+P: Dear Ms. Gehring,
+P: Thank you for entrusting me with the design of the logo for your business. I took [139] notes during our meeting last week, and I feel that I understand the business values you want the logo to convey. I have attached five sketches for you. [140] represents your business in a slightly different way. Two have a classic, timeless look, while the others are minimalist and modern. [141]
+P: Once you review the sketches, let me know which you like and what changes I should make, if any. I look forward to [142] the design with you.
+P: Best regards, Mikel Zubiondo, Zubiondo Design
+@139
+O: extents | extending | extensive | extensively
+E: Trước danh từ "notes" cần tính từ → extensive notes (ghi chép kỹ lưỡng).
+V: Tôi đã ghi chép kỹ lưỡng trong buổi gặp tuần trước.
+@140
+O: Someone | Mine | Theirs | Each
+E: "Each (of the sketches) represents..." — động từ số ít, mỗi bản phác thảo.
+V: Mỗi bản phác thảo thể hiện doanh nghiệp của bà theo một cách hơi khác.
+@141
+O: Nonetheless, they all give an impression of trustworthiness and precision. | Those companies have logos that are very memorable. | Even so, designing a logo can be a costly process. | I recommend using fewer colors than were initially requested.
+E: Dù khác phong cách (cổ điển/tối giản), "tuy vậy" tất cả đều toát lên sự tin cậy, chính xác.
+V: Tuy vậy, tất cả đều tạo ấn tượng đáng tin cậy và chính xác.
+@142
+O: researching | publicizing | demonstrating | finalizing
+E: Sau khi khách chọn và góp ý → hoàn thiện thiết kế cùng nhau.
+V: Tôi mong được cùng bà hoàn thiện thiết kế.
+
+@SET 143-146
+P: LONDON (2 June)—Locke and Jeeves, the owner of Fernsby Shoes and Athletic Footwear, announced today the acquisition of Shipley Designs for an [143] amount. The [144] comes as no surprise to shoe industry insiders, who have speculated for some time about Shipley's financial challenges. Five of the six Shipley stores will be part of the Locke and Jeeves deal, including the flagship store here in London. [145]
+P: Locke and Jeeves CEO Zachary Thayne has expressed enthusiasm about the deal. "Shipley is an iconic design house that [146] much to the Locke and Jeeves portfolio in the area of reliably traditional footwear," said Mr. Thayne.
+@143
+O: external | arbitrary | indivisible | undisclosed
+E: "an undisclosed amount" = một khoản tiền không được tiết lộ (cụm cố định trong tin M&A).
+V: Locke and Jeeves công bố mua lại Shipley Designs với số tiền không tiết lộ.
+@144
+O: trade | closure | purchase | appointment
+E: Việc mua lại (acquisition) → The purchase.
+V: Thương vụ mua lại không gây bất ngờ cho giới trong ngành.
+@145
+O: The fate of the shop in Leeds is still unknown. | Shipley Designs was founded almost 90 years ago. | Customers can now take advantage of a great deal. | All London locations are open seven days a week.
+E: 5/6 cửa hàng thuộc thương vụ → cửa hàng còn lại (Leeds) chưa rõ số phận.
+V: Số phận của cửa hàng ở Leeds vẫn chưa rõ.
+@146
+O: will be adding | had been adding | must have added | would have added
+E: Thương vụ vừa công bố → Shipley "sẽ bổ sung" nhiều cho danh mục → tương lai.
+V: Shipley là nhà thiết kế mang tính biểu tượng sẽ bổ sung nhiều cho danh mục của Locke and Jeeves.
+
+@SET 147-148
+P: Russet Capital
+P: Join your colleagues for pastries and coffee to welcome Ms. Misun Lee as Chief Financial Officer
+P: Tuesday, September 5 · 3:00 P.M.–4:00 P.M. · Conference Room 2100 · Hosted by the President's Office
+@147
+Q: What is the purpose of the event?
+O: To interview candidates for a management position | To celebrate the retirement of an employee | To allow conference participants to network with one another | To introduce a new company executive to employees
+E: "to welcome Ms. Misun Lee as Chief Financial Officer" → giới thiệu lãnh đạo mới.
+V: Mục đích sự kiện? → Giới thiệu giám đốc mới với nhân viên.
+@148
+Q: According to the invitation, what will happen at the event?
+O: Refreshments will be served. | The president will give a speech. | Financial reports will be distributed. | The chief financial officer will receive an award.
+E: "pastries and coffee" → có đồ ăn nhẹ.
+V: Điều gì sẽ diễn ra? → Có phục vụ đồ ăn nhẹ.
+
+@SET 149-150
+P: To: Michael Hong <mhong73@mailcrate.co.uk> · From: Customer Support <support@toppmanagement.co.uk> · Date: 20 June · Subject: Your account access · Attachment: Topp Management User Guidelines
+P: Dear Mr. Hong:
+P: It appears you have not logged in to your Topp Management online app recently. After six months of inactivity, user accounts are automatically closed. To avoid account deactivation on 20 July, simply sign in to the app before that date. If you have forgotten your password or are having difficulty accessing your account, please see the attached Topp Management User Guidelines.
+P: Thousands use our award-winning Topp Management app for managing their project workflows. We trust you will continue as a valued user. Feel free to contact our customer support team if there is any way we can serve you.
+P: Sincerely, The Topp Management Support Team
+@149
+Q: What is most likely true about Mr. Hong's account?
+O: It requires a new password. | It was created on June 20. | It was updated by a colleague of his. | It has not been used in a few months.
+E: Không đăng nhập gần đây, sắp đủ 6 tháng → không dùng vài tháng.
+V: Điều gì nhiều khả năng đúng về tài khoản? → Đã vài tháng không được dùng.
+@150
+Q: What must Mr. Hong do to maintain access to his account?
+O: Reply to the e-mail | Sign in before July 20 | Renew his annual membership | Speak with a customer service agent
+E: "simply sign in to the app before that date" (20 July).
+V: Ông Hong phải làm gì? → Đăng nhập trước 20/7.
+
+@SET 151-152
+P: John Dakers [9:30 A.M.]: Hello. I have a furnace service appointment scheduled this morning. Is a technician on the way to my house yet?
+P: HVAC Customer Service [9:31 A.M.]: Let me check.
+P: HVAC Customer Service [9:32 A.M.]: Our system shows that someone will be there today between 3:00 P.M. and 5:00 P.M.
+P: John Dakers [9:33 A.M.]: My notes say 9:00 to 11:00 A.M. today. I took time off from work.
+P: HVAC Customer Service [9:34 A.M.]: I am sorry for any miscommunication. A technician will be there later today.
+P: John Dakers [9:36 A.M.]: But I need to get to the office soon.
+P: HVAC Customer Service [9:37 A.M.]: Our apologies, Mr. Dakers. I will see if we can make some schedule changes.
+P: HVAC Customer Service [9:42 A.M.]: Good news. I reached your technician. She is finishing a job now and can be there within the hour.
+P: John Dakers [9:43 A.M.]: Thank you very much. I appreciate it.
+@151
+Q: Why does Mr. Dakers contact HVAC Customer Service?
+O: To express displeasure over the quality of work | To confirm that he will be available to work | To ensure that a service will be provided as planned | To cancel a service he no longer needs
+E: Hỏi thợ đã đến chưa theo lịch hẹn sáng nay → đảm bảo dịch vụ diễn ra như kế hoạch.
+V: Vì sao ông Dakers liên hệ? → Để chắc dịch vụ được thực hiện như dự kiến.
+@152
+Q: At 9:36 A.M., what does Mr. Dakers most likely mean when he writes, "But I need to get to the office soon"?
+O: He has a question for his supervisor. | He lives far away from his office. | A technician should go to Mr. Dakers' workplace. | An afternoon appointment is unacceptable.
+E: Phản hồi việc thợ đến buổi chiều → ông không thể chờ đến chiều.
+V: Ông Dakers muốn nói gì? → Lịch hẹn buổi chiều là không chấp nhận được.
+
+@SET 153-155
+P: MEMO — To: All employees · From: Loretta Hirano, Human Resources Director · Date: Friday, April 7, 9:03 A.M. · Subject: Summer work arrangements
+P: Dear colleagues,
+P: As you know, the period from June 1 through August 31 is ordinarily our busiest time. This summer promises to be even busier than usual, as business has increased by 15% since this time last year.
+P: Management is also well aware that summer is the time when many of our employees like to take time off from work. Still, we must have sufficient staff on hand to deliver service of the highest quality, a policy for which Bellerson Financial is highly regarded by its customers.
+P: Therefore, if you are planning to take a vacation between June 1 and August 31, kindly submit your request by Friday, April 28. You will receive a response as soon as possible but no later than Monday, May 8.
+P: Thank you for your assistance.
+@153
+Q: The word "ordinarily" in paragraph 1, line 1, is closest in meaning to
+O: dully | typically | acceptably | minimally
+E: "ordinarily our busiest time" = thường là thời gian bận nhất.
+V: "ordinarily" gần nghĩa nhất với → typically (thường lệ).
+@154
+Q: What is indicated about Bellerson Financial?
+O: It recently promoted Ms. Hirano to Human Resources Director. | It experienced some financial difficulties in recent months. | It offers extended service hours between June and August. | It has built a reputation among customers for its excellent service.
+E: "service of the highest quality, a policy for which Bellerson Financial is highly regarded by its customers".
+V: Điều gì được nêu về Bellerson? → Có uy tín với khách hàng nhờ dịch vụ xuất sắc.
+@155
+Q: What is the deadline for requesting vacation time?
+O: April 28 | May 8 | June 1 | August 31
+E: "submit your request by Friday, April 28".
+V: Hạn chót xin nghỉ phép? → 28/4.
+
+@SET 156-158
+P: Teleteknic Unveils New Phone Models
+P: SYDNEY (21 March)—Electronics giant Teleteknic announced that it is launching three new models of its popular smartphone: the Strato, the Alto, and the Cirro. In terms of physical dimensions and data storage, the Strato is the smallest model, the Alto is in the middle, and the Cirro is the largest. The Cirro model also includes an electronic stylus for writing or drawing on the screen.
+P: Most of the changes from Teleteknic's previous phone models are minor. However, users will be impressed by a significant improvement to the camera. All new models include an upgraded camera with advanced zoom features and automatic focus. It also allows users to take better photos in lower light conditions. Another advancement is in the batteries: the latest phones have a longer battery life and charge faster.
+P: Consumers can get a glimpse of the phones in a promotional video posted on the company's Web site at www.teleteknic.com.au, or they can see the models in person at next month's technical trade show. Preorders are now being accepted at Teleteknic's online shop. The new phones are expected to be on store shelves in November.
+@156
+Q: How does the Cirro model differ from the other new phone models?
+O: It took the longest time to develop. | It comes with an additional tool. | It includes expandable memory. | It has a screen on the front and the back.
+E: "The Cirro model also includes an electronic stylus" → thêm một công cụ.
+V: Cirro khác các mẫu khác thế nào? → Đi kèm một công cụ bổ sung.
+@157
+Q: What feature of the phones has had the greatest improvement?
+O: The operating system | The camera | The screen | The speaker
+E: "a significant improvement to the camera".
+V: Tính năng nào cải tiến nhiều nhất? → Camera.
+@158
+Q: Where can customers currently order the new phones?
+O: In electronics shops | In department stores | At technical trade shows | At the company's online shop
+E: "Preorders are now being accepted at Teleteknic's online shop."
+V: Hiện khách có thể đặt mua ở đâu? → Cửa hàng trực tuyến của công ty.
+
+@SET 159-160
+P: Tottenton Community Online Message Board > General
+P: Posted by Thalia Finley on Thursday, 14 September, at 11:41 A.M.:
+P: I am a documentary filmmaker working to tell the story of how Tottenton evolved from a decaying industrial town into a hub for environmentally responsible building initiatives and sustainable architectural design. I am seeking Tottenton residents at least 50 years of age who lived here during the period of transition and can tell me what it was like. If you are interested in participating, please call me at 020 7946 0532. I'll then send you a personal release form to fill out, and we can arrange to meet for a 30- to 45-minute interview.
+@159
+Q: What is Ms. Finley's film project about?
+O: The life of a public figure | The restoration of a historic landmark | A town's transformation over a period of time | A manufacturing company's innovative policies
+E: "how Tottenton evolved from a decaying industrial town into a hub..." → sự chuyển mình của thị trấn.
+V: Phim của bà Finley nói về gì? → Sự thay đổi của một thị trấn qua thời gian.
+@160
+Q: What does Ms. Finley want people to do?
+O: Attend a film screening | Share their memories | Provide constructive criticism | Avoid entering an area during filming
+E: Tìm cư dân từng sống thời kỳ chuyển đổi để kể "what it was like" → chia sẻ ký ức.
+V: Bà Finley muốn mọi người làm gì? → Chia sẻ ký ức của họ.
+
+@SET 161-164
+P: Personal Statements
+P: Personal statements are brief pieces of writing that showcase a job applicant's most notable talents, accomplishments, and qualities. Personal statements are evaluated both for the facts and details they offer and for the way the writer conveys this information. [1] Therefore, when you are composing a personal statement, it is important to be thoughtful about issues such as word choice and tone.
+P: Though there is no set length for personal statements, employers sometimes offer guidelines. [2] If the employer does not provide a word count, aim for between 300 and 500 words. One page is generally considered the maximum length.
+P: When crafting a personal statement, provide concrete examples of times when you had to rely on your unique qualities. This can be an effective way of demonstrating to a prospective employer your ability to overcome challenges. It is also a good idea to give examples of how you work with or learn from others. [3]
+P: Do not forget to mention the specific job you are applying for and explain why you would be a good fit. Your final paragraph is an ideal place for this information, as you can create a separate version of this paragraph for each position you apply for. Finally, ensure that you have carefully proofread your statement before submitting it. [4]
+@161
+Q: For whom are the instructions most likely intended?
+O: Job applicants | Management team members | Professional writers | Human resources staff
+E: Hướng dẫn viết bài tự giới thiệu khi ứng tuyển → người xin việc.
+V: Hướng dẫn dành cho ai? → Người xin việc.
+@162
+Q: What is NOT mentioned as something to be considered when writing a personal statement?
+O: The total number of words | The quality of the writing | Details about the writer's education | Examples of past challenges
+E: Có nhắc số từ, cách viết (word choice, tone), ví dụ vượt khó; không nhắc học vấn.
+V: Điều gì KHÔNG được nhắc? → Chi tiết về học vấn.
+@163
+Q: What can be concluded about the final paragraph of a personal statement?
+O: It is the ideal place for a summary of facts and details. | It is the only paragraph that does not need careful proofreading. | It should appear on the second page. | It should be easily customizable.
+E: "create a separate version of this paragraph for each position" → dễ tùy chỉnh.
+V: Có thể kết luận gì về đoạn cuối? → Nên dễ tùy chỉnh.
+@164
+Q: In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "You might explain, for instance, how a person you respect had a positive impact on your life."
+O: [1] | [2] | [3] | [4]
+E: Ví dụ cho "how you work with or learn from others" ngay trước [3].
+V: Câu "Ví dụ, bạn có thể kể một người bạn kính trọng đã ảnh hưởng tích cực đến bạn" → vị trí [3].
+
+@SET 165-168
+P: Ji-Min Jeon (8:04 A.M.): Karl, I am on-site at the Crosley Bridge now.
+P: Karl Scholz (8:06 A.M.): What do you think?
+P: Ji-Min Jeon (8:08 A.M.): It definitely needs routine maintenance, and we may have to plan some additional work.
+P: Karl Scholz (8:09 A.M.): Is it something our crews can do, or do we need to contract it out?
+P: Ji-Min Jeon (8:13 A.M.): Not sure yet. I still need to take pictures and finish the routine inspection. Nothing appears to be critical, but given its age, I expect some preventive work may be required. In any case, I suggest you consider moving up the date of the next in-depth inspection.
+P: Ana Vega (8:14 A.M.): Hi, Ji-Min. Would it be possible for you to be back here for a 12:30 lunch meeting? I know it's short notice, but I have some questions about the Ninth Street Bridge inspection I'm conducting this afternoon. Your previous in-depth report that led to the repair work on that bridge was excellent.
+P: Karl Scholz (8:15 A.M.): Ji-Min, I know I asked you to go to Lentox County to check out another bridge, but you can do that later this afternoon.
+P: Ji-Min Jeon (8:18 A.M.): Thank you, Ana. I'll be there by 12:30, after I finish up here.
+P: Ana Vega (8:19 A.M.): Perfect.
+@165
+Q: What is the main purpose of the text-message chain?
+O: To determine an employee's current availability | To provide an update about a bridge | To discuss whether an outside contractor is needed | To thank a coworker for an in-depth report
+E: Phần lớn cuộc trao đổi: Jeon báo cáo tình trạng cầu Crosley.
+V: Mục đích chính của chuỗi tin nhắn? → Cập nhật tình hình một cây cầu.
+@166
+Q: Where is Ms. Jeon at the time of the text-message chain?
+O: At a cafeteria | At her office | At the Crosley Bridge | At a site in Lentox County
+E: "I am on-site at the Crosley Bridge now."
+V: Bà Jeon đang ở đâu? → Tại cầu Crosley.
+@167
+Q: What can be concluded about Mr. Scholz?
+O: He is Ms. Vega's assistant. | He plans to have lunch with Ms. Vega. | He recently hired Ms. Jeon. | He directs Ms. Jeon's work.
+E: "I asked you to go to Lentox County... you can do that later" → ông giao và điều phối việc của Jeon.
+V: Có thể kết luận gì về ông Scholz? → Ông chỉ đạo công việc của bà Jeon.
+@168
+Q: At 8:18 A.M., what does Ms. Jeon most likely mean when she writes, "I'll be there by 12:30"?
+O: She is leaving a site now. | She has to inspect another bridge. | She intends to be at a meeting. | She will arrive after her lunch break.
+E: Trả lời lời mời họp ăn trưa 12:30 của Ana → bà sẽ dự cuộc họp.
+V: "Tôi sẽ có mặt lúc 12:30" nghĩa là gì? → Bà sẽ tham dự cuộc họp.
+
+@SET 169-171
+P: To: John Fukiyama <john.fukiyama6775@xmail.ca> · From: Stephanie Acro <sacro@salvadorfashionassociates.ca> · Date: 18 November · Subject: Search committee · Attachment: Confidentiality Agreement
+P: Dear Mr. Fukiyama:
+P: I am writing to gauge your interest in becoming a part of a search committee for the newly vacated Senior Director of Graphic Design position here at Salvador Fashion Associates. As you may have heard, Jake Harris left our company last month to start his own business, leaving us without anyone to head our Graphic Design department. As someone who held this role prior to your retirement four years ago, you know exactly what knowledge and skills are needed for this position, making you an ideal candidate for our search committee. Sheila Mendez, our Executive Director of Marketing, and I will also be part of the committee conducting this search.
+P: If you agree to be a part of the committee, please sign and return the attached confidentiality agreement. At that point, I will send you the applications with their respective résumés and a timeline for the hiring process. For your time and effort, we will compensate you at the standard rate for external consultants. Please let me know your answer as soon as possible. It would be great to work with you again.
+P: Best regards, Stephanie Acro, Director of Human Resources
+@169
+Q: What is the purpose of the e-mail?
+O: To present a consulting opportunity | To schedule a departmental meeting | To announce an upcoming job opening | To welcome a recently hired employee
+E: Mời tham gia hội đồng tuyển dụng, trả phí như chuyên gia tư vấn bên ngoài.
+V: Mục đích e-mail? → Đưa ra một cơ hội làm tư vấn.
+@170
+Q: What is indicated about Mr. Fukiyama?
+O: He meets regularly with Ms. Acro. | He used to be a senior executive. | He operates his own fashion business. | He often serves on search committees.
+E: Ông từng giữ vị trí Senior Director of Graphic Design trước khi nghỉ hưu.
+V: Điều gì được nêu về ông Fukiyama? → Ông từng là lãnh đạo cấp cao.
+@171
+Q: What does Ms. Acro offer to send to Mr. Fukiyama?
+O: A payment schedule | A list of required skills | A collection of résumés | A revised meeting agenda
+E: "I will send you the applications with their respective résumés".
+V: Bà Acro sẽ gửi gì? → Bộ hồ sơ lý lịch ứng viên.
+
+@SET 172-175
+P: Local Museum Goes Interactive
+P: DERRY (April 7)—The Regional History Museum (RHM) has upgraded many of its exhibits to include interactive technologies. The enhanced exhibitions opened on Monday, one week before the scheduled completion date. The museum remained open during the installation, although some offerings were unavailable during the process of upgrading. [1] The enhancements were funded by Arnsby Metal Manufacturing, a major industrial firm in the area.
+P: [2] According to RHM director Ann Wert, interactive technology allows exhibits to present information and engage users through various audio and visual media. "Visitors can now learn the region's history in an immersive way," said Ms. Wert. The director's persistent efforts helped to determine the priorities for the project. [3] "Every week in the museum lobby, I interview patrons and record their opinions," said Ms. Wert. "The changes reflect their wishes and ideas."
+P: The improved RHM exhibits also give the user control over the experience. [4] A touchscreen allows visitors to communicate electronically with an exhibit's unique database and target their interests. The museum now features 26 interactive exhibits that play audio narratives and informative videos.
+P: Ms. Wert suggests that guests stroll around the city's adjoining heritage district and admire its vintage architecture after they visit the museum. Guide maps of the district are available in the museum's lobby.
+@172
+Q: What is indicated in the article about the upgrades to exhibits?
+O: They were completed ahead of schedule. | They were designed by Arnsby Metal Manufacturing. | They were demonstrated at a press conference. | They led to an increase in ticket prices.
+E: "opened on Monday, one week before the scheduled completion date" → xong trước hạn.
+V: Bài báo nói gì về việc nâng cấp? → Hoàn thành trước kế hoạch.
+@173
+Q: What is suggested about Ms. Wert?
+O: She was recently named museum director. | She meets with museum visitors in person. | She designed some of the museum's original displays. | She previously worked for a technology company.
+E: "Every week in the museum lobby, I interview patrons" → gặp trực tiếp khách tham quan.
+V: Điều gì được ngụ ý về bà Wert? → Bà gặp trực tiếp khách tham quan.
+@174
+Q: What does Ms. Wert encourage museum visitors to do?
+O: Purchase items in the gift shop | Sign up for a museum membership | Visit a nearby historic neighborhood | Post photos of their visit on social media
+E: Gợi ý dạo quanh "adjoining heritage district" → khu phố lịch sử gần đó.
+V: Bà Wert khuyến khích khách làm gì? → Thăm khu phố lịch sử gần đó.
+@175
+Q: In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "Visitors will now be able to choose topics they want to learn more about."
+O: [1] | [2] | [3] | [4]
+E: Giải thích "give the user control over the experience" và dẫn vào câu màn hình cảm ứng "target their interests" → [4].
+V: Câu "Khách giờ có thể chọn chủ đề muốn tìm hiểu thêm" → vị trí [4].
+
+@SET 176-180
+P: Sixth Annual Arts and Crafts Festival — Somerville Park, Broad Avenue, Springdale (Vendor — Booth — Description)
+P: Great Woods Crafts — 101 — Elegant salad bowls, serving utensils, cutting boards, and related items lovingly carved from salvaged, purified wood
+P: Folding Designs — 102 — Stunning paper art items, such as jewelry, greeting cards, bookmarks, and wall hangings
+P: Fairy Dust Pottery — 103 — Whimsical but functional ceramic mugs, bowls, plates, and water pitchers
+P: Franny's Sensational Scents — 104 — Natural, organic soaps in different colors, scents, and textures, all infused with herbs and flowers harvested from our own garden
+P: Charmed Glass — 105 — Unique handmade earrings, necklaces, pins, and other wearable art created from glass
+P: ---
+P: To: cho@mailcurrent.com · From: k.mcfarlan@magentamail.com · Date: July 14 · Subject: Question for you · Attachment: Photo
+P: Hello, Mr. Cho,
+P: It was a pleasure to speak with you at last month's crafts festival in Somerville Park. Anytime I wear the beautiful pendant you sold me, admirers are stunned when I tell them it is an artistically folded page from a book.
+P: Unfortunately, a piece of the item has broken, and I do not have the tools to repair it. When you gave me your business card, you told me to contact you if I had any problems. I have attached a photo of the item to this e-mail. I work in Springdale, just 3 kilometers north of Somerville Park, on the same street where the festival took place, in fact. I could bring the item to you if you live in the area, or I could mail it to you. Please let me know how to proceed in having the item repaired.
+P: Warm regards, Kelly McFarlan
+@176
+Q: What do the vendors in booths 101 and 103 have in common?
+O: They use recycled materials exclusively. | They have retail stores in Springdale. | They make wall hangings. | They sell items for the kitchen.
+E: 101: bát salad, thớt; 103: cốc, bát, đĩa, bình nước → đồ dùng nhà bếp.
+V: Gian 101 và 103 có điểm chung gì? → Đều bán đồ dùng nhà bếp.
+@177
+Q: What is mentioned about Franny's Sensational Scents?
+O: It sells scented candles. | It has a booth at the craft festival every year. | Its items are also sold online. | Its items contain parts of plants.
+E: Xà phòng "infused with herbs and flowers" → có thành phần thực vật.
+V: Điều gì được nêu về Franny's? → Sản phẩm có chứa thành phần từ cây cỏ.
+@178
+Q: Why did Ms. McFarlan e-mail Mr. Cho?
+O: To follow up on an offered service | To place an order | To outline a marketing strategy | To propose a partnership
+E: Ông Cho từng dặn liên hệ nếu có vấn đề → bà nhờ sửa món đồ = theo dõi dịch vụ đã được đề nghị.
+V: Vì sao bà McFarlan e-mail ông Cho? → Để nhờ đến dịch vụ ông đã đề nghị.
+@179
+Q: Where did Ms. McFarlan most likely purchase an item at the festival?
+O: At booth 101 | At booth 102 | At booth 104 | At booth 105
+E: Mặt dây chuyền làm từ trang sách gấp → đồ trang sức giấy của Folding Designs (102).
+V: Bà mua món đồ ở đâu? → Gian 102.
+@180
+Q: What is suggested about Ms. McFarlan's workplace?
+O: It is an arts and crafts studio. | It is near Mr. Cho's home. | It is on Broad Avenue. | It is a publishing company.
+E: Làm việc "on the same street where the festival took place" → Broad Avenue (bảng).
+V: Nơi làm việc của bà McFarlan? → Nằm trên đại lộ Broad.
+
+@SET 181-185
+P: https://www.superracleaning.com/specialservices — Superra Cleaning—Special Services
+P: Superra Cleaning is the leading provider of residential cleaning services in the Elmwood Valley region. We have built our reputation on our thorough weekly, biweekly, and monthly house cleaning packages. However, customers may not be familiar with our intensive special cleaning services. These services require no long-term contract and are priced affordably. Here is a list of our offerings and a new feature all customers may enjoy.
+P: • Post-event cleaning: A two-person cleaning crew, plus a supervisor, will clean up after a special event so the space looks the way it did before you arrived.
+P: • One-time house cleaning: The ideal service for anyone who hosts guests but does not have time to tidy up beforehand. A supervisor will oversee a three-person cleaning team to ensure your home is sparkling clean.
+P: • Move-out cleaning: Perfect for tenants vacating apartments or homes, this service allows you to focus on moving while we do the cleaning. Under the guidance of a supervisor, a two-person team will handle all the necessary dusting and scrubbing.
+P: • Free cleaning tips: Over the past two months, we have posted video tutorials featuring clever cleaning tips. We hope you will find them useful.
+P: Prices for each special service vary based on the size of the space. Contact us at (616) 555-0189 to request a price quote.
+P: ---
+P: Posted on May 24 by Kenneth Singh
+P: I found myself in a situation recently that required one of Superra Cleaning's special services. At the last minute, a friend informed me that he would be visiting the next day, and I had fallen behind on my house cleaning. It was the first time that I had to use a professional cleaning service, and I am glad I chose Superra. The crew arrived on time and worked hard throughout the afternoon. They did not mind the late notice. The crew even swept off my front porch after cleaning my home's interior.
+P: Note that Superra can be quite busy during the summer season. As it turned out, I managed to contact them at just the right time. Luckily, another customer had canceled a cleaning an hour or so before my call, but otherwise, Superra was booked up for the entire week.
+@181
+Q: What is suggested about Superra Cleaning?
+O: It uses environmentally friendly cleaning materials. | It merged with a competing business. | It is best known for its regular service packages. | It has lowered the prices of its services.
+E: "built our reputation on our thorough weekly, biweekly, and monthly... packages".
+V: Điều gì được ngụ ý về Superra? → Nổi tiếng nhất với các gói dọn dẹp định kỳ.
+@182
+Q: According to the Web page, what do the special services have in common?
+O: Supervised work teams | Affordable long-term contracts | Options for weekend service | Discounts for first-time clients
+E: Cả 3 dịch vụ đều có giám sát viên đi kèm đội dọn.
+V: Các dịch vụ đặc biệt có điểm chung gì? → Đội làm việc có giám sát.
+@183
+Q: What did Superra Cleaning do recently?
+O: It released the results of a customer survey. | It celebrated a business anniversary. | It hired additional staff members. | It published instructional content.
+E: "Over the past two months, we have posted video tutorials" → đăng nội dung hướng dẫn.
+V: Superra vừa làm gì? → Đăng nội dung hướng dẫn.
+@184
+Q: What is most likely true about Mr. Singh?
+O: He provided a team with his own cleaning materials. | He had to cancel a cleaning service appointment. | He was visited by a three-person cleaning team. | He is a regular client of Superra Cleaning.
+E: Bạn đến chơi, cần dọn nhà gấp → dịch vụ dọn một lần (đội 3 người + giám sát).
+V: Điều gì nhiều khả năng đúng về ông Singh? → Đội dọn ba người đã đến nhà ông.
+@185
+Q: In the online review, the word "just" in paragraph 2, line 2, is closest in meaning to
+O: directly | exactly | simply | possibly
+E: "at just the right time" = đúng lúc.
+V: "just" gần nghĩa nhất với → exactly (chính xác).
+
+@SET 186-190
+P: https://www.beachsideusedbooks.co.uk — Book Exchange
+P: Beachside Used Books will give you store credit for your old books!
+P: We welcome secondhand hardback books in exchange for shop credit. Books published twenty or more years ago and first editions are favoured. Our standards for accepting a book for resale are as follows.
+P: • No stains or water damage on any pages • No creased, torn, or missing pages • No textbooks, encyclopaedias, or other reference books • No cookbooks except those by a celebrity chef such as Ian Wu • No children's picture books
+P: ---
+P: To: info@beachsideusedbooks.co.uk · From: rhys.townsend@walemail.com · Date: Thursday, 3 January, 11:03 A.M. · Subject: Enquiry
+P: Hello,
+P: I am new to the area, and a neighbour mentioned your shop. I would like to bring in some of my old books and use the shop credit to buy books for my six-year-old son. In addition to the picture books he has outgrown, I also have some newer science fiction paperbacks in good condition, two first-edition classic novels inherited from my great-grandmother, and three cookbooks filled with recipes submitted by members of a charity I run. May I stop in next Tuesday or Wednesday? If that's not possible, I could come on Saturday or Sunday before 9:00 A.M.
+P: Sincerely, Rhys Townsend
+P: ---
+P: Beachside Used Books — Hours of Operation
+P: Monday: CLOSED · Tuesday: CLOSED · Wednesday: 9:00 A.M. to 8:00 P.M. · Thursday: 9:00 A.M. to 8:00 P.M. · Friday: 9:00 A.M. to 8:00 P.M. · Saturday: 10:00 A.M. to 5:00 P.M. · Sunday: Noon to 5:00 P.M.
+@186
+Q: What is the purpose of the Web page?
+O: To announce a store's sales event | To explain a store's policy | To invite people to join a book club | To collect used books for donation
+E: Trang web nêu tiêu chuẩn nhận sách đổi tín dụng → giải thích chính sách.
+V: Mục đích trang web? → Giải thích chính sách của cửa hàng.
+@187
+Q: What does the Web page suggest about Mr. Wu?
+O: He is a famous person. | He owns a restaurant. | He repairs damaged books. | He is a regular customer of Beachside Used Books.
+E: "a celebrity chef such as Ian Wu" → người nổi tiếng.
+V: Trang web ngụ ý gì về ông Wu? → Ông là người nổi tiếng.
+@188
+Q: What items offered by Mr. Townsend will Beachside Used Books most likely accept?
+O: The picture books | The science fiction books | The classic novels | The cookbooks
+E: Không nhận sách tranh thiếu nhi, sách nấu ăn không phải đầu bếp nổi tiếng; sci-fi là bìa mềm, mới. Tiểu thuyết bản in đầu tiên → được ưu tiên.
+V: Cửa hàng nhiều khả năng nhận gì? → Các tiểu thuyết kinh điển.
+@189
+Q: What does Mr. Townsend indicate in the e-mail?
+O: He learned how to cook from his grandmother. | He recommended Beachside Used Books to a friend. | He often takes his son to the library. | He oversees a charity organization.
+E: "a charity I run" → ông điều hành một tổ chức từ thiện.
+V: Ông Townsend cho biết gì? → Ông quản lý một tổ chức từ thiện.
+@190
+Q: When most likely will Mr. Townsend visit Beachside Used Books?
+O: On Tuesday | On Wednesday | On Saturday | On Sunday
+E: Thứ Ba đóng cửa; Thứ Bảy/CN trước 9 giờ thì chưa mở → chỉ có thứ Tư phù hợp.
+V: Ông Townsend nhiều khả năng đến khi nào? → Thứ Tư.
+
+@SET 191-195
+P: To: Max Aurinen <maurinen@edwildurables.com> · From: Jessica Seung <jseung@edwildurables.com> · Date: April 21 · Subject: Shadowing appointments
+P: Hello, Max,
+P: On May 6, we will welcome Mr. David Rein for his first day as a new employee. Mr. Rein is a graduate of Northburg University and has worked at Zelehost, Inc., and Dorfax Industries. Mr. Rein will fulfill the role of an assistant manufacturing supervisor in our Large Appliance Division. Please prepare his initial onboarding paperwork and arrange a schedule for his first two weeks with Edwil Durables, Inc.
+P: As part of his training for his new position, let's have him shadow our team leaders in several areas for a couple of days. This will allow him to learn more about the various departments he will eventually be interacting with. Also, assuming Amos Hillman returns on the expected date from his vacation in Thailand, please schedule a day for Mr. Rein to learn how prototypes are developed in the product labs.
+P: Thank you, Jessica Seung, Human Resources Director
+P: ---
+P: Edwil Durables, Inc. — Contact List of Department Leaders (Name — Title and Division — Phone Extension — Building and Office)
+P: Shane Faraci — Director, Information Systems — 022 — Ardmore, Room 210
+P: Margery Gazda — Sr. Director, Retail Department — 023 — Ardmore, Room 323
+P: Patricia Nesbit — Director, Small Appliance Division — 333 — Winston West, Room 07
+P: Latisha Lake — Director, Large Appliance Division — 145 — Winston East, Room 102
+P: Orville Martin — Sr. Director, Electronics Division — 254 — Meisner, Room 410
+P: ---
+P: Onboarding Schedule for David Rein
+P: May 6 — Paper Work and Orientation: 9 A.M. to noon — Complete documentation, benefits presentation, and enrollment · Noon to 1 P.M. — Lunch · 1 P.M. to 3 P.M. — Meet with assigned department head · 3 P.M. to 5 P.M. — Meet with Information Systems staff for laptop and profile setup
+P: Shadowing: May 7 — Latisha Lake, 9 A.M. to 5 P.M. · May 8 — Orville Martin, 9 A.M. to 5 P.M. · May 9 — Amos Hillman, 9 A.M. to 5 P.M. · May 10 — Margery Gazda, 9 A.M. to 5 P.M.
+@191
+Q: Why did Ms. Seung write the e-mail?
+O: To recommend a job applicant | To respond to a customer inquiry | To outline a plan for a new staff member | To approve an employee's vacation
+E: Nêu kế hoạch hội nhập, đào tạo cho nhân viên mới David Rein.
+V: Vì sao bà Seung viết e-mail? → Phác thảo kế hoạch cho một nhân viên mới.
+@192
+Q: Who most likely is Mr. Aurinen?
+O: A student at Northburg University | A sales agent from Zelehost, Inc. | A client of Dorfax Industries | An administrative assistant at Edwil Durables, Inc.
+E: Được giao chuẩn bị giấy tờ, xếp lịch (cùng tên miền edwildurables) → trợ lý hành chính.
+V: Ông Aurinen nhiều khả năng là ai? → Trợ lý hành chính ở Edwil Durables.
+@193
+Q: Who will be Mr. Rein's director?
+O: Mr. Faraci | Ms. Gazda | Ms. Lake | Mr. Martin
+E: Rein làm ở Large Appliance Division → giám đốc là Latisha Lake.
+V: Ai sẽ là giám đốc của ông Rein? → Bà Lake.
+@194
+Q: What is suggested by the contact list?
+O: The company has several buildings. | An operator directs each incoming call. | One director leads two divisions. | Some directors share an office.
+E: Các tòa Ardmore, Winston West, Winston East, Meisner → nhiều tòa nhà.
+V: Danh bạ ngụ ý gì? → Công ty có nhiều tòa nhà.
+@195
+Q: What is suggested about Mr. Hillman?
+O: He is a new team member. | He returned from a trip in time to meet Mr. Rein. | He was recently promoted. | He works in the human resources department.
+E: Lịch có ngày 9/5 kèm Hillman → ông đã về kịp từ Thái Lan.
+V: Điều gì được ngụ ý về ông Hillman? → Ông đã về kịp để gặp ông Rein.
+
+@SET 196-200
+P: Video Firm Reaches New Heights
+P: PRETORIA (22 March)—Blue Lapis, a producer of industrial videos, announced today that it is now contracting with two drone pilots to provide the company's clients with aerial videography.
+P: "We have always excelled at capturing breathtaking video imagery for a wide range of industries, but we can now do so from new perspectives," said Yunus Maseko, the CEO of Blue Lapis. "Whether for marketing, progress reporting, training, or something else, we offer our clients high-resolution videos from the sky. In fact, we just completed the first aerial videos for Kwanduma Realty Ltd., and everyone is very pleased with the results."
+P: Prices for aerial videography range from R15,000 to R45,000 per session. The prices include basic editing in the Blue Lapis studio. An additional hourly fee is charged if extensive editing or special effects are required. Visit www.bluelapis.co.za for more information.
+P: ---
+P: https://www.rfa.web.za/certification
+P: The Remote Flight Association (RFA) provides training leading to certification for the operation of unmanned aircraft.
+P: Piloting a drone for commercial use requires certification as a precondition of employment. Obtaining a certification card involves: • completing a course in unmanned aircraft flight regulations • filing an online application • registering your equipment with the appropriate civil aviation authority • completing an interview with a flight examiner to demonstrate knowledge of airspace regulations
+P: After you have successfully completed all required steps, your flight examiner will submit your results for processing. You should receive your certification card within ten business days. Download our manual for a complete outline of the certification process.
+P: ---
+P: Blue Lapis — Work Order for Drone Video
+P: Client: Lunsklip Construction · Office address: 220 Sand River Street, Pretoria, 0048 · Contact person: Tokozile Shabangu, Phone 012 555 0175 · Requested date for work: Friday, 12 April · Drone contractor: Olivia Rowley, Card No. 01562
+P: Videography: The client wants a video to show investors. The client requests a drone flight over the entire length of the highway demonstrating the scale of the project, hovering over the section currently under construction, and zooming in to capture action shots of the work. The objective is to present how the highway project is proceeding and highlight what has been completed thus far. Contact Ms. Shabangu to review the flight plan and discuss other areas of focus along the highway.
+P: Notes: No special effects or extra editing is wanted. Include in the title credits the client company's name, project name, and the date the flyover video was taken. Lunsklip Construction is a long-time customer with high expectations. Please consult with Ms. Shabangu throughout the filming and editing process.
+@196
+Q: What is mentioned in the article about Blue Lapis?
+O: Its work can serve many business purposes. | Its pricing is lower than that of its competitors. | It has a new chief executive officer. | It is hiring several video editors.
+E: "Whether for marketing, progress reporting, training, or something else" → phục vụ nhiều mục đích.
+V: Bài báo nói gì về Blue Lapis? → Sản phẩm phục vụ nhiều mục đích kinh doanh.
+@197
+Q: According to the Web page, what is one thing people wishing to become drone pilots must do?
+O: Call the association's office | Take a test online | Participate in an interview | Submit professional references
+E: "completing an interview with a flight examiner".
+V: Người muốn làm phi công drone phải làm gì? → Tham gia phỏng vấn.
+@198
+Q: According to the work order, why did Lunsklip Construction request a video?
+O: To show progress on a project | To conduct a safety inspection | To find an ideal route for a highway | To map the land features in an area
+E: "present how the highway project is proceeding and highlight what has been completed".
+V: Vì sao Lunsklip yêu cầu video? → Để cho thấy tiến độ dự án.
+@199
+Q: What can be concluded about Ms. Rowley?
+O: She has worked with Ms. Shabangu for many years. | She is a construction supervisor with Lunsklip Construction. | She registered some equipment with an aviation authority. | She is a flight examiner.
+E: Bà có số thẻ chứng nhận (Card No.) → đã hoàn tất các bước, gồm đăng ký thiết bị với cơ quan hàng không.
+V: Có thể kết luận gì về bà Rowley? → Bà đã đăng ký thiết bị với cơ quan hàng không.
+@200
+Q: What is most likely true about Lunsklip Construction?
+O: It did not suggest plans for the video. | It will not need to pay an additional hourly fee. | It is in a partnership with Kwanduma Realty Ltd. | It is a new client of Blue Lapis.
+E: Không cần hiệu ứng đặc biệt hay biên tập thêm → không phải trả phí theo giờ bổ sung.
+V: Điều gì nhiều khả năng đúng về Lunsklip? → Không phải trả thêm phí theo giờ.
