@@ -1,0 +1,510 @@
+#SOURCE Bộ đề TOEIC 2026 · Test 2
+#KEY BDBBDABDCADCBDACDABBCDAADCBCDBBACBDCBDBABBDDBCCDCCBDBADCBCDBBDCDADBCAC
+
+@SET 131-134
+P: Welcome to the Occupation Assessment Questionnaire. This tool [131] to assist you in identifying your strengths and interests, helping you to better understand where your skills and passions align. By completing this questionnaire, you'll gain valuable insights into career paths that best [132] your unique profile. You will answer a series of twenty-five questions, each carefully crafted to evaluate different aspects of your personality, preferences, and abilities. [133] Thoughtful responses will lead to more accurate and meaningful results.
+P: Remember, while this questionnaire can provide useful guidance, it only shows general trends rather than definitive solutions. You may want to speak to a career counselor to discuss your situation [134] before setting your sights on a career path.
+@131
+O: designs | is designed | designed | designing
+E: Công cụ "được thiết kế" để hỗ trợ → bị động is designed (be designed to V).
+V: Công cụ này được thiết kế để giúp bạn xác định điểm mạnh và sở thích của mình.
+@132
+O: adapt | enforce | claim | match
+E: "career paths that best match your profile" = nghề nghiệp phù hợp nhất với bạn.
+V: Bạn sẽ có cái nhìn giá trị về những con đường sự nghiệp phù hợp nhất với hồ sơ riêng của bạn.
+@133
+O: You had the highest score among all the participants in the survey. | Please take your time to reflect on each question before answering. | You are welcome to get in touch with us if you need further assistance. | Based on the answers provided, a career in sales would suit you well.
+E: Câu sau "Thoughtful responses will lead to more accurate results" → lời dặn hãy suy nghĩ kỹ trước khi trả lời. Người làm chưa trả lời nên A, D sai.
+V: Hãy dành thời gian suy nghĩ về từng câu hỏi trước khi trả lời.
+@134
+O: specific | specifically | specifying | specify
+E: Bổ nghĩa cho động từ "discuss" cần trạng từ → specifically (cụ thể).
+V: Bạn nên nói chuyện với chuyên gia tư vấn nghề nghiệp để bàn cụ thể về hoàn cảnh của mình.
+
+@SET 135-138
+P: To: allstaff@bowen-digital.com
+P: From: djarvis@bowen-digital.com
+P: Date: March 22 · Subject: Office visit
+P: We are excited to inform you that investors from overseas will be visiting our office next Friday. This visit is a [135] opportunity for us to demonstrate our expertise and strong commitment to cybersecurity. Around nine o'clock, Isabella Bartlett will lead our guests on a tour of the office. She [136] here for nearly twenty years and is well-acquainted with every aspect of our operations. Her extensive experience and detailed knowledge will be instrumental in showcasing our capabilities.
+P: Throughout the day, the investors will be introduced to team members and provided with insights into our current projects. [137] This is not only a chance to impress our visitors but also an opportunity to potentially secure future investments. Your [138] will play a crucial role in making this visit a success.
+P: All the best, Dylan Jarvis
+@135
+O: grateful | steady | cautious | valuable
+E: "a valuable opportunity" = cơ hội quý giá.
+V: Chuyến thăm này là cơ hội quý giá để chúng ta thể hiện chuyên môn.
+@136
+O: is working | will be working | has been working | works
+E: "for nearly twenty years" (từ quá khứ đến nay) → hiện tại hoàn thành tiếp diễn has been working.
+V: Bà ấy đã làm việc ở đây gần hai mươi năm.
+@137
+O: The building's layout may be confusing at first with its winding hallways. | Please be prepared to offer information about your work if you do meet them. | Their company is gaining ground in the market, strengthening its presence. | The investment process is running smoothly, with each stage being efficiently managed.
+E: Câu trước: nhà đầu tư sẽ gặp nhân viên và tìm hiểu dự án → dặn nhân viên chuẩn bị giới thiệu công việc của mình.
+V: Hãy chuẩn bị sẵn thông tin về công việc của mình nếu bạn gặp họ.
+@138
+O: professional | profession | professionally | professionalism
+E: Sau "Your" cần danh từ; "tính chuyên nghiệp" của nhân viên giúp chuyến thăm thành công → professionalism. "profession" là nghề nghiệp.
+V: Sự chuyên nghiệp của các bạn sẽ đóng vai trò then chốt giúp chuyến thăm thành công.
+
+@SET 139-142
+P: Enhance your restaurant's takeout service with top-quality containers from Maclagan Supplies. With insulation to keep food warm, our products ensure your customers enjoy their meals at the perfect [139]. In addition, our sauce vessels are leak-proof, preventing spills and unnecessary mess. Most of our competitors' containers are made from materials that can only be thrown away. [140], ours are fully recyclable, helping your customers to reduce waste.
+P: When it comes to takeout packaging, we understand that each restaurant requires specific sizes and shapes. For this reason, you may request a free sample to check the [141] and value yourself. Plus, you can set up automatic reordering. [142] Call us today at 555-8024 and allow us to enhance your food delivery services!
+@139
+O: proportion | serving | temperature | combination
+E: Hộp cách nhiệt giữ ấm → thức ăn ở "nhiệt độ" lý tưởng.
+V: Sản phẩm của chúng tôi giúp khách thưởng thức bữa ăn ở nhiệt độ hoàn hảo.
+@140
+O: By contrast | Rather | On one hand | Furthermore
+E: Đối lập với đối thủ (chỉ vứt đi được) → By contrast (ngược lại).
+V: Ngược lại, hộp của chúng tôi tái chế được hoàn toàn.
+@141
+O: suited | suitably | suitable | suitability
+E: Sau "the" và nối với danh từ "value" bằng "and" → danh từ suitability (sự phù hợp).
+V: Bạn có thể yêu cầu mẫu miễn phí để tự kiểm tra độ phù hợp và giá trị.
+@142
+O: You'll be able to review your order history online. | We offer flexible payment options for bulk purchases. | That way, you'll always have what you need in stock. | Our team can assist you with special orders for seasonal items.
+E: Nối với câu trước "set up automatic reordering" → nhờ vậy bạn luôn có đủ hàng.
+V: Nhờ vậy, bạn sẽ luôn có sẵn những thứ mình cần.
+
+@SET 143-146
+P: Experience the beauty of Oriana National Park during our upcoming public event! [143] Your guide will lead you on an intermediate-level hike that lasts for approximately two hours. The highlight will be a cliff [144] gorgeous Walder Valley. You will also learn to identify native flowers and trees. Good weather is expected, but there is always the possibility that there will be rain. [145], we will provide the necessary waterproof clothing and also arrange some indoor activities. Fortunately, we have recently made upgrades to the trails. In addition to improved signage, [146] have handrails in steep areas that may become slippery when wet. Benches have also been placed at scenic spots along the route for those who want to rest or take in the beauty of the surroundings.
+P: This event is a great way to enjoy nature, learn about the park's rich ecosystem, and spend time outdoors with fellow nature lovers. To sign up, visit www.oriananatlpark.com/activities.
+@143
+O: All donations will be used to repair park trails. | We will hold a group walk at 9 A.M. on June 14. | Everyone enjoyed the stunning photographs of the area. | The park has been used in several popular shows and movies.
+E: Câu sau "Your guide will lead you on a hike" → câu trước giới thiệu sự kiện đi bộ theo nhóm và thời gian.
+V: Chúng tôi sẽ tổ chức đi bộ theo nhóm lúc 9 giờ sáng ngày 14 tháng 6.
+@144
+O: overlooked | overlook | overlooks | overlooking
+E: Phân từ chủ động bổ nghĩa cho "a cliff" (vách đá nhìn ra thung lũng) → overlooking.
+V: Điểm nhấn sẽ là một vách đá nhìn xuống thung lũng Walder tuyệt đẹp.
+@145
+O: If so | After all | Instead | Otherwise
+E: "If so" = nếu vậy (nếu trời mưa).
+V: Nếu vậy, chúng tôi sẽ cung cấp áo mưa cần thiết và sắp xếp hoạt động trong nhà.
+@146
+O: yours | theirs | they | any
+E: Cần chủ ngữ thay cho "the trails" → they.
+V: Ngoài biển chỉ dẫn được cải thiện, các con đường còn có tay vịn ở những đoạn dốc có thể trơn khi ướt.
+
+@SET 147-148
+P: Terry's Corner Shop, 141 Taylor Street, Winnipeg, Manitoba R3B 0Y3, (514) 555-1358
+P: GC Lemonade (1 L) — $3.50
+P: GC Lemonade (1 L) — $3.50
+P: Blitz Cola (355 mL) — $1.20
+P: Ace Bottled Tea (500 mL) — $2.95
+P: Sales Tax — $0.56 · Total Due — $11.71
+P: Electronic payment processed via credit card on June 26 at 10:00 A.M. Thank you for your patronage!
+P: We are open 7 days a week. From July 1, we will start staying open until 11 P.M. daily to better serve the needs of our loyal customers.
+@147
+Q: What was purchased at Terry's Corner Shop?
+O: Cleaning products | Fruit | Snacks | Beverages
+E: Nước chanh, cola, trà đóng chai → đồ uống.
+V: Khách đã mua gì ở cửa hàng Terry's? → Đồ uống.
+@148
+Q: What is true about Terry's Corner Shop?
+O: It will change its hours of operation. | It waives the sales tax on specific purchases. | It currently opens for business at 10 A.M. | It has more than one branch in Winnipeg.
+E: "From July 1, we will start staying open until 11 P.M." → sẽ đổi giờ mở cửa.
+V: Điều gì đúng về cửa hàng Terry's? → Cửa hàng sẽ thay đổi giờ hoạt động.
+
+@SET 149-150
+P: ATTENTION! READ BEFORE PROCEEDING.
+P: Thank you for choosing Ocello Framing. As you unwrap this finished product, please handle it with care and avoid using sharp objects to remove the protective padding, as this could potentially damage the frame or artwork. Your frame has been carefully cut and assembled to ensure a perfect fit for your treasured piece. To maintain its pristine condition, dust the frame regularly with a soft, dry cloth. Do not apply sprays, cleaners, or any chemical products, as these can damage the frame's finish over time. We also recommend hanging the frame out of direct sunlight, as prolonged exposure to sunlight can cause fading and deterioration of both the frame and the artwork. Additionally, keep the frame away from areas with excessive humidity. Should you require further assistance, please contact us at 382-555-1940. We hope you enjoy the beauty of your framed artwork for years to come.
+@149
+Q: Where most likely would this information be seen?
+O: In a brochure | Inside a package | On a Web site | On a bulletin board
+E: "As you unwrap this finished product" → tờ hướng dẫn nằm trong gói hàng.
+V: Thông tin này nhiều khả năng được thấy ở đâu? → Bên trong gói hàng.
+@150
+Q: What recommendation is made in the information?
+O: Apply polish to the frame regularly. | Avoid using cleaning solutions. | Remove protective material with scissors. | Hang the artwork in natural light.
+E: "Do not apply sprays, cleaners, or any chemical products" → tránh dùng dung dịch tẩy rửa.
+V: Thông tin đưa ra lời khuyên gì? → Tránh dùng dung dịch tẩy rửa.
+
+@SET 151-152
+P: Riya Agarwal [8:40 A.M.]: Hi, Dean. I'm at the café now ordering lunch for the teambuilding session. I know your talk starts at 11:30. Should the lunches be delivered at noon, or would 1:00 be better?
+P: Dean Meachum [8:41 A.M.]: I have a lot to cover.
+P: Riya Agarwal [8:44 A.M.]: Got it. I'll be back at the office in about fifteen minutes. Is the room set up yet?
+P: Dean Meachum [8:45 A.M.]: I'm headed there now. What do you need?
+P: Riya Agarwal [8:46 A.M.]: Well, the chairs in the meeting room are all in rows facing the whiteboard, but I'd prefer to have them in a big circle. It's a better setup for the participants to engage in group discussions and activities.
+P: Dean Meachum [8:47 A.M.]: No problem. I'll take care of it.
+@151
+Q: At 8:41 A.M., what does Mr. Meachum most likely mean when he writes, "I have a lot to cover"?
+O: He does not have time to help Ms. Agarwal. | He plans to skip lunch today. | He thinks a delivery should be later. | He wants to hire someone quickly.
+E: Trả lời câu hỏi giao cơm lúc 12 giờ hay 1 giờ: bài nói dài (bắt đầu 11:30) → nên giao muộn hơn.
+V: Ông Meachum muốn nói gì khi viết "Tôi có nhiều nội dung phải trình bày"? → Ông cho rằng nên giao đồ ăn muộn hơn.
+@152
+Q: What will Mr. Meachum most likely do next?
+O: Greet event participants | Remove a whiteboard | Plan some group activities | Rearrange some furniture
+E: Bà ấy muốn xếp ghế thành vòng tròn, ông đáp "I'll take care of it" → sắp xếp lại bàn ghế.
+V: Ông Meachum nhiều khả năng sẽ làm gì tiếp theo? → Sắp xếp lại đồ đạc (ghế).
+
+@SET 153-154
+P: Join us for Fairview's Second Annual Film Appreciation Day on Saturday, November 16, a day dedicated to celebrating the art of cinema. From 9:00 A.M. to 11:00 P.M., immerse yourself in a carefully curated selection of classic and contemporary films at the historic Plaza Theater. Whether you're a fan of timeless masterpieces or the latest blockbusters, there's something for everyone in our diverse lineup of screenings. For added convenience, visit www.plazatheaterfilms.com to view the theater's seating layout, get driving directions, and explore the snack bar options. Make sure to take advantage of special offers – coupons for discounted movie tickets are available at various local businesses and can also be picked up at the Parks and Recreation Department at City Hall. Early bird ticket holders will also receive a free commemorative poster designed by a local artist, so be sure to arrive early. Don't miss this opportunity to immerse yourself in a fantastic cinematic experience that will delight film lovers of all ages. We hope to see you there!
+@153
+Q: What is indicated about Film Appreciation Day?
+O: It was held for the first time last year. | It is being hosted by several theaters. | Its profits will be donated to local causes. | It will include speeches by filmmakers.
+E: "Second Annual" (lần thứ hai, tổ chức hằng năm) → lần đầu là năm ngoái.
+V: Điều gì được nêu về Ngày hội Điện ảnh? → Sự kiện được tổ chức lần đầu vào năm ngoái.
+@154
+Q: According to the announcement, what can people do on the Web site?
+O: Browse a menu | Reserve seats | Download coupons | View some video clips
+E: Trang web cho xem sơ đồ ghế, chỉ đường và "explore the snack bar options" → xem thực đơn. Chỉ xem sơ đồ, không đặt chỗ.
+V: Theo thông báo, mọi người có thể làm gì trên trang web? → Xem thực đơn.
+
+@SET 155-157
+P: Pearl Dental Clinic — 225 Hillcroft Street • 402-555-7378
+P: Discover top-notch dental care from Pearl Dental Clinic! We have recently hired three more full-time dentists, which means our patient capacity has almost doubled! Anyone who wishes to register with our clinic should call us on the number listed above or come into the clinic in person. Our experienced team members are all highly qualified and can assist you with routine check-ups and cleanings, teeth whitening, dental implants, and more. For a comprehensive list, visit www.pearldental.net. We accept a broad range of plans from insurance providers, so many of our standard treatments are likely covered by your current plan. In addition, our patients are eligible to use emergency dental care, which means you can see a dentist at any time, day or night, if necessary. We look forward to giving you a beautiful and healthy smile at Pearl Dental.
+@155
+Q: What can the business do because of a recent change?
+O: Upgrade dental equipment | Lower check-up fees | Send appointment notifications | Accept additional patients
+E: Tuyển thêm ba nha sĩ → "patient capacity has almost doubled" → nhận thêm bệnh nhân.
+V: Nhờ thay đổi gần đây, phòng khám có thể làm gì? → Nhận thêm bệnh nhân.
+@156
+Q: According to the advertisement, why should people visit the Web site?
+O: To access a list of clinic employees | To get driving directions to the clinic | To view all available treatments | To find the nearest branch of a business
+E: "For a comprehensive list [of services], visit www.pearldental.net" → xem tất cả dịch vụ điều trị.
+V: Vì sao nên vào trang web? → Để xem tất cả các dịch vụ điều trị hiện có.
+@157
+Q: What is indicated about Pearl Dental patients?
+O: They must purchase insurance from the clinic. | They can access care whenever they need it. | They may be eligible for a discount on services. | They should book their appointments online.
+E: "you can see a dentist at any time, day or night" → được chăm sóc bất cứ khi nào cần.
+V: Điều gì được nêu về bệnh nhân của Pearl Dental? → Họ có thể được chăm sóc bất cứ khi nào cần.
+
+@SET 158-160
+P: Midway Water Company, 56 Riverside Plaza, NEWPORT NR29 0EB
+P: 19 August
+P: Dear Ms. Howarth,
+P: We are writing to inform you of an outstanding water bill amounting to £83.25 for the property located at 22 Stroude Road, Newport. Our records show that you vacated the premises on 5 July, yet the final payment for your account remains unsettled. Failure to resolve this matter may result in additional charges, including late fees or potential legal action. [1]
+P: To assist you in settling the issue, we would like to outline the steps you can take. [2] First, you may visit our official Web site at www.midwaywater.co.uk, where you can enter your unique account number to proceed with the online payment. This method is secure and available 24/7 for your convenience. [3] Alternatively, you can call our customer service line at 080-261-4545. Our agents will be happy to assist you in making the payment over the phone using your credit card.
+P: We strongly urge you to address this outstanding balance immediately to avoid any further complications. Should you have any questions or concerns, feel free to contact us anytime. [4]
+P: Sincerely, Toby Cunningham, Customer Service Agent, Midway Water
+@158
+Q: What is the purpose of the letter?
+O: To issue a partial refund | To detail an insufficient balance | To request a payment | To confirm an account closure
+E: Thông báo hóa đơn nước chưa thanh toán và hướng dẫn cách trả → yêu cầu thanh toán.
+V: Mục đích của lá thư là gì? → Yêu cầu thanh toán.
+@159
+Q: What is indicated in the letter about Ms. Howarth?
+O: She informed Midway Water that she lost her account number. | She has been charged a late fee by Midway Water. | She has difficulty accessing her online account. | She recently moved out of a property on Stroude Road.
+E: "you vacated the premises [22 Stroude Road] on 5 July" → bà vừa chuyển khỏi nhà ở đường Stroude. Phí trễ hạn chỉ "có thể" bị tính.
+V: Lá thư cho biết gì về bà Howarth? → Bà vừa chuyển khỏi một căn nhà trên đường Stroude.
+@160
+Q: In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "You can choose the method that suits you best."
+O: [1] | [2] | [3] | [4]
+E: Sau câu "we would like to outline the steps you can take" và trước khi liệt kê các cách thanh toán → [2].
+V: Câu "Bạn có thể chọn cách phù hợp nhất với mình" đặt ở đâu? → [2].
+
+@SET 161-163
+P: SEATTLE (February 18) – In a night that highlighted the growing importance of corporate responsibility, the state government honored Allcot Telecommunications with the inaugural EcoVision Prize at a ceremony held at the Ewing Hotel in Seattle. The event, which drew an array of business leaders, environmental advocates, and government officials, celebrated companies that have made significant strides in sustainable practices. The EcoVision Prize is a newly established award, conceived to recognize and reward excellence in environmental stewardship within the business community. Nominees must have been operating within the state of Washington for a minimum of two years and have a staff size of at least fifty. The evaluation criteria included a variety of categories such as minimizing waste, lowering emissions, and fostering community engagement in environmental initiatives. Liam Dreyer, the CEO of Allcot Telecommunications, and several other high-ranking executives represented the company at last night's ceremony.
+P: "We understand the importance of growing our business responsibly," said Mr. Dreyer. "Our long-term vision ensures that we will be able to reach more customers while protecting our precious planet."
+@161
+Q: What is the purpose of the article?
+O: To discuss sustainable practices | To announce an award winner | To analyze an industry trend | To profile a new business
+E: Bài báo đưa tin Allcot được trao giải EcoVision → công bố người thắng giải.
+V: Mục đích của bài báo là gì? → Công bố đơn vị đoạt giải.
+@162
+Q: What is NOT indicated about Allcot Telecommunications?
+O: Its headquarters is built with eco-friendly materials. | Its leadership attended an event in Seattle. | It has been in business for at least two years. | It currently has fifty or more employees.
+E: Lãnh đạo dự lễ ở Seattle (B); điều kiện đề cử: hoạt động ≥ 2 năm (C), ≥ 50 nhân viên (D). Không nhắc trụ sở xây bằng vật liệu thân thiện môi trường.
+V: Điều gì KHÔNG được nêu về Allcot? → Trụ sở được xây bằng vật liệu thân thiện môi trường.
+@163
+Q: The word "reach" in paragraph 2, line 2, is closest in meaning to
+O: accomplish | extend | serve | touch
+E: "reach more customers" = tiếp cận, phục vụ thêm khách hàng → serve.
+V: Từ "reach" (đoạn 2, dòng 2) gần nghĩa nhất với → serve (phục vụ).
+
+@SET 164-167
+P: To: Kaliski Appliances <contact@kaliskiappliances.com>
+P: From: Erica Simpson <e_simpson@bellmail.net>
+P: Date: September 13 · Subject: K780 washing machine
+P: To Whom It May Concern:
+P: I purchased a Kaliski washing machine, model K780, a few months ago, and it was running fine at first. However, for the past few days, when I opened the detergent drawer after a wash cycle, I could see that there was still a layer of soap left behind. This told me that the detergent was not dispensing properly. Indeed, my clothing is not coming out as clean as it should be. It seemed to be the worst when I set the machine to initiate a hot wash, which leads me to believe there is a problem with the programming of the appliance.
+P: After reading the user manual, I cleaned the drawer thoroughly and checked for blockages. I also ran several rinse cycles in an effort to resolve the issue. Unfortunately, neither of these strategies worked. It is imperative that I have this problem dealt with as soon as possible. I have some relatives coming to my home next week, and being without a washing machine is a major inconvenience for me. Please let me know what can be done about this.
+P: Sincerely, Erica Simpson
+@164
+Q: How did Ms. Simpson realize there was a problem with her washing machine?
+O: She saw dark stains on her clothing after a wash cycle. | She observed a residue remaining in a compartment. | She had difficulty opening a detergent drawer. | She could not set the appliance to perform a hot wash.
+E: Mở ngăn xà phòng sau khi giặt vẫn thấy "a layer of soap left behind" → cặn còn lại trong ngăn.
+V: Bà Simpson nhận ra máy giặt có vấn đề như thế nào? → Thấy cặn còn sót lại trong một ngăn.
+@165
+Q: Why does Ms. Simpson mention a user manual?
+O: To seek clarification on some technical terms | To point out an error she found in some information | To request a copy of a missing document | To emphasize measures she has already taken
+E: Đọc hướng dẫn rồi đã vệ sinh ngăn, kiểm tra tắc, chạy xả → nhấn mạnh những gì bà đã thử.
+V: Vì sao bà Simpson nhắc đến sách hướng dẫn? → Để nhấn mạnh các biện pháp bà đã thực hiện.
+@166
+Q: The word "ran" in paragraph 2, line 2, is closest in meaning to
+O: accelerated | repeated | operated | mobilized
+E: "ran several rinse cycles" = cho máy chạy chu trình xả → operated.
+V: Từ "ran" (đoạn 2, dòng 2) gần nghĩa nhất với → operated (vận hành).
+@167
+Q: What is indicated about Ms. Simpson?
+O: She owns other Kaliski products. | She will host some visitors soon. | She expects to exchange a machine. | She thinks her item is still under warranty.
+E: "I have some relatives coming to my home next week" → sắp có khách đến nhà.
+V: Điều gì được nêu về bà Simpson? → Bà sắp tiếp khách đến nhà.
+
+@SET 168-171
+P: www.southsails.com/discussion_board
+P: I have been a subscriber to South Sails magazine for about three years, and it has been a great resource for me. I'm wondering if anyone living in the Bevan Bay area can help me decide on the best marina for my 25-foot sailboat. [1] At first, I was considering Jasper Cove, but I am trying to figure out whether the negative aspects outweigh the positive ones. Because I signed up to receive South Sails for twelve months, I can get 10% off fees at Jasper Cove, but it doesn't seem to offer as many amenities as other sites. In addition, the on-site parking there is limited, which is a problem in the peak season. Windward Marina has a number of partners in its network. [2] I do plan to take some multi-day trips this season, so it may be worth the higher fees. I also know that Duneview has on-site engineers who could fix any technical problems with my boat, but since I often carry out those kinds of tasks myself, that service isn't a benefit to me. [3] However, their security system is impressive, and I do like the thought of my boat being safe and secure at all times. There are many factors to consider, so any insights you all could share would be greatly appreciated. [4]
+P: – Leo Magnus
+@168
+Q: Why did Mr. Magnus write the post?
+O: To suggest an article for a magazine | To advertise a used boat for sale | To recommend a marina for docking | To request advice from local residents
+E: "I'm wondering if anyone living in the Bevan Bay area can help me decide" → xin lời khuyên người dân địa phương.
+V: Vì sao ông Magnus viết bài này? → Để xin lời khuyên từ người dân địa phương.
+@169
+Q: What is mentioned about Jasper Cove?
+O: It charges its customers for on-site parking. | It offers discounts to one-year magazine subscribers. | It is only open during the peak season. | It is where South Sails customers have their meetings.
+E: Đăng ký tạp chí 12 tháng → được giảm 10% phí ở Jasper Cove.
+V: Điều gì được nhắc về Jasper Cove? → Có giảm giá cho người đặt tạp chí một năm.
+@170
+Q: What is indicated about Mr. Magnus?
+O: He has experience in boat repairs. | He has had his sailboat for three years. | He got a security upgrade for his boat. | He recently started a job near Bevan Bay.
+E: "since I often carry out those kinds of tasks myself" (tự sửa thuyền) → có kinh nghiệm sửa thuyền.
+V: Điều gì được nêu về ông Magnus? → Ông có kinh nghiệm sửa thuyền.
+@171
+Q: In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "This provides options for overnight docking on longer journeys."
+O: [1] | [2] | [3] | [4]
+E: Sau "Windward Marina has a number of partners in its network" và trước "I do plan to take some multi-day trips" → [2].
+V: Câu "Điều này cho phép neo đậu qua đêm trong những chuyến đi dài" đặt ở đâu? → [2].
+
+@SET 172-175
+P: Reuben Mathis [10:05 A.M.]: Good morning. I've just checked with the print shop, and it will take about five days to get our banners back.
+P: Alba Salvato [10:06 A.M.]: Thanks for the update. Those will look great at our booth at the automotive trade show. They'll also make decorating our space a lot easier.
+P: Reuben Mathis [10:07 A.M.]: Exactly. They'll definitely add a professional touch to our booth. And since the banners only feature our company logo and contact information, we'll be able to reuse them in the future. It's great to have something versatile.
+P: Florence Judd [10:08 A.M.]: That's good to hear. However, we still need to get the brochure printed though. Alba, have you determined whether the Zappia model or Labrie-7 model will be on the cover?
+P: Alba Salvato [10:09 A.M.]: I don't want to rush it.
+P: Florence Judd [10:10 A.M.]: I understand. Maybe you should talk to someone on the sales team to get a second opinion.
+P: Alba Salvato [10:11 A.M.]: Great idea. I'll speak to Ben Hague. He's back in the office tomorrow. And I'll have an answer for you by Wednesday or Thursday, Florence. Is that alright?
+P: Florence Judd [10:13 A.M.]: Wednesday would be better, if possible. That way, I'll have enough time to finalize the flyer's design by Friday morning and avoid any last-minute rush.
+P: Alba Salvato [10:14 A.M.]: Sure thing. I can make that work.
+@172
+Q: What is indicated about the banners?
+O: They were completed and shipped five days ago. | They will be used at an industry event. | They include details about some products. | They have been used at previous trade shows.
+E: Băng rôn dùng ở gian hàng "automotive trade show" → sự kiện của ngành.
+V: Điều gì được nêu về băng rôn? → Chúng sẽ được dùng tại một sự kiện của ngành.
+@173
+Q: At 10:09 A.M., what does Ms. Salvato most likely mean when she writes, "I don't want to rush it"?
+O: She wants to change a meeting time. | She will work additional hours. | An express service is expensive. | A decision should be made carefully.
+E: Trả lời việc đã chọn mẫu xe cho bìa chưa → muốn cân nhắc kỹ trước khi quyết định.
+V: Bà Salvato muốn nói gì khi viết "Tôi không muốn vội"? → Cần quyết định một cách cẩn thận.
+@174
+Q: Who most likely is Mr. Hague?
+O: A journalist | A business owner | A graphic designer | A salesperson
+E: Được gợi ý hỏi "someone on the sales team", bà chọn hỏi Ben Hague → nhân viên kinh doanh.
+V: Ông Hague nhiều khả năng là ai? → Nhân viên kinh doanh.
+@175
+Q: When does Ms. Salvato plan to send some information?
+O: Tomorrow | Wednesday | Thursday | Friday
+E: Bà Judd muốn thứ Tư, bà Salvato đồng ý "I can make that work".
+V: Bà Salvato định gửi thông tin khi nào? → Thứ Tư.
+
+@SET 176-180
+P: Northbrook Farm Festival — Schedule of Events
+P: Saturday, October 11 — 10:00 A.M. Tractor Rides, meet at the Main Tent: Ride in a trailer pulled by a tractor and take in the beauty of the farm.
+P: Saturday, October 11 — 2:00 P.M. Pumpkin Painting Contest, Outbuilding #2: Show off your painting skills with this fun event. You may even win a prize!
+P: Sunday, October 12 — 11:00 A.M. Dairy Milking Showcase, Outbuilding #1: Watch Farmer Ted show you traditional and modern techniques for milking a cow.
+P: Sunday, October 12 — 3:00 P.M. Barn Vibes, Willow Barn: Learn some new dance moves from instructor Jessie Bray.
+P: Both Days (all day): Food trucks selling a variety of gourmet treats · Live performances from local musicians · Agriculture booths teaching visitors about life on the farm
+P: The festival will take place rain or shine, and our team of friendly volunteers will be on hand to help you! We had around 250 attendees when the event took place in September last year, and we anticipate an even higher turnout this year. Although there is no charge to attend, wristbands will be given to event attendees at the main entrance, and these can be shown at some food trucks for free samples. For more information, visit www.northbrook-farm.com/events.
+P: ---
+P: To: Undisclosed Recipients
+P: From: Madison Percy <mpercy@northbrook-farm.com>
+P: Date: October 9 · Subject: Festival activity change
+P: Hi everyone,
+P: Due to unforeseen circumstances, we have had to cancel the milking demonstration at this weekend's festival. Unfortunately, the farmer who was supposed to lead the session will be unable to participate in the event due to his heavy workload. Instead, a cheese-making workshop will take place at the same time and place as the original activity. We will announce this change on our social media page, and we do not anticipate any change to the number of attendees.
+P: When you arrive for your shift, please check in with me at Outbuilding #1. We have also added a first aid station in the main tent, where a registered nurse will be available to help attendees with minor wounds such as cuts and bruises. If anyone is seeking such help, please direct them to the right place.
+P: Thank you, Madison
+@176
+Q: What is NOT an activity that attendees can participate in on the first day of the festival?
+O: Joining an art competition | Tasting some food | Taking a dance lesson | Listening to live music
+E: Lớp nhảy Barn Vibes vào Chủ nhật 12/10 (ngày thứ hai), không phải ngày đầu.
+V: Hoạt động nào KHÔNG có trong ngày đầu tiên của lễ hội? → Học nhảy.
+@177
+Q: What is suggested about the festival?
+O: Space is limited to 250 attendees. | It may be rescheduled if bad weather occurs. | Attendees will pay no admission fee. | It is held in mid-October every year.
+E: "there is no charge to attend" → không mất phí vào cửa. Năm ngoái tổ chức vào tháng 9 nên D sai.
+V: Có thể suy ra gì về lễ hội? → Người tham dự không phải trả phí vào cửa.
+@178
+Q: In the e-mail, the word "supposed" in paragraph 1, line 2, is closest in meaning to
+O: invited | proposed | assumed | meant
+E: "the farmer who was supposed to lead the session" = người lẽ ra sẽ dẫn → was meant to.
+V: Từ "supposed" (đoạn 1, dòng 2) gần nghĩa nhất với → meant (được định là).
+@179
+Q: When can event attendees learn how to make cheese?
+O: At 10:00 A.M. on October 11 | At 2:00 P.M. on October 11 | At 11:00 A.M. on October 12 | At 3:00 P.M. on October 12
+E: Lớp làm phô mai thay buổi vắt sữa, cùng giờ và địa điểm: 11 giờ sáng ngày 12/10.
+V: Khi nào khách có thể học làm phô mai? → 11 giờ sáng ngày 12 tháng 10.
+@180
+Q: Who most likely is the e-mail intended for?
+O: Medical personnel | Festival ticket holders | Event volunteers | Food vendors
+E: "When you arrive for your shift, please check in with me"; lịch có nhắc "our team of friendly volunteers" → gửi cho tình nguyện viên.
+V: E-mail nhiều khả năng được gửi cho ai? → Tình nguyện viên của sự kiện.
+
+@SET 181-185
+P: Bruni Construction is actively seeking a motivated and detail-oriented Assistant Site Manager to join our dynamic team. This position offers a unique opportunity for individuals with a strong construction background who are eager to transition from hands-on work to a supervisory role. As an Assistant Site Manager, you will be tasked with overseeing progress at 12–15 construction sites located in and around the Jacksonville area, ensuring that projects are on track and meeting quality standards. Additionally, you will spend one day a week at our headquarters, engaging in office-based tasks that support site operations. The position is offered as a six-month contract, with the possibility of renewal. During your tenure, Bruni Construction will put you through the necessary courses for you to receive certification in construction management. All fees will be covered by the company, including any accommodation and transportation costs incurred.
+P: If you are interested in this exciting opportunity and meet the qualifications, we encourage you to apply. Please submit your application to Bruni Construction, 3196 Mercer Avenue, Jacksonville, FL 32256, no later than February 27. Immediate availability is preferred.
+P: To apply, please include the following documents with your submission: a detailed résumé highlighting your relevant experience in construction, a cover letter explaining your interest in the role, and a portfolio that showcases your accomplishments in the field.
+P: ---
+P: Cameron Mattner, 460 Everett Street, Jacksonville, FL 32211
+P: February 22
+P: Bruni Construction, 3196 Mercer Avenue, Jacksonville, FL 32256
+P: To Whom It May Concern:
+P: I am writing to express my interest in the Assistant Site Manager role at Bruni Construction. I have been self-employed in the construction industry for eight years. While my business has been successful and I enjoy having no stressful commute, working independently has often felt isolating. As a result, I am now seeking a position in a large company where I can engage with colleagues. I have excellent organizational and people skills, and I am already familiar with building regulations for the area. For example, in my current role, I need to ensure compliance with RTCC and BSHA on a daily basis. I have enclosed all of the requested documents as per the job listing, and I am confident that these will show that I am highly qualified for the advertised position.
+P: Thank you for considering my application, and I look forward to hearing from you.
+P: Sincerely, Cameron Mattner
+@181
+Q: What is NOT suggested about the role?
+O: It is intended for someone new to management. | It requires a minimum number of years in the field. | It involves working at more than one location. | It may extend beyond the proposed period.
+E: Có nói chuyển từ làm tay chân sang quản lý (A), giám sát 12–15 công trường (C), hợp đồng 6 tháng có thể gia hạn (D); không nêu số năm kinh nghiệm tối thiểu.
+V: Điều gì KHÔNG được ngụ ý về vị trí này? → Yêu cầu số năm kinh nghiệm tối thiểu.
+@182
+Q: According to the job posting, what will be available to the job recipient?
+O: The option to work flexible hours | Discounts on certain products | The use of a company vehicle | Professional development courses
+E: Công ty cho đi học các khóa để lấy chứng chỉ quản lý xây dựng → khóa học phát triển nghề nghiệp.
+V: Theo tin tuyển dụng, người được nhận sẽ có gì? → Các khóa học phát triển nghề nghiệp.
+@183
+Q: Why does Mr. Mattner want to give up his current role?
+O: He prefers hands-on work to a supervisory role. | He wants to work alongside others. | He would like more stability in his job. | He aims to reduce his commuting time.
+E: "working independently has often felt isolating ... seeking a position ... where I can engage with colleagues" → muốn làm cùng người khác.
+V: Vì sao ông Mattner muốn bỏ công việc hiện tại? → Ông muốn làm việc cùng người khác.
+@184
+Q: What is true about Mr. Mattner?
+O: He provided some examples of his previous work. | He was recommended by a Bruni Construction employee. | He missed the deadline for the application. | He sent his application documents to the wrong address.
+E: Ông gửi đủ giấy tờ theo yêu cầu, trong đó có "a portfolio that showcases your accomplishments" → có ví dụ công việc trước đây. Gửi ngày 22/2, trước hạn 27/2.
+V: Điều gì đúng về ông Mattner? → Ông đã gửi kèm ví dụ về các công việc trước đây.
+@185
+Q: What most likely is RTCC?
+O: A community-based nonprofit organization | A staffing and recruitment agency | A financial assistance program for businesses | A framework of industry-specific standards
+E: Ví dụ cho việc am hiểu quy định xây dựng: "ensure compliance with RTCC and BSHA" → bộ tiêu chuẩn của ngành.
+V: RTCC nhiều khả năng là gì? → Một bộ tiêu chuẩn riêng của ngành.
+
+@SET 186-190
+P: To: Undisclosed Recipients
+P: From: Brenda Pearson <bpearson@quinterolabs.com>
+P: Date: April 19 · Subject: Safety Survey
+P: As you were absent from this morning's feedback session on improving safety in our laboratory, we would greatly appreciate your input through a brief online survey that has been set up for anyone who was not in attendance. Your insights are crucial for us to ensure we don't overlook any important aspects.
+P: Please access the survey using the following link: www.q2qsurveys.com/QL705. When prompted for a password, use your unique 5-digit employee number followed by a hashtag (e.g. 12345#). Please note that the link will become inactive at precisely 4 P.M. on Friday, so make this task a priority.
+P: A few of our senior employees will compile the responses, and your feedback will be instrumental in shaping our safety policies and procedures. Many businesses in our field rely heavily on training sessions to improve safety. We hope this will not be necessary if we use effective policy changes and necessary equipment upgrades. We believe that gathering detailed feedback from our employees will help us achieve this goal.
+P: Your participation is essential for a safer work environment for everyone. Thank you in advance for taking the time to share your thoughts.
+P: Sincerely, Brenda Pearson, Site Supervisor, Quintero Labs
+P: ---
+P: www.q2qsurveys.com/QL705
+P: In the box below, please share any concerns you may have regarding safety at Quintero Labs and make suggestions for improvements. We appreciate your assistance.
+P: Name: Jeffrey Mendoza · Employee Number: 05891 · Date: April 21
+P: The coat rack adjacent to the emergency exit is always congested with coats, and people frequently abandon bags and other personal items on the floor around it. This partially obstructs the emergency exit, making it a substantial fire hazard. If we had a secure and organized place to put our belongings, this issue would be eliminated. It is worth noting that I am not the only one in my department to feel this way; it is a regular topic of conversation when we meet at the water cooler in the hallway. I believe that such an improvement would not only enhance safety but also elevate employee morale.
+P: ---
+P: Quintero Labs Safety Improvement Plan — Prepared by Anne Friedmann
+P: In an effort to improve safety protocols at Quintero Labs, the following initiatives will be implemented over the coming months.
+P: 1. Advanced fume hood systems will be installed at all workstations to ventilate hazardous fumes and vapors away from employees.
+P: 2. Purpose-built storage lockers will be created in room 103, and all personal items, including coats and bags, should be stored there. This will help us to keep all entrances clear of obstacles.
+P: 3. A new labeling system will be implemented to prevent the misuse of materials and to remind employees about proper handling procedures.
+P: 4. An eye wash station will be added to the main laboratory to allow for the immediate rinsing of chemicals in the case of contamination.
+@186
+Q: In the e-mail, what is suggested about the survey?
+O: It was also sent to employees by text. | It is conducted on an annual basis. | It has a strict submission deadline. | It is protected by the password 12345#.
+E: "the link will become inactive at precisely 4 P.M. on Friday" → hạn nộp nghiêm ngặt. 12345# chỉ là ví dụ.
+V: E-mail ngụ ý gì về khảo sát? → Có hạn nộp nghiêm ngặt.
+@187
+Q: According to Ms. Pearson, what does the company hope to avoid?
+O: Having a high employee turnover | Holding many training sessions | Recording inaccurate information | Spending too much on equipment
+E: "Many businesses ... rely heavily on training sessions ... We hope this will not be necessary" → tránh phải tổ chức nhiều buổi đào tạo.
+V: Theo bà Pearson, công ty hy vọng tránh được điều gì? → Tổ chức nhiều buổi đào tạo.
+@188
+Q: What is suggested about Mr. Mendoza?
+O: He had difficulty accessing a survey form. | He is a senior employee at Quintero Labs. | He was not present at a feedback session on April 19. | He has raised some safety concerns in the past.
+E: Khảo sát dành cho người vắng buổi góp ý sáng 19/4; ông Mendoza đã làm khảo sát → ông vắng buổi đó.
+V: Có thể suy ra gì về ông Mendoza? → Ông không có mặt ở buổi góp ý ngày 19/4.
+@189
+Q: What does Mr. Mendoza indicate about his suggestion?
+O: It will eliminate the need for bag checks. | His previous workplace implemented a similar policy. | It will not require any additional purchases. | It has been echoed by many of his colleagues.
+E: "I am not the only one in my department to feel this way" → nhiều đồng nghiệp cùng ý kiến.
+V: Ông Mendoza cho biết gì về đề xuất của mình? → Nhiều đồng nghiệp cũng có cùng ý kiến.
+@190
+Q: What step outlined by Ms. Friedmann was brought up by Mr. Mendoza?
+O: Step 1 | Step 2 | Step 3 | Step 4
+E: Ông đề nghị có chỗ cất đồ cá nhân an toàn → bước 2: tủ đựng đồ ở phòng 103.
+V: Bước nào trong kế hoạch của bà Friedmann do ông Mendoza đề xuất? → Bước 2.
+
+@SET 191-195
+P: Calling all theater fans!
+P: The Stratford Drama Society is pleased to bring you a variety of interesting and entertaining stage shows this year. Our club will be performing a new show every month at the auditorium in the Stratford Community Center. From January to March, our performances will be plays written by our own talented members right here in Stratford, showcasing original and thought-provoking works that highlight local creativity. For the rest of the year, we will present classic works from playwrights of different time periods, including beloved titles by Shakespeare, Ibsen, and Chekhov. All plays will be directed by our founder. Visit www.stratforddrama.org to read more about the plays or to purchase tickets.
+P: ---
+P: www.stratforddrama.org/schedule
+P: We hope to see a great turnout in support of live theater events in Stratford. Please find the schedule below and check back later, as more months will be added once the performances are confirmed. Here are the short descriptions for each performance:
+P: January: The Enchanted Heart by Joan Wolfe — A heartwarming tale of a family's love, loss, and redemption, set in a mystical village where hearts are mended in unexpected ways.
+P: February: The Clocktower Mystery by Sandeep Sharma — A thrilling mystery where secrets come to light in a small town, as a group of unlikely heroes races against time to solve the mystery of the old clocktower.
+P: March: The First Dance by Dale Aldrich — A touching story of self-discovery and courage, following young Amy as she prepares for her first dance recital, overcoming obstacles and learning the true meaning of confidence.
+P: April: The Merchant of Venice by William Shakespeare — An exploration of justice, mercy, and prejudice by a merchant, Antonio, who borrows money from the vengeful moneylender Shylock to help his friend, leading to dramatic consequences.
+P: May: The Master Builder by Henrik Ibsen — A psychological drama about ambition, fear, and the human desire for greatness, centered on architect Halvard Solness and his complex relationships with those around him as he confronts his own doubts and dreams.
+P: June: To Be Determined
+P: ---
+P: To: Elaine Hudson <ehudson@stratforddrama.org>
+P: From: Holly Tonkin <hollytonkin@clancymail.com>
+P: Date: February 26 · Subject: Event
+P: Dear Ms. Hudson,
+P: I wanted to express how impressed I was by the recent Stratford Drama Society show. All the young cast members were very well-suited for their roles and performed them superbly, and your theatrical direction of the play was absolutely flawless. Because it was such a long play, I'm glad there was an intermission, as it gave me an opportunity to think about the narrative that had unfolded so far and discuss it with my companions. The storyline of the play was highly engaging and conveyed with clarity and emotion. I've always been interested in mysteries, and this show has inspired me to try my hand at writing my own mystery story. I think it will be a fulfilling way to make use of my spare time, and it is something I may not have considered had I not been so impressed with your play. I look forward to enjoying more of your shows this year.
+P: All the best, Holly Tonkin
+@191
+Q: What is the purpose of the notice?
+O: To give a review of a theater show | To publicize some live performances | To recruit members for a theater club | To announce a change in a schedule
+E: Giới thiệu các vở diễn trong năm, mời mua vé → quảng bá các buổi diễn trực tiếp.
+V: Mục đích của thông báo là gì? → Quảng bá một số buổi biểu diễn trực tiếp.
+@192
+Q: What is suggested about The Enchanted Heart?
+O: It had a long intermission. | Its tickets sold out very quickly. | It is partly based on a news story. | It was written by a Stratford resident.
+E: Vở tháng 1 (The Enchanted Heart); từ tháng 1–3 là kịch do thành viên ở Stratford viết.
+V: Có thể suy ra gì về The Enchanted Heart? → Vở kịch do một người dân Stratford viết.
+@193
+Q: Which playwright most likely wrote a play about an individual's inner growth?
+O: Joan Wolfe | Sandeep Sharma | Dale Aldrich | William Shakespeare
+E: The First Dance: "a touching story of self-discovery and courage" → sự trưởng thành nội tâm; tác giả Dale Aldrich.
+V: Tác giả nào nhiều khả năng viết vở kịch về sự trưởng thành nội tâm của một người? → Dale Aldrich.
+@194
+Q: What can be concluded about Ms. Hudson?
+O: She met Ms. Tonkin after The Clocktower Mystery. | She is highly interested in mystery novels. | She played the lead character in a show. | She founded the Stratford Drama Society.
+E: Bà Tonkin khen "your theatrical direction"; thông báo nói mọi vở đều "directed by our founder" → bà Hudson là người sáng lập.
+V: Có thể kết luận gì về bà Hudson? → Bà là người sáng lập Hội kịch Stratford.
+@195
+Q: What does Ms. Tonkin indicate about the play she watched?
+O: It motivated her to pursue a new pastime. | It had a younger cast than she expected. | Its narrative was somewhat confusing. | It was similar to a book she had written.
+E: "this show has inspired me to try my hand at writing my own mystery story ... make use of my spare time" → có thú vui mới.
+V: Bà Tonkin cho biết gì về vở kịch đã xem? → Nó thôi thúc bà theo đuổi một thú vui mới.
+
+@SET 196-200
+P: Discover the Doughnuts! — By Mark Serrano
+P: Sam's Doughnuts, celebrating its fifth anniversary, has been giving tours of its kitchen for the past three months now. This family-friendly experience allows visitors to see the magic behind their delicious creations, such as Chocolate Glaze and Berry Burst. Participants can watch every step in the doughnut-making process, from mixing the dough and cutting out the shapes to frying and passing the delicious rings of dough under a curtain of sweet glaze. Participants are also given free samples of the Original Sweet Glaze flavor at the end of the tour! When Sam's Doughnuts first opened for business, it sold only Original Sweet Glaze doughnuts, and they proved to be a huge hit, helping the establishment to build an excellent reputation by word of mouth.
+P: There's much to enjoy at Sam's Doughnuts. On Tuesdays, unlimited coffee refills are served, and senior citizens receive discounts on Thursdays. And customers shouldn't miss out on trying Caramel Crunch, which has been outselling all other varieties by two to one since being introduced last month. Visit the business's Web site for further tour information.
+P: ---
+P: www.businessrater.ca/samsdoughnuts — Posted by Jill Bancroft, jbancroft@thornton.ca · Posted on October 24 · Rating: ★★★★★
+P: I recently visited Sam's Doughnuts and took their kitchen tour, which was fantastic. Our guide, the assistant manager of the shop, explained the entire doughnut-making process and answered all of our questions. After the tour, I relaxed in the dining area, which was packed with very satisfied customers of all ages. One of my favorite things about my visit was that I could ask a server for as many refills of coffee as I liked at no extra charge. For those who don't go on the tour, there is still a glass wall allowing a view of the doughnuts being fried. However, I wish there were tables right by the glass wall so I could sit and watch the process more comfortably instead of having to stand to see. Overall, it was a wonderful experience, and I highly recommend visiting for both the delicious doughnuts and the engaging kitchen tour.
+P: ---
+P: From: Sam's Doughnuts <albertk@samsdoughnuts.com>
+P: To: Jill Bancroft <jbancroft@thornton.ca>
+P: Date: October 27 · Subject: Review
+P: Dear Ms. Bancroft,
+P: Thank you for your review of Sam's Doughnuts. We're pleased that you enjoyed the tour, and we hope you will visit again soon. Our head chef, Otis Frasier, is working with owner Sam Murphy to make some new recipes, and these will be introduced to our menu before the end of this year. Some of these are based on a survey conducted by our assistant manager, Melinda Laroche. As for your suggestion regarding our glass wall, we actually left that area free from tables purposely so that more people would be able to see the doughnut-making process during busy periods. Nevertheless, we appreciate your feedback.
+P: Warmest regards, Albert Keaton, Manager, Sam's Doughnuts
+@196
+Q: What is indicated about Sam's Doughnuts?
+O: It has been in business for five decades. | It is a family-operated business. | It moved to a new location three months ago. | It has been marking a special occasion.
+E: "celebrating its fifth anniversary" → đang kỷ niệm một dịp đặc biệt (5 năm, không phải 5 thập kỷ).
+V: Điều gì được nêu về Sam's Doughnuts? → Tiệm đang kỷ niệm một dịp đặc biệt.
+@197
+Q: According to the article, what has been the most popular doughnut recently?
+O: Berry Burst | Caramel Crunch | Chocolate Glaze | Original Sweet Glaze
+E: Caramel Crunch "has been outselling all other varieties by two to one since being introduced last month".
+V: Theo bài báo, loại bánh nào gần đây bán chạy nhất? → Caramel Crunch.
+@198
+Q: What is suggested about Ms. Bancroft?
+O: She had to leave a tour early. | She is recognized as a senior citizen. | She visited the business on a Tuesday. | She took some doughnuts home with her.
+E: Bà được rót thêm cà phê miễn phí không giới hạn; bài báo: "On Tuesdays, unlimited coffee refills are served" → bà đến vào thứ Ba.
+V: Có thể suy ra gì về bà Bancroft? → Bà đến tiệm vào thứ Ba.
+@199
+Q: What is one purpose of the e-mail?
+O: To provide the reasoning behind a decision | To apologize that an item was unavailable | To extend an invitation to join an upcoming tour | To request some feedback on a recent experience
+E: Giải thích lý do để trống khu vực cạnh tường kính (cho nhiều người xem hơn) → nêu lý do của một quyết định.
+V: Một mục đích của e-mail là gì? → Giải thích lý do của một quyết định.
+@200
+Q: Who led the tour during Ms. Bancroft's visit?
+O: Mr. Frasier | Mr. Murphy | Ms. Laroche | Mr. Keaton
+E: Bài đánh giá: người dẫn tour là "the assistant manager"; e-mail: trợ lý quản lý là Melinda Laroche.
+V: Ai dẫn tour khi bà Bancroft đến tham quan? → Bà Laroche.

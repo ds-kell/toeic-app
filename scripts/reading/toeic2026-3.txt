@@ -1,0 +1,520 @@
+#SOURCE Bộ đề TOEIC 2026 · Test 3
+#KEY CADDCCABDBDDDBCACACADBCDCDCBCDABACBACCCBDCDAAAADDCDCBDDACBCDDCBABCAADB
+
+@SET 131-134
+P: To: Kate Chen <kate_chen@lefloremail.com>
+P: From: NH Sanitation <sanitation@newhaven.gov>
+P: Date: April 9 · Subject: Subscription Renewal
+P: Dear Ms. Chen,
+P: The garden waste collection subscription for 601 Hickory Lane will expire soon. When the subscription was originally set up, the automatic renewal option was not chosen. As such, [131] must renew the subscription before April 30 if you want to continue the service. [132]
+P: Click here to activate the renewal at your earliest convenience. Please note that a credit card is needed to pay the [133] fees.
+P: [134] a renewal not be requested, any grass clippings, leaves, and small branches in the collection bin will not be picked up. Residents can still dispose of garden waste themselves at the local waste facility.
+P: Thank you, New Haven Sanitation Department
+@131
+O: yourself | it | you | they
+E: Cần chủ ngữ cho "must renew ... if you want" → you.
+V: Vì vậy, bạn phải gia hạn trước ngày 30 tháng 4 nếu muốn tiếp tục dịch vụ.
+@132
+O: The service plan must be active to avoid a service disruption. | We will contact successful applicants one week after this date. | The collection day has changed from Monday to Thursday. | We are sorry there was a delay in picking up the items.
+E: Nối ý "phải gia hạn trước 30/4": gói dịch vụ phải còn hiệu lực để không bị gián đoạn.
+V: Gói dịch vụ phải còn hiệu lực để tránh bị gián đoạn.
+@133
+O: associates | associating | associate | associated
+E: "the associated fees" = các khoản phí liên quan (phân từ bị động làm tính từ).
+V: Lưu ý cần có thẻ tín dụng để thanh toán các khoản phí liên quan.
+@134
+O: Although | Because | Either | Should
+E: Đảo ngữ câu điều kiện loại 1: "Should + S + V" = If a renewal is not requested.
+V: Nếu không yêu cầu gia hạn, cỏ cắt, lá và cành nhỏ trong thùng sẽ không được thu gom.
+
+@SET 135-138
+P: Blossom Landscaping Services, 191 Shaw Road, Armidale NSW 2350, Australia
+P: Blossom Landscaping Services can transform any yard into a beautiful outdoor space, making your [135] and vision a reality! Our team consists of ten highly experienced landscape gardeners, many of whom have worked in the industry for more than 20 years. They can plant flower beds and bushes, remove and control weeds, trim trees, and install irrigation systems and decorative water features. [136], ongoing lawn and garden maintenance services are available to keep everything looking great year-round. We have our own nursery to supply you with a wide range of common plants and flowers at an affordable price. [137] No matter what you need, we'll find a way to make it happen. And we always guarantee quality, [138] by our experience and attention to detail. Find out more at www.blossomlandscaping.au.
+@135
+O: styled | stylishly | style | stylish
+E: Sau "your" và nối với danh từ "vision" bằng "and" → danh từ style (phong cách).
+V: Biến phong cách và ý tưởng của bạn thành hiện thực!
+@136
+O: And yet | On the other hand | Furthermore | For instance
+E: Bổ sung thêm dịch vụ → Furthermore (ngoài ra).
+V: Ngoài ra, còn có dịch vụ chăm sóc cỏ và vườn thường xuyên để mọi thứ luôn đẹp quanh năm.
+@137
+O: Plus, our partners can provide more unique items. | Beginner gardeners will learn the basics of growing flowers. | Moreover, the tree you selected provides ample shade. | We appreciate your interest in our range of landscaping services.
+E: Câu trước: vườn ươm có cây hoa "phổ biến"; câu này bổ sung: đối tác có thể cung cấp loại độc đáo hơn → nối với "No matter what you need".
+V: Hơn nữa, các đối tác của chúng tôi có thể cung cấp những loại độc đáo hơn.
+@138
+O: drives | driven | driving | drive
+E: Phân từ bị động bổ nghĩa cho "quality" (chất lượng được thúc đẩy bởi…) → driven.
+V: Chúng tôi luôn đảm bảo chất lượng, nhờ kinh nghiệm và sự tỉ mỉ của mình.
+
+@SET 139-142
+P: https://www.occuseek.com
+P: Occuseek is a platform designed for individuals looking for an additional [139] of income through part-time, remote, or temporary employment. What began as a small local job board [140] into a top-rated Web site, trusted by thousands. Our site now boasts over 100,000 job vacancies, spanning a wide variety of fields from IT and customer services to engineering and construction. We diligently curate and update job listings daily to ensure a diverse array of options tailored to different industries and skill levels. Whether you are a recent university graduate or an experienced professional considering a change of career, we can cater to your requirements. Occuseek's [141] system makes it easy to use different search criteria across many databases. There is no cost for job seekers to join our platform, making it an accessible resource for all. [142] We look forward to supporting you on your professional journey.
+@139
+O: trend | purpose | ratio | source
+E: "a source of income" = nguồn thu nhập.
+V: Occuseek là nền tảng dành cho những ai muốn có thêm nguồn thu nhập qua việc làm bán thời gian, từ xa hoặc thời vụ.
+@140
+O: developing | has developed | development | develops
+E: Chủ ngữ là mệnh đề "What began as ...", thiếu động từ chính; quá trình từ trước đến nay → has developed.
+V: Từ một trang việc làm nhỏ ở địa phương, nó đã phát triển thành một trang web hàng đầu.
+@141
+O: integrate | integrates | integration | integrated
+E: Trước danh từ "system" cần tính từ → integrated (tích hợp).
+V: Hệ thống tích hợp của Occuseek giúp dễ dàng dùng nhiều tiêu chí tìm kiếm trên nhiều cơ sở dữ liệu.
+@142
+O: Different payment plans are available online. | Your application for the position was successful. | Please upload your résumé to complete your profile. | So, sign up today to explore our offerings.
+E: Câu trước: tham gia miễn phí → kêu gọi đăng ký ngay. "payment plans" mâu thuẫn với miễn phí.
+V: Vậy hãy đăng ký ngay hôm nay để khám phá các cơ hội của chúng tôi.
+
+@SET 143-146
+P: Thank you for purchasing a Seacrest insulated bottle, the most convenient way to enjoy hot or cold drinks when on the go. Our bottles are manufactured from our patented ThermoFlex material, which is proven to maintain the temperature of liquid better than any other material on the market. Before using your bottle for the first time, wash it with warm, soapy water, and then [143] it to remove any residue. After cleaning, allow the bottle to air dry [144] before storing it with the lid off. This ensures that the bottle remains ventilated when not in use and stops the formation of mold. To maintain the optimal temperature of the contents when in use, preheat or prechill the bottle with hot or cold water for a few minutes. [145] Always take care when adding hot liquids to your bottle and use the handle to carry the bottle whenever it feels too hot. [146] prevent spillages, please keep the lid screwed on tightly.
+@143
+O: wrap | examine | spread | wash
+E: Mục đích "to remove any residue" (loại bỏ cặn) → wash (rửa lại).
+V: Trước khi dùng lần đầu, hãy rửa bình bằng nước xà phòng ấm, sau đó rửa lại để loại bỏ cặn.
+@144
+O: completed | completely | complete | completion
+E: Bổ nghĩa cho động từ "air dry" cần trạng từ → completely (hoàn toàn).
+V: Sau khi rửa, để bình khô tự nhiên hoàn toàn trước khi cất với nắp mở.
+@145
+O: Otherwise, the moisture inside can create a bad odor. | That's why the exterior has a scratch-resistant coating. | Then, empty it before adding your desired beverage. | To do so, label the bottle clearly with a marker.
+E: Tiếp nối bước làm nóng/làm lạnh trước bằng nước → sau đó đổ nước ra rồi mới cho đồ uống vào.
+V: Sau đó, đổ nước ra trước khi rót đồ uống bạn muốn.
+@146
+O: In order to | In contrast to | In addition to | In response to
+E: Chỉ mục đích + động từ nguyên mẫu "prevent" → In order to.
+V: Để tránh đổ tràn, hãy luôn vặn chặt nắp.
+
+@SET 147-148
+P: Kessla Aquarium
+P: For lost items, please inform a staff member at the information desk immediately. If the item is not found right away, you may be asked to provide your contact details so we can notify you once it is located. In the event that the item is found after you have already left the aquarium, we can arrange to have it delivered to you via courier service, depending on the nature and size of the item. Rest assured that all found items will be securely held by our security team for up to thirty days. During this time, you are welcome to contact us for updates or to claim your property. After this thirty-day period, any unclaimed items will be donated to a local charity. We greatly appreciate your cooperation in helping us maintain a well-organized environment for all visitors here at the Kessla Aquarium. For more information on our Lost & Found policy, please visit our Web site.
+@147
+Q: What does the notice suggest about some aquarium visitors?
+O: They may be eligible to receive compensation for lost items. | They might be responsible for a small fee to retrieve lost items. | They may be required to provide a phone number. | They can select their preferred courier for delivering lost items.
+E: "you may be asked to provide your contact details" → có thể phải cung cấp số điện thoại.
+V: Thông báo ngụ ý gì về một số khách tham quan? → Họ có thể phải cung cấp số điện thoại.
+@148
+Q: What will happen to found items after thirty days?
+O: They will be given to a charitable organization. | They will be posted on the aquarium's Web site. | They will be taken home by the security team. | They will be delivered to a recycling center.
+E: "any unclaimed items will be donated to a local charity".
+V: Sau ba mươi ngày, đồ thất lạc sẽ ra sao? → Được tặng cho một tổ chức từ thiện.
+
+@SET 149-150
+P: To: All Irvine Station Staff
+P: From: Estelle McNeil, Station Manager
+P: Re: Bicycles · Date: August 1
+P: Passengers have become increasingly frustrated with the difficulty in understanding the regulations regarding bringing bicycles on train journeys. To clarify, bicycles are allowed on our trains at no extra cost if the passenger holds a valid ticket. However, during peak times, those indicated in the schedule below, a reservation must be made for the bicycle. Failure to do so will result in the passenger being prohibited from boarding the train with the bicycle. I encourage you to thoroughly review the regulations yourselves to ensure that you may address any inquiries promptly and accurately.
+P: Weekdays: 6:30 A.M. to 9:00 A.M., 4:30 P.M. to 7:00 P.M.
+P: Weekends: 10:00 A.M. to 2:00 P.M., 4:00 P.M. to 6:00 P.M.
+@149
+Q: What is suggested in the memo?
+O: Some passengers will receive refunds. | The number of cyclists has increased. | A policy has caused some confusion. | A train station's hours have changed.
+E: "frustrated with the difficulty in understanding the regulations" → quy định gây nhầm lẫn.
+V: Bản ghi nhớ ngụ ý điều gì? → Một quy định đã gây nhầm lẫn.
+@150
+Q: What is indicated about trains departing at 7:00 A.M. on weekdays?
+O: An advance booking must be made for bicycles. | Passengers are not allowed to bring bicycles on board. | Tickets are more expensive for people with bicycles. | A special train car will be designated for bicycles.
+E: 7:00 sáng ngày thường nằm trong giờ cao điểm (6:30–9:00) → phải đặt chỗ trước cho xe đạp.
+V: Điều gì được nêu về các chuyến tàu 7 giờ sáng ngày thường? → Phải đặt chỗ trước cho xe đạp.
+
+@SET 151-152
+P: Tabatha Kemp [3:07 P.M.]: Sharad, I stopped by Starlight Furniture. They have a decent selection of file cabinets, but not exactly the ones we need.
+P: Sharad Pavagi [3:08 P.M.]: What's the matter? Surely the type of cabinet we are looking for is pretty common.
+P: Tabatha Kemp [3:09 P.M.]: Well, they do carry two-drawer metal cabinets in the right size, and I had a look at some of them. The problem is that the drawers don't lock.
+P: Sharad Pavagi [3:10 P.M.]: That's disappointing. We definitely need that feature, as they'll be used to hold our clients' confidential paperwork and our employee contracts.
+P: Tabatha Kemp [3:11 P.M.]: Alright. The salesperson at Starlight Furniture did mention that there are a few other furniture shops nearby. Should I see what types of cabinets they stock?
+P: Sharad Pavagi [3:12 P.M.]: You've done enough. I'll see if I can find something online.
+@151
+Q: What is suggested about the file cabinets the writers need?
+O: They will replace some older file cabinets. | They will be placed in Mr. Pavagi's personal office. | They need to have more than two drawers. | They will securely store private information.
+E: Cần ngăn khóa được vì để "clients' confidential paperwork and our employee contracts" → lưu trữ an toàn thông tin riêng tư.
+V: Có thể suy ra gì về tủ hồ sơ họ cần? → Tủ sẽ lưu trữ an toàn thông tin riêng tư.
+@152
+Q: At 3:12 P.M., what does Mr. Pavagi most likely mean when he writes, "You've done enough"?
+O: He has decided that new file cabinets are not required. | He does not require Ms. Kemp to visit any other businesses. | He is satisfied with the file cabinets Ms. Kemp recommended. | He will send Ms. Kemp details about shops in the neighborhood.
+E: Trả lời đề nghị đi xem các cửa hàng khác, ông sẽ tự tìm trên mạng → không cần bà ấy đi thêm.
+V: Ông Pavagi muốn nói gì khi viết "Chị làm vậy là đủ rồi"? → Ông không cần bà Kemp đến cửa hàng nào khác nữa.
+
+@SET 153-154
+P: Small Business News — By Anna Scott
+P: Austin (May 12) – During a press conference held yesterday, Elliot Tech, a prominent player in the technology sector, officially announced the resignation of its CEO, Oscar Howland. The board of directors has appointed COO Alicia Cooper as the new CEO, effective November 1. Mr. Howland leaves behind a notable legacy of accomplishments. Under his leadership, Elliot Tech purchased Matias Software earlier this year, a high-profile acquisition that greatly expanded Elliot Tech's market presence. Mr. Howland also oversaw the successful launch of Docu-Pro, which has become the nation's leading file management software program, outselling its closest competitor by nearly 25% in market share. Furthermore, Elliot Tech was awarded the prestigious Ionia Prize for its significant contributions to community projects in Phoenix, the location of its headquarters.
+P: Ms. Cooper is dedicated to upholding Elliot Tech's support model, which is characterized by assigning a dedicated data consultant to each client. No other company is using this personalized approach. With Ms. Cooper's promotion, the future of Elliot Tech is well positioned for continued innovation and growth.
+@153
+Q: What is one purpose of the article?
+O: To highlight the achievements of a new CEO | To report on an upcoming corporate acquisition | To announce personnel changes at a company | To introduce the launch of a technology firm
+E: Tin CEO từ chức và bổ nhiệm CEO mới → thông báo thay đổi nhân sự.
+V: Một mục đích của bài báo là gì? → Thông báo thay đổi nhân sự tại một công ty.
+@154
+Q: What is NOT indicated about Elliot Tech in the article?
+O: It has a unique customer support model. | It has a best-selling product. | It was recognized for community involvement. | It will relocate its headquarters.
+E: Có mô hình hỗ trợ độc nhất (A), Docu-Pro bán chạy nhất (B), giải Ionia vì đóng góp cộng đồng (C). Không nói chuyển trụ sở.
+V: Điều gì KHÔNG được nêu về Elliot Tech? → Công ty sẽ chuyển trụ sở.
+
+@SET 155-157
+P: Marion Convention Center — 367 Park Street, Boston, MA 02199 · www.marioncc.net · (617) 555-7962
+P: The Marion Convention Center is the premier venue for business events and special celebrations. We have meeting rooms to suit parties of up to 500 people! Your participants will love the prime location of our site, which is within walking distance of a number of popular restaurants. We also offer a shuttle service from Logan International Airport, just a brief 20-minute ride away. For those who travel to our venue by personal vehicle, we provide on-site parking at very reasonable hourly rates.
+P: High-speed Wi-Fi is available throughout the facility. We can also set up microphones, a projector screen, a sound system, and more at no additional charge. E-mail Dennis Schultz at dschultz@marioncc.net to find out the details. Our friendly and experienced staff is ready to help your event run smoothly, so visit www.marioncc.net to reserve a room. We can provide a variety of decorations for special celebrations, although these do require an additional fee. And for those who book a room for any day from November 1 to November 30, we will provide complimentary tea and coffee for all of your guests as well as a platter of delicious sandwiches and cupcakes.
+P: For unmatched professionalism, trust the Marion Convention Center!
+@155
+Q: What is true about the Marion Convention Center?
+O: It has rooms for overnight guests. | It has an on-site restaurant. | It can accommodate large groups. | It is a few minutes from the airport.
+E: "meeting rooms to suit parties of up to 500 people" → chứa được nhóm lớn. Sân bay cách 20 phút.
+V: Điều gì đúng về trung tâm hội nghị Marion? → Trung tâm có thể chứa các nhóm đông người.
+@156
+Q: Why should customers contact Mr. Schultz?
+O: To arrange a deposit payment | To make a room reservation | To request a facility tour | To inquire about equipment
+E: Sau câu về micro, máy chiếu, âm thanh: "E-mail Dennis Schultz ... to find out the details" → hỏi về thiết bị. Đặt phòng thì vào web.
+V: Vì sao khách nên liên hệ ông Schultz? → Để hỏi về thiết bị.
+@157
+Q: What is being offered for free only in November?
+O: Decorations | A room upgrade | Beverages | On-site parking
+E: Đặt phòng trong tháng 11 được tặng trà, cà phê (và bánh) → đồ uống.
+V: Thứ gì chỉ được miễn phí trong tháng 11? → Đồ uống.
+
+@SET 158-160
+P: Lulu Cosmetics Acts to Reverse Customer Satisfaction Decline
+P: KELOWNA (2 July) – A recently conducted industry survey revealed that cosmetics company Lulu has encountered a notable decline in customer satisfaction ratings. Once highly respected for its quality and reliability, the company has experienced a downturn primarily due to inaccurate predictions of customer demand. [1] Forecasting errors have led to significant inventory shortages and delays in fulfilling orders, adversely affecting the customer experience.
+P: In response to this issue, the management team at Lulu plans to initiate a comprehensive strategy to address the underlying problems and restore the company's reputation. [2] The top priority is investing in tools for advanced data analytics to better anticipate customers' needs and adequately prepare the correct amount of merchandise. "We are working to ensure that our world-class products are available to customers whenever they need them," said Irene Labelle, a spokesperson for Lulu.
+P: Lulu's supply chain infrastructure will be overhauled, a change that is hoped to improve the company's responsiveness. [3] The company will strive for better collaboration with suppliers through more effective messaging to establish clear performance expectations. It may also expand the capacity of its warehouses. [4] Through these efforts, the Lulu team is determined to regain customer trust and elevate its service standards once again, an essential goal in its highly competitive industry.
+@158
+Q: What has caused dissatisfaction among Lulu's customers?
+O: A rise in the price of merchandise | A lack of available stock | A decline in the quality of goods | An increase in errors in order lists
+E: Dự báo sai → "significant inventory shortages" → thiếu hàng.
+V: Điều gì khiến khách hàng của Lulu không hài lòng? → Thiếu hàng có sẵn.
+@159
+Q: According to the article, how will Lulu try to enhance its relationships with suppliers?
+O: By launching collaborative projects | By outsourcing more production to suppliers | By improving communication | By establishing performance reviews
+E: "better collaboration with suppliers through more effective messaging" → cải thiện giao tiếp.
+V: Lulu sẽ cải thiện quan hệ với nhà cung cấp bằng cách nào? → Cải thiện việc trao đổi thông tin.
+@160
+Q: In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "The enlargement of such storage spaces would help in handling future demand spikes."
+O: [1] | [2] | [3] | [4]
+E: Ngay sau "It may also expand the capacity of its warehouses" ("such storage spaces" = nhà kho) → [4].
+V: Câu "Mở rộng các kho chứa như vậy sẽ giúp xử lý nhu cầu tăng đột biến" đặt ở đâu? → [4].
+
+@SET 161-163
+P: NOTICE TO FULTON APARTMENTS TENANTS
+P: We would like to announce a change to our parking policy, and this is effective immediately. The underground parking lots under Tower A and Tower B will now be restricted to tenant use only. Automated barrier gates will be installed, and electronic access cards that open the gates to permit entry will be issued (one per unit). We have decided to enact this policy due to the excessive use of the lots by visitors, resulting in difficulty for many of you in finding an empty spot.
+P: Guests may still park on the property, but they should use the above-ground lot east of Tower A, which will be clearly designated as "Guest Parking." We ask that you leave these spots open for guests, unless you plan to park there for fifteen minutes or less. Delivery drivers will also be permitted to use this parking lot and will no longer be able to access the underground lots.
+P: To retrieve your access card, stop by the property rental office anytime during business hours. You will need your license plate number, which will be recorded for our security team's records, and a photo ID. As a reminder, if you notice any malfunctioning lights in the underground lot — or any other things that need to be fixed — please call Jim at 555-3119.
+@161
+Q: According to the notice, what is the reason for the change?
+O: A parking area is overcrowded. | The number of tenants has increased. | An underground lot is newly opened. | The fees for public parking have risen.
+E: "excessive use of the lots by visitors, resulting in difficulty ... finding an empty spot" → bãi đỗ quá tải.
+V: Theo thông báo, lý do thay đổi là gì? → Bãi đỗ xe quá đông.
+@162
+Q: What is mentioned about visitors to Fulton Apartments?
+O: They can park underground for fifteen minutes or less. | They should use a designated parking area. | They can get a temporary parking pass. | They must report their license plate numbers.
+E: Khách phải đỗ ở bãi trên mặt đất ghi "Guest Parking" → khu vực chỉ định. 15 phút là quy định cho cư dân.
+V: Điều gì được nhắc về khách đến Fulton Apartments? → Họ phải đỗ ở khu vực được chỉ định.
+@163
+Q: Why should people call the phone number provided?
+O: To report a maintenance issue | To get a parking pass issued | To inquire about a new policy | To request a replacement card
+E: Gọi Jim nếu thấy đèn hỏng "or any other things that need to be fixed" → báo sự cố cần sửa chữa.
+V: Vì sao nên gọi số điện thoại được nêu? → Để báo sự cố cần bảo trì.
+
+@SET 164-167
+P: To: All Staff
+P: From: Marilyn Dodson, Office Manager, Vista Inc.
+P: Re: Stowell Enterprises · Date: May 8
+P: Vista Inc. is poised for a significant transformation now that the business deal with Stowell Enterprises is moving forward. The founders of both companies officially signed an agreement yesterday finalizing the joining together of the two corporations. The next phase of this transitional period involves determining the most effective strategy for utilizing our collective resources. Therefore, from May 14 to 18, an independent consultant named Scott Pierce will visit our branch.
+P: Mr. Pierce has been tasked with conducting a comprehensive analysis of each department's functions and processes. As part of his assignment, Mr. Pierce will engage in interviews with all managers and a majority of our long-term employees. The precise schedule for these interviews has not been fully arranged, as Mr. Pierce has not yet specified the individuals he requires to meet. Nevertheless, I will ensure that each of you receives a detailed timetable via e-mail sometime next week. Furthermore, the report generated by Mr. Pierce regarding our branch's performance and processes will be made available in early June, and I will post it on the employee section of the company's Web site.
+P: I would like to extend my sincere appreciation in advance for your cooperation. I am confident that this transition will mark the beginning of an unprecedented period of success for our business!
+@164
+Q: What is indicated about Vista Inc.?
+O: It received low customer ratings. | Its main competitor is Stowell Enterprises. | It will merge with another business. | It has plans to launch a new product.
+E: "finalizing the joining together of the two corporations" → sáp nhập với công ty khác.
+V: Điều gì được nêu về Vista Inc.? → Công ty sẽ sáp nhập với một doanh nghiệp khác.
+@165
+Q: What will Mr. Pierce do during his visit?
+O: Give a presentation on a product | Assess the company's operations | Negotiate the terms of a contract | Install some new equipment
+E: "conducting a comprehensive analysis of each department's functions and processes" → đánh giá hoạt động.
+V: Ông Pierce sẽ làm gì trong chuyến thăm? → Đánh giá hoạt động của công ty.
+@166
+Q: What does Ms. Dodson plan to do next week?
+O: Confirm a schedule | Post a report online | Conduct an interview | Take a business trip
+E: "each of you receives a detailed timetable via e-mail sometime next week" → xác nhận lịch. Báo cáo đến đầu tháng 6.
+V: Bà Dodson dự định làm gì vào tuần sau? → Xác nhận lịch trình.
+@167
+Q: The word "extend" in paragraph 3, line 1, is closest in meaning to
+O: enlarge | reach | express | prolong
+E: "extend my sincere appreciation" = bày tỏ lòng biết ơn → express.
+V: Từ "extend" (đoạn 3, dòng 1) gần nghĩa nhất với → express (bày tỏ).
+
+@SET 168-171
+P: Oakbrook Swim Club is the area's largest swimming facility, with three pools catering to various ages and activities, including one heated pool. [1] We're open from the early morning to late in the evening, 5:00 A.M. to 9:30 P.M., so you can enjoy swimming at our facility whenever it fits your schedule.
+P: Don't miss our special promotion in March and April! [2] During this promotional period, when you purchase a package of swimming lessons, you'll receive a voucher to use in our on-site swim shop. There you can find a wide range of high-quality gear to complement your swimming needs. [3]
+P: We offer two different packages of swimming lessons, so you may select the package that is right for you. Purchase a package of 12 lessons for $10 each and receive a $15 voucher. Purchase a package of 20 lessons for $9 each and receive a $30 voucher.
+P: This offer is available to both new and existing members, and there is no limit to the number of packages you can purchase. The packages are valid for one year, so the lessons do not need to be used during the promotional months. [4] Voucher(s) can be picked up at the reception desk during your next visit if the online method is used.
+P: Don't miss this opportunity to enhance your swimming experience for a great price at Oakbrook Swim Club!
+@168
+Q: What benefit of Oakbrook Swim Club does the advertisement mention?
+O: Its experienced instructors | Its accessible location | Its convenient hours | Its outdoor pools
+E: Mở từ 5 giờ sáng đến 9:30 tối "whenever it fits your schedule" → giờ mở cửa thuận tiện.
+V: Quảng cáo nhắc lợi ích nào của câu lạc bộ? → Giờ mở cửa thuận tiện.
+@169
+Q: What voucher value will customers be given for a smaller package?
+O: $9.00 | $10.00 | $15.00 | $30.00
+E: Gói nhỏ (12 buổi) được phiếu $15.
+V: Mua gói nhỏ hơn được phiếu trị giá bao nhiêu? → $15.
+@170
+Q: What is indicated about the promotion?
+O: The lessons must be used in March or April. | Customers can take advantage of it more than once. | It is aimed at attracting new members to the swim club. | Purchases made in the upcoming year are eligible.
+E: "there is no limit to the number of packages you can purchase" → dùng được nhiều lần.
+V: Điều gì được nêu về chương trình khuyến mãi? → Khách có thể tận dụng nhiều lần.
+@171
+Q: In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "You can make your purchase in person or on our Web site."
+O: [1] | [2] | [3] | [4]
+E: Câu sau [4] nhắc "if the online method is used" → câu về cách mua (trực tiếp hoặc online) phải đứng trước: [4].
+V: Câu "Bạn có thể mua trực tiếp hoặc trên trang web" đặt ở đâu? → [4].
+
+@SET 172-175
+P: Carla Ramos [11:17 A.M.]: Ashley and Kenneth, there are three new employees starting in the accounting department on Monday, but there aren't any spare desks for them. Any ideas for addressing this issue?
+P: Ashley Jenkins [11:18 A.M.]: They're going to be working on the 5th floor, right?
+P: Carla Ramos [11:19 A.M.]: Eventually, yes. But we need a temporary place for them until the crew finishes renovating that floor. It was supposed to be completed by this weekend, but the contractor just informed me that they need a few more days.
+P: Kenneth Evans [11:21 A.M.]: We've already had to relocate the rest of the 5th-floor workers to other floors.
+P: Ashley Jenkins [11:22 A.M.]: How about having the new employees work in the conference room for a few days? The table is large enough to set up a few computers.
+P: Carla Ramos [11:23 A.M.]: There's a sales training session. It starts on Monday morning and lasts for three days.
+P: Kenneth Evans [11:24 A.M.]: I remember hearing about that. Is Deborah Vega the person leading the session?
+P: Carla Ramos [11:25 A.M.]: Yes, that's right.
+P: Ashley Jenkins [11:26 A.M.]: Perhaps she wouldn't mind if we booked an off-site venue for the training instead. I'll reach out to her to see if that is feasible.
+P: Carla Ramos [11:27 A.M.]: Thanks for taking the initiative on that, Ashley. I appreciate it.
+@172
+Q: What are the writers mainly discussing?
+O: Reviewing job performance | Recruiting new employees | Organizing workstations | Ordering office furniture
+E: Tìm chỗ ngồi làm việc tạm cho ba nhân viên mới → sắp xếp chỗ làm việc.
+V: Những người viết chủ yếu bàn về điều gì? → Sắp xếp chỗ làm việc.
+@173
+Q: What is indicated about the writers' company?
+O: It will relocate to another building. | It specializes in accounting services. | It is closed on the weekend. | It is undergoing renovations.
+E: "until the crew finishes renovating that floor" → công ty đang sửa chữa.
+V: Điều gì được nêu về công ty của họ? → Công ty đang được cải tạo.
+@174
+Q: At 11:23 A.M., what does Ms. Ramos most likely mean when she writes, "There's a sales training session"?
+O: She knows that a room is not available. | She recommends a learning opportunity. | She is too busy to assist with a request. | She expects to be absent from the office.
+E: Đáp lại gợi ý dùng phòng họp: phòng có buổi đào tạo 3 ngày → phòng không trống.
+V: Bà Ramos muốn nói gì khi viết "Có một buổi đào tạo bán hàng"? → Bà biết phòng họp không còn trống.
+@175
+Q: What does Ms. Jenkins offer to do?
+O: Contact a colleague | Set up a conference room | Book a venue | Cancel a meeting
+E: "I'll reach out to her [Deborah Vega]" → liên hệ một đồng nghiệp.
+V: Bà Jenkins đề nghị làm gì? → Liên hệ một đồng nghiệp.
+
+@SET 176-180
+P: To: Gregory Cole <cole.gregory@finchamuni.edu>
+P: From: Susan Palmier <s_palmier@ezmailinbox.com>
+P: Date: October 4 · Subject: Eminence Awards
+P: Dear Mr. Cole,
+P: The highly anticipated Eminence Awards are fast approaching, and this year's competition promises to be particularly intense. We are in for a thrilling evening of recognition and achievement. I want to thank you once again for agreeing to present the award for the field of chemistry at the October 20 event. The presenters are expected to arrive at the Durham Hotel no later than 6:30 P.M., where we will convene in the Canary Room, located adjacent to the main ballroom, the venue for the ceremony. Both rooms will be marked on the map of the hotel, which I will send to you along with a voucher for the underground parking lot and the lineup of presenters.
+P: Dinner will be served at 7:00 P.M., and you will sit at the presenters' table and join in the meal. I will also be at that table, and I'll inform you of when you need to go on stage. The awards ceremony will begin at 7:30 P.M. and last approximately ninety minutes. Please note that you should come dressed in a suit with a dress shirt and tie. Should you have any inquiries or require further clarification, feel free to reach out to me via e-mail.
+P: Sincerely, Susan Palmier
+P: ---
+P: You are cordially invited to The 16th Annual Eminence Awards
+P: October 20 at the Durham Hotel
+P: Doors open at 6:00 P.M. | Dinner at 7:00 P.M. | Awards ceremony at 7:30 P.M.
+P: The Eminence Awards is a prestigious annual event that honors outstanding achievements in chemistry, biology, and physics. Host Carl Jackson, one of last year's recipients, will lead the ceremony along with support from presenters for individual awards. Right after the ceremony concludes, all award winners and presenters will gather together in the main foyer, where a professional photographer will take a picture to commemorate the occasion. To confirm your attendance at this year's event, please RSVP by e-mail at organizer@eminence.org at your earliest convenience.
+@176
+Q: What is the purpose of the e-mail?
+O: To give instructions to a presenter | To congratulate an award nominee | To announce a change in a schedule | To accept an invitation to an event
+E: Dặn người trao giải giờ đến, chỗ tập trung, trang phục → hướng dẫn cho người trao giải.
+V: Mục đích của e-mail là gì? → Hướng dẫn cho người trao giải.
+@177
+Q: What is NOT something that Ms. Palmier will send to Mr. Cole?
+O: A meal voucher | A parking pass | A venue map | A list of presenters
+E: Bà sẽ gửi bản đồ, phiếu đỗ xe và danh sách người trao giải; không có phiếu ăn.
+V: Thứ gì bà Palmier KHÔNG gửi cho ông Cole? → Phiếu ăn.
+@178
+Q: What does Ms. Palmier remind Mr. Cole to do?
+O: Send his presentation slides | Confirm his attendance | Bring his invitation | Wear formal attire
+E: "you should come dressed in a suit with a dress shirt and tie" → mặc trang phục trang trọng.
+V: Bà Palmier nhắc ông Cole làm gì? → Mặc trang phục trang trọng.
+@179
+Q: When most likely will the group photo be taken?
+O: At 6:30 P.M. | At 7:00 P.M. | At 7:30 P.M. | At 9:00 P.M.
+E: Chụp ảnh ngay sau lễ; lễ bắt đầu 7:30 kéo dài khoảng 90 phút → khoảng 9 giờ tối.
+V: Ảnh nhóm nhiều khả năng được chụp lúc mấy giờ? → 9 giờ tối.
+@180
+Q: Who most likely is Mr. Jackson?
+O: An event organizer | A venue owner | A leading scientist | An award-winning author
+E: Ông là người đoạt giải năm ngoái; giải dành cho hóa, sinh, vật lý → nhà khoa học hàng đầu.
+V: Ông Jackson nhiều khả năng là ai? → Một nhà khoa học hàng đầu.
+
+@SET 181-185
+P: To: Teresa Durante <t.durante@yorba1.com>
+P: From: Norcross Health <cservice@norcrosshealth.com>
+P: Date: January 13 · Subject: Order #75834
+P: Dear Ms. Durante,
+P: Thank you for your purchase of the R-15 motorized treadmill from Norcross Health. We have successfully processed your payment, and the delivery is scheduled for January 20. Please note that minimal assembly is required for this item, and all parts and tools required for assembly are included in the box.
+P: Regarding your previous inquiry, we do offer additional protection for our products. Please reply directly to this message, keeping the order number in the subject line, if you would like to change from the Standard 1-year warranty to our Premium 5-year warranty. This can be done for a one-time payment of $49.95. This covers all parts and labor for mechanical and electrical repairs, and filing a claim is quick and easy through our Web site.
+P: In addition, if you post a review of the treadmill on our Web site, you will be entered into our prize drawing for a six-month supply of protein powder. Simply complete your review by January 31, and you will be entered automatically. We will contact you at this e-mail address if you are the winner.
+P: Sincerely, Anita Wright, Customer Service Representative, Norcross Health
+P: ---
+P: www.norcrosshealth.com/reviews/treadmills/r-15 — Posted January 22 by Teresa Durante
+P: I received my R-15 earlier this week, one day earlier than scheduled, and overall I am highly satisfied with the device and would enthusiastically recommend it to others. Its setup instructions are clear, and it has a sturdy design. I wanted the R-15 as a replacement for an earlier model that I bought about five years ago. This one is vastly superior to its predecessor, as it has more speed settings and can track your progress in time, distance, or calories burned. If I had one critique about this device, it would be that it takes up a great deal of space. The railings along the side are fixed and cannot be removed, so you cannot fold it up for storage.
+@181
+Q: Why might Ms. Durante e-mail Ms. Wright?
+O: To pay an outstanding balance | To request repairs to a product | To confirm a delivery address | To extend a product warranty
+E: Trả lời e-mail này nếu muốn đổi từ bảo hành 1 năm sang 5 năm → kéo dài bảo hành.
+V: Vì sao bà Durante có thể e-mail cho bà Wright? → Để kéo dài thời hạn bảo hành.
+@182
+Q: What is Ms. Durante eligible to receive?
+O: An admission ticket for a special event | A catalog of Norcross Health's goods | A chance to win a dietary supplement | A discount coupon for a future purchase
+E: Bà viết đánh giá ngày 22/1 (trước hạn 31/1) → được bốc thăm trúng bột protein (thực phẩm bổ sung).
+V: Bà Durante đủ điều kiện nhận gì? → Cơ hội trúng thực phẩm bổ sung.
+@183
+Q: When did Ms. Durante receive the treadmill?
+O: On January 13 | On January 19 | On January 20 | On January 21
+E: Lịch giao 20/1, bà nhận "one day earlier than scheduled" → 19/1.
+V: Bà Durante nhận máy chạy bộ khi nào? → Ngày 19 tháng 1.
+@184
+Q: What is suggested about Ms. Durante?
+O: She found out about the R-15 through a friend. | She uses the R-15 for her workouts every day. | She requested expedited shipping for her order. | She has purchased a Norcross Health product before.
+E: R-15 thay cho "an earlier model that I bought about five years ago", "superior to its predecessor" → từng mua sản phẩm của hãng.
+V: Có thể suy ra gì về bà Durante? → Bà từng mua sản phẩm của Norcross Health.
+@185
+Q: In the review, the word "fixed" in paragraph 1, line 6, is closest in meaning to
+O: located | determined | repaired | fastened
+E: "railings ... are fixed and cannot be removed" = được gắn cố định → fastened.
+V: Từ "fixed" (đoạn 1, dòng 6) gần nghĩa nhất với → fastened (gắn chặt).
+
+@SET 186-190
+P: Madisonville Business Spotlight
+P: March 17 – Eco-Linens, a new local business specializing in the rental of high-quality linens, has officially opened in Madisonville. Eco-Linens supplies tablecloths, seat covers, napkins, and more for special events such as family gatherings and corporate banquets. It offers a selection of elegant black or white linens in cotton, linen, and satin, as well as a wide range of colors in durable polyester.
+P: The items are cleaned and ironed using eco-friendly methods. Deliveries, made in an electric vehicle charged with solar-generated power, are available every day of the week.
+P: "Our goal is to provide exceptional service and quality while maintaining a commitment to the environment," says owner and long-time Madisonville resident Lisa Odell. "We are honored to be a part of special occasions here in Madisonville."
+P: ---
+P: Eco-Linens: Schedule of Assigned Tasks — Date: April 29
+P: Candice Wiggins · Aurora Building · Tablecloths, napkins · Order #0211 · Prepared by Anthony Barrett
+P: Longview Accounting · Kenbridge Hotel · Food station covers, napkins, tablecloths · Order #0213 · Prepared by Soo-jin Kim
+P: Key Realty · Lowery Hall · Tablecloths, chair covers, bows · Order #0224 · Prepared by Bruno Almeida
+P: Alan Hart · 1404 Sampson Street (residence) · Tablecloths, napkins, bows · Order #0227 · Prepared by Lisa Odell
+P: ---
+P: To: Eco-Linens <contact@eco-linens.com>
+P: From: Heather Shulman <hshulman@topmail1.com>
+P: Date: May 2 · Subject: Thank you!
+P: To Whom It May Concern:
+P: I am writing to express my sincere appreciation for your outstanding service at Longview Accounting's recent employee appreciation dinner. I mistakenly ordered the incorrect size of the forest green tablecloths for our recent event, which I did not realize until we started decorating the venue. Fortunately, when I called your company, the receptionist checked the inventory immediately and found the items we needed. Thanks to the prompt dispatch of the correct size in the same color, we were still able to have everything ready on time. I was particularly impressed by your delivery driver's attentiveness, as he made sure that the new items were the right size before departing. I will certainly be utilizing your services for future events.
+P: Warmest regards, Heather Shulman
+@186
+Q: What does the article indicate about Eco-Linens?
+O: Its delivery vehicle uses a renewable energy source. | Its products are made from recycled materials. | It is the first company of its kind in Madisonville. | It is a family-owned-and-operated business.
+E: Xe giao hàng chạy điện "charged with solar-generated power" → năng lượng tái tạo.
+V: Bài báo cho biết gì về Eco-Linens? → Xe giao hàng dùng nguồn năng lượng tái tạo.
+@187
+Q: According to the schedule, who will prepare some linens for seats?
+O: Mr. Barrett | Ms. Kim | Mr. Almeida | Ms. Odell
+E: Đơn có "chair covers" (bọc ghế) do Bruno Almeida chuẩn bị.
+V: Theo lịch, ai sẽ chuẩn bị đồ vải cho ghế? → Ông Almeida.
+@188
+Q: Where did Ms. Shulman use Eco-Linens's services?
+O: At the Aurora Building | At the Kenbridge Hotel | At Lowery Hall | At a private residence
+E: Bà tổ chức tiệc cho Longview Accounting; lịch ghi Longview Accounting ở Kenbridge Hotel.
+V: Bà Shulman dùng dịch vụ của Eco-Linens ở đâu? → Ở khách sạn Kenbridge.
+@189
+Q: What is probably true about the tablecloths Ms. Shulman used?
+O: They were damaged in transit. | They were not the originally ordered color. | They were made of polyester. | They were used at a recruitment event.
+E: Khăn màu xanh lá đậm; bài báo: vải nhiều màu chỉ có loại polyester (cotton, linen, satin chỉ đen/trắng) → làm bằng polyester.
+V: Điều gì có lẽ đúng về khăn trải bàn bà Shulman dùng? → Chúng làm bằng polyester.
+@190
+Q: In the e-mail, what is indicated about the Eco-Linens driver?
+O: He noticed an error in Ms. Shulman's order. | He checked an inventory after speaking to Ms. Shulman. | He had difficulty locating the venue at first. | He stayed to check that the replacements were correct.
+E: "he made sure that the new items were the right size before departing" → ở lại kiểm tra đồ thay thế.
+V: E-mail cho biết gì về tài xế giao hàng? → Anh ấy ở lại kiểm tra đồ thay thế đã đúng chưa.
+
+@SET 191-195
+P: Beaumont Small Business Association, Farland Building, #319, 366 Veltri Avenue, Beaumont, TX 77725
+P: April 8
+P: Stanley Warren, Warren Health Foods, 4302 Dayle Drive, Beaumont, TX 77708
+P: Dear Mr. Warren,
+P: Thank you for renewing your Beaumont Small Business Association (BSBA) membership for another year. Your annual payment of $125.00 has been processed and will appear on your credit card statement as "Beaumont SBA". You will continue to have access to the members-only section of our Web site, as well as all our BSBA events. Please ensure that your listing on our business directory is up to date.
+P: Our annual networking dinner is taking place on June 13 at 7:00 P.M. at the Hanover Convention Center. Please RSVP by e-mailing me at jfrancis@beaumontsba.org. When doing so, you should indicate what type of business you operate.
+P: Warmest regards, Jennifer Francis, BSBA Membership Services
+P: ---
+P: beaumontsba.org/directory/warren_health_foods
+P: Owner: Stanley Warren · Business: Warren Health Foods · Address: 4302 Dayle Drive
+P: Established five years ago, Warren Health Foods specializes in healthy groceries, organic snacks, premium vitamin supplements, herbal teas, and more. Although consumers are looking for ways to improve their health through diet, health-focused items only account for around ten percent of merchandise in supermarkets. Warren Health Foods is here to bridge that gap. We pride ourselves on sourcing only products of the highest quality, and our knowledgeable staff is dedicated to offering personalized advice to help customers achieve their wellness goals.
+P: ---
+P: To: Sandra Schmidt <sschmidt@jupitermail.com>
+P: From: Stanley Warren <stanley@warrenhf.com>
+P: Date: June 14 · Subject: Conversation follow-up
+P: Dear Ms. Schmidt,
+P: It was a pleasure meeting you at yesterday's BSBA dinner. I'm glad that the organizers seated people from the same industry together at the same table. It was interesting to hear how your business in Asheboro is performing compared to the one you have here in Beaumont, though I'm sorry to hear that you are struggling. My assistant manager, Angelina Salazar, is planning to move back to her hometown of Asheboro soon, and I believe that she would be an excellent addition to your team. I have been impressed with her hard work and excellent organizational skills at my own store. If you are interested in speaking to her further, please let me know, and I can share her contact information with you.
+P: All the best, Stanley Warren
+@191
+Q: What does Ms. Francis indicate about the BSBA?
+O: It has recently updated its business directory. | It organizes several events throughout the year. | It charges a monthly fee for membership. | It restricts access to some of its online features.
+E: "access to the members-only section of our Web site" → một số phần trên web chỉ dành cho hội viên. Phí là hằng năm.
+V: Bà Francis cho biết gì về BSBA? → Hội giới hạn quyền truy cập một số tính năng trực tuyến.
+@192
+Q: On the Web page, the phrase "account for" in paragraph 1, line 3, is closest in meaning to
+O: display | calculate | represent | use
+E: "only account for around ten percent" = chỉ chiếm khoảng 10% → represent.
+V: Cụm "account for" (đoạn 1, dòng 3) gần nghĩa nhất với → represent (chiếm, đại diện cho).
+@193
+Q: What is suggested about Mr. Warren?
+O: He opened his business three years ago. | He sent an e-mail to Ms. Francis. | He wants to buy Ms. Schmidt's business. | He makes his own herbal teas.
+E: Ông dự tiệc 13/6, mà muốn dự phải RSVP bằng e-mail cho bà Francis → ông đã gửi e-mail cho bà.
+V: Có thể suy ra gì về ông Warren? → Ông đã gửi e-mail cho bà Francis.
+@194
+Q: What is most likely true about Ms. Schmidt?
+O: She works in the health food industry. | She gave a speech at a networking event. | She offered Mr. Warren a job. | She is a new member of the BSBA.
+E: Ban tổ chức xếp người cùng ngành ngồi chung bàn; bà ngồi cùng ông Warren (thực phẩm sức khỏe) → cùng ngành.
+V: Điều gì nhiều khả năng đúng về bà Schmidt? → Bà làm trong ngành thực phẩm sức khỏe.
+@195
+Q: What is the purpose of the e-mail?
+O: To apply for a job opening | To recommend a colleague | To gather details about a business | To offer a professional service
+E: Giới thiệu trợ lý quản lý Angelina Salazar cho bà Schmidt → giới thiệu đồng nghiệp.
+V: Mục đích của e-mail là gì? → Giới thiệu một đồng nghiệp.
+
+@SET 196-200
+P: To: Evelyn Draper <edraper@libertyind.com>
+P: From: Luna Printing <orders@lunaprinting.com>
+P: Date: July 11, 9:23 A.M. · Subject: Order #06858 Receipt
+P: Dear Ms. Draper,
+P: Thank you for placing an order with Luna Printing. Please find attached the receipt. As all of our items are custom-made, all sales are final once the customer confirms the design. We do not accept returns on any custom-printed items.
+P: Please note that if you ordered online, the colors of the shirts may differ slightly from the real items, depending on your computer monitor's settings. If you require a precise color match, we recommend visiting our shop in person at the Melrose Building, 4061 Roosevelt Road, to view samples.
+P: Luna Printing offers free delivery within a five-mile radius of our shop. For locations outside of this area, a fee will be charged according to our courier partner's rate. We hope you enjoy your custom-printed clothing, and we look forward to serving you again soon.
+P: Jeffrey Hale, Luna Printing
+P: ---
+P: Luna Printing — Order #: 06858 · Order Date: July 10 · Confirmation Date: July 10
+P: Customer Name: Evelyn Draper, c/o Liberty Industries
+P: Collection Method: Delivery [✓] Cosgrove Building, Suite 104, 348 Timber Street · Pick-Up [ ]
+P: Payment: Credit card ending XXXX-XXXX-XXXX-5843 · Design: Provided by customer
+P: Total number of items: 65
+P: T-shirt, navy, small — $12.00 × 11 — $132.00
+P: T-shirt, navy, medium — $12.00 × 16 — $192.00
+P: T-shirt, navy, large — $12.00 × 38 — $456.00
+P: Subtotal $780.00 · Delivery $0.00 · Tax (8%) $62.40 · Total $842.40
+P: ---
+P: To: Luna Printing <orders@lunaprinting.com>
+P: From: Evelyn Draper <edraper@libertyind.com>
+P: Date: July 11, 1:49 P.M. · Subject: RE: Order #06858 Receipt · Attachment: liberty_logo
+P: Dear Mr. Hale,
+P: I've received the receipt for our recent order, but I'm wondering about the confirmation date. I provided a file containing the design yesterday. Unfortunately, it was not the correct one. I e-mailed an updated file earlier this morning, and that is the one I confirmed. I've attached it here again to make sure that this is the design being used. We've ordered one T-shirt for each of our employees to wear at an upcoming retreat, so it is crucial that everything is correct. Could you please double-check the design prior to printing?
+P: Thank you, Evelyn Draper
+@196
+Q: What is indicated about Luna Printing?
+O: The color of its items may vary depending on the size. | Refunds are issued for faulty items only. | Customers must provide confirmation of the order. | Merchandise can be exchanged but not refunded.
+E: "all sales are final once the customer confirms the design" → khách phải xác nhận đơn (thiết kế).
+V: Điều gì được nêu về Luna Printing? → Khách hàng phải xác nhận đơn hàng.
+@197
+Q: What is suggested about the Cosgrove Building?
+O: It is located within five miles of the Melrose Building. | It has recently become the Liberty Industries office. | It has more stories than the Melrose Building. | It is the former location of Luna Printing's shop.
+E: Giao đến Cosgrove Building, phí giao $0; miễn phí giao trong bán kính 5 dặm từ cửa hàng (Melrose Building).
+V: Có thể suy ra gì về tòa Cosgrove? → Nó nằm trong vòng 5 dặm tính từ tòa Melrose.
+@198
+Q: What is the purpose of the second e-mail?
+O: To check that a change has been made | To add more items to an order | To complain about a pricing error | To confirm the date of delivery
+E: Bà đã gửi file thiết kế mới, hỏi lại ngày xác nhận và nhờ kiểm tra thiết kế trước khi in → kiểm tra thay đổi đã được áp dụng chưa.
+V: Mục đích của e-mail thứ hai là gì? → Kiểm tra xem thay đổi đã được thực hiện chưa.
+@199
+Q: What problem does Ms. Draper mention?
+O: A business address was not correct. | A design file was not properly saved. | A size was smaller than expected. | An incorrect design was sent.
+E: "I provided a file containing the design yesterday. Unfortunately, it was not the correct one."
+V: Bà Draper nhắc đến vấn đề gì? → Đã gửi nhầm thiết kế.
+@200
+Q: What is true about Liberty Industries?
+O: It has recently updated its logo. | It has sixty-five employees. | It changed the date of a retreat. | It regularly uses Luna Printing.
+E: "one T-shirt for each of our employees", tổng 65 áo → 65 nhân viên.
+V: Điều gì đúng về Liberty Industries? → Công ty có 65 nhân viên.
