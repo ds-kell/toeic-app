@@ -1,12 +1,15 @@
 name: Release
-# Push tag dạng v1.0.0 → build APK Android ký bằng khoá release → tạo GitHub Release kèm file.
+# Push tag dạng v1.0.0 → build song song:
+#   - Android: APK ký bằng khoá release
+#   - iOS: IPA chưa ký (người dùng ký lại khi cài bằng Sideloadly / AltStore / TrollStore)
+# rồi tạo GitHub Release kèm cả hai file.
 #
-# Cần 4 secret (Settings → Secrets and variables → Actions):
+# Android cần 4 secret (Settings → Secrets and variables → Actions):
 #   ANDROID_KEYSTORE_BASE64   nội dung file release.jks.base64
 #   ANDROID_STORE_PASSWORD    TOEIC_UPLOAD_STORE_PASSWORD
 #   ANDROID_KEY_ALIAS         TOEIC_UPLOAD_KEY_ALIAS
 #   ANDROID_KEY_PASSWORD      TOEIC_UPLOAD_KEY_PASSWORD
-# iOS cần Mac + chứng chỉ Apple → build tay theo README rồi đính .ipa vào release nếu muốn.
+# iOS không cần secret nào.
 on:
   push:
     tags: ['v*']
@@ -17,13 +20,14 @@ on:
         required: true
 permissions:
   contents: write
+env:
+  TAG: ${{ github.event.inputs.tag || github.ref_name }}
 jobs:
   android:
     runs-on: ubuntu-latest
-    env:
-      TAG: ${{ github.event.inputs.tag || github.ref_name }}
     steps:
       - uses: actions/checkout@v4
+        with: { ref: '${{ env.TAG }}' }
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: npm }
       - uses: actions/setup-java@v4
@@ -78,14 +82,65 @@ jobs:
         run: |
           { echo '### Build Android lỗi'; echo '```'; grep -E 'FAILED|error:|What went wrong' -A5 build.log | head -60; echo '```'; } >> "$GITHUB_STEP_SUMMARY" || true
 
+      - uses: actions/upload-artifact@v4
+        with: { name: android, path: dist/*.apk, if-no-files-found: error }
+
+  ios:
+    runs-on: macos-26
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: '${{ env.TAG }}' }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+
+      - name: Chọn Xcode mới nhất
+        run: |
+          XCODE=$(ls -d /Applications/Xcode_*.app | grep -vi beta | sort -V | tail -1)
+          sudo xcode-select -s "$XCODE"
+          xcodebuild -version
+
+      - name: Cài dependencies
+        run: npm ci
+
+      - name: Đặt version theo tag
+        run: node scripts/set-version.mjs "$TAG"
+
+      - name: Build IPA (chưa ký)
+        run: |
+          set -o pipefail
+          bash scripts/build-ios.sh 2>&1 | tee build.log
+
+      - name: Lỗi build → in tóm tắt
+        if: failure()
+        run: |
+          { echo '### Build iOS lỗi'; echo '```'; grep -E 'error:|BUILD FAILED|Error:' -B2 -A5 build.log | head -80; echo '```'; } >> "$GITHUB_STEP_SUMMARY" || true
+
+      - uses: actions/upload-artifact@v4
+        with: { name: ios, path: dist/*.ipa, if-no-files-found: error }
+
+  release:
+    needs: [android, ios]
+    # Android là bắt buộc; iOS lỗi thì vẫn phát hành APK (xem lại job ios).
+    if: ${{ !cancelled() && needs.android.result == 'success' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: dist, merge-multiple: true }
+      - run: ls -la dist
       - uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ env.TAG }}
           name: TOEIC Mỗi Ngày ${{ env.TAG }}
           draft: false
-          files: dist/*.apk
+          files: dist/*
           body: |
-            **Android:** tải file `toeic-moi-ngay-*.apk` về điện thoại rồi mở để cài. Lần đầu máy sẽ hỏi *Cho phép cài ứng dụng từ nguồn này*, chọn cho phép. Play Protect có thể cảnh báo vì app không tải từ Google Play: *Thêm chi tiết → Vẫn cài đặt*. Bản mới cài đè lên bản cũ, giữ nguyên tiến độ học.
-            Hỗ trợ Android 7.0 trở lên (arm64-v8a, armeabi-v7a).
+            ## Android: `toeic-moi-ngay-*.apk`
+            Tải file `.apk` về điện thoại rồi mở để cài. Lần đầu máy hỏi *Cho phép cài ứng dụng từ nguồn này*: chọn cho phép. Play Protect có thể cảnh báo vì app không tải từ Google Play: *Thêm chi tiết → Vẫn cài đặt*. Bản mới cài đè lên bản cũ, giữ nguyên tiến độ học. Android 7.0 trở lên.
 
-            **iOS:** chưa có bản cài sẵn (cần tài khoản Apple Developer). Build từ mã nguồn trên Mac theo hướng dẫn trong README.
+            ## iPhone / iPad: `toeic-moi-ngay-*.ipa`
+            File `.ipa` chưa ký, được ký bằng Apple ID của bạn lúc cài. Cách dễ nhất (Apple ID miễn phí + máy tính Windows/Mac):
+            1. Cài [Sideloadly](https://sideloadly.io) trên máy tính, cắm iPhone bằng cáp.
+            2. Kéo file `.ipa` vào Sideloadly → nhập Apple ID → **Start**.
+            3. Trên iPhone: Cài đặt → Cài đặt chung → **VPN & Quản lý thiết bị** → tin cậy Apple ID của bạn. iOS 16 trở lên: bật **Chế độ nhà phát triển** (Cài đặt → Quyền riêng tư & Bảo mật) rồi khởi động lại.
+
+            Apple ID miễn phí thì app hết hạn sau **7 ngày**: cài lại bằng Sideloadly (hoặc dùng AltStore để tự gia hạn), tiến độ học vẫn giữ. Máy có TrollStore thì mở file `.ipa` bằng TrollStore, không hết hạn. iOS 16.4 trở lên.

@@ -1,17 +1,51 @@
 # TOEIC Mỗi Ngày
 
-App học TOEIC cho iOS và Android (Expo SDK 58, React Native, Expo Router). Chạy offline hoàn toàn.
+App học TOEIC miễn phí cho **iPhone/iPad và Android**. Chạy offline hoàn toàn, không quảng cáo, không cần tài khoản.
+
+**Tải về:** [GitHub Releases](https://github.com/ds-kell/toeic-app/releases/latest) · Trang giới thiệu: [ds-kell.github.io/vi](https://ds-kell.github.io/vi/#toeic)
+
+| Nền tảng | File | Yêu cầu |
+|---|---|---|
+| Android | `toeic-moi-ngay-<version>.apk` | Android 7.0 trở lên |
+| iPhone / iPad | `toeic-moi-ngay-<version>.ipa` | iOS 16.4 trở lên |
 
 ## Tính năng
 
-- **Từ vựng:** 615 từ TOEIC, 50 chủ đề. Học bằng flashcard lật 3D, ôn lặp lại ngắt quãng (SM-2 như Anki). Có 4 kiểu luyện: chọn nghĩa, chọn từ, nghe chọn từ, gõ chính tả.
-- **Ngữ pháp Part 5:** 12 chủ điểm, 124 câu, giải thích bằng tiếng Việt. Có ôn lại câu làm sai và **thi thử 30 câu / 15 phút**, kết quả phân tích theo chủ điểm.
-- **Từ điển Anh – Việt offline:** 106.000+ mục, tra 2 chiều. Từ tra được có thể lưu vào "Sổ tay" để ôn.
+- **Từ vựng:** 615 từ TOEIC, 50 chủ đề. Flashcard lật 3D, ôn lặp lại ngắt quãng (SM-2 như Anki), 4 kiểu luyện: chọn nghĩa, chọn từ, nghe chọn từ, gõ chính tả.
+- **Ngữ pháp Part 5:** 12 chủ điểm, 124 câu, giải thích tiếng Việt. Ôn lại câu sai, **thi thử 30 câu / 15 phút**, phân tích kết quả theo chủ điểm.
+- **Từ điển Anh – Việt offline:** hơn 106.000 mục, tra 2 chiều, lưu từ vào "Sổ tay" để ôn.
 - **Động lực học:** XP, level, streak, mục tiêu ngày, heatmap 12 tuần, 12 huy hiệu.
-- **Thông báo nhắc học hằng ngày:** thông báo local, không cần server.
+- **Nhắc học hằng ngày:** thông báo local, không cần server.
 - **Onboarding:** chọn điểm mục tiêu, app tự đặt lượng từ mới mỗi ngày.
 - **Sao lưu / khôi phục tiến độ** bằng file JSON.
-- **Giao diện:** dark mode, haptics, tab bar native (SF Symbols trên iOS, Material trên Android). Chọn được giọng đọc Mỹ/Anh và tốc độ đọc.
+- **Giao diện:** dark mode, haptics, tab bar native (SF Symbols trên iOS, Material trên Android), chọn giọng đọc Mỹ/Anh và tốc độ đọc.
+
+## Cài đặt
+
+### Android
+
+1. Tải `toeic-moi-ngay-<version>.apk` trên trang Releases bằng điện thoại.
+2. Mở file để cài. Lần đầu máy hỏi *Cho phép cài ứng dụng từ nguồn này*: chọn cho phép.
+3. Play Protect cảnh báo (vì app không tải từ Google Play): *Thêm chi tiết → Vẫn cài đặt*.
+
+Bản mới cài đè lên bản cũ, giữ nguyên tiến độ học.
+
+### iPhone / iPad
+
+File `.ipa` **chưa ký**. Apple chỉ cho cài app ngoài App Store khi app đã được ký, nên bạn ký bằng Apple ID của mình lúc cài.
+
+**Cách 1: Sideloadly (Apple ID miễn phí, cần máy tính Windows hoặc Mac)**
+
+1. Cài [Sideloadly](https://sideloadly.io) trên máy tính (Windows cần thêm iTunes và iCloud bản tải từ web Apple), cắm iPhone bằng cáp.
+2. Kéo file `.ipa` vào Sideloadly → nhập Apple ID → **Start**.
+3. Trên iPhone: Cài đặt → Cài đặt chung → **VPN & Quản lý thiết bị** → tin cậy Apple ID của bạn.
+4. Lần đầu mở app, iOS yêu cầu bật **Chế độ nhà phát triển**: Cài đặt → Quyền riêng tư & Bảo mật → Chế độ nhà phát triển → bật, rồi khởi động lại máy.
+
+Với Apple ID miễn phí, app **hết hạn sau 7 ngày**: chỉ cần cài lại file `.ipa` bằng Sideloadly, tiến độ học vẫn giữ. Muốn tự gia hạn thì dùng [AltStore](https://altstore.io) thay cho Sideloadly.
+
+**Cách 2: TrollStore** (máy có hỗ trợ): mở file `.ipa` bằng TrollStore, không hết hạn.
+
+**Cách 3: Tài khoản Apple Developer (99 USD/năm):** ký bằng chứng chỉ của bạn (Sideloadly, Xcode) hoặc phát hành qua TestFlight / EAS (xem [Build trên server](#build-trên-server-eas)). App dùng được 1 năm.
 
 ## Chạy khi phát triển
 
@@ -21,26 +55,37 @@ npx expo start          # quét QR bằng Expo Go (iOS: Camera, Android: app Exp
 npx expo start --web    # xem nhanh trên trình duyệt
 ```
 
-Mọi thư viện trong app đều có sẵn trong Expo Go, nên không cần development build.
+Mọi thư viện trong app đều có sẵn trong Expo Go, không cần development build.
 
-## Phát hành (GitHub Releases)
-
-Push một tag là GitHub Actions ([.github/workflows/release.yml](.github/workflows/release.yml)) tự làm hết: build APK, ký bằng khoá release, tạo Release kèm file APK.
+Kiểm tra trước khi commit:
 
 ```bash
-git tag v1.0.1 && git push origin v1.0.1
+npx tsc --noEmit && npx expo lint && npx expo-doctor
 ```
 
-Version lấy theo tag: `v1.2.3` → versionName `1.2.3`, versionCode `10203` (script `scripts/set-version.mjs`). Muốn cài đè bản cũ thì tag sau phải lớn hơn tag trước.
+## Phát hành (GitHub Actions)
 
-### Khoá ký app
+Push một tag là [release.yml](.github/workflows/release.yml) tự build **song song** rồi tạo Release kèm cả hai file:
 
-- Mọi thứ nằm trong thư mục `keystore/` của project (đã `.gitignore`, không lên GitHub):
+- **Android** (Ubuntu): APK ký bằng khoá release.
+- **iOS** (macOS, Xcode mới nhất): IPA chưa ký. Không cần tài khoản hay secret Apple nào.
+
+```bash
+git tag v1.2.0 && git push origin v1.2.0
+```
+
+Nếu job iOS lỗi, Release vẫn được tạo với APK; xem tóm tắt lỗi trong tab Actions.
+
+Version lấy theo tag (`scripts/set-version.mjs`): `v1.2.3` → version `1.2.3`, versionCode / buildNumber `10203`. Tag sau phải lớn hơn tag trước thì mới cài đè được.
+
+### Khoá ký Android
+
+- Nằm trong thư mục `keystore/` của project (đã `.gitignore`, không lên GitHub):
   - `release.jks`: khoá ký, alias `upload`
   - `keystore.properties`: mật khẩu
   - `release.jks.base64`: dán vào secret `ANDROID_KEYSTORE_BASE64`
-- Clone repo sang máy khác thì thư mục này **không có**. Phải tự chép tay nếu muốn build bản đã ký ở máy đó.
-- **Mất keystore hoặc mật khẩu thì không phát hành bản cập nhật được nữa**: người dùng phải gỡ app rồi cài lại, mất tiến độ nếu chưa sao lưu. Hãy cất bản sao ở chỗ an toàn (password manager, USB…).
+- Clone sang máy khác thì thư mục này **không có**, phải chép tay.
+- **Mất keystore hoặc mật khẩu thì không phát hành bản cập nhật được nữa**: người dùng phải gỡ app rồi cài lại, mất tiến độ nếu chưa sao lưu. Cất bản sao ở chỗ an toàn (password manager, USB…).
 - Secrets của GitHub Actions (Settings → Secrets and variables → Actions):
 
   | Secret | Giá trị |
@@ -50,84 +95,62 @@ Version lấy theo tag: `v1.2.3` → versionName `1.2.3`, versionCode `10203` (s
   | `ANDROID_KEY_ALIAS` | `upload` |
   | `ANDROID_KEY_PASSWORD` | `TOEIC_UPLOAD_KEY_PASSWORD` |
 
-Build APK đã ký ngay trên máy:
-
-```bash
-# Windows (Git Bash): JDK 17 thường + thư mục C++ ngắn
-JAVA17_HOME=C:/Users/<user>/.jdks/temurin-17 TOEIC_CMAKE_STAGING_DIR=D:/c bash scripts/build-android.sh
-# macOS/Linux
-bash scripts/build-android.sh
-```
-
-File ra: `dist/toeic-moi-ngay-<version>.apk`. Config plugin `plugins/withAndroidReleaseSigning.js` tự gắn cấu hình ký vào Gradle mỗi lần prebuild.
-
 ## Build trên máy (không cần tài khoản Expo)
 
-Thư mục `android/` và `ios/` được sinh tự động (đã có trong `.gitignore`). Không sửa tay. Mọi cấu hình nằm trong `app.json`.
+Thư mục `android/` và `ios/` được sinh tự động bằng `expo prebuild` (đã `.gitignore`). Không sửa tay: mọi cấu hình nằm trong `app.json` và `plugins/`.
 
-### Android → file APK (Windows/Mac/Linux)
+### Android → APK (Windows / macOS / Linux)
 
-Cần Android Studio (có SDK) và một **JDK 17 thường** (Temurin/Zulu). React Native bắt buộc Java 17, còn GraalVM bị lỗi `jlink` (`Module jdk.internal.vm.ci not found`) nên không dùng được.
+Cần Android Studio (có SDK) và **JDK 17 thường** (Temurin/Zulu). GraalVM lỗi `jlink` (`Module jdk.internal.vm.ci not found`) nên không dùng được.
 
 ```bash
 npm install
-npx expo prebuild -p android --no-install
-# android/local.properties  →  sdk.dir=C:/Users/<user>/AppData/Local/Android/Sdk   (dùng dấu /)
-cd android
-./gradlew assembleRelease -Porg.gradle.java.installations.auto-detect=false -Porg.gradle.java.installations.paths=<đường-dẫn-JDK-17>
+bash scripts/build-android.sh                     # macOS / Linux
+ABIS=arm64-v8a bash scripts/build-android.sh      # chỉ arm64, nhanh hơn khoảng 4 lần
 ```
-
-File ra: `android/app/build/outputs/apk/release/app-release.apk`. Bản này ký bằng khóa debug, đủ để cài dùng cá nhân. Lên Google Play thì cần khóa riêng.
-
-Thêm `-PreactNativeArchitectures=arm64-v8a` thì chỉ build cho điện thoại đời mới, nhanh hơn khoảng 4 lần.
-
-**Lỗi `ninja: error: mkdir(...): No such file or directory` trên Windows** nghĩa là đường dẫn vượt 260 ký tự, do CMake 3.22 trong SDK không hỗ trợ đường dẫn dài. Cách xử lý:
-
-1. Đặt project ở thư mục ngắn, ví dụ `D:\tb`. `subst` không giúp được vì Node quy về đường dẫn thật.
-2. Trong `android/app/build.gradle`, ngay dưới `android {`, thêm dòng sau (file này sinh lại mỗi lần prebuild nên phải thêm lại):
-   ```gradle
-   externalNativeBuild { cmake { buildStagingDirectory = file("D:/c") } }
-   ```
-
-`react-native-gesture-handler` đã được loại khỏi autolinking trong `react-native.config.js`. App không dùng thư viện này, còn đường dẫn codegen của nó quá dài.
-
-### iOS (bắt buộc macOS)
-
-Cần Xcode (bản mới nhất từ App Store), Node 20+ và CocoaPods (`sudo gem install cocoapods` hoặc `brew install cocoapods`).
 
 ```bash
-git clone https://github.com/ds-kell/toeic-app.git && cd toeic-app
-npm install
-npx expo prebuild -p ios          # sinh ios/ và chạy pod install
-npx expo run:ios                  # chạy thử trên Simulator
-npx expo run:ios --device --configuration Release   # cài lên iPhone đang cắm cáp
+# Windows (Git Bash): chỉ định JDK 17 + thư mục build C++ ngắn
+JAVA17_HOME=C:/Users/<user>/.jdks/temurin-17 TOEIC_CMAKE_STAGING_DIR=D:/c bash scripts/build-android.sh
 ```
 
-Cài lên iPhone thật:
+File ra: `dist/toeic-moi-ngay-<version>.apk`. Có `keystore/keystore.properties` thì ký bằng khoá release (plugin `plugins/withAndroidReleaseSigning.js`); không có thì ký bằng khoá debug (cài dùng được, nhưng không cài đè lên bản release).
 
-1. Mở `ios/*.xcworkspace` bằng Xcode → chọn target app → **Signing & Capabilities** → bật *Automatically manage signing* → chọn **Team** (đăng nhập Apple ID trong Xcode → Settings → Accounts).
-2. Nếu báo trùng Bundle ID thì đổi `ios.bundleIdentifier` trong `app.json` (ví dụ `com.<tên>.toeic`), rồi chạy `npx expo prebuild -p ios --clean`.
-3. Trên iPhone: bật **Developer Mode** (Cài đặt → Quyền riêng tư & Bảo mật) và tin cậy nhà phát triển (Cài đặt → Cài đặt chung → VPN & Quản lý thiết bị).
+Lỗi `ninja: error: mkdir(...)` trên Windows là do đường dẫn vượt 260 ký tự: đặt project ở thư mục ngắn (vd `D:\tb`) và dùng `TOEIC_CMAKE_STAGING_DIR` như trên. `react-native-gesture-handler` đã bị loại khỏi autolinking (`react-native.config.js`) vì app không dùng và đường dẫn codegen của nó quá dài.
 
-Dùng **Apple ID miễn phí** thì app tự hết hạn sau **7 ngày**, phải cắm máy build lại (dữ liệu học vẫn giữ). Có tài khoản Apple Developer (99 USD/năm) thì app dùng được 1 năm, và cài được qua TestFlight.
+### iOS → IPA (bắt buộc macOS)
 
-## Build trên server (Expo Build / EAS)
+Cần Xcode (bản mới nhất, không chỉ Command Line Tools), Node 20+ và CocoaPods (`brew install cocoapods`).
+
+```bash
+npm install
+bash scripts/build-ios.sh       # → dist/toeic-moi-ngay-<version>.ipa (chưa ký)
+```
+
+Chạy thử hoặc cài thẳng lên iPhone đang cắm cáp:
+
+```bash
+npx expo run:ios                                       # Simulator
+npx expo run:ios --device --configuration Release      # iPhone thật
+```
+
+Cài lên iPhone bằng Xcode: mở `ios/TOEICMoiNgay.xcworkspace` → target app → **Signing & Capabilities** → bật *Automatically manage signing* → chọn **Team** (Xcode → Settings → Accounts). Trùng Bundle ID thì đổi `ios.bundleIdentifier` trong `app.json` rồi chạy `npx expo prebuild -p ios --clean`.
+
+## Build trên server (EAS)
 
 ```bash
 npx eas-cli@latest login
-npx eas-cli@latest build -p android --profile preview      # ra file .apk cài thẳng
-npx eas-cli@latest build -p ios --profile preview          # cài nội bộ lên iPhone đã đăng ký
+npx eas-cli@latest build -p android --profile preview      # file .apk cài thẳng
+npx eas-cli@latest build -p ios --profile preview          # cài nội bộ lên iPhone đã đăng ký (cần Apple Developer)
 npx eas-cli@latest build -p all --profile production       # bản lên Google Play / App Store
 ```
 
-- **Android:** chỉ cần tài khoản Expo miễn phí.
-- **iOS trên máy thật:** cần tài khoản **Apple Developer Program** (99 USD/năm). Không có thì vẫn dùng app qua Expo Go được.
-- Bundle ID / package: `com.toeicmoingay.app` (đổi trong `app.json` trước khi build lần đầu nếu muốn).
+Bundle ID / package: `com.toeicmoingay.app`.
 
 ## Cấu trúc
 
 ```
-src/app/                 Màn hình (file-based routing)
+src/app/                 Màn hình (file-based routing, Expo Router)
   _layout.tsx            Root stack, onboarding guard, splash
   onboarding.tsx
   (tabs)/                5 tab: home, vocab, grammar, dictionary, profile
@@ -136,7 +159,8 @@ src/components/          UI kit (ui.tsx, learn.tsx, Icon.tsx)
 src/lib/                 store, srs, session, dictionary, reminders, backup, achievements
 src/data/                toeic600.json, grammar.ts
 assets/dict.db           Từ điển SQLite (24 MB)
-scripts/                 Script sinh dữ liệu + icon
+plugins/                 Config plugin (ký APK release)
+scripts/                 Build Android/iOS, đặt version, sinh dữ liệu + icon
 ```
 
 ## Dữ liệu
@@ -148,8 +172,6 @@ scripts/                 Script sinh dữ liệu + icon
 | `src/data/grammar.ts` | Tự soạn | Thêm câu vào `questions` hoặc `EXTRA` |
 | `assets/images/*` | Tự vẽ (SVG) | `node scripts/make-icons.mjs <thư-mục-có-@resvg/resvg-js>` |
 
-## Kiểm tra
+## License
 
-```bash
-npx tsc --noEmit && npx expo lint && npx expo-doctor
-```
+Mã nguồn: [MIT](LICENSE). Dữ liệu từ vựng và từ điển theo license của nguồn gốc ở bảng trên.
