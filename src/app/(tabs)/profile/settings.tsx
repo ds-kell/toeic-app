@@ -199,6 +199,7 @@ export default function Settings() {
           <T kind="sub">Từ vựng: toeic-600-words-dataset (nội dung của TFLAT) — chỉ dùng cá nhân.</T>
           <T kind="sub">Từ điển: english-vietnamese-dictionary (Skypedia, minhqnd, Wiktionary…), giấy phép CC BY-SA 4.0.</T>
           <T kind="sub">Câu hỏi ngữ pháp: soạn riêng cho app, cùng câu Part 5 từ sách ETS 2026, Bộ đề TOEIC 2026 và đề luyện Ms Hoa TOEIC — chỉ dùng cá nhân.</T>
+          <T kind="sub">Bài đọc Part 6/7: trích từ cùng các đề trên — chỉ dùng cá nhân.</T>
         </Card>
       </Screen>
     </>
