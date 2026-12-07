@@ -1,0 +1,518 @@
+#SOURCE ETS 2026 · Test 6
+#KEY CADBDACAACBAACBABDBDABDDAACABBCDDCBDADCCBBCDDBACDADDCBCBCACBBDACBBDCAC
+
+@SET 131-134
+P: Bicycles on Buses Program
+P: All Travelbee buses are now outfitted with exterior bicycle racks. This [131] has been installed to encourage our passengers to incorporate bicycle riding into their lives for transportation, exercise, and pleasure. [132] Please note, however, that electric bicycles are not [133]. For more information on our complimentary Bicycles on Buses program, please visit www.travelbee.com/bicyclesonbuses. There you can also learn about great bicycle trails that [134] accessed from our bus routes.
+@131
+O: furniture | exhibition | equipment | application
+E: Giá để xe đạp gắn ngoài xe buýt → thiết bị (equipment).
+V: Thiết bị này được lắp để khuyến khích hành khách đưa việc đạp xe vào cuộc sống.
+@132
+O: No additional fee will be charged for bringing a bicycle. | Always make sure to exit at the correct bus stop. | Special lanes for bicycles are now found on most highways. | Some passengers qualify for reduced bus fare.
+E: Chương trình "complimentary" (miễn phí) → không thu thêm phí mang xe đạp.
+V: Không thu thêm phí khi mang theo xe đạp.
+@133
+O: efficient | common | flexible | permitted
+E: "Please note, however" → hạn chế: xe đạp điện không được phép.
+V: Tuy nhiên, xin lưu ý rằng xe đạp điện không được phép mang theo.
+@134
+O: were | can be | had to be | will have been
+E: Các tuyến đường mòn "có thể được tiếp cận" từ tuyến xe buýt → can be accessed.
+V: Ở đó bạn cũng có thể tìm hiểu những cung đường đạp xe tuyệt đẹp có thể đến được từ các tuyến xe buýt.
+
+@SET 135-138
+P: Corporate Training News
+P: Multinational appliance manufacturer Crystal Technologies recently [135] an innovative training program for workers. The program uses what are called "escape rooms" to build teamwork and creative problem-solving skills. A special facility has been built for this purpose within the company's headquarters in Inverness, Scotland. The facility consists of four rooms, [136] of which is designed to represent a different geographic area that is part of Crystal's global operations. Working in teams of five, employees must solve a business problem particular to that area to be able to unlock the door and enter the next room. [137] Crystal plans to install escape rooms in its main production facilities outside of Europe [138].
+@135
+O: exported | changed | considered | implemented
+E: "implemented a training program" = triển khai chương trình đào tạo (đã xây cơ sở riêng).
+V: Hãng sản xuất thiết bị gia dụng đa quốc gia Crystal Technologies vừa triển khai một chương trình đào tạo sáng tạo.
+@136
+O: each | either | theirs | another
+E: "four rooms, each of which..." = mỗi phòng trong số đó. "either" chỉ dùng cho hai.
+V: Cơ sở gồm bốn phòng, mỗi phòng mô phỏng một khu vực địa lý khác nhau trong mạng lưới toàn cầu của Crystal.
+@137
+O: Constructing an escape room is surprisingly expensive. | Poor training can be a problem in manufacturing operations. | The course must be completed within a half hour. | The company produces electronics and major home appliances.
+E: Tiếp tục mô tả luật chơi (giải đố để mở cửa sang phòng sau) → phải hoàn thành trong nửa giờ.
+V: Khóa học phải được hoàn thành trong vòng nửa giờ.
+@138
+O: as well | again | after all | at that time
+E: Ngoài trụ sở ở Scotland, sẽ lắp ở các nhà máy ngoài châu Âu "nữa" → as well.
+V: Crystal dự định lắp phòng thoát hiểm ở các cơ sở sản xuất chính ngoài châu Âu nữa.
+
+@SET 139-142
+P: To: allclients@yardleyriverdentalgroup.com · From: tliu@yardleyriverdentalgroup.com · Date: 7 January · Subject: Parking area
+P: Dear Clients,
+P: Yardley River Dental Group will be closing our client parking area next week in order to [139] some needed repairs. [140] During this time, we request that you park your vehicles in the staff parking area, which is to the left of your usual area. (Staff members will park at a specially arranged off-site location while the repairs are being conducted.) From the staff parking area, you will find a walkway that [141] around the side of the building to our front entrance. We apologize for the [142] and thank you for your patience.
+P: Tina Liu, Office Manager
+@139
+O: carry out | communicate | bring up | label
+E: "carry out repairs" = tiến hành sửa chữa.
+V: Phòng khám sẽ đóng bãi đỗ xe của khách vào tuần tới để tiến hành một số sửa chữa cần thiết.
+@140
+O: Clients will comment on the uneven pavement in the parking area. | We are located along the bus 11 and bus 27 routes. | It will be closed from Tuesday morning through Friday. | The group recently welcomed several new dentists and hygienists.
+E: Câu sau "During this time" → câu trước phải nêu khoảng thời gian đóng cửa.
+V: Bãi đỗ sẽ đóng từ sáng thứ Ba đến hết thứ Sáu.
+@141
+O: to lead | leads | leader | was leading
+E: Mệnh đề quan hệ "a walkway that ___" cần động từ chia, sự thật hiện tại → leads.
+V: Từ bãi đỗ của nhân viên, bạn sẽ thấy lối đi dẫn vòng qua hông tòa nhà đến cửa trước.
+@142
+O: inconvenience | addition | error | damage
+E: "We apologize for the inconvenience" = xin lỗi vì sự bất tiện.
+V: Chúng tôi xin lỗi vì sự bất tiện này và cảm ơn sự kiên nhẫn của quý khách.
+
+@SET 143-146
+P: Attention: All Randall-Humboldt Employees
+P: Randall-Humboldt recently experienced a reduction in mail-room staffing. [143], starting on October 7, mail will no longer be delivered to employees' desks. Departments will be responsible for picking up and distributing their own mail. Each department [144] one employee to handle mail duties. It is up to the department head to determine how best to assign this responsibility. Mail will be available for pickup by 10:00 A.M. each morning.
+P: It is strongly recommended [145] employees contact senders of unwanted or junk mail and ask to be removed from those mailing lists. [146] It will also benefit the environment by reducing waste.
+@143
+O: As a result | Instead | Nevertheless | If so
+E: Thiếu nhân sự phòng thư → kết quả là không giao thư tận bàn nữa.
+V: Do đó, từ ngày 7/10, thư sẽ không còn được giao đến tận bàn nhân viên.
+@144
+O: designated | would have designated | should designate | was to designate
+E: Quy định cho tương lai → should designate (nên/phải chỉ định).
+V: Mỗi phòng ban nên chỉ định một nhân viên phụ trách việc thư từ.
+@145
+O: since | that | such as | whoever
+E: "It is recommended that + S + V" → that.
+V: Nhân viên được khuyến khích liên hệ người gửi thư rác để xin rút tên khỏi danh sách gửi thư.
+@146
+O: Doing so will help streamline mail distribution. | Mail is sometimes damaged while in transit. | The mail room can hold no more than four employees at one time. | Direct mail marketing can be an effective way to sell products.
+E: "Doing so" (rút khỏi danh sách thư rác) giúp phân phát thư gọn hơn; câu sau "It will also..." bổ sung lợi ích thứ hai.
+V: Làm vậy sẽ giúp việc phân phát thư gọn gàng hơn.
+
+@SET 147-148
+P: Bumbleberry Farm — 8715 71st Street NW, Stanfurt, Oregon 97074 · (971) 555-0144
+P: Pick your own blueberries!
+P: Bumbleberry Farm is known for its sweet, juicy blueberries. Come and enjoy an afternoon in our blueberry fields picking your own. We cater to families, but everyone is welcome!
+P: Enjoy fresh blueberries as a healthy snack, or use them in homemade jams and baked goods. They are also great for adding to your favorite cereal in the morning.
+P: Picking season this year is set to run from July 1 to September 15. Our fields are open Tuesday through Sunday from 10:00 A.M. to 3:00 P.M.
+P: Admission to the fields is $2.00 per person, with a cost of $2.50 for each half liter of berries picked. Groups of up to 8 persons are welcome. Limit 1 liter per person. For more information, visit our Web site at www.bumbleberryfarm.com.
+@147
+Q: What is indicated about Bumbleberry Farm?
+O: It is open seven days a week. | It is family-friendly. | It operates a bakery. | It offers group discounts.
+E: "We cater to families" → thân thiện với gia đình. (A) sai: thứ Ba–Chủ nhật.
+V: Điều gì được nêu về trang trại? → Trang trại phù hợp cho gia đình.
+@148
+Q: What is NOT mentioned as a way to enjoy blueberries?
+O: In jams | In baked goods | On breakfast cereal | On ice cream
+E: Có: ăn vặt, mứt, bánh nướng, ngũ cốc buổi sáng. Không có kem.
+V: Cách thưởng thức nào KHÔNG được nhắc? → Ăn với kem.
+
+@SET 149-151
+P: Tin Prices May Improve
+P: LONDON (12 September)—Prices for tin rose to a record high in August. International inventories are unusually low at this time, and problems with availability persist. The price increases are driven by reduced supply in countries that produce the metal, coupled with increasing worldwide demand for and manufacturing of electronics, whose components are joined together with tin compounds.
+P: Chilean Smelting, Inc., a major producer, has invested in improved equipment and aims to increase production. As a result, tin traders predict some moderation in prices as supplies rise.
+@149
+Q: According to the article, what is contributing to the demand for tin?
+O: Government regulations on tin production | Increased production of electronic goods | Improvements in mining technology | A global rise in the sale of canned foods
+E: "increasing worldwide demand for and manufacturing of electronics" (linh kiện hàn bằng hợp chất thiếc).
+V: Theo bài báo, điều gì làm tăng nhu cầu thiếc? → Sản xuất hàng điện tử tăng.
+@150
+Q: The word "driven" in paragraph 1, line 5, is closest in meaning to
+O: urged | chased | transported | caused
+E: "The price increases are driven by..." = do... gây ra → caused.
+V: Từ "driven" gần nghĩa nhất với → caused (gây ra).
+@151
+Q: What is indicated about Chilean Smelting, Inc.?
+O: It is a leading supplier of tin. | It recently hired more workers. | It is looking for new investors. | It regularly offers discounted pricing.
+E: "a major producer" → nhà cung cấp thiếc hàng đầu.
+V: Điều gì được nêu về Chilean Smelting? → Đây là nhà cung cấp thiếc hàng đầu.
+
+@SET 152-153
+P: Langdale Exterior Solutions • 39 Alderson Road • Highfield, Sheffield S2 4UA — 17 September
+P: Mr. Atharv Chatterjee, 7 Croft Road, Brinsworth, Rotherham S60 5AP
+P: Hello, Mr. Chatterjee,
+P: Congratulations on the purchase of your new home! I'd like to introduce Langdale Exterior Solutions. We have worked with clients in the Sheffield area for over 30 years. Our team of experienced professionals makes us the most trusted landscape company in the area.
+P: We can assist you in finding optimal solutions for your outdoor spaces at reasonable prices. We perform services from lawn maintenance to tree and shrub care. If you are interested in hardscape features such as brick pathways or rustic stone walls, we will provide recommendations on materials and styles that suit your tastes. We will even bring samples directly to you to help you make your design selections.
+P: Call us today at 0114 496 0101 to schedule a free initial consultation.
+P: Sincerely, Tabatha Meyers, Owner, Langdale Exterior Solutions
+@152
+Q: What is the main purpose of the letter?
+O: To offer real estate sales services | To promote a landscaping business | To advertise a line of gardening products | To advise on local construction regulations
+E: Giới thiệu "the most trusted landscape company" và dịch vụ → quảng bá công ty cảnh quan.
+V: Mục đích chính của thư là gì? → Quảng bá một doanh nghiệp làm cảnh quan.
+@153
+Q: What is NOT indicated about Langdale Exterior Solutions?
+O: They bring product samples to customers' homes. | They do not charge for a first meeting. | They work with clients on design decisions. | They specialize in the construction of houses.
+E: Có: mang mẫu đến tận nhà, tư vấn ban đầu miễn phí, hỗ trợ chọn thiết kế. Không xây nhà.
+V: Điều gì KHÔNG được nêu về công ty? → Họ chuyên xây nhà.
+
+@SET 154-157
+P: Katsunori Sanu, 860 Cottonwood Avenue, Apartment 5A, Walkerton, ON N0G 2V0 — January 3
+P: Gisel Valdez, 3758 Fallon Drive, Ottawa, ON K1Z 7B5
+P: Dear Ms. Valdez,
+P: Per my lease agreement, this letter constitutes written notice that I will be moving out of my apartment on February 28, the day my lease expires. [1] I have accepted a job offer in Toronto and will be relocating. Please let me know when I can expect the return of my security deposit.
+P: [2] I have enjoyed my three years living here. I will gladly recommend the Cottonwood Apartments to anyone looking to rent in the area. One thing I have really liked is that I have never had to wait long to use a washer or dryer in the laundry room since there are plenty of machines available. [3] Most impressive, though, is your maintenance service. The crew members quickly addressed all issues, replacing smoke detectors, changing filters in my furnace, and weatherproofing windows before the cold season set in.
+P: I will let you know my new address as soon as I have one. [4] You can always reach me on my mobile phone, 613-555-0129.
+P: Sincerely, Katsunori Sanu
+@154
+Q: Who most likely is Ms. Valdez?
+O: Mr. Sanu's lawyer | Mr. Sanu's employer | A financial adviser | A property manager
+E: Nhận thông báo trả căn hộ theo hợp đồng thuê, hoàn tiền đặt cọc, quản lý bảo trì → quản lý khu nhà.
+V: Bà Valdez nhiều khả năng là ai? → Người quản lý bất động sản.
+@155
+Q: What does the letter indicate about the laundry room at Cottonwood Apartments?
+O: It has several washers and dryers. | It contains an oversized washer. | It is unavailable in the morning hours. | It is available to nonresidents for a fee.
+E: "there are plenty of machines available".
+V: Thư cho biết gì về phòng giặt? → Có nhiều máy giặt và máy sấy.
+@156
+Q: What is NOT mentioned about the maintenance crew?
+O: They repaired kitchen appliances. | They installed smoke detectors. | They put clean filters in the furnaces. | They took extra steps to keep the apartments warm.
+E: Có: thay đầu báo khói, thay lọc lò sưởi, chống thấm cửa sổ trước mùa lạnh. Không nhắc sửa đồ bếp.
+V: Điều gì KHÔNG được nhắc về đội bảo trì? → Họ sửa thiết bị nhà bếp.
+@157
+Q: In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "I also appreciate that the landscaping is always well maintained."
+O: [1] | [2] | [3] | [4]
+E: Đoạn liệt kê điều ông thích (phòng giặt, rồi "Most impressive" là bảo trì) → "also" chen ở [3].
+V: Câu "Tôi cũng đánh giá cao việc cảnh quan luôn được chăm sóc tốt" hợp nhất ở vị trí nào? → [3].
+
+@SET 158-159
+P: To: Saral Malik <smalik@bristek.co.uk> · From: Juna Schirmer <jschirmer@diedrichindustries.de> · Date: 11 May · Subject: RE: Information update · Attachment: Brochure
+P: Dear Mr. Malik:
+P: Thank you for your e-mail. I can confirm that your shipment is now in transit. I apologise for the longer-than-expected wait. We recently started working with a new packaging supply company, and unfortunately, we experienced a miscommunication with them. The company supplied us with boxes that were too small to fulfill your order.
+P: Since we have now cleared up the problem, you should receive your items within the next five business days. In addition, I have taken the liberty to attach a brochure of our new products with a detailed price list. I think you may be interested in some of our latest offerings.
+P: Sincerely, Juna Schirmer, Diedrich Industries
+@158
+Q: What is the purpose of the e-mail?
+O: To explain the cause of a delay | To ask a question about a delivery | To confirm that payment was received | To request information about a product
+E: Xin lỗi vì chờ lâu và giải thích: nhà cung cấp bao bì giao hộp quá nhỏ.
+V: Mục đích của email là gì? → Giải thích nguyên nhân chậm trễ.
+@159
+Q: What did Ms. Schirmer provide with the e-mail?
+O: A checklist for packaging items correctly | A list of new items for purchase | Revised box specifications | Information about a shipping warehouse
+E: "a brochure of our new products with a detailed price list".
+V: Bà Schirmer gửi kèm gì? → Danh sách sản phẩm mới để mua.
+
+@SET 160-161
+P: Ervin Porter (10:04 A.M.): Hello, Mindy. I'm preparing the paperwork for tomorrow's open house at 431 Oakdale Lane. Is there anything else I need to prepare?
+P: Mindy Warner (10:06 A.M.): Could you buy the pastries we want to provide to potential buyers? I've already bought some bottles of water, but I won't have time to stop by the bakery tomorrow.
+P: Ervin Porter (10:08 A.M.): Consider it done.
+P: Mindy Warner (10:09 A.M.): Thanks! See you tomorrow.
+@160
+Q: In what industry do Mr. Porter and Ms. Warner most likely work?
+O: Finance | Real estate | Home security | Food distribution
+E: "open house" cho "potential buyers" → bất động sản.
+V: Hai người nhiều khả năng làm trong ngành nào? → Bất động sản.
+@161
+Q: At 10:08 A.M., what does Mr. Porter most likely mean when he writes, "Consider it done"?
+O: He has already met the buyers. | He has already delivered the bottles of water. | He will purchase some baked goods. | He will help complete some paperwork.
+E: Đáp lại nhờ mua bánh ngọt → "Cứ coi như xong" = sẽ mua bánh.
+V: Lúc 10:08, ông Porter muốn nói gì khi viết "Cứ coi như xong rồi"? → Ông sẽ mua bánh.
+
+@SET 162-164
+P: Games Now Blog
+P: A reader recently asked whether any innovations in 3-D printing are pertinent to the board game industry. [1] In this month's post, I am happy to report that some of the latest advances do indeed offer exciting possibilities for board game production.
+P: Customization is a key benefit. [2] This allows components with intricate designs to be tailored to specific themes. Innovations in materials that can be loaded into a 3-D printer offer an unprecedented range of textures for game pieces, enhancing players' tactile experiences. [3]
+P: 3-D printers are also getting faster. This is particularly relevant to small-batch production of board games. [4] Small batches are ideal for limited-edition games and new versions of existing games. Companies that exploit these advancements can give themselves an edge in a highly competitive market.
+P: —Salvador Torres, June 1
+@162
+Q: What is most likely true about Mr. Torres?
+O: He works for a company that makes 3-D printers. | He writes a weekly blog about video game technology. | He began his career as a graphic artist. | He researched the answer to a question about 3-D printing.
+E: Một độc giả hỏi về in 3D, ông viết bài "I am happy to report..." → đã tìm hiểu để trả lời. (B) sai: blog hằng tháng, về board game.
+V: Điều gì nhiều khả năng đúng về ông Torres? → Ông đã tìm hiểu câu trả lời cho một câu hỏi về in 3D.
+@163
+Q: What is indicated about the small-batch production of games?
+O: It is more common than mass production. | It costs the same with or without 3-D printing. | It is most often used to make children's games. | It is useful in making multiple versions of a game.
+E: "Small batches are ideal for limited-edition games and new versions of existing games".
+V: Điều gì được nêu về sản xuất lô nhỏ? → Hữu ích để làm nhiều phiên bản của một trò chơi.
+@164
+Q: In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "Companies can even select materials that are biodegradable."
+O: [1] | [2] | [3] | [4]
+E: Ngay sau câu về đổi mới vật liệu in 3D → "thậm chí có thể chọn vật liệu phân hủy sinh học" ở [3].
+V: Câu "Các công ty thậm chí có thể chọn vật liệu phân hủy sinh học" hợp nhất ở vị trí nào? → [3].
+
+@SET 165-168
+P: Stay in Style!
+P: QRN Airport invites travelers to experience our new Repose Lounge. Just like Repose Lounges in other airports, it offers a peaceful, comfortable space where you can unwind if you have a long layover between flights, have arrived early for a flight, or are dealing with an unexpected delay. The Repose Lounge is open daily between 5:00 A.M. and 8:30 P.M. and features the following amenities. ✓ A private conference room for meetings and calls ✓ Printing and copying services ✓ Wi-Fi and charging stations ✓ Beverages, baked goods, and snacks ✓ A selection of current newspapers and magazines
+P: Repose Lounge passes are available for $180 and are valid for one year from the date of purchase. To access a Repose Lounge, guests must present a government-issued photo ID and a same-day boarding pass.
+P: To celebrate the grand opening at QRN Airport, we are offering Repose Lounge passes at half price between March 15 and March 30. To obtain a pass or make a reservation, go to www.qrnairport.com/repose or visit the service desk just outside the lounge in terminal B.
+@165
+Q: The word "space" in paragraph 1, line 2, is closest in meaning to
+O: distance | area | condition | vacancy
+E: "a peaceful, comfortable space" = một khu vực yên tĩnh → area.
+V: Từ "space" gần nghĩa nhất với → area (khu vực).
+@166
+Q: What is indicated about the Repose Lounge at QRN Airport?
+O: It is open 24 hours a day. | It is located in an airport hotel. | It is only for travelers flying internationally. | It has printers available.
+E: "Printing and copying services". (A) sai: 5:00–20:30.
+V: Điều gì được nêu về phòng chờ Repose? → Có máy in.
+@167
+Q: What is offered to Repose Lounge visitors?
+O: Refreshments | Books | Movies | Computers
+E: "Beverages, baked goods, and snacks" → đồ ăn uống nhẹ.
+V: Khách được phục vụ gì? → Đồ ăn uống nhẹ.
+@168
+Q: According to the notice, what will happen between March 15 and March 30?
+O: Renovations will be completed. | A service-desk representative will be hired. | Terminal B will be closed. | A discount will be offered.
+E: "offering Repose Lounge passes at half price between March 15 and March 30".
+V: Điều gì sẽ diễn ra từ 15 đến 30/3? → Sẽ có giảm giá.
+
+@SET 169-171
+P: Be Green Aware in Misford
+P: March 26—The village of Misford will celebrate its annual Green Awareness Week in April. This event is coordinated by the village's Green Earth Committee and is part of a long-term effort to keep Misford green and clean.
+P: The activities will start on Sunday, April 1, with a cleanup of the Misford Stream trails. Two teams of volunteers will work on either side of the stream to pick up any rubbish and clear the paths of fallen branches.
+P: On Monday, residents are encouraged to walk along the trails and take photographs. The Green Earth Committee is accepting digital images and will select the ten best to post to the village Web site.
+P: On Tuesday and Wednesday, residents who come to the village hall can pick up cloth bags to replace single-use plastic shopping bags, the sale of which will be banned in our county starting next month.
+P: On Thursday, the Misford Library will host a panel on ways to conserve energy and reduce and recycle waste. These are fundamental goals of the village and its Green Earth Committee. Children are welcome to attend with an adult.
+P: Finally, on Saturday, 500 tree saplings will be offered to residents free of charge. The trees are native to the region and can be planted in private gardens or in some public areas.
+@169
+Q: What will be posted to Misford's Web site?
+O: An event registration page | Maps of Misford's hiking trails | Photographs of a specified area | A new-resident welcome packet
+E: Ảnh chụp dọc đường mòn, chọn 10 ảnh đẹp nhất đăng lên web.
+V: Thứ gì sẽ được đăng lên website của Misford? → Ảnh chụp một khu vực cụ thể.
+@170
+Q: What is one goal of the Green Earth Committee?
+O: To supervise children | To eliminate regulations | To encourage waste reduction | To advise village council members
+E: "conserve energy and reduce and recycle waste. These are fundamental goals".
+V: Một mục tiêu của Ủy ban Trái Đất Xanh là gì? → Khuyến khích giảm rác thải.
+@171
+Q: What is NOT mentioned as a planned activity during Green Awareness Week?
+O: Planting native trees | Riding bicycles on a trail | Participating in a cleanup effort | Distributing cloth bags
+E: Có: dọn rác, chụp ảnh, phát túi vải, hội thảo, tặng cây bản địa. Không có đạp xe.
+V: Hoạt động nào KHÔNG được nhắc đến? → Đạp xe trên đường mòn.
+
+@SET 172-175
+P: Catherine Radiss [9:12 A.M.]: Good morning, Gina and Jay. Do you have a moment?
+P: Gina Karp [9:13 A.M.]: Sure.
+P: Catherine Radiss [9:14 A.M.]: The department bulletin is going out tomorrow by e-mail. Do you have anything that you would like to add to it? We don't have a lot of news this month.
+P: Gina Karp [9:15 A.M.]: How soon do you need it?
+P: Jay Nusaputra [9:16 A.M.]: I do have something, Catherine. It's a quick reminder summarizing the process for requesting vacation time. Nothing else at the moment.
+P: Catherine Radiss [9:17 A.M.]: I'll need anything you have by the end of the day today.
+P: Gina Karp [9:18 A.M.]: I'm afraid there's nothing I can get to you that quickly. I'm preparing for a full afternoon of interviews. I'll be sure to have a report on current projects ready for the next bulletin.
+P: Jay Nusaputra [9:19 A.M.]: I'll just need an hour or so to finish it up, as I have no client meetings this morning. I can send you the reminder before lunch.
+@172
+Q: What are the writers discussing?
+O: An interview request | An office newsletter | A project evaluation | A vacation itinerary
+E: Bàn về nội dung "department bulletin" (bản tin phòng).
+V: Những người viết đang bàn về gì? → Bản tin nội bộ.
+@173
+Q: At 9:16 A.M., what does Mr. Nusaputra most likely mean when he writes, "I do have something"?
+O: He has received a colleague's reminder. | He must take time off from work. | He can make a contribution. | He has finished an assignment.
+E: Trả lời câu hỏi "có gì muốn thêm vào bản tin không?" → ông có bài đóng góp.
+V: Lúc 9:16, ông Nusaputra muốn nói gì khi viết "Tôi có một mục"? → Ông có thể đóng góp nội dung.
+@174
+Q: When will Ms. Karp's report most likely be sent to the staff?
+O: In an hour | In a day | In a week | In a month
+E: Bản tin gửi hằng tháng ("this month"); báo cáo của bà Karp để "the next bulletin" → khoảng một tháng nữa.
+V: Báo cáo của bà Karp nhiều khả năng được gửi khi nào? → Khoảng một tháng nữa.
+@175
+Q: What will Mr. Nusaputra probably do next?
+O: Take a lunch break | Meet with a client | Write to Ms. Karp | Finish drafting a reminder
+E: "I'll just need an hour or so to finish it up ... send you the reminder before lunch".
+V: Ông Nusaputra có lẽ sẽ làm gì tiếp theo? → Hoàn thành bản nhắc nhở.
+
+@SET 176-180
+P: To: All Staff · From: Liza Pacurar · Subject: Special issue · Date: November 12
+P: Dear All,
+P: Once again, I'd like to express my gratitude for the great efforts you have made to help us meet the publication deadline for our annual special issue of Best Design Insights magazine. What follows is a summary of the main points we discussed at today's meeting.
+P: • Karine Xu reported that advertisers have expressed heightened interest in the issue, so the deadline for submitting advertisements will be extended one week.
+P: • For this issue, we will use our alternate printing service, Sklarr Press, to meet our tight delivery deadline.
+P: • We've gotten approval to increase the budget so that Mark Janskee's team can work overtime to review the pages with special layout components, in particular multiple photographs arranged in a photomontage. Mark will then submit a custom design request to the printer.
+P: • The draft of the special issue is longer than we want. So, we reduced the page total by condensing the text of our interview with animation artist Bret Lusk.
+P: Liza Pacurar, Editor, Best Design Publications
+P: ---
+P: To: Liza Pacurar · From: Karine Xu · Subject: RE: Special issue · Date: November 14
+P: Hi Liza,
+P: I'm happy with the plan to use Sklarr Press to print our magazine's special issue, just as we did last year. I'm confident they can meet our publication deadline. Our customization request will probably incur an extra fee, but any added expense should be offset by the expected boost in advertising revenue.
+P: Next on my agenda is to remind our subscribers that they have this extra issue to look forward to. I'll let them know via e-mail.
+P: Karine Xu, Marketing Coordinator, Best Design Publications
+@176
+Q: What is the purpose of the first e-mail?
+O: To introduce a new staff member | To provide a summary of a meeting | To propose that a project be delayed | To request work samples from an artist
+E: "What follows is a summary of the main points we discussed at today's meeting".
+V: Mục đích email đầu là gì? → Tóm tắt một cuộc họp.
+@177
+Q: In the first e-mail, what is indicated about the magazine's special issue?
+O: It will include an interview with an animator. | It will only be available online. | It will reprint articles from previous issues. | It will contain fewer advertisements than expected.
+E: "our interview with animation artist Bret Lusk".
+V: Email đầu cho biết gì về số đặc biệt? → Sẽ có bài phỏng vấn một họa sĩ hoạt hình.
+@178
+Q: In the second e-mail, what is mentioned about Sklarr Press?
+O: It specializes in large orders. | It used to be owned by Ms. Xu. | It has printed issues of Best Design Insights in the past. | It is the oldest print service in the region.
+E: "just as we did last year" → đã từng in tạp chí trước đây.
+V: Email thứ hai nhắc gì về Sklarr Press? → Họ từng in các số Best Design Insights trước đây.
+@179
+Q: What most likely will add to the cost of printing this year's special issue?
+O: A shortened deadline | An increase in advertisements | The large number of printed pages | The placement of photographs on pages
+E: Email 2: yêu cầu tùy chỉnh sẽ tốn thêm phí; email 1: yêu cầu thiết kế tùy chỉnh liên quan đến ghép nhiều ảnh (photomontage). (Câu nối 2 văn bản.)
+V: Điều gì nhiều khả năng làm tăng chi phí in? → Cách sắp xếp ảnh trên trang.
+@180
+Q: What will Ms. Xu probably do next?
+O: Send subscribers a reminder | Reduce the length of some articles | Survey staff about preferences for the cover design | Meet with a team of graphic designers
+E: "Next on my agenda is to remind our subscribers ... via e-mail".
+V: Bà Xu có lẽ sẽ làm gì tiếp theo? → Gửi lời nhắc cho độc giả đặt báo.
+
+@SET 181-185
+P: To: Shaan Iqbal · From: Maggie Rosen · Date: July 12 · Subject: Office celebration
+P: Dear Shaan,
+P: As you know, we have planned an office party in honor of Walter Weber for July 28. I was pleased to learn from my assistant that you will be attending, and I was wondering if you would be willing to say a few words about Walter during the event. He founded this firm 25 years ago and has always been an integral part of it. Since you work closely with him in the finance department, I thought you might be well positioned to talk about him as a mentor, worker, and leader. The party will begin at 6 P.M. The speeches will start at 7:30 P.M. and continue for about an hour. I am sure everyone, not just Walter, would love to hear from you! Please let me know as soon as possible.
+P: Many thanks, Maggie Rosen, Director of Human Resources, Weber Richter Associates
+P: ---
+P: To: Maggie Rosen · From: Shaan Iqbal · Date: July 12 · Subject: Re: Office celebration
+P: Dear Maggie,
+P: Thanks for thinking of me! I have really been looking forward to Walter's party, and it would be a tremendous honor for me to speak about him. Walter actually interviewed me when I first applied for a job with the company fifteen years ago. His guidance over the years has been invaluable.
+P: Please note that I have a meeting with the sales team scheduled for 5 P.M. that day, so I should arrive at the party just as the speeches begin. If you schedule me to deliver one of the later speeches, there should be no problem.
+P: Sincerely, Shaan Iqbal, Weber Richter Associates
+@181
+Q: Why did Ms. Rosen send an e-mail to Mr. Iqbal?
+O: To invite him to a celebration | To ask for help organizing a party | To inform him about a colleague's accomplishments | To ask him to give a speech at an event
+E: "would you be willing to say a few words about Walter during the event" → nhờ phát biểu.
+V: Vì sao bà Rosen gửi email? → Để nhờ ông phát biểu tại sự kiện.
+@182
+Q: What is indicated about Mr. Iqbal?
+O: He regularly gives presentations. | He will reschedule a meeting with the sales team. | He has been with the company for 25 years. | He works in the finance department.
+E: "Since you work closely with him in the finance department".
+V: Điều gì được nêu về ông Iqbal? → Ông làm ở phòng tài chính.
+@183
+Q: What is indicated about Mr. Weber?
+O: He recently opened a new branch office. | He is planning to sell the company. | He was directly involved with Mr. Iqbal's hiring. | He will arrive late to the party on July 28.
+E: "Walter actually interviewed me when I first applied" → trực tiếp tham gia tuyển ông Iqbal.
+V: Điều gì được nêu về ông Weber? → Ông trực tiếp tham gia tuyển dụng ông Iqbal.
+@184
+Q: In the second e-mail, the word "note" in paragraph 2, line 1, is closest in meaning to
+O: spread out | be aware | show | mention
+E: "Please note that..." = xin lưu ý rằng → be aware.
+V: Từ "note" gần nghĩa nhất với → be aware (lưu ý).
+@185
+Q: At approximately what time does Mr. Iqbal plan to arrive at the party?
+O: 5:00 P.M. | 6:00 P.M. | 7:30 P.M. | 8:30 P.M.
+E: "I should arrive at the party just as the speeches begin"; email 1: phát biểu bắt đầu lúc 7:30 P.M.
+V: Ông Iqbal định đến bữa tiệc lúc khoảng mấy giờ? → 7:30 tối.
+
+@SET 186-190
+P: Alamito Botanical Society
+P: Submit your home garden to be one of several stops on this year's Gorgeous Gardens Tour, scheduled for July 3!
+P: This year's tour theme is Winged Paradise, with a focus on flowering plants favored by regional birds and butterflies, including the lesser goldfinch and the ringlet butterfly. All proceeds from ticket sales for this year's tour will go toward replanting the cottonwood forest in Presidio County Park.
+P: Hosting a tour garden is free for members of the Alamito Botanical Society. Simply complete the form at www.alamitobotanicalsociety.org/gorgeousgardens and submit it with digital photos of your garden by May 20. Gardens selected to participate in the tour must be within Presidio County and include only plants native to the region. If you have questions regarding participating as a tour stop, please send an e-mail to info@alamitobotanicalsociety.org.
+P: ---
+P: To: info@alamitobotanicalsociety.org · From: rebeccaolton@mailhost.com · Date: May 1 · Subject: Question about garden tour
+P: Hello,
+P: I became a member of the Alamito Botanical Society last year shortly after moving to Presidio County. The society's Web site, resources, and educational lectures have been helpful regarding my ambitious project: to cover five acres of my land with various native plants that will attract birds and other animals. About one and a half acres of soil have been cultivated so far.
+P: It would be a privilege to show my work to the public and to meet more people who value gardens as we members of the society do. Thus, I am writing to ask if I may participate in the Gorgeous Gardens Tour. I must admit that beautiful lavender bushes that are not native to the area were already growing on the property before I purchased it. However, lavender is not on the invasive-species list, and I continue to let them grow because the butterflies, bees, and other wildlife love the blooms.
+P: Thank you, Rebecca Olton
+P: ---
+P: www.alamitobotanicalsociety.org/education/lectures
+P: The leaders and members of the Alamito Botanical Society cordially invite the public to attend its educational lectures, held at the horticultural department of Marfa Community College. All lectures occur on the third Wednesday of the month at 7:00 P.M. Advance registration is not required.
+P: February: Schedule Your Salad — Get tips for establishing a planting timetable and for selecting delicious vegetables to grow.
+P: March: Nourish the Neighbors — Understand how to use plants native to our region to create landscapes that are inviting to wildlife.
+P: April: Pest Deterrence — Learn natural, pesticide-free techniques that can prevent harmful insects from eating your fruits and vegetables.
+P: May: Pollen Transportation — No butterflies or bees visiting your garden? No worries. Humans can pollinate certain plants using simple techniques.
+@186
+Q: In the announcement, what is mentioned about the Gorgeous Gardens Tour?
+O: Its focus will be on gardens that have a pond. | Profits from ticket sales will go toward planting trees. | One of the featured stops will be in a county park. | It will take place in May.
+E: "proceeds from ticket sales ... will go toward replanting the cottonwood forest" → trồng lại cây.
+V: Thông báo nói gì về tour? → Tiền bán vé sẽ dùng để trồng cây.
+@187
+Q: What does Ms. Olton mention in her e-mail?
+O: She would like to join the Alamito Botanical Society. | She plans to donate the land needed for a recreation area. | She wants to meet people who share her interest in plants. | She knows people who want to buy tickets for a tour.
+E: "to meet more people who value gardens as we members of the society do". (A) sai: bà đã là hội viên.
+V: Bà Olton nhắc đến điều gì? → Bà muốn gặp những người cùng yêu thích cây cối.
+@188
+Q: What most likely will prevent Ms. Olton's garden from being selected as a tour stop?
+O: It includes a plant that comes from another region. | It does not meet the size requirement. | It features trees rather than flowers. | It is located outside the tour area.
+E: Điều kiện: "include only plants native to the region"; vườn bà có hoa oải hương không phải cây bản địa. (Câu nối 2 văn bản.)
+V: Điều gì nhiều khả năng khiến vườn bà Olton không được chọn? → Vườn có một loại cây từ vùng khác.
+@189
+Q: On the Web page, what is suggested about the lectures?
+O: They are for Alamito Botanical Society members only. | They require a printed invitation. | They take place every month. | They are given at various locations.
+E: "All lectures occur on the third Wednesday of the month" → hằng tháng. (A) sai: mời cả công chúng.
+V: Trang web ngụ ý gì về các buổi nói chuyện? → Diễn ra hằng tháng.
+@190
+Q: What lecture is Ms. Olton most likely to be interested in?
+O: Schedule Your Salad | Nourish the Neighbors | Pest Deterrence | Pollen Transportation
+E: Dự án của bà: phủ đất bằng cây bản địa để thu hút chim và động vật ↔ "use plants native to our region to create landscapes that are inviting to wildlife".
+V: Bà Olton nhiều khả năng quan tâm buổi nói chuyện nào? → Nourish the Neighbors.
+
+@SET 191-195
+P: Opportunity for Landowners
+P: Terra Jaunts organizes nature hikes, farm stays, camping trips, athletic competitions, and other activities for company retreats. We are seeking farmers, ranchers, and other landowners who can help us expand our list of destinations. Terra Jaunts pays up to $300 per day to our partners for the daytime use of their property and provides all or most needed equipment.
+P: Our required criteria are as follows. 1. The site is located within 100 kilometers of a medium to large city. 2. The site is able to host a retreat one or two days per month. 3. The site has adequate parking space for 50 cars or two buses. 4. The site can accommodate up to 75 people.
+P: ---
+P: To: Celia Newsom <cnewsom@pinkridgeranch.com> · From: Oliver Jeong <ojeong@terrajaunts.com> · Date: April 19 · Subject: Your application
+P: Dear Ms. Newsom,
+P: Thank you for applying to be a host. Even though you have less space for vehicles than we normally require, Pink Ridge Ranch might be suitable for our smaller events with fewer than 25 people. We appreciate your having created an illustrated list of all the native flowers and trees growing wild on your property; none of our other hosts offers anything like this. Your list of plants would be a real asset for groups engaged in activities involving the identification of species.
+P: I would like to arrange a site visit with my associate Peter Cumberland either this week or next. After 1 P.M. on a Thursday or Friday would work best for us, but we will try to accommodate your schedule if you prefer a morning or a different day.
+P: Sincerely, Oliver Jeong, Montana Site Coordinator
+P: ---
+P: To: Oliver Jeong · From: Celia Newsom · Date: May 1 · Subject: RE: Your application
+P: Dear Mr. Jeong:
+P: Thank you for touring my ranch on Thursday. I am glad you were able to follow my complicated written directions for driving to and from the ranch after your GPS app stopped working. It was wonderful to meet you both and have a chance to show you around.
+P: I received your follow-up voicemail yesterday. After further consideration, I have decided not to pursue this opportunity after all. The hiking paths on my property are quite overgrown, as your partner pointed out. Unfortunately, I do not have the time or staff to ensure that everything is properly groomed throughout the year. If this situation changes, I will reapply.
+P: Kind regards, Celia Newsom, Owner, Pink Ridge Ranch
+@191
+Q: What does the advertisement mention about Terra Jaunts?
+O: It employs 75 people. | It arranges team-building trips for corporate clients. | It hosts monthly retreats for its staff. | It has a service contract with two bus companies.
+E: "organizes ... activities for company retreats" → tổ chức chuyến đi gắn kết cho khách doanh nghiệp.
+V: Quảng cáo nói gì về Terra Jaunts? → Công ty tổ chức chuyến đi gắn kết đội nhóm cho khách doanh nghiệp.
+@192
+Q: What can be concluded about Pink Ridge Ranch?
+O: It has a reliable wireless network. | It has several large greenhouses. | It earned $300 for hosting a group of hikers. | It is located within 100 kilometers of an urban area.
+E: Trang trại chỉ thiếu chỗ đỗ xe nhưng vẫn được xem xét → đáp ứng các tiêu chí khác, gồm nằm trong vòng 100 km từ thành phố. (Câu nối 2 văn bản.)
+V: Có thể kết luận gì về Pink Ridge Ranch? → Trang trại nằm trong vòng 100 km từ một đô thị.
+@193
+Q: According to Mr. Jeong, what distinguishes Ms. Newsom from other property owners?
+O: The information that she provides about plants | The variety of flowers she is able to grow | Her flexible schedule | Her interest in art
+E: Danh sách minh họa các loài cây hoa dại: "none of our other hosts offers anything like this".
+V: Theo ông Jeong, điều gì làm bà Newsom khác các chủ đất khác? → Thông tin bà cung cấp về cây cối.
+@194
+Q: What is suggested about Pink Ridge Ranch?
+O: It requires an access code to enter. | It recently changed ownership. | It can be difficult to find. | It is a popular hiking destination.
+E: "my complicated written directions ... after your GPS app stopped working" → khó tìm đường.
+V: Có thể suy ra gì về Pink Ridge Ranch? → Nơi này có thể khó tìm.
+@195
+Q: What is most likely true about Mr. Cumberland?
+O: He does not work on Fridays. | He expressed concern about a set of trails. | He owns an organic farm in Montana. | He left a voicemail for Ms. Newsom on April 22.
+E: Cộng sự đến thăm cùng ông Jeong là Peter Cumberland; "The hiking paths ... are quite overgrown, as your partner pointed out" → ông lo về đường mòn. (Câu nối 2 văn bản.)
+V: Điều gì nhiều khả năng đúng về ông Cumberland? → Ông bày tỏ lo ngại về các đường mòn.
+
+@SET 196-200
+P: To: Department Managers · From: Eileen Wrenn · Date: October 7 · Subject: Upcoming visit with Kenji Tanaka · Attachment: Draft schedule
+P: Good morning,
+P: Mr. Harlington has asked me to let all department managers know that Kenji Tanaka, the chief operating officer of our Japanese subsidiary Kanazawa Electronics, will be visiting our corporate headquarters next week. Please let me know as soon as possible whether you will be able to attend the afternoon meeting and dinner on October 14 so I can make the necessary arrangements.
+P: A draft schedule is attached to this e-mail. Mr. Tanaka will take the distinguished visitor slot, which Mr. Harlington created last quarter in an effort to reinvigorate our corporate culture.
+P: Departmental reports will begin promptly at 3:00 P.M., following the presentations by Mr. Harlington and Mr. Tanaka, respectively. Details will be announced soon regarding the information that department managers will present in their status reports.
+P: Best, Eileen Wrenn, Executive Assistant
+P: ---
+P: DRAFT SCHEDULE — A-Quality Electronics Quarterly Meeting — Monday, October 14
+P: 12:00–1:00 P.M. · All staff · Catered lunch
+P: 1:00–2:00 P.M. · President · Discussion of company goals and performance objectives; status of joint projects
+P: 2:00–3:00 P.M. · Distinguished visitor · Update on Kanazawa Electronics: operational successes and challenges faced by the subsidiary in the third quarter
+P: 3:00–5:00 P.M. · Department managers · Departmental reports: agenda to be determined
+P: 6:00–9:00 P.M. · All staff · Dinner at Mapleton Grill, downtown Mapleton
+P: ---
+P: To: Eileen Wrenn · From: Deborah Powell · Date: October 7 · Subject: Re: Upcoming visit with Kenji Tanaka
+P: Hi Eileen,
+P: I'm confirming my availability for the meeting with Kenji Tanaka. I plan to update the executives on the marketing team's activities for the third quarter.
+P: Question: do you think Mr. Tanaka might like to go to a baseball game after dinner? He enjoyed seeing the Mapleton Ospreys play after he attended the second quarter meeting in July.
+P: The only problem is that all games in October begin at 8:00 P.M., so we would need to begin dinner at around 5:00 P.M. That would give us enough time to get to the stadium before the game starts. I know this is a lot to ask for, but I think it is worth considering, knowing how much our distinguished visitor enjoyed the Ospreys game and how important he is to the company.
+P: Let me know what you think so I can secure tickets before his visit. Thanks!
+P: Deborah Powell
+@196
+Q: Who most likely is Mr. Harlington?
+O: The founder of Kanazawa Electronics | The president of A-Quality Electronics | A department manager | An executive assistant
+E: Email: báo cáo phòng ban bắt đầu sau phần trình bày của Harlington rồi Tanaka; lịch: 1–2 giờ là "President", 2–3 giờ là khách → Harlington là chủ tịch. (Câu nối 2 văn bản.)
+V: Ông Harlington nhiều khả năng là ai? → Chủ tịch A-Quality Electronics.
+@197
+Q: According to the first e-mail, what should managers do as soon as possible?
+O: Provide feedback on a schedule | Prepare presentations for a meeting | Save a date for lunch | Indicate their availability for a meeting
+E: "Please let me know as soon as possible whether you will be able to attend".
+V: Theo email đầu, các trưởng phòng cần làm gì càng sớm càng tốt? → Cho biết họ có dự họp được không.
+@198
+Q: According to the schedule, what happened in the third quarter?
+O: New projects were profitable. | Corporate objectives changed. | A subsidiary faced some difficulties. | New operational staff were hired.
+E: "challenges faced by the subsidiary in the third quarter".
+V: Theo lịch, điều gì đã xảy ra trong quý 3? → Một công ty con gặp một số khó khăn.
+@199
+Q: What will Ms. Powell most likely do on October 14?
+O: She will join other managers in delivering reports. | She will discuss the marketing department's goals. | She will purchase some baseball tickets. | She will take Mr. Tanaka out to lunch.
+E: Bà sẽ báo cáo hoạt động quý 3 của nhóm marketing → cùng các trưởng phòng khác trình bày báo cáo (3–5 giờ chiều). (C) sai: bà muốn mua vé trước chuyến thăm.
+V: Bà Powell nhiều khả năng làm gì ngày 14/10? → Cùng các trưởng phòng khác trình bày báo cáo.
+@200
+Q: What does Ms. Powell request?
+O: Moving a meeting date | Asking Mr. Tanaka to speak last | Rescheduling a meal | Arranging transportation to a stadium
+E: Bữa tối dự kiến 6–9 giờ; bà đề nghị bắt đầu khoảng 5 giờ để kịp xem bóng chày → dời giờ bữa ăn.
+V: Bà Powell đề nghị điều gì? → Đổi giờ một bữa ăn.
