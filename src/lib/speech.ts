@@ -1,0 +1,148 @@
+// Phát âm tiếng Anh bằng giọng đọc (TTS) của máy, chạy offline.
+//
+// Hai lỗi nền tảng đã xử lý ở đây:
+// - Android: expo-speech dựng Locale bằng Locale.Builder().setLanguage(language). Hàm đó chỉ nhận mã
+//   ngắn như "en"; "en-US" bị coi là sai → lặng lẽ rơi về ngôn ngữ của máy (thường là tiếng Việt),
+//   nên đọc sai giọng hoặc câm hẳn. → truyền "en" và chọn giọng Mỹ/Anh qua `voice`.
+// - iOS: không cấu hình audio session thì gạt nút im lặng là giọng đọc mất tiếng.
+//   → expo-audio đặt playsInSilentMode (session dùng chung cả app nên áp cho expo-speech luôn).
+import { setAudioModeAsync } from 'expo-audio';
+import * as Speech from 'expo-speech';
+import { Alert, Linking, Platform } from 'react-native';
+
+export type Accent = 'en-US' | 'en-GB';
+export type SpeechStatus =
+  | { kind: 'ok'; voice: Speech.Voice | null; exactAccent: boolean }
+  | { kind: 'no-english' } // có TTS nhưng không có giọng tiếng Anh
+  | { kind: 'unavailable' }; // máy không có công cụ đọc (TTS) hoặc khởi tạo lỗi
+
+let accent: Accent = 'en-US';
+let rate = 0.9;
+let voices: Speech.Voice[] | null = null;
+let loading: Promise<Speech.Voice[]> | null = null;
+let warned = false;
+
+const norm = (lang: string) => lang.replace('_', '-').toLowerCase();
+
+/** Gọi một lần khi mở app. */
+export function initSpeech() {
+  if (Platform.OS === 'ios') {
+    setAudioModeAsync({ playsInSilentMode: true, interruptionMode: 'duckOthers' }).catch(() => {});
+  }
+  loadVoices();
+}
+
+export function setSpeechPrefs(p: { accent: Accent; rate: number }) {
+  accent = p.accent;
+  rate = p.rate;
+}
+
+function loadVoices(force = false): Promise<Speech.Voice[]> {
+  if (voices && voices.length && !force) return Promise.resolve(voices);
+  if (loading && !force) return loading;
+  loading = (async () => {
+    // Web: danh sách giọng nạp trễ, thử lại vài lần
+    for (let i = 0; i < 4; i++) {
+      const list = await Speech.getAvailableVoicesAsync().catch(() => [] as Speech.Voice[]);
+      if (list.length || Platform.OS !== 'web') return list;
+      await new Promise((r) => setTimeout(r, 250));
+    }
+    return [];
+  })().then((list) => {
+    voices = list;
+    loading = null;
+    return list;
+  });
+  return loading;
+}
+
+function score(v: Speech.Voice) {
+  let s = 0;
+  if (v.quality === Speech.VoiceQuality.Enhanced) s += 2;
+  const id = v.identifier.toLowerCase();
+  if (id.includes('local')) s += 3; // Android: giọng trong máy, không cần mạng
+  if (id.includes('network')) s -= 3;
+  return s;
+}
+
+/** Chọn giọng tiếng Anh tốt nhất, ưu tiên đúng accent. */
+export function pickVoice(list: Speech.Voice[], want: Accent): { voice: Speech.Voice; exact: boolean } | null {
+  const en = list.filter((v) => norm(v.language).startsWith('en'));
+  if (!en.length) return null;
+  const exact = en.filter((v) => norm(v.language) === want.toLowerCase());
+  const pool = exact.length ? exact : en;
+  const best = [...pool].sort((a, b) => score(b) - score(a))[0];
+  return { voice: best, exact: exact.length > 0 };
+}
+
+export async function getSpeechStatus(force = false): Promise<SpeechStatus> {
+  const list = await loadVoices(force);
+  if (!list.length) return Platform.OS === 'web' ? { kind: 'ok', voice: null, exactAccent: false } : { kind: 'unavailable' };
+  const picked = pickVoice(list, accent);
+  if (!picked) return { kind: 'no-english' };
+  return { kind: 'ok', voice: picked.voice, exactAccent: picked.exact };
+}
+
+export function openTtsSettings() {
+  if (Platform.OS === 'android') {
+    Linking.sendIntent('com.android.settings.TTS_SETTINGS').catch(() => Linking.openSettings());
+  } else {
+    Linking.openSettings();
+  }
+}
+
+export function explainStatus(s: SpeechStatus): string {
+  if (s.kind === 'unavailable') {
+    return Platform.OS === 'android'
+      ? 'Máy chưa có công cụ đọc văn bản. Cài “Speech Services by Google” từ CH Play, rồi chọn nó làm công cụ mặc định trong Cài đặt → Chuyển văn bản thành giọng nói.'
+      : 'Không khởi động được giọng đọc của máy.';
+  }
+  if (s.kind === 'no-english') {
+    return Platform.OS === 'android'
+      ? 'Máy chưa có giọng đọc tiếng Anh. Vào Cài đặt → Chuyển văn bản thành giọng nói → Công cụ ưa thích (Google) → Cài đặt dữ liệu giọng nói → tải “English (United States)”.'
+      : 'Máy chưa có giọng tiếng Anh. Vào Cài đặt → Trợ năng → Nội dung được đọc → Giọng nói → English để tải giọng.';
+  }
+  return '';
+}
+
+function warnOnce(s: SpeechStatus) {
+  if (warned || s.kind === 'ok') return;
+  warned = true;
+  const msg = explainStatus(s);
+  if (Platform.OS === 'web') {
+    window.alert(msg);
+    return;
+  }
+  Alert.alert('Không phát âm được', msg, [
+    { text: 'Để sau', style: 'cancel' },
+    { text: 'Mở cài đặt giọng đọc', onPress: openTtsSettings },
+  ]);
+}
+
+/** Đọc một từ/câu tiếng Anh. Gọi kiểu fire-and-forget từ nút bấm. */
+export async function speak(text: string, rateOverride?: number) {
+  const t = text.trim();
+  if (!t) return;
+  const status = await getSpeechStatus();
+  if (status.kind !== 'ok') {
+    warnOnce(status);
+    return;
+  }
+  // Chỉ dừng khi đang đọc dở: gọi stop() rồi speak() liền nhau có thể nuốt mất câu mới (iOS)
+  if (await Speech.isSpeakingAsync().catch(() => false)) await Speech.stop().catch(() => {});
+  Speech.speak(t, {
+    language: Platform.OS === 'android' ? 'en' : accent,
+    voice: status.voice?.identifier,
+    rate: rateOverride ?? rate,
+    onError: () => {
+      // Giọng có thể bị gỡ sau khi đã nạp → nạp lại danh sách cho lần sau và báo người dùng
+      voices = null;
+      getSpeechStatus(true).then(warnOnce);
+    },
+  });
+}
+
+/** Cho phép hiện lại cảnh báo (vd sau khi người dùng bấm "Kiểm tra lại" trong Cài đặt). */
+export function resetSpeechWarning() {
+  warned = false;
+}

@@ -3,6 +3,7 @@ import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
 import { useEffect } from 'react';
 import { syncFeedbackSettings } from '@/lib/feedback';
+import { initSpeech } from '@/lib/speech';
 import { StoreProvider, useStore } from '@/lib/store';
 import { useColors, useIsDark } from '@/theme';
 
@@ -11,6 +12,10 @@ SplashScreen.preventAutoHideAsync().catch(() => {});
 function RootStack() {
   const { ready, state } = useStore();
   const c = useColors();
+
+  useEffect(() => {
+    initSpeech();
+  }, []);
 
   useEffect(() => {
     syncFeedbackSettings(state.settings);

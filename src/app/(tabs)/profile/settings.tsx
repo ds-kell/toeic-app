@@ -3,7 +3,9 @@ import { useState } from 'react';
 import { Alert, Platform, Switch, View } from 'react-native';
 import { Button, Card, Divider, Row, Screen, Segmented, SectionTitle, T } from '@/components/ui';
 import { exportBackup, pickBackup } from '@/lib/backup';
+import { SpeechCheck } from '@/components/SpeechCheck';
 import { haptic, speak } from '@/lib/feedback';
+import { setSpeechPrefs } from '@/lib/speech';
 import { applyReminder } from '@/lib/reminders';
 import { useStore } from '@/lib/store';
 import { space, useColors } from '@/theme';
@@ -98,7 +100,9 @@ export default function Settings() {
             value={s.accent}
             onChange={(v) => {
               setSettings({ accent: v });
-              setTimeout(() => speak('Welcome to the conference'), 50);
+              // Áp dụng ngay cho câu nghe thử, không đợi effect đồng bộ cài đặt
+              setSpeechPrefs({ accent: v, rate: s.speechRate });
+              speak('Welcome to the conference');
             }}
             options={[
               { value: 'en-US', label: 'Anh – Mỹ' },
@@ -120,6 +124,7 @@ export default function Settings() {
               { value: 1.05, label: 'Nhanh' },
             ]}
           />
+          <SpeechCheck accent={s.accent} />
           <Divider />
           <Row
             icon="sparkles"
