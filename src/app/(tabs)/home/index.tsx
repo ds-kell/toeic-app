@@ -1,6 +1,7 @@
 import { router, Stack } from 'expo-router';
 import { View } from 'react-native';
 import { Icon, type IconName } from '@/components/Icon';
+import { LESSON_NEW, LESSON_REVIEW } from '@/lib/lesson';
 import { Button, Card, Progress, Screen, SectionTitle, T } from '@/components/ui';
 import { dayKey } from '@/lib/srs';
 import { dueIds, newIds } from '@/lib/session';
@@ -26,11 +27,14 @@ export default function Home() {
 
   // Việc nên làm tiếp theo
   const next: { title: string; sub: string; icon: IconName; go: () => void } =
-    due > 0
-      ? { title: `Ôn ${due} thẻ đến hạn`, sub: 'Ôn đúng hạn giúp nhớ lâu nhất', icon: 'refresh', go: () => router.push('/learn/flashcards?src=due') }
-      : fresh > 0
-        ? { title: `Học ${fresh} từ mới`, sub: 'Quota từ mới hôm nay', icon: 'sparkles', go: () => router.push('/learn/flashcards?src=new') }
-        : { title: 'Luyện 10 câu Part 5', sub: 'Từ vựng hôm nay xong rồi, sang ngữ pháp nhé', icon: 'pencil', go: () => router.push('/learn/quiz?src=mix') };
+    due > 0 || fresh > 0
+      ? {
+          title: 'Bài học hôm nay',
+          sub: `${[fresh ? `${Math.min(fresh, LESSON_NEW)} từ mới` : '', due ? `${Math.min(due, LESSON_REVIEW)}/${due} từ cần ôn` : ''].filter(Boolean).join(' · ')} · chọn, câu, viết`,
+          icon: 'school',
+          go: () => router.push('/learn/lesson'),
+        }
+      : { title: 'Luyện 10 câu Part 5', sub: 'Từ vựng hôm nay xong rồi, sang ngữ pháp nhé', icon: 'pencil', go: () => router.push('/learn/quiz?src=mix') };
 
   const week = Array.from({ length: 7 }, (_, i) => {
     const d = new Date();
@@ -40,6 +44,7 @@ export default function Home() {
   });
 
   const activities: { title: string; sub: string; icon: IconName; color: string; href: Parameters<typeof router.push>[0]; badge?: number }[] = [
+    { title: 'Flashcard', sub: due ? `${due} thẻ đến hạn` : 'Lật thẻ ôn nhanh', icon: 'cards', color: c.gold, href: due ? '/learn/flashcards?src=due' : '/learn/flashcards?src=new' },
     { title: 'Luyện từ tổng hợp', sub: 'Trắc nghiệm, nghe, gõ', icon: 'bolt', color: c.purple, href: '/learn/vocab?mode=mix' },
     { title: 'Nghe chọn từ', sub: 'Luyện tai cho Listening', icon: 'headphones', color: c.good, href: '/learn/vocab?mode=listen' },
     { title: 'Part 5 nhanh', sub: '10 câu trộn chủ điểm', icon: 'pencil', color: c.primary, href: '/learn/quiz?src=mix' },

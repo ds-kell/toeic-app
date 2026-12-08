@@ -38,12 +38,13 @@ export default function TopicScreen() {
             {t.en} · {p.seen}/{p.total} {unit} đã gặp{due ? ` · ${due} thẻ cần ôn` : ''}
           </T>
           <Button
-            title={due || p.seen < p.total ? 'Học flashcard' : 'Ôn sớm cả chủ đề'}
-            icon="cards"
-            onPress={() => router.push(`/learn/flashcards?src=topic&topic=${t.id}`)}
-            disabled={!words.length}
+            title={due || p.seen < p.total ? 'Bài học' : 'Luyện lại chủ đề'}
+            icon="school"
+            onPress={() => router.push(`/learn/lesson?topic=${t.id}`)}
+            disabled={words.length < 4}
           />
           <View style={{ flexDirection: 'row', gap: space.sm }}>
+            <Button title="Flashcard" icon="cards" variant="soft" color={c.gold} style={{ flex: 1 }} small onPress={() => router.push(`/learn/flashcards?src=topic&topic=${t.id}`)} disabled={!words.length} />
             <Button title="Trắc nghiệm" icon="bolt" variant="soft" style={{ flex: 1 }} small onPress={() => router.push(`/learn/vocab?mode=mix&topic=${t.id}`)} disabled={words.length < 4} />
             {structure ? null : (
               <Button title="Nghe" icon="headphones" variant="soft" color={c.good} style={{ flex: 1 }} small onPress={() => router.push(`/learn/vocab?mode=listen&topic=${t.id}`)} disabled={words.length < 4} />

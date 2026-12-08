@@ -11,6 +11,7 @@ App học TOEIC miễn phí cho **iPhone/iPad và Android**. Chạy offline hoà
 
 ## Tính năng
 
+- **Bài học kiểu Duolingo:** mỗi bài gồm 3 từ mới và 3 từ đến hạn ôn. Mỗi từ mới được gặp khoảng 8 lần, khó dần: thẻ giới thiệu, chọn nghĩa (Anh→Việt), chọn từ (Việt→Anh) hoặc nghe, điền từ vào câu ví dụ, dịch câu Anh→Việt, ráp âm tiết thành từ, ráp câu Việt→Anh, tự gõ từ. Giữa bài có một lượt nối từ với nghĩa. Làm sai thì câu đó quay lại cuối bài; hết bài, mỗi từ được xếp lịch ôn theo số lần sai.
 - **Từ vựng:** 753 từ TOEIC, 54 chủ đề (138 từ lấy từ đề thật 2026, kèm câu ví dụ trong đề). Flashcard lật 3D, ôn lặp lại ngắt quãng (SM-2 như Anki), 4 kiểu luyện: chọn nghĩa, chọn từ, nghe chọn từ, gõ chính tả.
 - **Ngữ pháp Part 5:** 18 chủ điểm, mỗi chủ điểm có bài học lý thuyết (công thức, dấu hiệu, bẫy hay gặp, ví dụ song ngữ), 901 câu (430 câu trích từ đề thật ETS 2026, Bộ đề TOEIC 2026 và Ms Hoa; 299 câu từ bộ "300 câu ngữ pháp TOEIC" của Nguyễn Đức), giải thích và bản dịch tiếng Việt, chạm vào từ bất kỳ để tra nghĩa. Ôn lại câu sai, **thi thử 30 câu / 15 phút**, phân tích kết quả theo chủ điểm.
 - **Đọc hiểu Part 6 / Part 7:** 264 bài đọc, 970 câu từ đề thật (ETS 2026 Test 1–10, Bộ đề TOEIC 2026 Test 1–3, Ms Hoa): Part 6 có 56 bài / 220 câu, Part 7 có 208 bài / 750 câu, gồm bài đơn, bài kép và bài ba văn bản. Mỗi câu có giải thích và bản dịch tiếng Việt, chạm vào từ trong bài để tra nghĩa.

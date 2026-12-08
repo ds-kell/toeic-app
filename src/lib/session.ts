@@ -87,7 +87,7 @@ export type VocabQuestion = {
   options: Word[]; // rỗng với mode 'spell'
 };
 
-function distractors(word: Word, pool: Word[], n: number): Word[] {
+export function distractors(word: Word, pool: Word[], n: number): Word[] {
   const bad = new Set([word.word.toLowerCase(), word.vi.toLowerCase()]);
   const pick = (list: Word[]) =>
     shuffle(list).filter((w) => {
