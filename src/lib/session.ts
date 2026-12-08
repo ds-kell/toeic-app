@@ -1,4 +1,4 @@
-import { WORDS, WORD_BY_ID, WORDS_BY_TOPIC, type Word } from '@/data/vocab';
+import { isStructureTopic, PHRASES, WORDS, WORD_BY_ID, WORDS_BY_TOPIC, type Word } from '@/data/vocab';
 import { ALL_QUESTIONS } from '@/data/grammar';
 import { isDue } from './srs';
 import { type State, today } from './store';
@@ -16,7 +16,8 @@ export function allWords(state: State, topic?: string): Word[] {
 
 export function dueIds(state: State, topic?: string): string[] {
   const now = Date.now();
-  return allWords(state, topic)
+  // Ôn đến hạn chung gồm cả cụm từ đã học
+  return (topic ? allWords(state, topic) : [...allWords(state), ...PHRASES])
     .filter((w) => state.cards[w.id] && isDue(state.cards[w.id], now))
     .sort((a, b) => state.cards[a.id].due - state.cards[b.id].due)
     .map((w) => w.id);
@@ -96,9 +97,10 @@ function distractors(word: Word, pool: Word[], n: number): Word[] {
       return true;
     });
   // Ưu tiên cùng chủ đề và cùng từ loại cho khó hơn
+  const all = word.pos === 'phr' ? PHRASES : WORDS;
   const same = pick(pool.filter((w) => w.topic === word.topic && w.pos === word.pos));
-  const rest = same.length >= n ? [] : pick(WORDS.filter((w) => w.pos === word.pos));
-  const any = same.length + rest.length >= n ? [] : pick(WORDS);
+  const rest = same.length >= n ? [] : pick(all.filter((w) => w.pos === word.pos));
+  const any = same.length + rest.length >= n ? [] : pick(all);
   return [...same, ...rest, ...any].slice(0, n);
 }
 
@@ -109,9 +111,10 @@ export function buildVocabQuiz(state: State, mode: VocabMode | 'mix', topic?: st
   const weakFirst = shuffle(seen).sort((a, b) => (state.cards[b.id].lapses ?? 0) - (state.cards[a.id].lapses ?? 0));
   const picked = [...weakFirst.slice(0, n)];
   if (picked.length < n) picked.push(...shuffle(pool.filter((w) => !state.cards[w.id])).slice(0, n - picked.length));
-  const modes: VocabMode[] = ['meaning', 'reverse', 'listen', 'spell'];
+  // Cấu trúc ngữ pháp có "…", "+ V-ing": không hợp để nghe/gõ lại
+  const modes: VocabMode[] = isStructureTopic(topic) ? ['meaning', 'reverse'] : ['meaning', 'reverse', 'listen', 'spell'];
   return shuffle(picked).map((word) => {
-    const m = mode === 'mix' ? modes[Math.floor(Math.random() * modes.length)] : mode;
+    const m = mode === 'mix' || !modes.includes(mode) ? modes[Math.floor(Math.random() * modes.length)] : mode;
     return { word, mode: m, options: m === 'spell' ? [] : shuffle([word, ...distractors(word, pool, 3)]) };
   });
 }

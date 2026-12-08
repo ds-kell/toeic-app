@@ -112,7 +112,7 @@ export default function VocabQuiz() {
               <T kind="title" center color={c.primary}>
                 {q.word.vi}
               </T>
-              {q.word.pos ? <Pill label={q.word.pos} /> : null}
+              {q.word.emoji ? <T style={{ fontSize: 40, lineHeight: 50 }}>{q.word.emoji}</T> : q.word.pos ? <Pill label={q.word.pos} /> : null}
             </Card>
           ) : (
             <View style={{ alignItems: 'center', gap: space.md }}>
@@ -126,7 +126,7 @@ export default function VocabQuiz() {
                   <T kind="h2" color={c.primary} center>
                     {q.word.vi}
                   </T>
-                  {q.word.pos ? <T kind="sub">{q.word.pos}</T> : null}
+                  {q.word.pos && q.word.pos !== 'phr' ? <T kind="sub">{q.word.pos}</T> : null}
                 </Card>
               ) : null}
             </View>

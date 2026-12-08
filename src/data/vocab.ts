@@ -1,4 +1,5 @@
 import exam from './exam-vocab.json';
+import phrases from './phrases.json';
 import data from './toeic600.json';
 
 export type Word = {
@@ -11,17 +12,31 @@ export type Word = {
   ex?: string;
   exVi?: string;
   topic: string;
+  emoji?: string; // cụm từ / cấu trúc: hình minh hoạ bằng emoji
 };
 
-export type Topic = { id: string; en: string; vi: string };
+export type Topic = { id: string; en: string; vi: string; emoji?: string };
 
 // Từ lấy từ đề thi thật (sinh bằng scripts/build-exam.mjs), xếp sau 600 từ gốc
 export const TOPICS: Topic[] = [...exam.topics, ...data.topics]; // chủ đề đề thật hiện lên đầu danh sách
 export const WORDS: Word[] = [...data.words, ...exam.words];
 export const BASE_WORD_COUNT = data.words.length;
-export const WORD_BY_ID: Record<string, Word> = Object.fromEntries(WORDS.map((w) => [w.id, w]));
+// Cụm từ + cấu trúc ngữ pháp (scripts/phrases.txt → phrases.json). Học bằng flashcard/trắc nghiệm như từ,
+// nhưng KHÔNG nằm trong WORDS: không chiếm quota từ mới mỗi ngày, không trộn vào bài luyện từ tổng hợp.
+export const PHRASES: Word[] = phrases.words;
+export const PHRASE_TOPICS: Topic[] = phrases.topics.filter((t) => t.id.startsWith('phr-')); // tab Từ vựng
+export const STRUCTURE_TOPICS: Topic[] = phrases.topics.filter((t) => t.id.startsWith('gram-')); // tab Ngữ pháp
+export const isStructureTopic = (id?: string) => !!id?.startsWith('gram-');
+
+export const WORD_BY_ID: Record<string, Word> = Object.fromEntries([...WORDS, ...PHRASES].map((w) => [w.id, w]));
 export const WORDS_BY_TOPIC: Record<string, Word[]> = {};
-for (const w of WORDS) (WORDS_BY_TOPIC[w.topic] ??= []).push(w);
+for (const w of [...WORDS, ...PHRASES]) (WORDS_BY_TOPIC[w.topic] ??= []).push(w);
+
+const TOPIC_BY_ID: Record<string, Topic> = Object.fromEntries([...TOPICS, ...phrases.topics].map((t) => [t.id, t]));
 
 /** Thẻ người dùng tự thêm từ từ điển dùng topic này. */
 export const CUSTOM_TOPIC: Topic = { id: 'custom', en: 'My words', vi: 'Sổ tay từ của tôi' };
+
+export function findTopic(id?: string): Topic | undefined {
+  return id === 'custom' ? CUSTOM_TOPIC : id ? TOPIC_BY_ID[id] : undefined;
+}

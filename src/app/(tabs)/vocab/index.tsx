@@ -2,8 +2,9 @@ import { router, Stack } from 'expo-router';
 import { useState } from 'react';
 import { ScrollView, TextInput, View } from 'react-native';
 import { Icon, type IconName } from '@/components/Icon';
+import { PhraseTopics } from '@/components/PhraseTopics';
 import { Card, Pill, Progress, Screen, SectionTitle, T } from '@/components/ui';
-import { CUSTOM_TOPIC, TOPICS, WORDS, type Topic } from '@/data/vocab';
+import { CUSTOM_TOPIC, PHRASE_TOPICS, TOPICS, WORDS, type Topic } from '@/data/vocab';
 import { isMature } from '@/lib/srs';
 import { dueIds, topicProgress, VOCAB_MODES, type VocabMode } from '@/lib/session';
 import { useStore } from '@/lib/store';
@@ -64,7 +65,10 @@ export default function VocabHome() {
           <View style={{ width: space.lg - space.md }} />
         </ScrollView>
 
-        <SectionTitle>Chủ đề</SectionTitle>
+        <SectionTitle>Cụm từ TOEIC</SectionTitle>
+        <PhraseTopics topics={PHRASE_TOPICS} href={(id) => `/vocab/${id}`} />
+
+        <SectionTitle>Chủ đề từ vựng</SectionTitle>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: space.sm, backgroundColor: c.card, borderRadius: radius.md, paddingHorizontal: space.md }}>
           <Icon name="search" size={16} color={c.sub} />
           <TextInput

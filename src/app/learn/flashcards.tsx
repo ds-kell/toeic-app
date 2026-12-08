@@ -131,12 +131,13 @@ export default function Flashcards() {
       <Pressable onPress={() => !flipped && setFlipped(true)} style={{ flex: 1, margin: space.lg }} accessibilityHint="Chạm để lật thẻ">
         {/* Mặt trước */}
         <Animated.View style={[faceStyle, { alignItems: 'center', justifyContent: 'center', gap: space.md }, front]}>
-          {isNew ? <Pill label="TỪ MỚI" color={c.warn} bg={c.warnSoft} style={{ alignSelf: 'center' }} /> : null}
-          <T kind="hero" center style={{ fontSize: 38 }}>
+          {isNew ? <Pill label={word.pos === 'phr' ? 'CỤM MỚI' : 'TỪ MỚI'} color={c.warn} bg={c.warnSoft} style={{ alignSelf: 'center' }} /> : null}
+          {word.emoji ? <T style={{ fontSize: 64, lineHeight: 76 }}>{word.emoji}</T> : null}
+          <T kind="hero" center style={{ fontSize: word.word.length > 18 ? 28 : 38 }}>
             {word.word}
           </T>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: space.sm }}>
-            {word.pos ? <Pill label={word.pos} /> : null}
+            {word.pos && word.pos !== 'phr' ? <Pill label={word.pos} /> : null}
             {word.ipa ? <T kind="sub" style={{ fontSize: 16 }}>{word.ipa}</T> : null}
           </View>
           <SpeakButton text={word.word} size={22} />
@@ -148,8 +149,9 @@ export default function Flashcards() {
         {/* Mặt sau */}
         <Animated.View style={[faceStyle, back]} pointerEvents={flipped ? 'auto' : 'none'}>
           <ScrollView contentContainerStyle={{ gap: space.md, flexGrow: 1, justifyContent: 'center' }}>
+            {word.emoji ? <T center style={{ fontSize: 44, lineHeight: 54 }}>{word.emoji}</T> : null}
             <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: space.sm }}>
-              <T kind="title">{word.word}</T>
+              <T kind="title" style={{ flexShrink: 1 }}>{word.word}</T>
               <SpeakButton text={word.word} />
             </View>
             {word.ipa ? (

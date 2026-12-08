@@ -1,9 +1,11 @@
 import { router, Stack } from 'expo-router';
 import { View } from 'react-native';
 import { Icon } from '@/components/Icon';
+import { PhraseTopics } from '@/components/PhraseTopics';
 import { Button, Card, Progress, Screen, SectionTitle, T } from '@/components/ui';
 import { ALL_QUESTIONS, EXAM_COUNT, GRAMMAR } from '@/data/grammar';
 import { questionCount, setsOfPart } from '@/data/reading';
+import { STRUCTURE_TOPICS } from '@/data/vocab';
 import { useStore } from '@/lib/store';
 import { radius, space, useColors } from '@/theme';
 
@@ -60,6 +62,9 @@ export default function GrammarHome() {
             onPress={() => router.push('/learn/quiz?src=wrong')}
           />
         </View>
+
+        <SectionTitle>Cấu trúc ngữ pháp · học bằng thẻ</SectionTitle>
+        <PhraseTopics topics={STRUCTURE_TOPICS} href={(id) => `/grammar/cards/${id}`} />
 
         <SectionTitle>Đọc hiểu từ đề thật</SectionTitle>
         {([6, 7] as const).map((part) => {

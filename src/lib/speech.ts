@@ -14,7 +14,7 @@ import { createAudioPlayer, setAudioModeAsync, type AudioPlayer } from 'expo-aud
 import * as Speech from 'expo-speech';
 import { Alert, Linking, Platform } from 'react-native';
 import { AUDIO } from '@/data/audio-index';
-import { audioKey } from './audio-key';
+import { audioKey, spokenText } from './audio-key';
 
 export type Accent = 'en-US' | 'en-GB';
 export type SpeechStatus =
@@ -154,7 +154,7 @@ function playClip(clip: number, r: number): boolean {
 
 /** Đọc một từ/câu tiếng Anh. Gọi kiểu fire-and-forget từ nút bấm. */
 export async function speak(text: string, rateOverride?: number) {
-  const t = text.trim();
+  const t = spokenText(text);
   if (!t) return;
   const r = rateOverride ?? rate;
 

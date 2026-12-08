@@ -2,7 +2,7 @@ import { router, Stack, useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
 import { Pressable, View } from 'react-native';
 import { Button, Card, Divider, Pill, Screen, SectionTitle, SpeakButton, T } from '@/components/ui';
-import { CUSTOM_TOPIC, TOPICS } from '@/data/vocab';
+import { findTopic, isStructureTopic } from '@/data/vocab';
 import { haptic } from '@/lib/feedback';
 import { isMature } from '@/lib/srs';
 import { allWords, dueIds, topicProgress } from '@/lib/session';
@@ -14,8 +14,10 @@ export default function TopicScreen() {
   const { topic } = useLocalSearchParams<{ topic: string }>();
   const { state, removeCustomWord } = useStore();
   const [open, setOpen] = useState<string | null>(null);
-  const t = topic === 'custom' ? CUSTOM_TOPIC : TOPICS.find((x) => x.id === topic);
+  const t = findTopic(topic);
   if (!t) return null;
+  const unit = t.id.startsWith('phr-') ? 'cụm từ' : isStructureTopic(t.id) ? 'cấu trúc' : 'từ';
+  const structure = isStructureTopic(t.id);
 
   const words = allWords(state, t.id);
   const p = topicProgress(state, t.id);
@@ -29,11 +31,11 @@ export default function TopicScreen() {
 
   return (
     <>
-      <Stack.Screen options={{ title: t.vi, headerLargeTitleEnabled: false }} />
+      <Stack.Screen options={{ title: t.emoji ? `${t.emoji} ${t.vi}` : t.vi, headerLargeTitleEnabled: false }} />
       <Screen>
         <Card style={{ gap: space.md }}>
           <T kind="sub">
-            {t.en} · {p.seen}/{p.total} từ đã gặp{due ? ` · ${due} thẻ cần ôn` : ''}
+            {t.en} · {p.seen}/{p.total} {unit} đã gặp{due ? ` · ${due} thẻ cần ôn` : ''}
           </T>
           <Button
             title={due || p.seen < p.total ? 'Học flashcard' : 'Ôn sớm cả chủ đề'}
@@ -43,11 +45,13 @@ export default function TopicScreen() {
           />
           <View style={{ flexDirection: 'row', gap: space.sm }}>
             <Button title="Trắc nghiệm" icon="bolt" variant="soft" style={{ flex: 1 }} small onPress={() => router.push(`/learn/vocab?mode=mix&topic=${t.id}`)} disabled={words.length < 4} />
-            <Button title="Nghe" icon="headphones" variant="soft" color={c.good} style={{ flex: 1 }} small onPress={() => router.push(`/learn/vocab?mode=listen&topic=${t.id}`)} disabled={words.length < 4} />
+            {structure ? null : (
+              <Button title="Nghe" icon="headphones" variant="soft" color={c.good} style={{ flex: 1 }} small onPress={() => router.push(`/learn/vocab?mode=listen&topic=${t.id}`)} disabled={words.length < 4} />
+            )}
           </View>
         </Card>
 
-        <SectionTitle>{`${words.length} từ`}</SectionTitle>
+        <SectionTitle>{`${words.length} ${unit}`}</SectionTitle>
         <Card style={{ paddingVertical: 0 }}>
           {words.length === 0 ? (
             <T kind="sub" style={{ paddingVertical: space.lg }} center>
@@ -68,12 +72,16 @@ export default function TopicScreen() {
                   style={{ paddingVertical: space.md, gap: 6 }}
                 >
                   <View style={{ flexDirection: 'row', alignItems: 'center', gap: space.sm }}>
+                    {w.emoji ? <T style={{ fontSize: 24 }}>{w.emoji}</T> : null}
                     <View style={{ flex: 1 }}>
                       <T kind="h2">
-                        {w.word}{' '}
-                        <T kind="sub" style={{ fontStyle: 'italic' }}>
-                          {w.pos}
-                        </T>
+                        {w.word}
+                        {w.pos !== 'phr' ? (
+                          <T kind="sub" style={{ fontStyle: 'italic' }}>
+                            {' '}
+                            {w.pos}
+                          </T>
+                        ) : null}
                       </T>
                       <T kind="sub" numberOfLines={expanded ? undefined : 1}>
                         {w.vi}

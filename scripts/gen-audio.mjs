@@ -23,17 +23,21 @@ const EXT = '.m4a';
 
 // Giống src/lib/audio-key.ts
 const audioKey = (t) => t.toLowerCase().replace(/[‘’]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, ' ').trim();
+// Giống spokenText() trong src/lib/audio-key.ts
+const spokenText = (t) =>
+  t.replace(/\s*\+\s*/g, ' ').replace(/\s*…\s*/g, ' ').replace(/\bV3\b/g, 'past participle').replace(/\bS \+? ?V\b/g, '').replace(/\s+/g, ' ').trim();
 const fileOf = (key) => createHash('sha1').update(key).digest('hex').slice(0, 12) + EXT;
 
 function collectTexts() {
   const read = (f) => JSON.parse(readFileSync(join(ROOT, 'src/data', f), 'utf8'));
-  const words = [...read('toeic600.json').words, ...read('exam-vocab.json').words];
+  const words = [...read('toeic600.json').words, ...read('exam-vocab.json').words, ...read('phrases.json').words];
   const texts = new Map(); // key → văn bản gốc để đọc
   for (const w of words) {
     for (const t of [w.word, w.ex]) {
-      if (!t || !t.trim()) continue;
-      const k = audioKey(t);
-      if (!texts.has(k)) texts.set(k, t.trim());
+      const s = t ? spokenText(t) : '';
+      if (!s) continue;
+      const k = audioKey(s);
+      if (!texts.has(k)) texts.set(k, s);
     }
   }
   return texts;
