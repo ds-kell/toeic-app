@@ -1,0 +1,1795 @@
+#SOURCE 300 câu ngữ pháp TOEIC – Nguyễn Đức
+@1 modals
+A: A
+Q: Summer interns at Fairview City Hall must ------- all city council meetings.
+O: attend | attending | to attend | attends
+E: Sau động từ khuyết thiếu "must" là V nguyên mẫu → attend.
+V: Thực tập sinh mùa hè tại Tòa thị chính Fairview phải dự tất cả các cuộc họp hội đồng thành phố.
+@2 word-form
+A: A
+Q: A ------- analysis of market trends can lead retailers to profitable results.
+O: careful | care | carefully | cared
+E: Giữa mạo từ "A" và danh từ "analysis" cần tính từ → careful.
+V: Một bản phân tích kỹ lưỡng về xu hướng thị trường có thể giúp nhà bán lẻ đạt kết quả có lãi.
+@3 word-form
+A: A
+Q: Ms. Wendt's -------, Daniel Novianto, will be answering her e-mails while she is on leave.
+O: assistant | assistance | assisting | assists
+E: Sau sở hữu cách cần danh từ; phía sau là tên người (Daniel Novianto) → danh từ chỉ người assistant (trợ lý), không phải assistance (sự giúp đỡ).
+V: Trợ lý của cô Wendt, Daniel Novianto, sẽ trả lời e-mail thay cô trong thời gian cô nghỉ phép.
+@4 pronouns
+A: B
+Q: Do not keep perishable foods in the cooler beyond ------- expiration date.
+O: they | their | them | themselves
+E: Trước cụm danh từ "expiration date" cần tính từ sở hữu → their.
+V: Không giữ thực phẩm dễ hỏng trong ngăn mát quá ngày hết hạn của chúng.
+@5 word-form
+A: D
+Q: Erico Costa's new work of fiction is an ------- tale of mistaken identity.
+O: amuse | amusement | amusingly | amusing
+E: Giữa "an" và danh từ "tale" cần tính từ; câu chuyện gây thích thú → amusing.
+V: Tác phẩm hư cấu mới của Erico Costa là một câu chuyện thú vị về sự nhầm lẫn danh tính.
+@6 word-form
+A: B
+Q: Over 95 percent of Kapp Hardware's clients have responded ------- in online reviews.
+O: favorable | favorably | favored | to favor
+E: Bổ nghĩa cho động từ "have responded" cần trạng từ → favorably.
+V: Hơn 95% khách hàng của Kapp Hardware đã phản hồi tích cực trong các bài đánh giá trực tuyến.
+@7 word-form
+A: A
+Q: Once Mr. Braun had toured the conference -------, he paid the deposit fee.
+O: location | locate | locating | locator
+E: Sau "the conference" cần danh từ tạo cụm danh từ làm tân ngữ của "toured" → location (địa điểm).
+V: Sau khi ông Braun đi xem địa điểm hội nghị, ông đã trả tiền đặt cọc.
+@8 word-form
+A: C
+Q: Westmont Hospital announced that leading heart ------- Dr. Emily Chow will be joining the staff next month.
+O: special | specialize | specialist | specialized
+E: Cụm danh từ chỉ người đứng trước tên "Dr. Emily Chow" → specialist (chuyên gia); heart specialist = bác sĩ chuyên khoa tim.
+V: Bệnh viện Westmont thông báo bác sĩ chuyên khoa tim hàng đầu Emily Chow sẽ gia nhập đội ngũ vào tháng tới.
+@9 word-form
+A: D
+Q: United Carpet West received ------- higher customer satisfaction ratings than its competitors did.
+O: signify | significance | signifying | significantly
+E: Bổ nghĩa cho tính từ so sánh "higher" cần trạng từ → significantly.
+V: United Carpet West nhận được điểm hài lòng của khách hàng cao hơn đáng kể so với đối thủ.
+@10 participles
+A: C
+Q: On-site training programs are associated with ------- employee motivation.
+O: to increase | increases | increased | increase
+E: Sau giới từ "with", đứng trước cụm danh từ "employee motivation" cần tính từ; động lực "được tăng lên" → increased.
+V: Các chương trình đào tạo tại chỗ gắn liền với việc tăng động lực của nhân viên.
+@11 word-form
+A: D
+Q: Fifty percent of the total landscaping cost is required now, and the ------- is due upon completion of the project.
+O: remains | remain | remained | remainder
+E: Sau "the" và làm chủ ngữ cho "is due" cần danh từ → remainder (phần còn lại).
+V: Cần trả trước 50% tổng chi phí làm cảnh quan, phần còn lại thanh toán khi hoàn thành dự án.
+@12 passive
+A: C
+Q: Maria Pennfield's Star Signs Company ------- two decades ago.
+O: has established | establishes | was established | establishing
+E: Công ty "được thành lập", không có tân ngữ phía sau → bị động; "two decades ago" → quá khứ đơn: was established.
+V: Công ty Star Signs của Maria Pennfield được thành lập cách đây hai thập kỷ.
+@13 tenses
+A: C
+Q: Until the office heating system -------, employees are permitted to work from home.
+O: will be fixed | is being fixed | has been fixed | had been fixed
+E: Mệnh đề thời gian (until) không dùng will; hệ thống "được sửa" xong → bị động hiện tại hoàn thành has been fixed.
+V: Cho đến khi hệ thống sưởi của văn phòng được sửa xong, nhân viên được phép làm việc tại nhà.
+@14 word-form
+A: A
+Q: Mougey Fine Gifts is known for its large range of ------- goods.
+O: regional | regionally | region | regions
+E: Trước danh từ "goods" cần tính từ → regional (đặc sản vùng miền).
+V: Mougey Fine Gifts nổi tiếng với nhiều loại đặc sản vùng miền.
+@15 pronouns
+A: D
+Q: Since we had a recent rate change, expect ------- next electricity bill to be slightly lower.
+O: you | yours | yourself | your
+E: Trước cụm danh từ "next electricity bill" cần tính từ sở hữu → your.
+V: Vì chúng tôi vừa thay đổi biểu giá, hóa đơn tiền điện kỳ tới của bạn sẽ thấp hơn một chút.
+@16 verb-forms
+A: A
+Q: Mr. Kim would like ------- a meeting about the Jasper account as soon as possible.
+O: to arrange | arranging | having arranged | arrangement
+E: would like + to V → to arrange.
+V: Ông Kim muốn sắp xếp một cuộc họp về khách hàng Jasper càng sớm càng tốt.
+@17 word-form
+A: C
+Q: Because of transportation ------- due to winter weather, some conference participants may arrive late.
+O: are delayed | to delay | delays | had delayed
+E: Sau giới từ "Because of" cần cụm danh từ → transportation delays (sự chậm trễ giao thông).
+V: Do giao thông bị chậm trễ vì thời tiết mùa đông, một số người dự hội nghị có thể đến muộn.
+@18 word-form
+A: D
+Q: The information on the Web site of Croyell Decorators is ------- organized.
+O: clear | clearing | clearest | clearly
+E: Giữa "is" và phân từ "organized" cần trạng từ → clearly.
+V: Thông tin trên trang web của Croyell Decorators được sắp xếp rõ ràng.
+@19 verb-forms
+A: C
+Q: After ------- the neighborhood, Mr. Park decided not to move his cafe to Thomasville.
+O: evaluation | evaluate | evaluating | evaluated
+E: Sau giới từ "After" và có tân ngữ "the neighborhood" → V-ing: evaluating.
+V: Sau khi đánh giá khu vực, ông Park quyết định không chuyển quán cà phê đến Thomasville.
+@20 word-form
+A: D
+Q: Improving efficiency at Perwon Manufacturing requires a ------- revision of existing processes.
+O: create | creativity | creation | creative
+E: Giữa "a" và danh từ "revision" cần tính từ → creative.
+V: Nâng cao hiệu quả tại Perwon Manufacturing đòi hỏi sửa đổi sáng tạo các quy trình hiện có.
+@21 word-form
+A: C
+Q: To receive -------, please be sure the appropriate box is checked on the magazine order form.
+O: renew | renewed | renewals | to renew
+E: Tân ngữ của "receive" cần danh từ → renewals (việc gia hạn).
+V: Để được gia hạn, vui lòng đánh dấu vào ô phù hợp trên mẫu đặt mua tạp chí.
+@22 participles
+A: C
+Q: When ------- applied, Tilda's Restorative Cream reduces the appearance of fine lines and wrinkles.
+O: consistent | consist | consistently | consisting
+E: Mệnh đề rút gọn "When (it is) applied"; bổ nghĩa cho phân từ "applied" cần trạng từ → consistently.
+V: Khi được thoa đều đặn, kem phục hồi Tilda giúp giảm nếp nhăn và vết chân chim.
+@23 tenses
+A: D
+Q: Ms. Tsai will ------- the installation of the new workstations with the vendor.
+O: coordinated | to coordinate | coordination | be coordinating
+E: Sau "will" cần động từ nguyên mẫu; có tân ngữ → chủ động tương lai tiếp diễn will be coordinating.
+V: Cô Tsai sẽ phối hợp với nhà cung cấp việc lắp đặt các bàn làm việc mới.
+@24 word-form
+A: C
+Q: The Rustic Diner's chef does allow patrons to make menu -------.
+O: substituted | substituting | substitutions | substitute
+E: Tân ngữ của "make" cần danh từ; "menu substitutions" = đổi món trong thực đơn → substitutions.
+V: Đầu bếp của Rustic Diner có cho phép thực khách đổi món trong thực đơn.
+@25 pronouns
+A: A
+Q: Ms. Budrow was promoted after ------- group recorded the highest revenue growth for the year.
+O: her | hers | herself | she
+E: Trước danh từ "group" cần tính từ sở hữu → her.
+V: Cô Budrow được thăng chức sau khi nhóm của cô đạt mức tăng doanh thu cao nhất năm.
+@26 word-form
+A: A
+Q: Glass containers must be ------- secured during transport.
+O: safely | safe | safety | safer
+E: Giữa "be" và phân từ "secured" cần trạng từ → safely.
+V: Hộp đựng bằng thủy tinh phải được cố định an toàn trong quá trình vận chuyển.
+@27 nouns-articles
+A: D
+Q: This month's ------- figures have increased five percent over the last month.
+O: selling | sold | to sell | sales
+E: Danh từ ghép cố định: sales figures (số liệu doanh số).
+V: Số liệu doanh số tháng này đã tăng 5% so với tháng trước.
+@28 comparison
+A: A
+Q: The department's most ------- production unit will receive a bonus at the end of the quarter.
+O: effective | effect | effectively | effecting
+E: So sánh nhất "most + tính từ" đứng trước danh từ "production unit" → effective.
+V: Bộ phận sản xuất hiệu quả nhất của phòng sẽ được thưởng vào cuối quý.
+@29 verb-forms
+A: B
+Q: You must close the application before ------- the installation of the software update.
+O: to begin | beginning | must begin | begins
+E: Sau giới từ "before", có tân ngữ phía sau → V-ing: beginning.
+V: Bạn phải đóng ứng dụng trước khi bắt đầu cài đặt bản cập nhật phần mềm.
+@30 word-form
+A: C
+Q: Eastington University just announced the ------- of all foods containing artificial preservatives from its cafeteria menu.
+O: eliminate | eliminated | elimination | eliminates
+E: Giữa "the" và "of" cần danh từ → elimination (việc loại bỏ).
+V: Đại học Eastington vừa thông báo loại bỏ mọi thực phẩm chứa chất bảo quản nhân tạo khỏi thực đơn căng tin.
+@31 comparison
+A: B
+Q: Some commuters were late because of the weather, but the road closures affected an even ------- number.
+O: great | greater | greatest | greatly
+E: "even" + so sánh hơn (nhấn mạnh) → greater.
+V: Một số người đi làm bị muộn vì thời tiết, nhưng việc đóng đường còn ảnh hưởng đến nhiều người hơn nữa.
+@32 word-form
+A: A
+Q: Amand Corp.'s flexible work policy is ------- beneficial to the company because employee turnover is minimal.
+O: financially | finances | financial | to finance
+E: Bổ nghĩa cho tính từ "beneficial" cần trạng từ → financially.
+V: Chính sách làm việc linh hoạt của Amand Corp. có lợi về mặt tài chính cho công ty vì tỷ lệ nghỉ việc rất thấp.
+@33 word-form
+A: B
+Q: Ragini Kumari has published a book about the history of agricultural ------- in the region.
+O: practical | practices | practiced | is practicing
+E: Sau tính từ "agricultural" và giới từ "of" cần danh từ → practices (tập quán canh tác).
+V: Ragini Kumari đã xuất bản một cuốn sách về lịch sử tập quán canh tác nông nghiệp trong vùng.
+@34 passive
+A: C
+Q: The release of the earnings report will ------- until the latest company figures are ready.
+O: delay | have delayed | be delayed | be delaying
+E: Việc công bố "bị hoãn", không có tân ngữ → bị động: will be delayed.
+V: Việc công bố báo cáo thu nhập sẽ bị hoãn cho đến khi có số liệu mới nhất của công ty.
+@35 tenses
+A: C
+Q: Vantage Automotive Design has recently ------- with the Pallax Company.
+O: merge | merger | merged | merging
+E: has + recently + V3 (hiện tại hoàn thành) → merged.
+V: Vantage Automotive Design vừa sáp nhập với công ty Pallax.
+@36 pronouns
+A: B
+Q: Use an alternative shipping firm if Greer Freight is unable to expedite delivery of ------- order.
+O: you | your | yours | yourselves
+E: Trước danh từ "order" cần tính từ sở hữu → your.
+V: Hãy dùng hãng vận chuyển khác nếu Greer Freight không thể giao nhanh đơn hàng của bạn.
+@37 word-form
+A: B
+Q: Ms. Patel is coming to Delhi today to visit possible ------- for her company's new warehouse.
+O: locating | locations | located | locate
+E: Sau tính từ "possible", làm tân ngữ của "visit" cần danh từ → locations.
+V: Hôm nay cô Patel đến Delhi để xem các địa điểm có thể đặt nhà kho mới của công ty.
+@38 word-form
+A: D
+Q: The test group found the illustrations in the appliance user's guide to be highly -------.
+O: inform | information | informatively | informative
+E: find + O + to be + tính từ; sau "highly" cần tính từ → informative (nhiều thông tin hữu ích).
+V: Nhóm thử nghiệm thấy hình minh họa trong sách hướng dẫn thiết bị rất hữu ích.
+@39 word-form
+A: A
+Q: Costpa Analytics Ltd. has made successful ------- in two emerging data companies.
+O: investments | invested | invest | investor
+E: Sau tính từ "successful" cần danh từ; make investments in = đầu tư vào → investments.
+V: Costpa Analytics Ltd. đã đầu tư thành công vào hai công ty dữ liệu mới nổi.
+@40 comparison
+A: C
+Q: Vallentrade manages clients' accounts more ------- than most other brokerage firms.
+O: conserves | conservative | conservatively | conserving
+E: Bổ nghĩa cho động từ "manages" (so sánh hơn more … than) cần trạng từ → conservatively.
+V: Vallentrade quản lý tài khoản khách hàng thận trọng hơn hầu hết các công ty môi giới khác.
+@41 pronouns
+A: D
+Q: Of the people who have publicly introduced ------- at the Carpentry Club meetings, about half are commercial contractors.
+O: their | their own | they | themselves
+E: Chủ ngữ (who = the people) và tân ngữ là một → đại từ phản thân themselves.
+V: Trong số những người đã tự giới thiệu tại các buổi họp Câu lạc bộ Mộc, khoảng một nửa là nhà thầu thương mại.
+@42 verb-forms
+A: C
+Q: On Thursday, the technician will be on Stratus Road ------- two gas stoves.
+O: serviced | service | to service | is servicing
+E: Câu đã có động từ chính "will be"; chỉ mục đích → to V: to service (để bảo dưỡng).
+V: Thứ Năm, kỹ thuật viên sẽ đến đường Stratus để bảo dưỡng hai bếp ga.
+@43 participles
+A: C
+Q: The spreadsheet ------- data on retail sales during the fourth quarter is attached.
+O: contains | contained | containing | containable
+E: Động từ chính là "is attached"; rút gọn mệnh đề quan hệ chủ động (which contains) → containing.
+V: Bảng tính chứa dữ liệu doanh số bán lẻ quý bốn được đính kèm.
+@44 word-form
+A: C
+Q: Employee ------- at Meamile Ventures include share options and scheduled raises.
+O: beneficial | beneficially | benefits | benefited
+E: Làm chủ ngữ cho "include" cần danh từ số nhiều → benefits (phúc lợi).
+V: Phúc lợi nhân viên tại Meamile Ventures gồm quyền chọn cổ phiếu và tăng lương định kỳ.
+@45 word-form
+A: D
+Q: Compliance Department officers regularly monitor changes in the ------- framework.
+O: regulate | regulates | regulator | regulatory
+E: Giữa "the" và danh từ "framework" cần tính từ → regulatory (thuộc quy định).
+V: Cán bộ Phòng Tuân thủ thường xuyên theo dõi những thay đổi trong khung pháp lý.
+@46 word-form
+A: D
+Q: Hillsdale Fabrics' ------- collection of leathers was imported from Italy.
+O: diversity | diversely | diversify | diverse
+E: Sau sở hữu cách, trước danh từ "collection" cần tính từ → diverse (đa dạng).
+V: Bộ sưu tập da đa dạng của Hillsdale Fabrics được nhập khẩu từ Ý.
+@47 word-form
+A: A
+Q: Ardentine Realty is ------- seeking new rental properties for its portfolio.
+O: actively | activate | activity | active
+E: Giữa "is" và V-ing "seeking" cần trạng từ → actively.
+V: Ardentine Realty đang tích cực tìm kiếm bất động sản cho thuê mới cho danh mục của mình.
+@48 word-form
+A: C
+Q: The Ambury Prize recognizes research that is notable for its ------- and innovation.
+O: creative | creatively | creativity | creates
+E: Sau "its", song song với danh từ "innovation" cần danh từ → creativity.
+V: Giải Ambury vinh danh những nghiên cứu nổi bật về tính sáng tạo và đổi mới.
+@49 agreement
+A: B
+Q: Questwiz, the library's newest database, ------- a wide range of resource materials.
+O: to contain | contains | container | containing
+E: Câu thiếu động từ chính; chủ ngữ "Questwiz" số ít → contains.
+V: Questwiz, cơ sở dữ liệu mới nhất của thư viện, chứa rất nhiều tài liệu tham khảo.
+@50 passive
+A: D
+Q: The First Street Hotel has almost always been fully booked since it ------- last year.
+O: had renovated | renovated | was renovating | was renovated
+E: Khách sạn "được cải tạo", không có tân ngữ → bị động; "last year" → was renovated.
+V: Khách sạn First Street hầu như luôn kín phòng kể từ khi được cải tạo năm ngoái.
+@51 word-form
+A: C
+Q: Maxwell Copies prints brochures on thick, glossy paper that was ------- selected for its quality and durability.
+O: caring | careful | carefully | cares
+E: Giữa "was" và phân từ "selected" cần trạng từ → carefully.
+V: Maxwell Copies in tờ rơi trên giấy dày, bóng, được chọn lựa cẩn thận vì chất lượng và độ bền.
+@52 word-form
+A: D
+Q: At the Morrighan Hotel, addressing customer feedback is of ------- importance.
+O: critique | critic | critically | critical
+E: Trước danh từ "importance" cần tính từ; of critical importance = cực kỳ quan trọng.
+V: Tại khách sạn Morrighan, xử lý phản hồi của khách hàng là việc cực kỳ quan trọng.
+@53 word-form
+A: A
+Q: Trelmoni Corporation has just released its ------- of the global stock market.
+O: analysis | analytical | analyze | analyzed
+E: Sau "its", trước "of" cần danh từ → analysis.
+V: Tập đoàn Trelmoni vừa công bố bản phân tích về thị trường chứng khoán toàn cầu.
+@54 comparison
+A: C
+Q: Liu's Foods is pleased to reveal the ------- product in its famous soup line: pumpkin soup.
+O: popularity of | as popular as | most popular | popular than
+E: "the … product in its soup line" → so sánh nhất: the most popular.
+V: Liu's Foods vui mừng giới thiệu sản phẩm được ưa chuộng nhất trong dòng súp nổi tiếng: súp bí đỏ.
+@55 passive
+A: C
+Q: Two associates in the accounting department are being ------- for promotions.
+O: consider | considerable | considered | consideration
+E: Bị động tiếp diễn: are being + V3 → considered (được xem xét).
+V: Hai nhân viên phòng kế toán đang được xem xét thăng chức.
+@56 word-form
+A: B
+Q: Crane operators must check that all moving parts of the machine are fastened ------- before use.
+O: security | securely | secures | securing
+E: Bổ nghĩa cho phân từ "fastened" cần trạng từ → securely (chắc chắn).
+V: Người vận hành cần cẩu phải kiểm tra mọi bộ phận chuyển động của máy đã được gắn chắc chắn trước khi dùng.
+@57 word-form
+A: B
+Q: By testing the ------- of the vehicle in desert terrain, the designers proved that it works perfectly in harsh conditions.
+O: enduring | endurance | endures | endure
+E: Giữa "the" và "of" cần danh từ → endurance (độ bền).
+V: Bằng cách thử độ bền của xe trên địa hình sa mạc, các nhà thiết kế chứng minh xe chạy hoàn hảo trong điều kiện khắc nghiệt.
+@58 verb-forms
+A: D
+Q: ------- Human Resources if you have questions about taking time off from work.
+O: Contacting | Contacted | Contacts | Contact
+E: Câu mệnh lệnh bắt đầu bằng V nguyên mẫu → Contact.
+V: Hãy liên hệ phòng Nhân sự nếu bạn có thắc mắc về việc nghỉ phép.
+@59 participles
+A: C
+Q: Online visitors report that our company's Web site is somewhat -------.
+O: confuse | confuses | confusing | confusion
+E: Sau "is somewhat" cần tính từ; trang web "gây khó hiểu" → confusing.
+V: Khách truy cập phản ánh rằng trang web của công ty chúng ta hơi khó hiểu.
+@60 word-form
+A: D
+Q: Shaloub Hospital wants to hire several more ------- qualified laboratory workers.
+O: higher | highest | high | highly
+E: Bổ nghĩa cho tính từ "qualified" cần trạng từ → highly qualified (trình độ cao).
+V: Bệnh viện Shaloub muốn tuyển thêm vài nhân viên xét nghiệm có trình độ cao.
+@61 word-form
+A: B
+Q: Following a brief ------- with the chief technician, Mr. Moore agreed to update the operations manual.
+O: converses | conversation | conversational | conversationally
+E: Sau "a brief" cần danh từ → conversation.
+V: Sau cuộc trao đổi ngắn với kỹ thuật viên trưởng, ông Moore đồng ý cập nhật sổ tay vận hành.
+@62 modals
+A: C
+Q: We cannot ------- the filming of our documentary, Morning after Night, without sufficient funding.
+O: completely | completion | complete | completing
+E: Sau "cannot" cần V nguyên mẫu → complete.
+V: Chúng tôi không thể hoàn thành việc quay phim tài liệu Morning after Night nếu không đủ kinh phí.
+@63 word-form
+A: B
+Q: Zhang Cleaning takes great care to ensure that all its employees follow specific cleaning -------.
+O: proceeds | procedures | procedural | proceeding
+E: Tân ngữ của "follow" cần danh từ → cleaning procedures (quy trình vệ sinh).
+V: Zhang Cleaning rất chú trọng bảo đảm mọi nhân viên tuân theo quy trình vệ sinh cụ thể.
+@64 word-form
+A: C
+Q: It is ------- to bring sturdy boots to wear on the hike.
+O: advise | advisor | advisable | advises
+E: It is + tính từ + to V → advisable (nên).
+V: Nên mang giày bốt chắc chắn để đi bộ đường dài.
+@65 word-form
+A: D
+Q: Before investing, Mr. Hwang will wait for greater ------- that Briomer Tech is fully committed to the project.
+O: assure | assured | assuredly | assurance
+E: Sau tính từ "greater" cần danh từ → assurance (sự bảo đảm).
+V: Trước khi đầu tư, ông Hwang sẽ chờ sự bảo đảm rõ ràng hơn rằng Briomer Tech cam kết hoàn toàn với dự án.
+@66 comparison
+A: B
+Q: Although many factors contribute to a successful business, Mr. Lee thinks that keeping customers satisfied is the -------.
+O: essential | most essential | essentially | more essentially
+E: "the" + so sánh nhất (trong nhiều yếu tố) → the most essential.
+V: Dù nhiều yếu tố góp phần làm nên doanh nghiệp thành công, ông Lee cho rằng làm khách hàng hài lòng là quan trọng nhất.
+@67 word-form
+A: B
+Q: Adopting advanced billing software would improve Narrin Group's fiscal-management process -------.
+O: substantial | substantially | more substantial | substances
+E: Câu đã đủ thành phần, bổ nghĩa cho động từ "improve" cần trạng từ → substantially.
+V: Áp dụng phần mềm thanh toán tiên tiến sẽ cải thiện đáng kể quy trình quản lý tài chính của Tập đoàn Narrin.
+@68 pronouns
+A: A
+Q: Chef Daniels impresses customers with ------- sophisticated entrees.
+O: his | him | himself | he
+E: Trước cụm danh từ "sophisticated entrees" cần tính từ sở hữu → his.
+V: Đầu bếp Daniels gây ấn tượng với thực khách bằng những món chính cầu kỳ của mình.
+@69 tenses
+A: D
+Q: Oil production ------- 5 percent from January to February.
+O: drop | to drop | dropping | dropped
+E: Câu thiếu động từ chính (loại to drop, dropping); chủ ngữ số ít nên không dùng drop → dropped.
+V: Sản lượng dầu giảm 5% từ tháng Một đến tháng Hai.
+@70 word-form
+A: C
+Q: When processing a medical leave request, the attending physician must fill out a form -------.
+O: completes | completed | completely | completeness
+E: Câu đã đủ thành phần; bổ nghĩa cho "fill out" cần trạng từ → completely.
+V: Khi xử lý đơn xin nghỉ ốm, bác sĩ điều trị phải điền đầy đủ một mẫu đơn.
+@71 word-form
+A: A
+Q: All flights were delayed three hours because of a heavy blanket of -------.
+O: fog | fogger | foggy | fogged
+E: Sau giới từ "of" cần danh từ → fog (sương mù).
+V: Mọi chuyến bay bị hoãn ba tiếng vì sương mù dày đặc.
+@72 participles
+A: C
+Q: The recently ------- mayor said she plans to address the town's traffic problems soon.
+O: electing | election | elected | elects
+E: Giữa "The recently" và danh từ "mayor" cần tính từ; thị trưởng "được bầu" → elected.
+V: Nữ thị trưởng mới đắc cử cho biết bà sẽ sớm giải quyết vấn đề giao thông của thị trấn.
+@73 word-form
+A: D
+Q: Mr. Kim's research reveals that types of hay differ ------- in their nutritional content.
+O: significant | signify | significance | significantly
+E: Bổ nghĩa cho động từ "differ" cần trạng từ → significantly.
+V: Nghiên cứu của ông Kim cho thấy các loại cỏ khô khác nhau đáng kể về hàm lượng dinh dưỡng.
+@74 word-form
+A: B
+Q: The latest polling shows increased public ------- for the stadium renovation project.
+O: approve | approval | approving | approvingly
+E: Sau tính từ "increased public" cần danh từ → approval (sự ủng hộ).
+V: Cuộc thăm dò mới nhất cho thấy công chúng ngày càng ủng hộ dự án cải tạo sân vận động.
+@75 word-form
+A: C
+Q: The Aznet Foundation is offering three $5,000 grants to entrepreneurs with the most ------- business ideas.
+O: imagine | imagining | imaginative | imagination
+E: "the most" + tính từ trước danh từ "business ideas" → imaginative (giàu sáng tạo).
+V: Quỹ Aznet trao ba khoản tài trợ 5.000 đô la cho những doanh nhân có ý tưởng kinh doanh sáng tạo nhất.
+@76 word-form
+A: D
+Q: One distinctive aspect of the painter Chapin Kurek's portrait style is her almost comic ------- of facial features.
+O: exaggerate | exaggerated | exaggeratedly | exaggeration
+E: Sau "her almost comic" (tính từ) và trước "of" cần danh từ → exaggeration (sự cường điệu).
+V: Một nét đặc trưng trong phong cách chân dung của họa sĩ Chapin Kurek là cách cường điệu gần như hài hước các nét mặt.
+@77 tenses
+A: B
+Q: Ramirez Instruments ------- high-quality acoustic guitars for over a century.
+O: to be designed | has been designing | was designed | is designing
+E: "for over a century" → hiện tại hoàn thành (tiếp diễn); có tân ngữ → chủ động has been designing.
+V: Ramirez Instruments đã thiết kế đàn guitar thùng chất lượng cao hơn một thế kỷ nay.
+@78 pronouns
+A: B
+Q: Please direct all questions about ------- recent order to the customer care center.
+O: yours | your | yourself | you
+E: Trước cụm danh từ "recent order" cần tính từ sở hữu → your.
+V: Vui lòng gửi mọi câu hỏi về đơn hàng gần đây của bạn đến trung tâm chăm sóc khách hàng.
+@79 participles
+A: D
+Q: For a ------- time, Marco Bank is offering first-time customers a $100 bonus when they open an account.
+O: limits | limiting | limit | limited
+E: Cụm cố định "for a limited time" (trong thời gian có hạn).
+V: Trong thời gian có hạn, ngân hàng Marco tặng 100 đô la cho khách hàng mới mở tài khoản.
+@80 pronouns
+A: B
+Q: Sharik Pharmaceuticals will host a company picnic for ------- employees at Hain Park.
+O: them | its | itself | themselves
+E: Trước danh từ "employees" cần tính từ sở hữu; công ty là số ít → its.
+V: Dược phẩm Sharik sẽ tổ chức buổi dã ngoại cho nhân viên tại công viên Hain.
+@81 agreement
+A: A
+Q: Ikeda Real Estate Group now ------- text messages to update clients about properties of interest.
+O: uses | users | useful | using
+E: Câu thiếu động từ chính; chủ ngữ số ít → uses.
+V: Tập đoàn bất động sản Ikeda hiện dùng tin nhắn để cập nhật cho khách về các bất động sản họ quan tâm.
+@82 participles
+A: D
+Q: Our office offers ------- hours to provide our customers with additional flexibility.
+O: extending | extends | extend | extended
+E: Trước danh từ "hours" cần tính từ; giờ "được kéo dài" → extended hours.
+V: Văn phòng chúng tôi mở cửa thêm giờ để khách hàng linh hoạt hơn.
+@83 word-form
+A: D
+Q: Corracar Ltd. is ------- looking for new ways to expand its transportation network.
+O: continued | continuation | continual | continually
+E: Giữa "is" và V-ing "looking" cần trạng từ → continually.
+V: Corracar Ltd. liên tục tìm cách mới để mở rộng mạng lưới vận tải.
+@84 word-form
+A: B
+Q: The merchandise at Logan's Clothing requires ------- at the beginning of each season.
+O: reorganize | reorganization | reorganizes | reorganized
+E: Tân ngữ của "requires" cần danh từ → reorganization.
+V: Hàng hóa tại Logan's Clothing cần được sắp xếp lại vào đầu mỗi mùa.
+@85 word-form
+A: A
+Q: Mr. Lau looks forward to meeting the ------- students at the Career Day event.
+O: ambitious | ambition | ambitiously | ambitions
+E: Giữa "the" và danh từ "students" cần tính từ → ambitious (đầy hoài bão).
+V: Ông Lau mong được gặp những sinh viên đầy hoài bão tại Ngày hội Nghề nghiệp.
+@86 verb-forms
+A: B
+Q: Please ------- daily spending records, since online balance statements may not reflect recent account activity.
+O: kept | keep | keeps | keeping
+E: Sau "Please" là câu mệnh lệnh → V nguyên mẫu keep.
+V: Vui lòng ghi chép chi tiêu hằng ngày, vì sao kê số dư trực tuyến có thể chưa phản ánh giao dịch gần đây.
+@87 agreement
+A: A
+Q: The National Health Agency's latest report ------- that recently adopted health-care regulations have been successful.
+O: concludes | concluding | conclusion | to conclude
+E: Câu thiếu động từ chính; chủ ngữ "report" số ít → concludes.
+V: Báo cáo mới nhất của Cơ quan Y tế Quốc gia kết luận rằng các quy định y tế vừa áp dụng đã thành công.
+@88 pronouns
+A: B
+Q: Mr. Pierce requested that all employees meet in ------- office at noon.
+O: himself | his | him | he
+E: Trước danh từ "office" cần tính từ sở hữu → his.
+V: Ông Pierce yêu cầu tất cả nhân viên họp ở văn phòng của ông vào buổi trưa.
+@89 word-form
+A: C
+Q: We greatly appreciate your ------- in preparing your office for the upcoming move.
+O: cooperates | cooperated | cooperation | cooperate
+E: Sau tính từ sở hữu "your" cần danh từ → cooperation.
+V: Chúng tôi rất cảm kích sự hợp tác của bạn trong việc chuẩn bị văn phòng cho đợt chuyển sắp tới.
+@90 nouns-articles
+A: B
+Q: As of October 1, Ms. Givens will be planning our department's travel -------.
+O: budgeted | budget | budgetary | budgeter
+E: Danh từ ghép "travel budget" (ngân sách công tác) làm tân ngữ của "planning" → budget.
+V: Từ ngày 1/10, cô Givens sẽ lập ngân sách công tác của phòng chúng ta.
+@91 verb-forms
+A: A
+Q: Join us for dinner on Friday ------- Mr. Yi's promotion to Vice President of Marketing.
+O: to celebrate | celebrates | will celebrate | celebrated
+E: Câu mệnh lệnh đã có động từ "Join"; chỉ mục đích → to celebrate.
+V: Mời bạn dùng bữa tối thứ Sáu cùng chúng tôi để mừng ông Yi được thăng chức Phó Giám đốc Tiếp thị.
+@92 pronouns
+A: D
+Q: Ms. Chu will explain how the factory workers can protect ------- equipment from damage.
+O: theirs | them | themselves | their
+E: Trước danh từ "equipment" cần tính từ sở hữu → their.
+V: Cô Chu sẽ hướng dẫn công nhân nhà máy cách bảo vệ thiết bị của họ khỏi hư hỏng.
+@93 word-form
+A: B
+Q: Giffords Global Investors Magazine experienced its highest numbers in ------- sales in the last quarter.
+O: digits | digital | digit | digitize
+E: Trước danh từ "sales" cần tính từ → digital (bản điện tử).
+V: Tạp chí Giffords Global Investors đạt doanh số bản điện tử cao nhất trong quý vừa qua.
+@94 tenses
+A: C
+Q: The renovated office building did not look the way Ms. Garcia ------- it would.
+O: imagine | imagining | imagined | imagination
+E: Mệnh đề thiếu động từ, ngữ cảnh quá khứ (did not look, would) → imagined.
+V: Tòa văn phòng sau cải tạo trông không giống như cô Garcia đã hình dung.
+@95 word-form
+A: C
+Q: Reception desk personnel are thoroughly trained to answer any ------- that hotel guests may have.
+O: questioner | questioned | questions | questionable
+E: Tân ngữ của "answer" cần danh từ chỉ vật → questions.
+V: Nhân viên lễ tân được đào tạo kỹ để trả lời mọi câu hỏi của khách.
+@96 comparison
+A: D
+Q: The general manager has implemented a system to fill online orders of costume jewelry lines more -------.
+O: quick | quickest | quicker | quickly
+E: Bổ nghĩa cho động từ "fill" (so sánh hơn với more) cần trạng từ → more quickly.
+V: Tổng giám đốc đã áp dụng một hệ thống giúp xử lý đơn hàng trang sức trực tuyến nhanh hơn.
+@97 word-form
+A: C
+Q: Gribson & Kim's ------- brand identity accurately conveys the company's image and values.
+O: powers | powered | powerful | powerfully
+E: Sau sở hữu cách, trước cụm danh từ "brand identity" cần tính từ → powerful.
+V: Bản sắc thương hiệu mạnh mẽ của Gribson & Kim truyền tải chính xác hình ảnh và giá trị của công ty.
+@98 verb-forms
+A: A
+Q: Marliet Marketing can help any business ------- its products through multimedia advertising packages.
+O: promote | promoted | promotable | promoter
+E: help + O + (to) V → promote.
+V: Marliet Marketing có thể giúp mọi doanh nghiệp quảng bá sản phẩm qua các gói quảng cáo đa phương tiện.
+@99 word-form
+A: C
+Q: To appeal to younger consumers throughout Asia, the sportswear company is shifting its marketing tactics -------.
+O: drama | dramatic | dramatically | more dramatic
+E: Câu đã đủ thành phần; bổ nghĩa cho "is shifting" cần trạng từ → dramatically.
+V: Để thu hút người tiêu dùng trẻ khắp châu Á, công ty đồ thể thao đang thay đổi mạnh mẽ chiến lược tiếp thị.
+@100 agreement
+A: B
+Q: There is coffee in the break room for anyone who ------- a cup before the meeting.
+O: want | wants | wanting | to want
+E: "who" thay cho "anyone" (số ít) → wants.
+V: Có cà phê trong phòng nghỉ cho bất kỳ ai muốn uống một tách trước cuộc họp.
+@101 pronouns
+A: C
+Q: For questions about your hotel reservation, please telephone ------- booking department at 555-0109.
+O: we | us | our | ourselves
+E: Trước cụm danh từ "booking department" cần tính từ sở hữu → our.
+V: Nếu có thắc mắc về đặt phòng khách sạn, vui lòng gọi bộ phận đặt phòng của chúng tôi theo số 555-0109.
+@102 word-form
+A: A
+Q: Janet Rhodes was commended for ------- defending the company's reputation.
+O: assertively | assert | assertive | assertion
+E: Bổ nghĩa cho V-ing "defending" cần trạng từ → assertively (quyết liệt).
+V: Janet Rhodes được khen ngợi vì đã quyết liệt bảo vệ danh tiếng công ty.
+@103 passive
+A: A
+Q: A second order for 500 recycled paper cups ------- last week.
+O: was placed | was placing | to place | placed
+E: Đơn hàng "được đặt", không có tân ngữ → bị động; "last week" → was placed.
+V: Đơn hàng thứ hai gồm 500 cốc giấy tái chế đã được đặt tuần trước.
+@104 word-form
+A: C
+Q: ------- will receive a weekly e-mail reminding them to approve time sheets.
+O: Supervises | Supervisory | Supervisors | Supervising
+E: Làm chủ ngữ, nhận e-mail và "them" chỉ người → danh từ chỉ người số nhiều Supervisors.
+V: Các giám sát viên sẽ nhận e-mail hằng tuần nhắc họ duyệt bảng chấm công.
+@105 word-form
+A: A
+Q: Among other -------, purchasing departments negotiate contracts to procure goods at the best possible prices.
+O: tasks | task | tasking | tasked
+E: Sau "Among other" cần danh từ số nhiều → tasks.
+V: Bên cạnh các nhiệm vụ khác, bộ phận mua hàng đàm phán hợp đồng để mua hàng với giá tốt nhất.
+@106 word-form
+A: D
+Q: The bridge project bids turned out to be ------- higher than expected.
+O: considering | consider | consideration | considerably
+E: Bổ nghĩa cho so sánh hơn "higher" cần trạng từ → considerably.
+V: Các hồ sơ dự thầu dự án cây cầu hóa ra cao hơn dự kiến đáng kể.
+@107 word-form
+A: A
+Q: Filber Woodworking reminds customers that direct sunlight will cause ------- damage to furniture.
+O: lasting | lasts | last | lastly
+E: Trước danh từ "damage" cần tính từ → lasting (lâu dài).
+V: Filber Woodworking nhắc khách hàng rằng ánh nắng trực tiếp sẽ gây hư hại lâu dài cho đồ gỗ.
+@108 word-form
+A: B
+Q: Bronco Building Equipment uses data to make ------- decisions and plot future operations.
+O: strategized | strategic | strategize | strategically
+E: Trước danh từ "decisions" cần tính từ → strategic.
+V: Bronco Building Equipment dùng dữ liệu để đưa ra quyết định chiến lược và hoạch định hoạt động tương lai.
+@109 comparison
+A: C
+Q: Complete the form carefully to ensure the ------- processing of your application.
+O: rapidly | more rapidly | most rapid | rapidity
+E: Giữa "the" và danh từ "processing" cần tính từ → the most rapid (nhanh nhất).
+V: Hãy điền mẫu đơn cẩn thận để đơn của bạn được xử lý nhanh nhất.
+@110 word-form
+A: B
+Q: The Liu Supermarket ------- that Jennifer Chan will take over as CEO next month came as a surprise.
+O: announced | announcement | announcing | announcer
+E: Động từ chính là "came"; chủ ngữ là cụm danh từ "The Liu Supermarket ___" + mệnh đề that → announcement.
+V: Thông báo của Siêu thị Liu rằng Jennifer Chan sẽ làm CEO từ tháng tới đã gây bất ngờ.
+@111 word-form
+A: B
+Q: Donell and Franklyn Investments promises incomparable loyalty and ------- to its clients.
+O: transparent | transparency | transparencies | transparently
+E: Song song với danh từ "loyalty" qua "and" → danh từ không đếm được transparency.
+V: Donell and Franklyn Investments cam kết sự trung thành và minh bạch vượt trội với khách hàng.
+@112 word-form
+A: C
+Q: A ------- salesperson assisted Ms. Han with choosing a new computer.
+O: help | helpfully | helpful | helped
+E: Giữa "A" và danh từ "salesperson" cần tính từ → helpful.
+V: Một nhân viên bán hàng nhiệt tình đã giúp cô Han chọn máy tính mới.
+@113 word-form
+A: D
+Q: The occurrence of heavy rains during the month of May is fairly -------.
+O: predict | predicts | predicting | predictable
+E: Sau "is fairly" cần tính từ → predictable (có thể dự đoán).
+V: Việc mưa lớn vào tháng Năm khá dễ dự đoán.
+@114 agreement
+A: A
+Q: The lights in the cinema ------- before a movie begins.
+O: dim | dimming | dimmer | dims
+E: Câu thiếu động từ chính; chủ ngữ "The lights" số nhiều → dim (mờ đi).
+V: Đèn trong rạp tối dần trước khi phim bắt đầu.
+@115 word-form
+A: C
+Q: Greentrim's product sales rose ------- following the introduction of its new shipping policy.
+O: sharp | sharper | sharply | sharpest
+E: Bổ nghĩa cho động từ "rose" cần trạng từ → sharply.
+V: Doanh số sản phẩm của Greentrim tăng mạnh sau khi áp dụng chính sách vận chuyển mới.
+@116 pronouns
+A: B
+Q: Monday will be the best day for ------- to clean the carpet in the lobby.
+O: we | us | ours | ourselves
+E: Sau giới từ "for" cần đại từ tân ngữ → us (for us to V).
+V: Thứ Hai sẽ là ngày thuận tiện nhất để chúng tôi giặt thảm ở sảnh.
+@117 word-form
+A: A
+Q: ------- clothing must be worn by all personnel entering the construction zone.
+O: Protective | Protecting | Protect | Protects
+E: Trước danh từ "clothing" cần tính từ → Protective (bảo hộ).
+V: Mọi nhân viên vào khu vực thi công phải mặc đồ bảo hộ.
+@118 participles
+A: B
+Q: Any letter ------- sensitive information should be sent using a courier service.
+O: contains | containing | will contain | has contained
+E: Động từ chính là "should be sent"; rút gọn mệnh đề quan hệ chủ động → containing.
+V: Bất kỳ thư nào chứa thông tin nhạy cảm nên được gửi qua dịch vụ chuyển phát.
+@119 word-form
+A: D
+Q: Saul's Pizzeria changed its menu options after receiving ------- negative customer feedback.
+O: increase | increases | to increase | increasingly
+E: Bổ nghĩa cho tính từ "negative" cần trạng từ → increasingly (ngày càng).
+V: Tiệm pizza Saul's đã thay đổi thực đơn sau khi nhận phản hồi ngày càng tiêu cực từ khách hàng.
+@120 word-form
+A: D
+Q: The study of consumer behavior will be repeated in order to ensure the ------- of the results.
+O: rely | relies | reliable | reliability
+E: Giữa "the" và "of" cần danh từ → reliability (độ tin cậy).
+V: Nghiên cứu hành vi người tiêu dùng sẽ được làm lại để bảo đảm độ tin cậy của kết quả.
+@121 tenses
+A: B
+Q: Mr. Sokolov ------- a positive review of his stay at the Olana Hotel.
+O: write | wrote | writing | was written
+E: Câu thiếu động từ chính; có tân ngữ → chủ động; chủ ngữ số ít nên không dùng write → wrote.
+V: Ông Sokolov đã viết một bài đánh giá tích cực về kỳ lưu trú tại khách sạn Olana.
+@122 pronouns
+A: B
+Q: The manager often leads new employees through the safety procedures -------.
+O: her | herself | hers | she
+E: Câu đã đủ thành phần; nhấn mạnh "đích thân" → đại từ phản thân herself.
+V: Người quản lý thường đích thân hướng dẫn nhân viên mới các quy trình an toàn.
+@123 nouns-articles
+A: A
+Q: Professor Phuong will go over the use of the laboratory ------- with the interns next week.
+O: instruments | instrumental | instrumentally | instrumented
+E: Cần danh từ chính kết thúc cụm "the laboratory ___" → instruments (dụng cụ).
+V: Giáo sư Phương sẽ hướng dẫn thực tập sinh cách dùng dụng cụ thí nghiệm vào tuần tới.
+@124 comparison
+A: D
+Q: The building's new ventilation system circulates heat much ------- than before.
+O: even | most even | evenly | more evenly
+E: Bổ nghĩa cho động từ "circulates", có "than" → so sánh hơn của trạng từ: more evenly.
+V: Hệ thống thông gió mới của tòa nhà phân phối nhiệt đều hơn nhiều so với trước.
+@125 word-form
+A: D
+Q: Studies show that the average audience forms its ------- of the speaker within the first few seconds of the presentation.
+O: impress | impressive | impressively | impression
+E: Sau tính từ sở hữu "its" cần danh từ → impression (ấn tượng).
+V: Nghiên cứu cho thấy khán giả thường hình thành ấn tượng về diễn giả trong vài giây đầu của bài thuyết trình.
+@126 participles
+A: C
+Q: Cranford Culinary Academy offers 35 different classes for ------- chefs.
+O: aspires | aspirations | aspiring | to aspire
+E: Trước danh từ "chefs" cần tính từ; aspiring chefs = đầu bếp tương lai, người muốn trở thành đầu bếp.
+V: Học viện Ẩm thực Cranford có 35 lớp học khác nhau dành cho những người muốn trở thành đầu bếp.
+@127 tenses
+A: C
+Q: Mamton Home Furnishings ------- customized furniture in Pennsylvania for more than a century.
+O: manufactures | is manufacturing | has manufactured | manufacture
+E: "for more than a century" → hiện tại hoàn thành: has manufactured.
+V: Mamton Home Furnishings đã sản xuất đồ nội thất theo yêu cầu tại Pennsylvania hơn một thế kỷ.
+@128 word-form
+A: B
+Q: Dolores Gutierrez excels as an estate planning attorney who helps clients manage their assets -------.
+O: effect | effectively | effects | effective
+E: Câu đã đủ thành phần; bổ nghĩa cho "manage" cần trạng từ → effectively.
+V: Dolores Gutierrez là luật sư hoạch định tài sản xuất sắc, giúp khách hàng quản lý tài sản hiệu quả.
+@129 participles
+A: A
+Q: Tomorrow morning, both escalators in the store will be turned off periodically in order to perform ------- maintenance.
+O: required | require | requiring | requires
+E: Trước danh từ "maintenance" cần tính từ; bảo trì "được yêu cầu, bắt buộc" → required.
+V: Sáng mai, cả hai thang cuốn trong cửa hàng sẽ được tắt định kỳ để bảo trì theo yêu cầu.
+@130 passive
+A: B
+Q: Those who wish to volunteer at the annual Sebastian Park flower-planting event this Saturday ------- to arrive early.
+O: asks | are asked | has been asking | to ask
+E: Chủ ngữ "Those" số nhiều, "được yêu cầu" → bị động be asked to V: are asked.
+V: Những ai muốn làm tình nguyện viên tại sự kiện trồng hoa thường niên ở công viên Sebastian thứ Bảy này được đề nghị đến sớm.
+@131 word-form
+A: A
+Q: A recent ------- found that property values in the Agate Valley region had increased by 3 percent between January and June.
+O: assessment | assessed | assessable | to assess
+E: Sau "A recent", làm chủ ngữ cho "found" cần danh từ → assessment.
+V: Một đợt thẩm định gần đây cho thấy giá trị bất động sản ở vùng Agate Valley đã tăng 3% từ tháng Một đến tháng Sáu.
+@132 pronouns
+A: D
+Q: The Pangea Company will send ------- an e-mail confirming receipt of the application.
+O: your | yourselves | yourself | you
+E: send + O (người) + O (vật): tân ngữ gián tiếp → you.
+V: Công ty Pangea sẽ gửi bạn e-mail xác nhận đã nhận đơn.
+@133 participles
+A: C
+Q: Tours run every day, but there may be ------- availability on weekends.
+O: limit | limits | limited | limitation
+E: Trước danh từ "availability" cần tính từ → limited (có hạn).
+V: Các tour chạy hằng ngày, nhưng cuối tuần có thể còn ít chỗ.
+@134 word-form
+A: D
+Q: Building management ------- asks employees to avoid socializing in the lobby.
+O: respects | respected | respectful | respectfully
+E: Bổ nghĩa cho động từ "asks" cần trạng từ → respectfully.
+V: Ban quản lý tòa nhà trân trọng đề nghị nhân viên tránh tụ tập trò chuyện ở sảnh.
+@135 verb-forms
+A: C
+Q: As consumers buy more products online, retailers are finding ways ------- orders more quickly.
+O: have delivered | are delivering | to deliver | delivers
+E: way(s) + to V (cách để làm gì) → to deliver.
+V: Khi người tiêu dùng mua sắm trực tuyến nhiều hơn, các nhà bán lẻ đang tìm cách giao hàng nhanh hơn.
+@136 tenses
+A: A
+Q: Your current online banking session -------, so please log on to your account again.
+O: has expired | expiring | expiration | to expire
+E: Câu thiếu động từ chính; phiên vừa hết hạn, kết quả ở hiện tại → has expired.
+V: Phiên ngân hàng trực tuyến hiện tại của bạn đã hết hạn, vui lòng đăng nhập lại.
+@137 word-form
+A: D
+Q: Mr. Wu was responsible for the latest design ------- at Shu Faucet Company.
+O: innovative | innovatively | innovate | innovation
+E: Cụm danh từ "the latest design ___" cần danh từ chính → innovation.
+V: Ông Wu chịu trách nhiệm về cải tiến thiết kế mới nhất tại công ty Shu Faucet.
+@138 pronouns
+A: B
+Q: Each year, the relationship between what people eat and the state of ------- health is more fully understood.
+O: they | their | theirs | them
+E: Trước danh từ "health" cần tính từ sở hữu → their.
+V: Mỗi năm, mối quan hệ giữa chế độ ăn và tình trạng sức khỏe của con người lại được hiểu rõ hơn.
+@139 participles
+A: C
+Q: Poet Yoshino Nagao will read from her latest ------- collection at Argyle Library on Friday.
+O: publisher | publish | published | publishes
+E: Trước danh từ "collection" cần tính từ; tập thơ "được xuất bản" → published.
+V: Nhà thơ Yoshino Nagao sẽ đọc trích đoạn tập thơ mới xuất bản tại thư viện Argyle vào thứ Sáu.
+@140 word-form
+A: D
+Q: Retailers have been reporting ------- strong sales of swimwear for this time of year.
+O: surprised | surprises | to surprise | surprisingly
+E: Bổ nghĩa cho tính từ "strong" cần trạng từ → surprisingly.
+V: Các nhà bán lẻ báo cáo doanh số đồ bơi mạnh đến bất ngờ so với thời điểm này trong năm.
+@141 word-form
+A: D
+Q: As the city's largest -------, Bailin Hospital provides more than 1,000 jobs at its west campus alone.
+O: employment | employable | employing | employer
+E: Đồng vị với "Bailin Hospital" (một tổ chức tạo việc làm) → employer (nhà tuyển dụng).
+V: Là đơn vị sử dụng lao động lớn nhất thành phố, riêng cơ sở phía tây của bệnh viện Bailin đã tạo hơn 1.000 việc làm.
+@142 word-form
+A: C
+Q: Because of an ordering error, Vival Market received an ------- of 200 bags of rice.
+O: exceeding | exceedingly | excess | excessive
+E: Giữa "an" và "of" cần danh từ → excess (lượng dư).
+V: Do đặt hàng sai, chợ Vival nhận thừa 200 bao gạo.
+@143 verb-forms
+A: B
+Q: Researchers must sign in at the visitor registration table upon ------- the Briston Literary Archive.
+O: entered | entering | entry | enter
+E: Sau giới từ "upon", có tân ngữ phía sau → V-ing: entering.
+V: Nhà nghiên cứu phải đăng ký tại bàn tiếp khách khi vào Kho lưu trữ Văn học Briston.
+@144 pronouns
+A: C
+Q: An interview with author Tito Flores about ------- new book will be broadcast tonight.
+O: himself | him | his | he
+E: Trước cụm danh từ "new book" cần tính từ sở hữu → his.
+V: Cuộc phỏng vấn tác giả Tito Flores về cuốn sách mới của ông sẽ được phát sóng tối nay.
+@145 word-form
+A: D
+Q: Mr. Ruotolo's ------- on the new tax changes is scheduled for 10:00 A.M.
+O: present | presented | presentable | presentation
+E: Sau sở hữu cách cần danh từ làm chủ ngữ → presentation.
+V: Bài thuyết trình của ông Ruotolo về các thay đổi thuế mới được lên lịch lúc 10 giờ sáng.
+@146 word-form
+A: B
+Q: Mr. Johansson ------- accepted the job offer he received from Saco Bike Works.
+O: quicken | quickly | quicker | quickness
+E: Giữa chủ ngữ và động từ "accepted" cần trạng từ → quickly.
+V: Ông Johansson nhanh chóng nhận lời mời làm việc từ Saco Bike Works.
+@147 word-form
+A: B
+Q: The second-generation XR1280 unit is ------- to its predecessor, except for its reduced weight.
+O: equally | equal | equals | to equal
+E: Sau "is" cần tính từ; be equal to = tương đương với → equal.
+V: Thiết bị XR1280 thế hệ thứ hai tương đương với thế hệ trước, ngoại trừ trọng lượng nhẹ hơn.
+@148 comparison
+A: B
+Q: Sales of our computer software were good last quarter, but sales for our mobile applications have been even -------.
+O: strong | stronger | strongly | strongest
+E: "even" + so sánh hơn; sau "have been" cần tính từ → stronger.
+V: Doanh số phần mềm máy tính quý trước tốt, nhưng doanh số ứng dụng di động còn mạnh hơn nữa.
+@149 passive
+A: D
+Q: Please review the projected sales figures in the spreadsheets that ------- to the e-mail.
+O: is attaching | had attached | attachment | are attached
+E: "that" thay cho "spreadsheets" (số nhiều), bảng tính "được đính kèm" → are attached.
+V: Vui lòng xem số liệu doanh số dự kiến trong các bảng tính đính kèm e-mail.
+@151 pronouns
+A: A
+Q: To keep ------- park beautiful, please place nonrecyclables in the available trash cans.
+O: our | we | us | ours
+E: Trước danh từ "park" cần tính từ sở hữu → our.
+V: Để giữ công viên của chúng ta luôn đẹp, vui lòng bỏ rác không tái chế vào thùng rác có sẵn.
+@152 word-form
+A: A
+Q: If your parking permit is damaged, bring it to the entrance station for a -------.
+O: replacement | replacing | replace | replaces
+E: Sau "a" và giới từ "for" cần danh từ → replacement (bản thay thế).
+V: Nếu thẻ gửi xe bị hỏng, hãy mang đến trạm ở cổng vào để đổi thẻ mới.
+@153 word-form
+A: C
+Q: Ms. Jones has provided a ------- estimate of the costs of expanding distribution statewide.
+O: conserve | conserves | conservative | conservatively
+E: Giữa "a" và danh từ "estimate" cần tính từ → conservative (thận trọng).
+V: Cô Jones đã đưa ra ước tính thận trọng về chi phí mở rộng phân phối ra toàn bang.
+@154 word-form
+A: B
+Q: Ms. Garcia was delighted to receive ------- that her company soon will be featured in the In Town Times magazine.
+O: notify | notification | notifying | notifies
+E: Tân ngữ của "receive" cần danh từ → notification (thông báo).
+V: Cô Garcia rất vui khi nhận được thông báo rằng công ty cô sắp được giới thiệu trên tạp chí In Town Times.
+@155 word-form
+A: B
+Q: Drivers on the Partan Expressway are reminded to drive ------- throughout July because of the ongoing construction work.
+O: caution | cautiously | cautious | cautiousness
+E: Bổ nghĩa cho động từ "drive" cần trạng từ → cautiously.
+V: Tài xế trên đường cao tốc Partan được nhắc lái xe thận trọng suốt tháng Bảy vì đang thi công.
+@156 participles
+A: A
+Q: The ------- initiative aims to provide public transportation for commuters living in the outer suburbs.
+O: proposed | proposing | proposal | propose
+E: Giữa "The" và danh từ "initiative" cần tính từ; sáng kiến "được đề xuất" → proposed.
+V: Sáng kiến được đề xuất nhằm cung cấp phương tiện công cộng cho người đi làm sống ở vùng ngoại ô xa.
+@157 passive
+A: D
+Q: Proceeds from the sale of Delcrest Corporation were ------- equally among the founder's three daughters.
+O: divisions | dividing | divide | divided
+E: Sau "were", tiền "được chia" → bị động were divided.
+V: Tiền thu được từ việc bán tập đoàn Delcrest được chia đều cho ba người con gái của nhà sáng lập.
+@158 word-form
+A: C
+Q: Ricardo Sosa, the executive chef at Restaurant Ninal, responds to guests' suggestions -------.
+O: respect | respects | respectfully | respected
+E: Câu đã đủ thành phần; bổ nghĩa cho "responds" cần trạng từ → respectfully.
+V: Ricardo Sosa, bếp trưởng nhà hàng Ninal, phản hồi góp ý của thực khách một cách lịch sự.
+@159 passive
+A: B
+Q: The equipment-use guidelines ------- on our internal corporate Web site.
+O: may find | can be found | have found | have to find
+E: Hướng dẫn "được tìm thấy", không có tân ngữ → bị động với modal: can be found.
+V: Có thể xem hướng dẫn sử dụng thiết bị trên trang web nội bộ của công ty.
+@160 verb-forms
+A: D
+Q: South Regent Aviation is adopting measures to reduce fuel expenses by ------- cargo loads.
+O: light | lighten | lightly | lightening
+E: Sau giới từ "by", có tân ngữ "cargo loads" → V-ing: lightening (giảm nhẹ).
+V: Hãng hàng không South Regent đang áp dụng biện pháp giảm chi phí nhiên liệu bằng cách giảm tải hàng hóa.
+@161 comparison
+A: D
+Q: The chief engineer noted that constructing another bridge would be more ------- than repairing the existing structure.
+O: economy | economics | economically | economical
+E: Sau "would be more … than" cần tính từ → economical (tiết kiệm).
+V: Kỹ sư trưởng lưu ý rằng xây một cây cầu khác sẽ tiết kiệm hơn sửa công trình hiện có.
+@162 pronouns
+A: C
+Q: The new interns have been very mindful of ------- parking regulations.
+O: theirs | ours | our | they
+E: Trước cụm danh từ "parking regulations" cần tính từ sở hữu → our.
+V: Các thực tập sinh mới rất chú ý tuân thủ quy định đỗ xe của chúng ta.
+@163 word-form
+A: B
+Q: Mr. Gupta explained the ------- of the upgraded customer database to the sales team.
+O: beneficial | benefits | benefited | benefiting
+E: Giữa "the" và "of" cần danh từ → benefits (lợi ích).
+V: Ông Gupta đã giải thích những lợi ích của cơ sở dữ liệu khách hàng được nâng cấp cho đội bán hàng.
+@164 tenses
+A: A
+Q: If you have recently ------- a digital camera and want to learn how to use it, this course is for you.
+O: purchased | purchase | purchasing | to purchase
+E: have + recently + V3 (hiện tại hoàn thành) → purchased.
+V: Nếu bạn vừa mua máy ảnh kỹ thuật số và muốn học cách sử dụng, khóa học này dành cho bạn.
+@165 comparison
+A: C
+Q: The study showed that customers aged 35 to 44 paid with a Sonoka credit card ------- than customers in any other age-group.
+O: frequently | frequent | more frequently | frequency
+E: Có "than", bổ nghĩa cho động từ "paid" → so sánh hơn của trạng từ: more frequently.
+V: Nghiên cứu cho thấy khách hàng từ 35 đến 44 tuổi thanh toán bằng thẻ Sonoka thường xuyên hơn mọi nhóm tuổi khác.
+@166 vocab-in-context
+A: B
+Q: The hotel's ------- shuttle bus will take guests to Hong Kong's major landmarks.
+O: compliments | complimentary | compliment | complimenting
+E: Trước danh từ "shuttle bus" cần tính từ → complimentary (miễn phí).
+V: Xe đưa đón miễn phí của khách sạn sẽ đưa khách đến các địa danh lớn của Hồng Kông.
+@167 word-form
+A: B
+Q: KCLN Associates will enter into a business ------- with the contractor as soon as some of the terms are renegotiated.
+O: agreed | agreement | agreeable | agreeing
+E: Cụm danh từ "a business ___" cần danh từ chính → agreement (thỏa thuận).
+V: KCLN Associates sẽ ký thỏa thuận kinh doanh với nhà thầu ngay khi một số điều khoản được đàm phán lại.
+@168 modals
+A: D
+Q: Viewers can easily ------- to the main character in the popular television series Autumn Mystery.
+O: related | relatable | relating | relate
+E: Sau "can" cần V nguyên mẫu → relate (relate to = đồng cảm với).
+V: Khán giả dễ dàng đồng cảm với nhân vật chính trong loạt phim truyền hình nổi tiếng Autumn Mystery.
+@169 word-form
+A: A
+Q: The rear entrance to RC Bank will be closed for repairs and not ------- next Monday.
+O: accessible | accessing | access | accesses
+E: Lược bỏ "will not be"; sau be cần tính từ → accessible (có thể vào được).
+V: Lối vào phía sau ngân hàng RC sẽ đóng để sửa chữa và không thể vào được vào thứ Hai tới.
+@170 nouns-articles
+A: C
+Q: We can buy office ------- such as desks and printers from any of our company's approved vendors.
+O: equip | equipping | equipment | equipped
+E: Tân ngữ của "buy", danh từ ghép "office equipment" (thiết bị văn phòng) → equipment.
+V: Chúng ta có thể mua thiết bị văn phòng như bàn và máy in từ bất kỳ nhà cung cấp nào được công ty duyệt.
+@171 participles
+A: C
+Q: The Tonsin Writers League is a reputable organization with highly ------- members.
+O: accomplishes | accomplishment | accomplished | accomplish
+E: Sau trạng từ "highly", trước danh từ "members" cần tính từ → accomplished (tài năng, thành đạt).
+V: Hội Nhà văn Tonsin là tổ chức uy tín với các thành viên rất tài năng.
+@172 word-form
+A: C
+Q: The event planner determined that Tuesday's forum will require ------- chairs.
+O: addition | additions | additional | additionally
+E: Trước danh từ "chairs" cần tính từ → additional (thêm).
+V: Người tổ chức sự kiện xác định diễn đàn hôm thứ Ba sẽ cần thêm ghế.
+@173 word-form
+A: D
+Q: All sales staff are asked to acknowledge their ------- in Monday's workshop.
+O: participate | participates | participated | participation
+E: Sau tính từ sở hữu "their" cần danh từ → participation.
+V: Tất cả nhân viên bán hàng được đề nghị xác nhận việc tham gia hội thảo thứ Hai.
+@174 word-form
+A: D
+Q: The commercial for Zhou's Cafe was ------- Sunn Agency's best advertisement of the year.
+O: easy | ease | easiest | easily
+E: Trạng từ "easily" nhấn mạnh so sánh nhất (easily the best = rõ ràng là tốt nhất).
+V: Quảng cáo cho quán Zhou's Cafe rõ ràng là quảng cáo hay nhất trong năm của Sunn Agency.
+@175 word-form
+A: A
+Q: Talk-Talk Cell Phone Company will soon be merging with its main -------.
+O: competitor | competing | competitive | competitively
+E: Sau "its main" cần danh từ → competitor (đối thủ cạnh tranh).
+V: Công ty điện thoại Talk-Talk sắp sáp nhập với đối thủ cạnh tranh chính.
+@176 comparison
+A: C
+Q: Ms. Ellis designed one of the most ------- marketing campaigns the department had seen.
+O: create | creation | creative | creatively
+E: "the most" + tính từ trước danh từ "marketing campaigns" → creative.
+V: Cô Ellis đã thiết kế một trong những chiến dịch tiếp thị sáng tạo nhất mà phòng từng thấy.
+@177 word-form
+A: A
+Q: Viewing the beautiful landscape outside her door ------- inspires Elia Colao to paint.
+O: continually | continue | continual | continued
+E: Đứng trước và bổ nghĩa cho động từ chính "inspires" cần trạng từ → continually.
+V: Ngắm cảnh đẹp ngoài cửa nhà luôn truyền cảm hứng vẽ tranh cho Elia Colao.
+@178 verb-forms
+A: C
+Q: Many businesses promote carpooling ------- traffic congestion.
+O: is prevented | prevent | to prevent | prevented
+E: Câu đã có động từ chính "promote"; chỉ mục đích → to prevent.
+V: Nhiều doanh nghiệp khuyến khích đi chung xe để tránh ùn tắc giao thông.
+@179 word-form
+A: D
+Q: We apologize for having used the wrong colors on the Slarott Architecture brochures and will deliver ------- on Friday.
+O: replacing | replaces | replaced | replacements
+E: Tân ngữ của "deliver" cần danh từ → replacements (bản thay thế).
+V: Chúng tôi xin lỗi vì đã in sai màu trên tờ rơi của Slarott Architecture và sẽ giao bản thay thế vào thứ Sáu.
+@180 pronouns
+A: A
+Q: Local merchants are hopeful that if this new business succeeds, ------- will also benefit.
+O: theirs | them | their | themselves
+E: Cần chủ ngữ thay cho "their businesses" → đại từ sở hữu theirs.
+V: Các tiểu thương địa phương hy vọng nếu doanh nghiệp mới này thành công thì cửa hàng của họ cũng được hưởng lợi.
+@181 tenses
+A: D
+Q: After the lease -------, customers have the option of purchasing the car or returning it to their local dealer.
+O: expired | is expiring | will be expiring | expires
+E: Mệnh đề thời gian (After) dùng hiện tại đơn thay tương lai; chủ ngữ số ít → expires.
+V: Sau khi hết hạn thuê, khách hàng có thể mua xe hoặc trả lại cho đại lý địa phương.
+@182 pronouns
+A: C
+Q: ------- account will be credited after we receive the returned merchandise.
+O: You | Yours | Your | Yourself
+E: Trước danh từ "account" cần tính từ sở hữu → Your.
+V: Tài khoản của bạn sẽ được hoàn tiền sau khi chúng tôi nhận lại hàng trả.
+@183 word-form
+A: A
+Q: The newspaper has seen an ------- in the number of subscribers who read the online version.
+O: increase | increases | increasingly | increased
+E: Giữa "an" và "in" cần danh từ số ít → increase.
+V: Tờ báo ghi nhận sự gia tăng số người đăng ký đọc bản trực tuyến.
+@184 comparison
+A: A
+Q: Prethart Tool Company has created a more ------- drill than its previous models.
+O: powerful | powers | powerfully | power
+E: "a more ___ drill" → tính từ trước danh từ: powerful.
+V: Công ty Prethart Tool đã tạo ra mẫu máy khoan mạnh hơn các mẫu trước.
+@185 tenses
+A: A
+Q: Mr. Jones ------- Ms. Cheng's clients while she is on a business trip to Hong Kong.
+O: will assist | assisted | to assist | is assisted
+E: Có tân ngữ → chủ động; mệnh đề "while she is…" nói về tương lai → will assist.
+V: Ông Jones sẽ hỗ trợ khách hàng của cô Cheng trong thời gian cô đi công tác Hồng Kông.
+@186 word-form
+A: B
+Q: Sidewalks in the town of Newburgh are ------- one meter wide.
+O: general | generally | generalize | generalization
+E: Bổ nghĩa cho cụm "one meter wide" cần trạng từ → generally (thường thì).
+V: Vỉa hè ở thị trấn Newburgh thường rộng một mét.
+@187 participles
+A: C
+Q: If you are not ------- with your Electoshine toothbrush, you may return it for a full refund.
+O: satisfaction | satisfying | satisfied | satisfy
+E: Người cảm thấy hài lòng: be satisfied with → satisfied.
+V: Nếu bạn không hài lòng với bàn chải Electoshine, bạn có thể trả lại để được hoàn tiền toàn bộ.
+@188 conditionals
+A: B
+Q: Book fair volunteers may be asked to work longer shifts if the need -------.
+O: arise | arises | had arisen | arising
+E: Mệnh đề "if" loại 1 dùng hiện tại đơn; "the need" số ít → arises.
+V: Tình nguyện viên hội sách có thể được đề nghị làm ca dài hơn nếu có nhu cầu.
+@189 comparison
+A: B
+Q: Attendees said the fireworks were the most ------- part of the festival.
+O: impression | impressive | impresses | impressed
+E: "the most" + tính từ trước danh từ "part"; màn pháo hoa "gây ấn tượng" → impressive.
+V: Người tham dự cho biết bắn pháo hoa là phần ấn tượng nhất của lễ hội.
+@190 word-form
+A: D
+Q: The new software makes it possible to track purchases ------- at multiple points-of-sale.
+O: rely | reliable | reliant | reliably
+E: Câu đã đủ thành phần; bổ nghĩa cho "track" cần trạng từ → reliably.
+V: Phần mềm mới giúp theo dõi giao dịch mua một cách chính xác tại nhiều điểm bán.
+@191 word-form
+A: B
+Q: By creating innovative packaging -------, EK2 Beverages hopes consumers will reuse their water bottles.
+O: designed | designs | designing | designers
+E: Tân ngữ của "creating", sau tính từ "innovative" → danh từ chỉ vật designs (mẫu thiết kế).
+V: Bằng cách tạo ra mẫu bao bì sáng tạo, EK2 Beverages hy vọng người tiêu dùng sẽ tái sử dụng chai nước.
+@192 word-form
+A: D
+Q: Yerrow Cameras' lenses have a long telephoto reach yet an ------- lightweight casing.
+O: exceptions | exception | excepting | exceptionally
+E: Bổ nghĩa cho tính từ "lightweight" cần trạng từ → exceptionally.
+V: Ống kính của Yerrow Cameras có tầm tele xa nhưng vỏ lại cực kỳ nhẹ.
+@193 word-form
+A: A
+Q: A favorable report on the ------- of Seesom Eyewear convinced the partners to invest in the company.
+O: profitability | profitable | profited | profitably
+E: Giữa "the" và "of" cần danh từ → profitability (khả năng sinh lời).
+V: Báo cáo khả quan về khả năng sinh lời của Seesom Eyewear đã thuyết phục các đối tác đầu tư.
+@194 nouns-articles
+A: B
+Q: If customers lose their original warranty -------, they can download a new one from the Web site.
+O: certify | certificate | certifiable | certifiably
+E: Danh từ ghép "warranty certificate" (phiếu bảo hành) làm tân ngữ của "lose" → certificate.
+V: Nếu khách hàng làm mất phiếu bảo hành gốc, họ có thể tải bản mới trên trang web.
+@195 tenses
+A: C
+Q: None of the employees ------- that Mr. Annan planned to retire at the end of the year.
+O: knowingly | known | knew | to know
+E: Câu thiếu động từ chính, ngữ cảnh quá khứ (planned) → knew.
+V: Không nhân viên nào biết ông Annan định nghỉ hưu vào cuối năm.
+@196 pronouns
+A: B
+Q: Apply to Joneston Stores today so as not to miss ------- chance to join a great sales team.
+O: you | your | yours | yourself
+E: Trước danh từ "chance" cần tính từ sở hữu → your.
+V: Hãy ứng tuyển vào Joneston Stores ngay hôm nay để không bỏ lỡ cơ hội gia nhập một đội bán hàng tuyệt vời.
+@197 word-form
+A: B
+Q: Keeping the Deal, Jan Butler's latest volume on management style, is her most commercially ------- book to date.
+O: successfully | successful | succeed | success
+E: "most commercially ___ book": trạng từ bổ nghĩa cho tính từ đứng trước danh từ → successful.
+V: Keeping the Deal, cuốn sách mới nhất của Jan Butler về phong cách quản lý, là cuốn thành công nhất về thương mại của bà đến nay.
+@198 word-form
+A: A
+Q: Lakeside Shopping Center has undergone ------- renovations in the last decade.
+O: multiple | multiply | multiples | multiplied
+E: Trước danh từ "renovations" cần tính từ → multiple (nhiều).
+V: Trung tâm mua sắm Lakeside đã qua nhiều lần cải tạo trong thập kỷ qua.
+@199 word-form
+A: A
+Q: Relocating for work is ------- a difficult decision, but it can be rewarding.
+O: understandably | understanding | understood | understand
+E: Bổ nghĩa cho cụm "a difficult decision" cần trạng từ → understandably (dễ hiểu là).
+V: Chuyển nơi ở vì công việc dĩ nhiên là quyết định khó khăn, nhưng có thể rất xứng đáng.
+@200 tenses
+A: D
+Q: Last week Parmax Corporation ------- a disagreement with its main competitor concerning patent infringement.
+O: settling | settler | settle | settled
+E: Câu thiếu động từ chính; "Last week" → quá khứ đơn settled.
+V: Tuần trước, tập đoàn Parmax đã giải quyết bất đồng với đối thủ chính về vi phạm bằng sáng chế.
+@201 word-form
+A: D
+Q: Khoury Dairy's upgraded milk-bottling system has ------- increased productivity in the Tallahassee plant.
+O: consistency | consistencies | consistent | consistently
+E: Giữa "has" và V3 "increased" cần trạng từ → consistently.
+V: Hệ thống đóng chai sữa nâng cấp của Khoury Dairy đã liên tục làm tăng năng suất tại nhà máy Tallahassee.
+@202 word-form
+A: B
+Q: The Rinka 2000 blender has not received a single ------- in the New Products Web forum.
+O: complained | complaint | complaining | complain
+E: Sau "a single" cần danh từ số ít → complaint.
+V: Máy xay Rinka 2000 chưa nhận một lời phàn nàn nào trên diễn đàn Sản phẩm mới.
+@203 word-form
+A: C
+Q: The director of Wingstom Foods commended Ms. Weiss for increasing ------- in the bakery division.
+O: produced | producing | production | productive
+E: Tân ngữ của "increasing" cần danh từ → production (sản lượng).
+V: Giám đốc Wingstom Foods khen cô Weiss vì đã tăng sản lượng ở bộ phận bánh.
+@204 pronouns
+A: C
+Q: Greg Owens, founder of multinational Hermes Taxi Service, used to drive a taxi -------.
+O: he | his | himself | his own
+E: Câu đã đủ thành phần; nhấn mạnh "tự mình" → himself.
+V: Greg Owens, người sáng lập hãng taxi đa quốc gia Hermes, từng tự mình lái taxi.
+@205 pronouns
+A: B
+Q: While the director of communications is away, all e-mails and calls will be forwarded to ------- assistant.
+O: she | her | hers | herself
+E: Trước danh từ "assistant" cần tính từ sở hữu → her.
+V: Trong thời gian giám đốc truyền thông vắng mặt, mọi e-mail và cuộc gọi sẽ được chuyển cho trợ lý của bà.
+@206 word-form
+A: A
+Q: Mr. Wagner will arrange the schedule of events for the ------- of the flagship store.
+O: opening | openness | openly | opens
+E: Giữa "the" và "of" cần danh từ; khai trương cửa hàng → opening.
+V: Ông Wagner sẽ lên lịch các hoạt động cho lễ khai trương cửa hàng chủ lực.
+@207 word-form
+A: C
+Q: Chunto Consultancy Service recommended a ------- way of balancing the annual budget.
+O: succeed | success | successful | successfully
+E: Giữa "a" và danh từ "way" cần tính từ → successful.
+V: Công ty tư vấn Chunto đề xuất một cách hiệu quả để cân đối ngân sách hằng năm.
+@208 passive
+A: B
+Q: Hikers are invited ------- the information center for trail maps of Far Valley Park.
+O: visiting | to visit | visits | having visited
+E: be invited + to V → to visit.
+V: Người đi bộ đường dài được mời ghé trung tâm thông tin để lấy bản đồ đường mòn công viên Far Valley.
+@209 word-form
+A: D
+Q: Major airlines have been ------- using self-serve ticketing systems to reduce wait times.
+O: increases | increasing | increased | increasingly
+E: Giữa "have been" và V-ing "using" cần trạng từ → increasingly.
+V: Các hãng hàng không lớn ngày càng sử dụng hệ thống tự làm thủ tục để giảm thời gian chờ.
+@210 word-form
+A: D
+Q: This booklet is intended to inform drivers of ------- on bridge travel for oversized vehicles.
+O: restricts | restricting | restrictive | restrictions
+E: Sau giới từ "of" cần danh từ → restrictions (hạn chế).
+V: Tập sách này nhằm thông báo cho tài xế về các hạn chế khi xe quá khổ đi qua cầu.
+@211 comparison
+A: D
+Q: No one at the Anshelt Corporation campaigned ------- for expansion of the internship program than Melody Ahn.
+O: energetic | most energetic | energetically | more energetically
+E: Có "than", bổ nghĩa cho động từ "campaigned" → more energetically.
+V: Không ai ở tập đoàn Anshelt vận động mở rộng chương trình thực tập nhiệt tình hơn Melody Ahn.
+@212 word-form
+A: C
+Q: The digital advertising campaign has generated ------- interest in the clothing line.
+O: substance | substances | substantial | substantially
+E: Trước danh từ "interest" cần tính từ → substantial (đáng kể).
+V: Chiến dịch quảng cáo kỹ thuật số đã tạo được sự quan tâm đáng kể đến dòng quần áo.
+@213 word-form
+A: B
+Q: Although the desk was slightly damaged during assembly, it is still -------.
+O: function | functional | functionally | functioned
+E: Sau "is still" cần tính từ → functional (dùng được).
+V: Dù cái bàn bị hỏng nhẹ khi lắp ráp, nó vẫn dùng được.
+@214 tenses
+A: A
+Q: Now that Ms. Nakamura ------- to the London headquarters, a new manager is running our Tokyo office.
+O: has transferred | transferring | transfer | to transfer
+E: Mệnh đề sau "Now that" cần động từ chia; việc đã xảy ra, ảnh hưởng hiện tại → has transferred.
+V: Vì cô Nakamura đã chuyển sang trụ sở London, một quản lý mới đang điều hành văn phòng Tokyo.
+@215 tenses
+A: B
+Q: The Oakwood Restaurant ------- a special dinner menu on Saturdays for the past decade.
+O: is offering | has been offering | will be offering | would have been offering
+E: "for the past decade" → hiện tại hoàn thành tiếp diễn: has been offering.
+V: Nhà hàng Oakwood đã phục vụ thực đơn bữa tối đặc biệt vào các thứ Bảy suốt mười năm qua.
+@216 tenses
+A: D
+Q: Mr. Guo ------- with an electrician yesterday about the rewiring project.
+O: consults | is consulting | to consult | consulted
+E: "yesterday" → quá khứ đơn consulted.
+V: Hôm qua ông Guo đã trao đổi với thợ điện về dự án đi lại dây điện.
+@217 pronouns
+A: B
+Q: Ms. Lan Le will complete ------- internship at the George Cake Shop next week.
+O: she | her | hers | herself
+E: Trước danh từ "internship" cần tính từ sở hữu → her.
+V: Cô Lan Lê sẽ hoàn thành kỳ thực tập tại tiệm bánh George vào tuần sau.
+@218 word-form
+A: B
+Q: Skymills Insurance ------- grew from a small business to a midsize company with 350 employees.
+O: quick | quickly | quicker | quickest
+E: Bổ nghĩa cho động từ "grew" cần trạng từ → quickly.
+V: Bảo hiểm Skymills nhanh chóng phát triển từ doanh nghiệp nhỏ thành công ty vừa với 350 nhân viên.
+@219 word-form
+A: C
+Q: Local shop owners are invited to the ------- of Clyde Bank's downtown branch.
+O: open | opened | opening | openly
+E: Giữa "the" và "of" cần danh từ → opening (lễ khai trương).
+V: Chủ cửa hàng địa phương được mời dự lễ khai trương chi nhánh trung tâm của ngân hàng Clyde.
+@220 word-form
+A: B
+Q: Hiring an ------- for Ms. Tsai must be our top priority, as her workload has increased.
+O: assist | assistant | assisted | assistance
+E: Sau "an" cần danh từ đếm được số ít chỉ người → assistant.
+V: Tuyển trợ lý cho cô Tsai phải là ưu tiên hàng đầu vì khối lượng công việc của cô đã tăng.
+@221 word-form
+A: D
+Q: The ------- Ladoff Building was constructed in 1923 and stood two stories tall.
+O: origin | originated | originally | original
+E: Giữa "The" và cụm danh từ "Ladoff Building" cần tính từ → original (ban đầu).
+V: Tòa nhà Ladoff ban đầu được xây năm 1923 và cao hai tầng.
+@222 tenses
+A: C
+Q: So far, the Grantley store ------- 20 percent more mobile phones than it did last year.
+O: will sell | was sold | has sold | are selling
+E: "So far" → hiện tại hoàn thành; có tân ngữ → chủ động has sold.
+V: Đến nay, cửa hàng Grantley đã bán nhiều hơn năm ngoái 20% điện thoại di động.
+@223 word-form
+A: A
+Q: In the event of a power failure, unplug computers until power is ------- restored.
+O: fully | fullness | fullest | full
+E: Giữa "is" và V3 "restored" cần trạng từ → fully.
+V: Khi mất điện, hãy rút phích máy tính cho đến khi có điện lại hoàn toàn.
+@224 participles
+A: B
+Q: At the panel discussion, Ms. Yang made a ------- argument for environmentally responsible business practices.
+O: convince | convincing | convinced | convincingly
+E: Trước danh từ "argument" cần tính từ; lập luận "gây thuyết phục" → convincing.
+V: Tại buổi thảo luận, cô Yang đưa ra lập luận thuyết phục ủng hộ kinh doanh có trách nhiệm với môi trường.
+@225 pronouns
+A: A
+Q: Although the team members ------- were not available after the game, the coach was happy to be interviewed.
+O: themselves | they | theirs | them
+E: Câu đã đủ thành phần; nhấn mạnh chủ ngữ "the team members" → themselves.
+V: Dù bản thân các cầu thủ không có mặt sau trận đấu, huấn luyện viên vẫn vui vẻ trả lời phỏng vấn.
+@226 word-form
+A: C
+Q: Managers are encouraged to give their staff ------- feedback during the annual performance-review meetings.
+O: construction | constructively | constructive | constructing
+E: Trước danh từ "feedback" cần tính từ → constructive (mang tính xây dựng).
+V: Quản lý được khuyến khích góp ý mang tính xây dựng cho nhân viên trong các buổi đánh giá năng lực hằng năm.
+@227 word-form
+A: C
+Q: The company's transition from paper paychecks to electronic paychecks was ------- smooth.
+O: impressive | impression | impressively | impress
+E: Bổ nghĩa cho tính từ "smooth" cần trạng từ → impressively.
+V: Việc công ty chuyển từ phiếu lương giấy sang phiếu lương điện tử diễn ra suôn sẻ đáng nể.
+@228 word-form
+A: A
+Q: Neither of the ------- in the debate was willing to take a stand on the riverfront development controversy.
+O: politicians | politicize | political | politically
+E: Neither of the + danh từ số nhiều → politicians.
+V: Không chính trị gia nào trong buổi tranh luận chịu bày tỏ lập trường về tranh cãi phát triển khu ven sông.
+@229 verb-forms
+A: D
+Q: Kanelek Limited and Evensohn LLC have entered a strategic partnership to ------- their market share.
+O: increased | increasing | increases | increase
+E: Chỉ mục đích "to + V nguyên mẫu" → increase.
+V: Kanelek Limited và Evensohn LLC đã hợp tác chiến lược để tăng thị phần.
+@230 word-form
+A: B
+Q: Our ------- is responsible for performing quality-control reviews during production.
+O: divided | division | divisive | dividing
+E: Sau "Our", làm chủ ngữ cần danh từ → division (bộ phận).
+V: Bộ phận của chúng tôi chịu trách nhiệm kiểm tra chất lượng trong quá trình sản xuất.
+@231 pronouns
+A: A
+Q: Interviewees are asked not to talk among ------- while waiting in the reception area.
+O: themselves | theirs | them | their
+E: among themselves = với nhau (chủ ngữ và tân ngữ là một) → themselves.
+V: Người dự phỏng vấn được đề nghị không nói chuyện với nhau khi chờ ở khu lễ tân.
+@232 word-form
+A: D
+Q: Olayinka Boutique ------- hosts special shopping events for members of its loyalty club.
+O: occasion | occasions | occasional | occasionally
+E: Đứng trước động từ "hosts" cần trạng từ → occasionally (thỉnh thoảng).
+V: Cửa hàng Olayinka thỉnh thoảng tổ chức sự kiện mua sắm đặc biệt cho thành viên câu lạc bộ khách hàng thân thiết.
+@233 agreement
+A: B
+Q: The Delmar Highway Department ------- an online list of current road closures.
+O: maintenance | maintains | maintaining | is maintained
+E: Câu thiếu động từ chính; có tân ngữ → chủ động, chủ ngữ số ít → maintains.
+V: Sở Đường bộ Delmar duy trì danh sách trực tuyến các tuyến đường đang bị đóng.
+@234 word-form
+A: C
+Q: The doorways, which arch so -------, were left intact during the renovation of the historic Dersten Building.
+O: graceful | grace | gracefully | graces
+E: Bổ nghĩa cho động từ "arch" cần trạng từ → gracefully.
+V: Những ô cửa uốn vòm duyên dáng được giữ nguyên trong đợt cải tạo tòa nhà lịch sử Dersten.
+@235 word-form
+A: A
+Q: Norvo Financial has built an ------- client base in a short period of time.
+O: impressive | impress | impressively | impresses
+E: Giữa "an" và cụm danh từ "client base" cần tính từ → impressive.
+V: Norvo Financial đã xây dựng lượng khách hàng ấn tượng trong thời gian ngắn.
+@236 word-form
+A: B
+Q: Ms. Kwon made it absolutely ------- that hiring decisions require her approval.
+O: clearing | clear | clearly | cleared
+E: make it + tính từ + that… → clear.
+V: Cô Kwon nói rõ rằng mọi quyết định tuyển dụng đều cần cô phê duyệt.
+@237 passive
+A: B
+Q: Sookie Choi's latest children's book is being ------- by Chung-He Park.
+O: illustrating | illustrated | illustration | illustrates
+E: Bị động tiếp diễn "is being + V3" + "by" → illustrated.
+V: Cuốn sách thiếu nhi mới nhất của Sookie Choi đang được Chung-He Park vẽ minh họa.
+@238 word-form
+A: B
+Q: All employees are expected to behave ------- when they are traveling on company business.
+O: responsible | responsibly | responsibility | responsibleness
+E: Bổ nghĩa cho động từ "behave" cần trạng từ → responsibly.
+V: Mọi nhân viên phải cư xử có trách nhiệm khi đi công tác.
+@239 word-form
+A: C
+Q: ------- for press coverage of the music festival will receive official responses by June 30.
+O: Applies | Application | Applicants | Applying
+E: Chủ ngữ là người nhận phản hồi, động từ "will receive" → Applicants (người đăng ký).
+V: Những người đăng ký đưa tin lễ hội âm nhạc sẽ nhận phản hồi chính thức trước ngày 30/6.
+@240 pronouns
+A: B
+Q: Ms. Jha assured the client that ------- would deliver the contract that afternoon.
+O: her | she | hers | herself
+E: Chủ ngữ của mệnh đề "that ___ would deliver" → she.
+V: Cô Jha cam đoan với khách hàng rằng cô sẽ giao hợp đồng ngay chiều hôm đó.
+@241 word-form
+A: C
+Q: During negotiations, management appeared ------- to the idea of increasing the staff's wages.
+O: agree | agreement | agreeable | agrees
+E: Sau động từ nối "appeared" cần tính từ; be agreeable to = sẵn lòng đồng ý.
+V: Trong lúc đàm phán, ban lãnh đạo có vẻ đồng ý với ý tưởng tăng lương cho nhân viên.
+@242 pronouns
+A: A
+Q: The review board published a list of companies ------- considers to be the most charitable.
+O: it | its | itself | its own
+E: Mệnh đề quan hệ lược "that"; cần chủ ngữ cho "considers", thay cho "the review board" → it.
+V: Hội đồng đánh giá công bố danh sách các công ty mà họ cho là làm từ thiện nhiều nhất.
+@243 word-form
+A: D
+Q: The evening's dance ------- was made possible with support from Taglet's Emporium.
+O: presented | presents | presenting | presentation
+E: Cụm danh từ làm chủ ngữ "The evening's dance ___" cần danh từ chính → presentation (buổi trình diễn).
+V: Buổi trình diễn múa tối nay được tổ chức nhờ sự tài trợ của Taglet's Emporium.
+@244 tenses
+A: A
+Q: Because experts ------- a strong allergy season, Chowlan Pharmacy has increased its stock of preventative medicine.
+O: predict | prediction | are predicted | predictably
+E: Mệnh đề sau "Because" thiếu động từ; có tân ngữ → chủ động predict.
+V: Vì giới chuyên gia dự báo mùa dị ứng sẽ nặng, nhà thuốc Chowlan đã tăng dự trữ thuốc phòng ngừa.
+@245 word-form
+A: C
+Q: Liao Uniform Services has been a leading ------- of medical apparel for more than 30 years.
+O: supplies | supplying | supplier | supplied
+E: Sau "a leading" cần danh từ số ít, đồng nhất với chủ ngữ công ty → supplier (nhà cung cấp).
+V: Liao Uniform Services là nhà cung cấp trang phục y tế hàng đầu hơn 30 năm nay.
+@246 word-form
+A: A
+Q: The speed limit on all ------- streets in Benton has been changed to 40 kilometers per hour.
+O: residential | residing | residences | residentially
+E: Trước danh từ "streets" cần tính từ → residential (khu dân cư).
+V: Giới hạn tốc độ trên mọi tuyến phố khu dân cư ở Benton đã đổi thành 40 km/giờ.
+@247 passive
+A: C
+Q: The salmon dish at Salia's Cafe ------- with a brown sugar, mustard, and pepper glaze.
+O: to serve | will serve | is served | was serving
+E: Món ăn "được phục vụ", không có tân ngữ → bị động is served.
+V: Món cá hồi ở Salia's Cafe được phục vụ kèm sốt đường nâu, mù tạt và tiêu.
+@248 word-form
+A: A
+Q: Mr. Fitzpatrick memorized his lines ------- weeks before the filming of the movie began.
+O: perfectly | perfected | perfect | perfecting
+E: Câu đã đủ thành phần; bổ nghĩa cho "memorized" cần trạng từ → perfectly.
+V: Ông Fitzpatrick đã thuộc lời thoại hoàn hảo nhiều tuần trước khi bộ phim bấm máy.
+@249 word-form
+A: B
+Q: Dr. Wu provides patients with exceptional dental care at an ------- price.
+O: affords | affordable | affordably | affordability
+E: Giữa "an" và danh từ "price" cần tính từ → affordable (phải chăng).
+V: Bác sĩ Wu chăm sóc răng miệng tuyệt vời cho bệnh nhân với giá phải chăng.
+@250 word-form
+A: A
+Q: All safety policies will be ------- reviewed by the Human Resources Department before publication.
+O: extensively | extensive | extension | extending
+E: Giữa "be" và V3 "reviewed" cần trạng từ → extensively (kỹ lưỡng).
+V: Mọi chính sách an toàn sẽ được phòng Nhân sự xem xét kỹ lưỡng trước khi ban hành.
+@251 passive
+A: D
+Q: All four walls of the greenhouse ------- of fully tempered glass.
+O: construct | constructing | have constructed | will be constructed
+E: Tường "được xây", không có tân ngữ → bị động will be constructed.
+V: Cả bốn bức tường của nhà kính sẽ được làm hoàn toàn bằng kính cường lực.
+@252 word-form
+A: A
+Q: Sunwirth Sneakers has several ------- in the greater metropolitan area.
+O: locations | locate | located | location
+E: several + danh từ số nhiều → locations (cửa hàng, địa điểm).
+V: Sunwirth Sneakers có vài cửa hàng trong khu vực đô thị mở rộng.
+@253 word-form
+A: D
+Q: The new software at Patel Industries has been working ------- since it was installed last year.
+O: reliable | to rely | more reliable | reliably
+E: Bổ nghĩa cho động từ "working" cần trạng từ → reliably (ổn định).
+V: Phần mềm mới ở Patel Industries hoạt động ổn định kể từ khi được cài năm ngoái.
+@254 word-form
+A: C
+Q: The Scratch software will help us migrate our client records -------.
+O: simple | simpler | simply | simplicity
+E: Câu đã đủ thành phần; bổ nghĩa cho "migrate" cần trạng từ → simply.
+V: Phần mềm Scratch sẽ giúp chúng ta chuyển dữ liệu khách hàng một cách đơn giản.
+@255 pronouns
+A: B
+Q: The comedian said that ------- sense of humor was inherited from a grandparent.
+O: herself | her | she | hers
+E: Trước cụm danh từ "sense of humor" cần tính từ sở hữu → her.
+V: Nữ diễn viên hài cho biết khiếu hài hước của cô được thừa hưởng từ ông hoặc bà.
+@256 comparison
+A: D
+Q: The new microwave soup containers are ------- than the previous ones.
+O: rigid | most rigidly | rigidly | more rigid
+E: Sau "are" cần tính từ; có "than" → so sánh hơn more rigid.
+V: Hộp đựng súp dùng cho lò vi sóng mới cứng hơn loại trước.
+@257 word-form
+A: B
+Q: Konixer Printers is conducting a thorough ------- of current requests for equipment upgrades.
+O: evaluate | evaluation | evaluator | evaluative
+E: Sau "a thorough", trước "of" cần danh từ chỉ việc → evaluation.
+V: Konixer Printers đang đánh giá kỹ lưỡng các yêu cầu nâng cấp thiết bị hiện có.
+@258 word-form
+A: C
+Q: Justlox, Inc., is planning to ------- redesign Model 5436 with its partners in Britain to ensure a better product.
+O: collaboration | collaborative | collaboratively | collaborate
+E: Giữa "to" và động từ "redesign" cần trạng từ bổ nghĩa cho động từ → collaboratively (một cách hợp tác).
+V: Justlox, Inc. dự định cùng các đối tác ở Anh thiết kế lại mẫu 5436 để có sản phẩm tốt hơn.
+@259 word-form
+A: B
+Q: The rising employment rate is one factor contributing to ------- in the housing construction trade.
+O: grow | growth | grew | grown
+E: Sau "contributing to" (to là giới từ) cần danh từ → growth.
+V: Tỷ lệ việc làm tăng là một yếu tố góp phần vào sự tăng trưởng của ngành xây dựng nhà ở.
+@260 passive
+A: B
+Q: The color of the new chairs was not ------- on the invoice.
+O: specify | specified | specifying | specification
+E: Màu sắc "được ghi rõ" → bị động was not specified.
+V: Màu của những chiếc ghế mới không được ghi rõ trên hóa đơn.
+@261 verb-forms
+A: D
+Q: A successful digital marketing campaign has helped Fossler Electronics ------- its profit margins.
+O: stabilized | stability | stabilizing | stabilize
+E: help + O + (to) V → stabilize.
+V: Một chiến dịch tiếp thị số thành công đã giúp Fossler Electronics ổn định biên lợi nhuận.
+@262 word-form
+A: B
+Q: Applicants for the data manager position are expected to have a minimum of three years' ------- experience.
+O: supervisors | supervisory | supervise | supervises
+E: Trước danh từ "experience" cần tính từ → supervisory (giám sát, quản lý).
+V: Ứng viên cho vị trí quản lý dữ liệu cần có tối thiểu ba năm kinh nghiệm quản lý.
+@263 passive
+A: D
+Q: The mayor's speech at Monday's business breakfast ------- and will be broadcast later this week.
+O: record | recording | being recorded | was recorded
+E: Bài phát biểu "được ghi hình" (song song với will be broadcast), đã xảy ra thứ Hai → was recorded.
+V: Bài phát biểu của thị trưởng tại bữa sáng doanh nghiệp hôm thứ Hai đã được ghi hình và sẽ phát sóng cuối tuần này.
+@264 word-form
+A: A
+Q: The free clinic was founded by a group of doctors to give ------- for various medical conditions.
+O: treatment | treat | treated | treating
+E: Tân ngữ của "give" cần danh từ → treatment (điều trị).
+V: Phòng khám miễn phí do một nhóm bác sĩ thành lập để điều trị nhiều bệnh khác nhau.
+@265 pronouns
+A: C
+Q: The artist sent ------- best pieces to the gallery to be reviewed by the owner.
+O: him | himself | his | he
+E: Trước cụm danh từ "best pieces" cần tính từ sở hữu → his.
+V: Họa sĩ đã gửi những tác phẩm đẹp nhất của mình đến phòng tranh để chủ phòng tranh xem xét.
+@266 word-form
+A: D
+Q: The figures that accompany the statement should be ------- to the spending category.
+O: relevance | relevantly | more relevantly | relevant
+E: Sau "should be" cần tính từ; be relevant to = liên quan đến → relevant.
+V: Các số liệu kèm theo bản kê phải liên quan đến hạng mục chi tiêu.
+@267 word-form
+A: C
+Q: During the peak season, it is ------- to hire additional workers for the weekend shifts.
+O: necessitate | necessarily | necessary | necessity
+E: It is + tính từ + to V → necessary.
+V: Vào mùa cao điểm, cần tuyển thêm nhân công cho các ca cuối tuần.
+@268 word-form
+A: B
+Q: The company ------- lowered its prices to outsell its competitors and attract more customers.
+O: strategy | strategically | strategies | strategic
+E: Giữa chủ ngữ và động từ "lowered" cần trạng từ → strategically.
+V: Công ty đã hạ giá một cách chiến lược để bán chạy hơn đối thủ và thu hút thêm khách hàng.
+@269 verb-forms
+A: D
+Q: For optimal safety on the road, avoid ------- the view of the rear window and side-view mirrors.
+O: obstructs | obstructed | obstruction | obstructing
+E: avoid + V-ing → obstructing.
+V: Để an toàn tối đa khi lái xe, tránh che khuất tầm nhìn của kính sau và gương chiếu hậu.
+@270 word-form
+A: A
+Q: The sprinklers for the lawn's irrigation system are ------- controlled.
+O: mechanically | mechanic | mechanism | mechanical
+E: Giữa "are" và V3 "controlled" cần trạng từ → mechanically.
+V: Các vòi phun của hệ thống tưới cỏ được điều khiển bằng cơ học.
+@271 word-form
+A: A
+Q: The governmental department used to provide financial aid, but now it offers ------- services only.
+O: legal | legalize | legally | legalizes
+E: Trước danh từ "services" cần tính từ, song song với "financial aid" → legal (pháp lý).
+V: Cơ quan nhà nước này từng hỗ trợ tài chính, nhưng nay chỉ cung cấp dịch vụ pháp lý.
+@272 word-form
+A: D
+Q: The upscale boutique Jane's Closet is known for selling the most stylish ------- for young professionals.
+O: accessorized | accessorize | accessorizes | accessories
+E: Sau "the most stylish" cần danh từ → accessories (phụ kiện).
+V: Cửa hàng cao cấp Jane's Closet nổi tiếng bán phụ kiện thời trang nhất cho người trẻ đi làm.
+@273 word-form
+A: C
+Q: The company started to recognize the increasing ------- of using resources responsibly.
+O: more important | importantly | importance | important
+E: Sau "the increasing", trước "of" cần danh từ → importance.
+V: Công ty bắt đầu nhận ra tầm quan trọng ngày càng lớn của việc sử dụng tài nguyên có trách nhiệm.
+@274 passive
+A: D
+Q: With the help of one of the IT technicians, the missing accounting files have been -------.
+O: recover | recovers | recovering | recovered
+E: Tệp "được khôi phục" → bị động have been recovered.
+V: Nhờ một kỹ thuật viên IT, các tệp kế toán bị mất đã được khôi phục.
+@275 word-form
+A: C
+Q: Aurora Furnishings is finding it difficult to make a profit in its ------- competitive market.
+O: increases | increased | increasingly | increase
+E: Bổ nghĩa cho tính từ "competitive" cần trạng từ → increasingly.
+V: Aurora Furnishings đang gặp khó khăn để có lãi trong thị trường ngày càng cạnh tranh.
+@276 word-form
+A: C
+Q: The April edition of Fishing and More magazine looks ------- different from previous issues because of the new art editor.
+O: completed | complete | completely | completing
+E: Bổ nghĩa cho tính từ "different" cần trạng từ → completely.
+V: Số tháng Tư của tạp chí Fishing and More trông hoàn toàn khác các số trước nhờ biên tập viên mỹ thuật mới.
+@277 nouns-articles
+A: A
+Q: The customer's order ------- will be sent by e-mail within twenty-four hours.
+O: confirmation | confirms | confirmed | confirm
+E: Danh từ ghép "order confirmation" (xác nhận đơn hàng) làm chủ ngữ → confirmation.
+V: Xác nhận đơn hàng của khách sẽ được gửi qua e-mail trong vòng 24 giờ.
+@278 passive
+A: C
+Q: The maintenance team's repair requests should be ------- in groups according to the urgency.
+O: organizing | organize | organized | organizes
+E: Yêu cầu "được sắp xếp" → bị động should be organized.
+V: Các yêu cầu sửa chữa của đội bảo trì nên được sắp xếp theo nhóm dựa trên mức độ khẩn cấp.
+@279 comparison
+A: D
+Q: Due to the high volume of foot traffic, the shop must polish its floors more ------- than usual during the peak season.
+O: frequent | frequented | frequency | frequently
+E: Bổ nghĩa cho động từ "polish" (so sánh more … than) cần trạng từ → frequently.
+V: Do lượng khách qua lại đông, cửa hàng phải đánh bóng sàn thường xuyên hơn mọi khi vào mùa cao điểm.
+@280 comparison
+A: C
+Q: Financial advisors report that older investors tend to be ------- than their younger counterparts.
+O: cautious | cautioned | more cautious | caution
+E: Có "than" → so sánh hơn more cautious.
+V: Các cố vấn tài chính cho biết nhà đầu tư lớn tuổi thường thận trọng hơn nhà đầu tư trẻ.
+@281 word-form
+A: A
+Q: Mr. Albrecht's ------- in replying to the HR director's e-mail demonstrated that he was highly interested in the position.
+O: promptness | prompted | prompt | promptly
+E: Sau sở hữu cách, làm chủ ngữ cần danh từ → promptness (sự nhanh chóng).
+V: Việc ông Albrecht trả lời e-mail của giám đốc nhân sự nhanh chóng cho thấy ông rất quan tâm đến vị trí này.
+@282 pronouns
+A: C
+Q: The accountants were unable to produce a full report by the deadline but promised that ------- would give a summary of the important points.
+O: their | themselves | they | theirs
+E: Chủ ngữ của mệnh đề "that ___ would give" → they.
+V: Các kế toán viên không kịp làm báo cáo đầy đủ trước hạn nhưng hứa sẽ gửi bản tóm tắt các điểm quan trọng.
+@283 word-form
+A: A
+Q: Despite having some problems with the sound system during the performance, the concert was an ------- experience for everyone.
+O: enjoyable | enjoyment | enjoys | enjoyably
+E: Giữa "an" và danh từ "experience" cần tính từ → enjoyable.
+V: Dù hệ thống âm thanh gặp trục trặc trong buổi diễn, buổi hòa nhạc vẫn là trải nghiệm thú vị với mọi người.
+@284 participles
+A: D
+Q: The Parks and Recreation Department offers ------- opportunities for volunteers to improve the community.
+O: reward | rewards | rewarded | rewarding
+E: Trước danh từ "opportunities" cần tính từ → rewarding (đáng giá, bổ ích).
+V: Sở Công viên và Giải trí mang đến những cơ hội bổ ích để tình nguyện viên cải thiện cộng đồng.
+@285 word-form
+A: B
+Q: The restaurant has a ------- decorated room that is perfect for hosting children's parties.
+O: cheerful | cheerfully | cheerfulness | cheer
+E: Bổ nghĩa cho phân từ "decorated" cần trạng từ → cheerfully.
+V: Nhà hàng có một phòng trang trí vui mắt rất phù hợp để tổ chức tiệc cho trẻ em.
+@286 word-form
+A: A
+Q: As long as there are no further delays, the factory will be fully ------- by June 18.
+O: operational | operate | operates | operation
+E: Sau "will be fully" cần tính từ → operational (đi vào hoạt động).
+V: Nếu không có thêm trì hoãn, nhà máy sẽ hoạt động hoàn toàn trước ngày 18/6.
+@287 word-form
+A: A
+Q: Thanks to his experience, Mr. Warren is ------- capable of completing the job on his own.
+O: certainly | certain | certainty | certify
+E: Bổ nghĩa cho tính từ "capable" cần trạng từ → certainly.
+V: Nhờ kinh nghiệm, ông Warren chắc chắn có thể tự hoàn thành công việc.
+@288 word-form
+A: A
+Q: The notice indicated that a first-aid training course will be provided free of charge to ------- next month.
+O: residents | residence | residential | resides
+E: Sau giới từ "to", người nhận khóa học → danh từ chỉ người residents.
+V: Thông báo cho biết khóa sơ cứu sẽ được tổ chức miễn phí cho cư dân vào tháng tới.
+@289 passive
+A: C
+Q: The charity's new reading program is ------- to increase literacy rates in developing countries over the next ten years.
+O: project | projecting | projected | projects
+E: be projected to V = được dự kiến sẽ → projected.
+V: Chương trình đọc sách mới của tổ chức từ thiện được dự kiến sẽ nâng tỷ lệ biết chữ ở các nước đang phát triển trong mười năm tới.
+@290 word-form
+A: B
+Q: Engaging in social -------, Ms. Mason quickly expanded her network after moving to a new city.
+O: active | activities | activates | activated
+E: Sau tính từ "social" cần danh từ → activities.
+V: Nhờ tham gia các hoạt động xã hội, cô Mason nhanh chóng mở rộng các mối quan hệ sau khi chuyển đến thành phố mới.
+@291 tenses
+A: C
+Q: The Zans Corporation ------- manufacturing all of its luxury wallets domestically next year.
+O: was starting | started | will start | has started
+E: "next year" → tương lai will start.
+V: Tập đoàn Zans sẽ bắt đầu sản xuất toàn bộ ví cao cấp trong nước từ năm sau.
+@292 word-form
+A: B
+Q: The clerk said that ------- fifteen customers had been waiting outside the store for it to open.
+O: rougher | roughly | rough | roughness
+E: Bổ nghĩa cho số lượng "fifteen" cần trạng từ → roughly (khoảng).
+V: Nhân viên cho biết có khoảng mười lăm khách đã đợi bên ngoài để cửa hàng mở cửa.
+@293 word-form
+A: B
+Q: The ------- of the disease can be significantly slowed by taking the medicine developed by Dr. Toff's team.
+O: progressed | progression | progressive | progressively
+E: Giữa "The" và "of" cần danh từ → progression (sự tiến triển).
+V: Sự tiến triển của bệnh có thể được làm chậm đáng kể nhờ thuốc do nhóm của bác sĩ Toff phát triển.
+@294 verb-forms
+A: D
+Q: The company plans on ------- the salespeople for the expenses they incurred while attending the conference.
+O: reimbursement | reimbursed | reimburse | reimbursing
+E: Sau giới từ "on", có tân ngữ phía sau → V-ing: reimbursing.
+V: Công ty dự định hoàn lại cho nhân viên bán hàng chi phí phát sinh khi dự hội nghị.
+@295 word-form
+A: B
+Q: Ms. Carlton felt comfortable crossing the road because there were no vehicles coming in her -------.
+O: directly | direction | direct | directs
+E: Sau tính từ sở hữu "her" cần danh từ → direction (hướng).
+V: Cô Carlton thấy yên tâm khi qua đường vì không có xe nào chạy về phía cô.
+@296 word-form
+A: D
+Q: A sturdy support beam was added to the first story of the building for ------- reasons.
+O: structures | structurally | structure | structural
+E: Trước danh từ "reasons" cần tính từ → structural (về kết cấu).
+V: Một xà đỡ chắc chắn đã được thêm vào tầng một của tòa nhà vì lý do kết cấu.
+@297 word-form
+A: D
+Q: Mr. Burrows was praised for creating ------- user manuals which can be easily understood.
+O: inform | informant | informs | informative
+E: Trước cụm danh từ "user manuals" cần tính từ → informative.
+V: Ông Burrows được khen vì đã soạn những sách hướng dẫn sử dụng nhiều thông tin, dễ hiểu.
+@298 participles
+A: B
+Q: When you return an item by mail, be sure the receipt is ------- to the request form to expedite processing.
+O: attachment | attached | attaching | attach
+E: Hóa đơn "được đính kèm" → bị động is attached.
+V: Khi gửi trả hàng qua bưu điện, hãy đính kèm hóa đơn vào mẫu yêu cầu để xử lý nhanh hơn.
+@299 word-form
+A: A
+Q: Ben Sanders ------- designed the suitcase to fold up easily for compact storage.
+O: innovatively | innovate | innovative | innovation
+E: Giữa chủ ngữ và động từ "designed" cần trạng từ → innovatively.
+V: Ben Sanders đã thiết kế sáng tạo chiếc vali có thể gấp gọn dễ dàng để cất giữ.
+@300 pronouns
+A: D
+Q: Mr. Hotei had to undergo several medical tests before receiving ------- diagnosis from the physician.
+O: he | him | himself | his
+E: Trước danh từ "diagnosis" cần tính từ sở hữu → his.
+V: Ông Hotei phải làm nhiều xét nghiệm trước khi nhận chẩn đoán từ bác sĩ.

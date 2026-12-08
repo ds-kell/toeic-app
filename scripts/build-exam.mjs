@@ -11,6 +11,8 @@
 //   O: a | b | c | d
 //   E: giải thích
 //   V: bản dịch cả câu
+//
+// File mới phải đứng CUỐI theo thứ tự tên (vd x300.txt): khoá câu sai `${chủ điểm}#${chỉ số}` phụ thuộc thứ tự gộp.
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { DatabaseSync } from 'node:sqlite';
 import { fileURLToPath } from 'node:url';
@@ -18,7 +20,7 @@ import { fileURLToPath } from 'node:url';
 const dir = fileURLToPath(new URL('./exam/', import.meta.url));
 const out = fileURLToPath(new URL('../src/data/exam-part5.json', import.meta.url));
 const vocabOut = fileURLToPath(new URL('../src/data/exam-vocab.json', import.meta.url));
-const TOPICS = new Set(['word-form', 'tenses', 'passive', 'prepositions', 'conjunctions', 'relative', 'pronouns', 'comparison', 'verb-forms', 'agreement', 'quantifiers', 'vocab-in-context']);
+const TOPICS = new Set(['word-form', 'tenses', 'passive', 'prepositions', 'conjunctions', 'relative', 'pronouns', 'comparison', 'verb-forms', 'agreement', 'quantifiers', 'vocab-in-context', 'modals', 'nouns-articles', 'conditionals', 'noun-clauses', 'participles', 'subjunctive']);
 const LETTER = { A: 0, B: 1, C: 2, D: 3 };
 
 const all = [];

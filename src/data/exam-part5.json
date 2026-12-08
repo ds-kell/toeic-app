@@ -6018,5 +6018,4191 @@
   "vi": "Nhà hàng Starlight đã quyết định chấp nhận đề xuất của bà Verma về việc mua chỗ quảng cáo với nửa giá trong sáu tháng đầu.",
   "source": "Bộ đề TOEIC 2026 · Test 3 · câu 130",
   "topicId": "vocab-in-context"
+ },
+ {
+  "q": "Summer interns at Fairview City Hall must ------- all city council meetings.",
+  "options": [
+   "attend",
+   "attending",
+   "to attend",
+   "attends"
+  ],
+  "answer": 0,
+  "explain": "Sau động từ khuyết thiếu \"must\" là V nguyên mẫu → attend.",
+  "vi": "Thực tập sinh mùa hè tại Tòa thị chính Fairview phải dự tất cả các cuộc họp hội đồng thành phố.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 1",
+  "topicId": "modals"
+ },
+ {
+  "q": "A ------- analysis of market trends can lead retailers to profitable results.",
+  "options": [
+   "careful",
+   "care",
+   "carefully",
+   "cared"
+  ],
+  "answer": 0,
+  "explain": "Giữa mạo từ \"A\" và danh từ \"analysis\" cần tính từ → careful.",
+  "vi": "Một bản phân tích kỹ lưỡng về xu hướng thị trường có thể giúp nhà bán lẻ đạt kết quả có lãi.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 2",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Ms. Wendt's -------, Daniel Novianto, will be answering her e-mails while she is on leave.",
+  "options": [
+   "assistant",
+   "assistance",
+   "assisting",
+   "assists"
+  ],
+  "answer": 0,
+  "explain": "Sau sở hữu cách cần danh từ; phía sau là tên người (Daniel Novianto) → danh từ chỉ người assistant (trợ lý), không phải assistance (sự giúp đỡ).",
+  "vi": "Trợ lý của cô Wendt, Daniel Novianto, sẽ trả lời e-mail thay cô trong thời gian cô nghỉ phép.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 3",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Do not keep perishable foods in the cooler beyond ------- expiration date.",
+  "options": [
+   "they",
+   "their",
+   "them",
+   "themselves"
+  ],
+  "answer": 1,
+  "explain": "Trước cụm danh từ \"expiration date\" cần tính từ sở hữu → their.",
+  "vi": "Không giữ thực phẩm dễ hỏng trong ngăn mát quá ngày hết hạn của chúng.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 4",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "Erico Costa's new work of fiction is an ------- tale of mistaken identity.",
+  "options": [
+   "amuse",
+   "amusement",
+   "amusingly",
+   "amusing"
+  ],
+  "answer": 3,
+  "explain": "Giữa \"an\" và danh từ \"tale\" cần tính từ; câu chuyện gây thích thú → amusing.",
+  "vi": "Tác phẩm hư cấu mới của Erico Costa là một câu chuyện thú vị về sự nhầm lẫn danh tính.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 5",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Over 95 percent of Kapp Hardware's clients have responded ------- in online reviews.",
+  "options": [
+   "favorable",
+   "favorably",
+   "favored",
+   "to favor"
+  ],
+  "answer": 1,
+  "explain": "Bổ nghĩa cho động từ \"have responded\" cần trạng từ → favorably.",
+  "vi": "Hơn 95% khách hàng của Kapp Hardware đã phản hồi tích cực trong các bài đánh giá trực tuyến.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 6",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Once Mr. Braun had toured the conference -------, he paid the deposit fee.",
+  "options": [
+   "location",
+   "locate",
+   "locating",
+   "locator"
+  ],
+  "answer": 0,
+  "explain": "Sau \"the conference\" cần danh từ tạo cụm danh từ làm tân ngữ của \"toured\" → location (địa điểm).",
+  "vi": "Sau khi ông Braun đi xem địa điểm hội nghị, ông đã trả tiền đặt cọc.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 7",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Westmont Hospital announced that leading heart ------- Dr. Emily Chow will be joining the staff next month.",
+  "options": [
+   "special",
+   "specialize",
+   "specialist",
+   "specialized"
+  ],
+  "answer": 2,
+  "explain": "Cụm danh từ chỉ người đứng trước tên \"Dr. Emily Chow\" → specialist (chuyên gia); heart specialist = bác sĩ chuyên khoa tim.",
+  "vi": "Bệnh viện Westmont thông báo bác sĩ chuyên khoa tim hàng đầu Emily Chow sẽ gia nhập đội ngũ vào tháng tới.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 8",
+  "topicId": "word-form"
+ },
+ {
+  "q": "United Carpet West received ------- higher customer satisfaction ratings than its competitors did.",
+  "options": [
+   "signify",
+   "significance",
+   "signifying",
+   "significantly"
+  ],
+  "answer": 3,
+  "explain": "Bổ nghĩa cho tính từ so sánh \"higher\" cần trạng từ → significantly.",
+  "vi": "United Carpet West nhận được điểm hài lòng của khách hàng cao hơn đáng kể so với đối thủ.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 9",
+  "topicId": "word-form"
+ },
+ {
+  "q": "On-site training programs are associated with ------- employee motivation.",
+  "options": [
+   "to increase",
+   "increases",
+   "increased",
+   "increase"
+  ],
+  "answer": 2,
+  "explain": "Sau giới từ \"with\", đứng trước cụm danh từ \"employee motivation\" cần tính từ; động lực \"được tăng lên\" → increased.",
+  "vi": "Các chương trình đào tạo tại chỗ gắn liền với việc tăng động lực của nhân viên.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 10",
+  "topicId": "participles"
+ },
+ {
+  "q": "Fifty percent of the total landscaping cost is required now, and the ------- is due upon completion of the project.",
+  "options": [
+   "remains",
+   "remain",
+   "remained",
+   "remainder"
+  ],
+  "answer": 3,
+  "explain": "Sau \"the\" và làm chủ ngữ cho \"is due\" cần danh từ → remainder (phần còn lại).",
+  "vi": "Cần trả trước 50% tổng chi phí làm cảnh quan, phần còn lại thanh toán khi hoàn thành dự án.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 11",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Maria Pennfield's Star Signs Company ------- two decades ago.",
+  "options": [
+   "has established",
+   "establishes",
+   "was established",
+   "establishing"
+  ],
+  "answer": 2,
+  "explain": "Công ty \"được thành lập\", không có tân ngữ phía sau → bị động; \"two decades ago\" → quá khứ đơn: was established.",
+  "vi": "Công ty Star Signs của Maria Pennfield được thành lập cách đây hai thập kỷ.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 12",
+  "topicId": "passive"
+ },
+ {
+  "q": "Until the office heating system -------, employees are permitted to work from home.",
+  "options": [
+   "will be fixed",
+   "is being fixed",
+   "has been fixed",
+   "had been fixed"
+  ],
+  "answer": 2,
+  "explain": "Mệnh đề thời gian (until) không dùng will; hệ thống \"được sửa\" xong → bị động hiện tại hoàn thành has been fixed.",
+  "vi": "Cho đến khi hệ thống sưởi của văn phòng được sửa xong, nhân viên được phép làm việc tại nhà.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 13",
+  "topicId": "tenses"
+ },
+ {
+  "q": "Mougey Fine Gifts is known for its large range of ------- goods.",
+  "options": [
+   "regional",
+   "regionally",
+   "region",
+   "regions"
+  ],
+  "answer": 0,
+  "explain": "Trước danh từ \"goods\" cần tính từ → regional (đặc sản vùng miền).",
+  "vi": "Mougey Fine Gifts nổi tiếng với nhiều loại đặc sản vùng miền.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 14",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Since we had a recent rate change, expect ------- next electricity bill to be slightly lower.",
+  "options": [
+   "you",
+   "yours",
+   "yourself",
+   "your"
+  ],
+  "answer": 3,
+  "explain": "Trước cụm danh từ \"next electricity bill\" cần tính từ sở hữu → your.",
+  "vi": "Vì chúng tôi vừa thay đổi biểu giá, hóa đơn tiền điện kỳ tới của bạn sẽ thấp hơn một chút.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 15",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "Mr. Kim would like ------- a meeting about the Jasper account as soon as possible.",
+  "options": [
+   "to arrange",
+   "arranging",
+   "having arranged",
+   "arrangement"
+  ],
+  "answer": 0,
+  "explain": "would like + to V → to arrange.",
+  "vi": "Ông Kim muốn sắp xếp một cuộc họp về khách hàng Jasper càng sớm càng tốt.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 16",
+  "topicId": "verb-forms"
+ },
+ {
+  "q": "Because of transportation ------- due to winter weather, some conference participants may arrive late.",
+  "options": [
+   "are delayed",
+   "to delay",
+   "delays",
+   "had delayed"
+  ],
+  "answer": 2,
+  "explain": "Sau giới từ \"Because of\" cần cụm danh từ → transportation delays (sự chậm trễ giao thông).",
+  "vi": "Do giao thông bị chậm trễ vì thời tiết mùa đông, một số người dự hội nghị có thể đến muộn.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 17",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The information on the Web site of Croyell Decorators is ------- organized.",
+  "options": [
+   "clear",
+   "clearing",
+   "clearest",
+   "clearly"
+  ],
+  "answer": 3,
+  "explain": "Giữa \"is\" và phân từ \"organized\" cần trạng từ → clearly.",
+  "vi": "Thông tin trên trang web của Croyell Decorators được sắp xếp rõ ràng.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 18",
+  "topicId": "word-form"
+ },
+ {
+  "q": "After ------- the neighborhood, Mr. Park decided not to move his cafe to Thomasville.",
+  "options": [
+   "evaluation",
+   "evaluate",
+   "evaluating",
+   "evaluated"
+  ],
+  "answer": 2,
+  "explain": "Sau giới từ \"After\" và có tân ngữ \"the neighborhood\" → V-ing: evaluating.",
+  "vi": "Sau khi đánh giá khu vực, ông Park quyết định không chuyển quán cà phê đến Thomasville.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 19",
+  "topicId": "verb-forms"
+ },
+ {
+  "q": "Improving efficiency at Perwon Manufacturing requires a ------- revision of existing processes.",
+  "options": [
+   "create",
+   "creativity",
+   "creation",
+   "creative"
+  ],
+  "answer": 3,
+  "explain": "Giữa \"a\" và danh từ \"revision\" cần tính từ → creative.",
+  "vi": "Nâng cao hiệu quả tại Perwon Manufacturing đòi hỏi sửa đổi sáng tạo các quy trình hiện có.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 20",
+  "topicId": "word-form"
+ },
+ {
+  "q": "To receive -------, please be sure the appropriate box is checked on the magazine order form.",
+  "options": [
+   "renew",
+   "renewed",
+   "renewals",
+   "to renew"
+  ],
+  "answer": 2,
+  "explain": "Tân ngữ của \"receive\" cần danh từ → renewals (việc gia hạn).",
+  "vi": "Để được gia hạn, vui lòng đánh dấu vào ô phù hợp trên mẫu đặt mua tạp chí.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 21",
+  "topicId": "word-form"
+ },
+ {
+  "q": "When ------- applied, Tilda's Restorative Cream reduces the appearance of fine lines and wrinkles.",
+  "options": [
+   "consistent",
+   "consist",
+   "consistently",
+   "consisting"
+  ],
+  "answer": 2,
+  "explain": "Mệnh đề rút gọn \"When (it is) applied\"; bổ nghĩa cho phân từ \"applied\" cần trạng từ → consistently.",
+  "vi": "Khi được thoa đều đặn, kem phục hồi Tilda giúp giảm nếp nhăn và vết chân chim.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 22",
+  "topicId": "participles"
+ },
+ {
+  "q": "Ms. Tsai will ------- the installation of the new workstations with the vendor.",
+  "options": [
+   "coordinated",
+   "to coordinate",
+   "coordination",
+   "be coordinating"
+  ],
+  "answer": 3,
+  "explain": "Sau \"will\" cần động từ nguyên mẫu; có tân ngữ → chủ động tương lai tiếp diễn will be coordinating.",
+  "vi": "Cô Tsai sẽ phối hợp với nhà cung cấp việc lắp đặt các bàn làm việc mới.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 23",
+  "topicId": "tenses"
+ },
+ {
+  "q": "The Rustic Diner's chef does allow patrons to make menu -------.",
+  "options": [
+   "substituted",
+   "substituting",
+   "substitutions",
+   "substitute"
+  ],
+  "answer": 2,
+  "explain": "Tân ngữ của \"make\" cần danh từ; \"menu substitutions\" = đổi món trong thực đơn → substitutions.",
+  "vi": "Đầu bếp của Rustic Diner có cho phép thực khách đổi món trong thực đơn.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 24",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Ms. Budrow was promoted after ------- group recorded the highest revenue growth for the year.",
+  "options": [
+   "her",
+   "hers",
+   "herself",
+   "she"
+  ],
+  "answer": 0,
+  "explain": "Trước danh từ \"group\" cần tính từ sở hữu → her.",
+  "vi": "Cô Budrow được thăng chức sau khi nhóm của cô đạt mức tăng doanh thu cao nhất năm.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 25",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "Glass containers must be ------- secured during transport.",
+  "options": [
+   "safely",
+   "safe",
+   "safety",
+   "safer"
+  ],
+  "answer": 0,
+  "explain": "Giữa \"be\" và phân từ \"secured\" cần trạng từ → safely.",
+  "vi": "Hộp đựng bằng thủy tinh phải được cố định an toàn trong quá trình vận chuyển.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 26",
+  "topicId": "word-form"
+ },
+ {
+  "q": "This month's ------- figures have increased five percent over the last month.",
+  "options": [
+   "selling",
+   "sold",
+   "to sell",
+   "sales"
+  ],
+  "answer": 3,
+  "explain": "Danh từ ghép cố định: sales figures (số liệu doanh số).",
+  "vi": "Số liệu doanh số tháng này đã tăng 5% so với tháng trước.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 27",
+  "topicId": "nouns-articles"
+ },
+ {
+  "q": "The department's most ------- production unit will receive a bonus at the end of the quarter.",
+  "options": [
+   "effective",
+   "effect",
+   "effectively",
+   "effecting"
+  ],
+  "answer": 0,
+  "explain": "So sánh nhất \"most + tính từ\" đứng trước danh từ \"production unit\" → effective.",
+  "vi": "Bộ phận sản xuất hiệu quả nhất của phòng sẽ được thưởng vào cuối quý.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 28",
+  "topicId": "comparison"
+ },
+ {
+  "q": "You must close the application before ------- the installation of the software update.",
+  "options": [
+   "to begin",
+   "beginning",
+   "must begin",
+   "begins"
+  ],
+  "answer": 1,
+  "explain": "Sau giới từ \"before\", có tân ngữ phía sau → V-ing: beginning.",
+  "vi": "Bạn phải đóng ứng dụng trước khi bắt đầu cài đặt bản cập nhật phần mềm.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 29",
+  "topicId": "verb-forms"
+ },
+ {
+  "q": "Eastington University just announced the ------- of all foods containing artificial preservatives from its cafeteria menu.",
+  "options": [
+   "eliminate",
+   "eliminated",
+   "elimination",
+   "eliminates"
+  ],
+  "answer": 2,
+  "explain": "Giữa \"the\" và \"of\" cần danh từ → elimination (việc loại bỏ).",
+  "vi": "Đại học Eastington vừa thông báo loại bỏ mọi thực phẩm chứa chất bảo quản nhân tạo khỏi thực đơn căng tin.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 30",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Some commuters were late because of the weather, but the road closures affected an even ------- number.",
+  "options": [
+   "great",
+   "greater",
+   "greatest",
+   "greatly"
+  ],
+  "answer": 1,
+  "explain": "\"even\" + so sánh hơn (nhấn mạnh) → greater.",
+  "vi": "Một số người đi làm bị muộn vì thời tiết, nhưng việc đóng đường còn ảnh hưởng đến nhiều người hơn nữa.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 31",
+  "topicId": "comparison"
+ },
+ {
+  "q": "Amand Corp.'s flexible work policy is ------- beneficial to the company because employee turnover is minimal.",
+  "options": [
+   "financially",
+   "finances",
+   "financial",
+   "to finance"
+  ],
+  "answer": 0,
+  "explain": "Bổ nghĩa cho tính từ \"beneficial\" cần trạng từ → financially.",
+  "vi": "Chính sách làm việc linh hoạt của Amand Corp. có lợi về mặt tài chính cho công ty vì tỷ lệ nghỉ việc rất thấp.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 32",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Ragini Kumari has published a book about the history of agricultural ------- in the region.",
+  "options": [
+   "practical",
+   "practices",
+   "practiced",
+   "is practicing"
+  ],
+  "answer": 1,
+  "explain": "Sau tính từ \"agricultural\" và giới từ \"of\" cần danh từ → practices (tập quán canh tác).",
+  "vi": "Ragini Kumari đã xuất bản một cuốn sách về lịch sử tập quán canh tác nông nghiệp trong vùng.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 33",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The release of the earnings report will ------- until the latest company figures are ready.",
+  "options": [
+   "delay",
+   "have delayed",
+   "be delayed",
+   "be delaying"
+  ],
+  "answer": 2,
+  "explain": "Việc công bố \"bị hoãn\", không có tân ngữ → bị động: will be delayed.",
+  "vi": "Việc công bố báo cáo thu nhập sẽ bị hoãn cho đến khi có số liệu mới nhất của công ty.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 34",
+  "topicId": "passive"
+ },
+ {
+  "q": "Vantage Automotive Design has recently ------- with the Pallax Company.",
+  "options": [
+   "merge",
+   "merger",
+   "merged",
+   "merging"
+  ],
+  "answer": 2,
+  "explain": "has + recently + V3 (hiện tại hoàn thành) → merged.",
+  "vi": "Vantage Automotive Design vừa sáp nhập với công ty Pallax.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 35",
+  "topicId": "tenses"
+ },
+ {
+  "q": "Use an alternative shipping firm if Greer Freight is unable to expedite delivery of ------- order.",
+  "options": [
+   "you",
+   "your",
+   "yours",
+   "yourselves"
+  ],
+  "answer": 1,
+  "explain": "Trước danh từ \"order\" cần tính từ sở hữu → your.",
+  "vi": "Hãy dùng hãng vận chuyển khác nếu Greer Freight không thể giao nhanh đơn hàng của bạn.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 36",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "Ms. Patel is coming to Delhi today to visit possible ------- for her company's new warehouse.",
+  "options": [
+   "locating",
+   "locations",
+   "located",
+   "locate"
+  ],
+  "answer": 1,
+  "explain": "Sau tính từ \"possible\", làm tân ngữ của \"visit\" cần danh từ → locations.",
+  "vi": "Hôm nay cô Patel đến Delhi để xem các địa điểm có thể đặt nhà kho mới của công ty.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 37",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The test group found the illustrations in the appliance user's guide to be highly -------.",
+  "options": [
+   "inform",
+   "information",
+   "informatively",
+   "informative"
+  ],
+  "answer": 3,
+  "explain": "find + O + to be + tính từ; sau \"highly\" cần tính từ → informative (nhiều thông tin hữu ích).",
+  "vi": "Nhóm thử nghiệm thấy hình minh họa trong sách hướng dẫn thiết bị rất hữu ích.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 38",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Costpa Analytics Ltd. has made successful ------- in two emerging data companies.",
+  "options": [
+   "investments",
+   "invested",
+   "invest",
+   "investor"
+  ],
+  "answer": 0,
+  "explain": "Sau tính từ \"successful\" cần danh từ; make investments in = đầu tư vào → investments.",
+  "vi": "Costpa Analytics Ltd. đã đầu tư thành công vào hai công ty dữ liệu mới nổi.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 39",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Vallentrade manages clients' accounts more ------- than most other brokerage firms.",
+  "options": [
+   "conserves",
+   "conservative",
+   "conservatively",
+   "conserving"
+  ],
+  "answer": 2,
+  "explain": "Bổ nghĩa cho động từ \"manages\" (so sánh hơn more … than) cần trạng từ → conservatively.",
+  "vi": "Vallentrade quản lý tài khoản khách hàng thận trọng hơn hầu hết các công ty môi giới khác.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 40",
+  "topicId": "comparison"
+ },
+ {
+  "q": "Of the people who have publicly introduced ------- at the Carpentry Club meetings, about half are commercial contractors.",
+  "options": [
+   "their",
+   "their own",
+   "they",
+   "themselves"
+  ],
+  "answer": 3,
+  "explain": "Chủ ngữ (who = the people) và tân ngữ là một → đại từ phản thân themselves.",
+  "vi": "Trong số những người đã tự giới thiệu tại các buổi họp Câu lạc bộ Mộc, khoảng một nửa là nhà thầu thương mại.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 41",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "On Thursday, the technician will be on Stratus Road ------- two gas stoves.",
+  "options": [
+   "serviced",
+   "service",
+   "to service",
+   "is servicing"
+  ],
+  "answer": 2,
+  "explain": "Câu đã có động từ chính \"will be\"; chỉ mục đích → to V: to service (để bảo dưỡng).",
+  "vi": "Thứ Năm, kỹ thuật viên sẽ đến đường Stratus để bảo dưỡng hai bếp ga.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 42",
+  "topicId": "verb-forms"
+ },
+ {
+  "q": "The spreadsheet ------- data on retail sales during the fourth quarter is attached.",
+  "options": [
+   "contains",
+   "contained",
+   "containing",
+   "containable"
+  ],
+  "answer": 2,
+  "explain": "Động từ chính là \"is attached\"; rút gọn mệnh đề quan hệ chủ động (which contains) → containing.",
+  "vi": "Bảng tính chứa dữ liệu doanh số bán lẻ quý bốn được đính kèm.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 43",
+  "topicId": "participles"
+ },
+ {
+  "q": "Employee ------- at Meamile Ventures include share options and scheduled raises.",
+  "options": [
+   "beneficial",
+   "beneficially",
+   "benefits",
+   "benefited"
+  ],
+  "answer": 2,
+  "explain": "Làm chủ ngữ cho \"include\" cần danh từ số nhiều → benefits (phúc lợi).",
+  "vi": "Phúc lợi nhân viên tại Meamile Ventures gồm quyền chọn cổ phiếu và tăng lương định kỳ.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 44",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Compliance Department officers regularly monitor changes in the ------- framework.",
+  "options": [
+   "regulate",
+   "regulates",
+   "regulator",
+   "regulatory"
+  ],
+  "answer": 3,
+  "explain": "Giữa \"the\" và danh từ \"framework\" cần tính từ → regulatory (thuộc quy định).",
+  "vi": "Cán bộ Phòng Tuân thủ thường xuyên theo dõi những thay đổi trong khung pháp lý.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 45",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Hillsdale Fabrics' ------- collection of leathers was imported from Italy.",
+  "options": [
+   "diversity",
+   "diversely",
+   "diversify",
+   "diverse"
+  ],
+  "answer": 3,
+  "explain": "Sau sở hữu cách, trước danh từ \"collection\" cần tính từ → diverse (đa dạng).",
+  "vi": "Bộ sưu tập da đa dạng của Hillsdale Fabrics được nhập khẩu từ Ý.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 46",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Ardentine Realty is ------- seeking new rental properties for its portfolio.",
+  "options": [
+   "actively",
+   "activate",
+   "activity",
+   "active"
+  ],
+  "answer": 0,
+  "explain": "Giữa \"is\" và V-ing \"seeking\" cần trạng từ → actively.",
+  "vi": "Ardentine Realty đang tích cực tìm kiếm bất động sản cho thuê mới cho danh mục của mình.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 47",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The Ambury Prize recognizes research that is notable for its ------- and innovation.",
+  "options": [
+   "creative",
+   "creatively",
+   "creativity",
+   "creates"
+  ],
+  "answer": 2,
+  "explain": "Sau \"its\", song song với danh từ \"innovation\" cần danh từ → creativity.",
+  "vi": "Giải Ambury vinh danh những nghiên cứu nổi bật về tính sáng tạo và đổi mới.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 48",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Questwiz, the library's newest database, ------- a wide range of resource materials.",
+  "options": [
+   "to contain",
+   "contains",
+   "container",
+   "containing"
+  ],
+  "answer": 1,
+  "explain": "Câu thiếu động từ chính; chủ ngữ \"Questwiz\" số ít → contains.",
+  "vi": "Questwiz, cơ sở dữ liệu mới nhất của thư viện, chứa rất nhiều tài liệu tham khảo.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 49",
+  "topicId": "agreement"
+ },
+ {
+  "q": "The First Street Hotel has almost always been fully booked since it ------- last year.",
+  "options": [
+   "had renovated",
+   "renovated",
+   "was renovating",
+   "was renovated"
+  ],
+  "answer": 3,
+  "explain": "Khách sạn \"được cải tạo\", không có tân ngữ → bị động; \"last year\" → was renovated.",
+  "vi": "Khách sạn First Street hầu như luôn kín phòng kể từ khi được cải tạo năm ngoái.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 50",
+  "topicId": "passive"
+ },
+ {
+  "q": "Maxwell Copies prints brochures on thick, glossy paper that was ------- selected for its quality and durability.",
+  "options": [
+   "caring",
+   "careful",
+   "carefully",
+   "cares"
+  ],
+  "answer": 2,
+  "explain": "Giữa \"was\" và phân từ \"selected\" cần trạng từ → carefully.",
+  "vi": "Maxwell Copies in tờ rơi trên giấy dày, bóng, được chọn lựa cẩn thận vì chất lượng và độ bền.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 51",
+  "topicId": "word-form"
+ },
+ {
+  "q": "At the Morrighan Hotel, addressing customer feedback is of ------- importance.",
+  "options": [
+   "critique",
+   "critic",
+   "critically",
+   "critical"
+  ],
+  "answer": 3,
+  "explain": "Trước danh từ \"importance\" cần tính từ; of critical importance = cực kỳ quan trọng.",
+  "vi": "Tại khách sạn Morrighan, xử lý phản hồi của khách hàng là việc cực kỳ quan trọng.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 52",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Trelmoni Corporation has just released its ------- of the global stock market.",
+  "options": [
+   "analysis",
+   "analytical",
+   "analyze",
+   "analyzed"
+  ],
+  "answer": 0,
+  "explain": "Sau \"its\", trước \"of\" cần danh từ → analysis.",
+  "vi": "Tập đoàn Trelmoni vừa công bố bản phân tích về thị trường chứng khoán toàn cầu.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 53",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Liu's Foods is pleased to reveal the ------- product in its famous soup line: pumpkin soup.",
+  "options": [
+   "popularity of",
+   "as popular as",
+   "most popular",
+   "popular than"
+  ],
+  "answer": 2,
+  "explain": "\"the … product in its soup line\" → so sánh nhất: the most popular.",
+  "vi": "Liu's Foods vui mừng giới thiệu sản phẩm được ưa chuộng nhất trong dòng súp nổi tiếng: súp bí đỏ.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 54",
+  "topicId": "comparison"
+ },
+ {
+  "q": "Two associates in the accounting department are being ------- for promotions.",
+  "options": [
+   "consider",
+   "considerable",
+   "considered",
+   "consideration"
+  ],
+  "answer": 2,
+  "explain": "Bị động tiếp diễn: are being + V3 → considered (được xem xét).",
+  "vi": "Hai nhân viên phòng kế toán đang được xem xét thăng chức.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 55",
+  "topicId": "passive"
+ },
+ {
+  "q": "Crane operators must check that all moving parts of the machine are fastened ------- before use.",
+  "options": [
+   "security",
+   "securely",
+   "secures",
+   "securing"
+  ],
+  "answer": 1,
+  "explain": "Bổ nghĩa cho phân từ \"fastened\" cần trạng từ → securely (chắc chắn).",
+  "vi": "Người vận hành cần cẩu phải kiểm tra mọi bộ phận chuyển động của máy đã được gắn chắc chắn trước khi dùng.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 56",
+  "topicId": "word-form"
+ },
+ {
+  "q": "By testing the ------- of the vehicle in desert terrain, the designers proved that it works perfectly in harsh conditions.",
+  "options": [
+   "enduring",
+   "endurance",
+   "endures",
+   "endure"
+  ],
+  "answer": 1,
+  "explain": "Giữa \"the\" và \"of\" cần danh từ → endurance (độ bền).",
+  "vi": "Bằng cách thử độ bền của xe trên địa hình sa mạc, các nhà thiết kế chứng minh xe chạy hoàn hảo trong điều kiện khắc nghiệt.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 57",
+  "topicId": "word-form"
+ },
+ {
+  "q": "------- Human Resources if you have questions about taking time off from work.",
+  "options": [
+   "Contacting",
+   "Contacted",
+   "Contacts",
+   "Contact"
+  ],
+  "answer": 3,
+  "explain": "Câu mệnh lệnh bắt đầu bằng V nguyên mẫu → Contact.",
+  "vi": "Hãy liên hệ phòng Nhân sự nếu bạn có thắc mắc về việc nghỉ phép.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 58",
+  "topicId": "verb-forms"
+ },
+ {
+  "q": "Online visitors report that our company's Web site is somewhat -------.",
+  "options": [
+   "confuse",
+   "confuses",
+   "confusing",
+   "confusion"
+  ],
+  "answer": 2,
+  "explain": "Sau \"is somewhat\" cần tính từ; trang web \"gây khó hiểu\" → confusing.",
+  "vi": "Khách truy cập phản ánh rằng trang web của công ty chúng ta hơi khó hiểu.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 59",
+  "topicId": "participles"
+ },
+ {
+  "q": "Shaloub Hospital wants to hire several more ------- qualified laboratory workers.",
+  "options": [
+   "higher",
+   "highest",
+   "high",
+   "highly"
+  ],
+  "answer": 3,
+  "explain": "Bổ nghĩa cho tính từ \"qualified\" cần trạng từ → highly qualified (trình độ cao).",
+  "vi": "Bệnh viện Shaloub muốn tuyển thêm vài nhân viên xét nghiệm có trình độ cao.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 60",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Following a brief ------- with the chief technician, Mr. Moore agreed to update the operations manual.",
+  "options": [
+   "converses",
+   "conversation",
+   "conversational",
+   "conversationally"
+  ],
+  "answer": 1,
+  "explain": "Sau \"a brief\" cần danh từ → conversation.",
+  "vi": "Sau cuộc trao đổi ngắn với kỹ thuật viên trưởng, ông Moore đồng ý cập nhật sổ tay vận hành.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 61",
+  "topicId": "word-form"
+ },
+ {
+  "q": "We cannot ------- the filming of our documentary, Morning after Night, without sufficient funding.",
+  "options": [
+   "completely",
+   "completion",
+   "complete",
+   "completing"
+  ],
+  "answer": 2,
+  "explain": "Sau \"cannot\" cần V nguyên mẫu → complete.",
+  "vi": "Chúng tôi không thể hoàn thành việc quay phim tài liệu Morning after Night nếu không đủ kinh phí.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 62",
+  "topicId": "modals"
+ },
+ {
+  "q": "Zhang Cleaning takes great care to ensure that all its employees follow specific cleaning -------.",
+  "options": [
+   "proceeds",
+   "procedures",
+   "procedural",
+   "proceeding"
+  ],
+  "answer": 1,
+  "explain": "Tân ngữ của \"follow\" cần danh từ → cleaning procedures (quy trình vệ sinh).",
+  "vi": "Zhang Cleaning rất chú trọng bảo đảm mọi nhân viên tuân theo quy trình vệ sinh cụ thể.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 63",
+  "topicId": "word-form"
+ },
+ {
+  "q": "It is ------- to bring sturdy boots to wear on the hike.",
+  "options": [
+   "advise",
+   "advisor",
+   "advisable",
+   "advises"
+  ],
+  "answer": 2,
+  "explain": "It is + tính từ + to V → advisable (nên).",
+  "vi": "Nên mang giày bốt chắc chắn để đi bộ đường dài.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 64",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Before investing, Mr. Hwang will wait for greater ------- that Briomer Tech is fully committed to the project.",
+  "options": [
+   "assure",
+   "assured",
+   "assuredly",
+   "assurance"
+  ],
+  "answer": 3,
+  "explain": "Sau tính từ \"greater\" cần danh từ → assurance (sự bảo đảm).",
+  "vi": "Trước khi đầu tư, ông Hwang sẽ chờ sự bảo đảm rõ ràng hơn rằng Briomer Tech cam kết hoàn toàn với dự án.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 65",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Although many factors contribute to a successful business, Mr. Lee thinks that keeping customers satisfied is the -------.",
+  "options": [
+   "essential",
+   "most essential",
+   "essentially",
+   "more essentially"
+  ],
+  "answer": 1,
+  "explain": "\"the\" + so sánh nhất (trong nhiều yếu tố) → the most essential.",
+  "vi": "Dù nhiều yếu tố góp phần làm nên doanh nghiệp thành công, ông Lee cho rằng làm khách hàng hài lòng là quan trọng nhất.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 66",
+  "topicId": "comparison"
+ },
+ {
+  "q": "Adopting advanced billing software would improve Narrin Group's fiscal-management process -------.",
+  "options": [
+   "substantial",
+   "substantially",
+   "more substantial",
+   "substances"
+  ],
+  "answer": 1,
+  "explain": "Câu đã đủ thành phần, bổ nghĩa cho động từ \"improve\" cần trạng từ → substantially.",
+  "vi": "Áp dụng phần mềm thanh toán tiên tiến sẽ cải thiện đáng kể quy trình quản lý tài chính của Tập đoàn Narrin.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 67",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Chef Daniels impresses customers with ------- sophisticated entrees.",
+  "options": [
+   "his",
+   "him",
+   "himself",
+   "he"
+  ],
+  "answer": 0,
+  "explain": "Trước cụm danh từ \"sophisticated entrees\" cần tính từ sở hữu → his.",
+  "vi": "Đầu bếp Daniels gây ấn tượng với thực khách bằng những món chính cầu kỳ của mình.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 68",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "Oil production ------- 5 percent from January to February.",
+  "options": [
+   "drop",
+   "to drop",
+   "dropping",
+   "dropped"
+  ],
+  "answer": 3,
+  "explain": "Câu thiếu động từ chính (loại to drop, dropping); chủ ngữ số ít nên không dùng drop → dropped.",
+  "vi": "Sản lượng dầu giảm 5% từ tháng Một đến tháng Hai.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 69",
+  "topicId": "tenses"
+ },
+ {
+  "q": "When processing a medical leave request, the attending physician must fill out a form -------.",
+  "options": [
+   "completes",
+   "completed",
+   "completely",
+   "completeness"
+  ],
+  "answer": 2,
+  "explain": "Câu đã đủ thành phần; bổ nghĩa cho \"fill out\" cần trạng từ → completely.",
+  "vi": "Khi xử lý đơn xin nghỉ ốm, bác sĩ điều trị phải điền đầy đủ một mẫu đơn.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 70",
+  "topicId": "word-form"
+ },
+ {
+  "q": "All flights were delayed three hours because of a heavy blanket of -------.",
+  "options": [
+   "fog",
+   "fogger",
+   "foggy",
+   "fogged"
+  ],
+  "answer": 0,
+  "explain": "Sau giới từ \"of\" cần danh từ → fog (sương mù).",
+  "vi": "Mọi chuyến bay bị hoãn ba tiếng vì sương mù dày đặc.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 71",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The recently ------- mayor said she plans to address the town's traffic problems soon.",
+  "options": [
+   "electing",
+   "election",
+   "elected",
+   "elects"
+  ],
+  "answer": 2,
+  "explain": "Giữa \"The recently\" và danh từ \"mayor\" cần tính từ; thị trưởng \"được bầu\" → elected.",
+  "vi": "Nữ thị trưởng mới đắc cử cho biết bà sẽ sớm giải quyết vấn đề giao thông của thị trấn.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 72",
+  "topicId": "participles"
+ },
+ {
+  "q": "Mr. Kim's research reveals that types of hay differ ------- in their nutritional content.",
+  "options": [
+   "significant",
+   "signify",
+   "significance",
+   "significantly"
+  ],
+  "answer": 3,
+  "explain": "Bổ nghĩa cho động từ \"differ\" cần trạng từ → significantly.",
+  "vi": "Nghiên cứu của ông Kim cho thấy các loại cỏ khô khác nhau đáng kể về hàm lượng dinh dưỡng.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 73",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The latest polling shows increased public ------- for the stadium renovation project.",
+  "options": [
+   "approve",
+   "approval",
+   "approving",
+   "approvingly"
+  ],
+  "answer": 1,
+  "explain": "Sau tính từ \"increased public\" cần danh từ → approval (sự ủng hộ).",
+  "vi": "Cuộc thăm dò mới nhất cho thấy công chúng ngày càng ủng hộ dự án cải tạo sân vận động.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 74",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The Aznet Foundation is offering three $5,000 grants to entrepreneurs with the most ------- business ideas.",
+  "options": [
+   "imagine",
+   "imagining",
+   "imaginative",
+   "imagination"
+  ],
+  "answer": 2,
+  "explain": "\"the most\" + tính từ trước danh từ \"business ideas\" → imaginative (giàu sáng tạo).",
+  "vi": "Quỹ Aznet trao ba khoản tài trợ 5.000 đô la cho những doanh nhân có ý tưởng kinh doanh sáng tạo nhất.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 75",
+  "topicId": "word-form"
+ },
+ {
+  "q": "One distinctive aspect of the painter Chapin Kurek's portrait style is her almost comic ------- of facial features.",
+  "options": [
+   "exaggerate",
+   "exaggerated",
+   "exaggeratedly",
+   "exaggeration"
+  ],
+  "answer": 3,
+  "explain": "Sau \"her almost comic\" (tính từ) và trước \"of\" cần danh từ → exaggeration (sự cường điệu).",
+  "vi": "Một nét đặc trưng trong phong cách chân dung của họa sĩ Chapin Kurek là cách cường điệu gần như hài hước các nét mặt.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 76",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Ramirez Instruments ------- high-quality acoustic guitars for over a century.",
+  "options": [
+   "to be designed",
+   "has been designing",
+   "was designed",
+   "is designing"
+  ],
+  "answer": 1,
+  "explain": "\"for over a century\" → hiện tại hoàn thành (tiếp diễn); có tân ngữ → chủ động has been designing.",
+  "vi": "Ramirez Instruments đã thiết kế đàn guitar thùng chất lượng cao hơn một thế kỷ nay.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 77",
+  "topicId": "tenses"
+ },
+ {
+  "q": "Please direct all questions about ------- recent order to the customer care center.",
+  "options": [
+   "yours",
+   "your",
+   "yourself",
+   "you"
+  ],
+  "answer": 1,
+  "explain": "Trước cụm danh từ \"recent order\" cần tính từ sở hữu → your.",
+  "vi": "Vui lòng gửi mọi câu hỏi về đơn hàng gần đây của bạn đến trung tâm chăm sóc khách hàng.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 78",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "For a ------- time, Marco Bank is offering first-time customers a $100 bonus when they open an account.",
+  "options": [
+   "limits",
+   "limiting",
+   "limit",
+   "limited"
+  ],
+  "answer": 3,
+  "explain": "Cụm cố định \"for a limited time\" (trong thời gian có hạn).",
+  "vi": "Trong thời gian có hạn, ngân hàng Marco tặng 100 đô la cho khách hàng mới mở tài khoản.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 79",
+  "topicId": "participles"
+ },
+ {
+  "q": "Sharik Pharmaceuticals will host a company picnic for ------- employees at Hain Park.",
+  "options": [
+   "them",
+   "its",
+   "itself",
+   "themselves"
+  ],
+  "answer": 1,
+  "explain": "Trước danh từ \"employees\" cần tính từ sở hữu; công ty là số ít → its.",
+  "vi": "Dược phẩm Sharik sẽ tổ chức buổi dã ngoại cho nhân viên tại công viên Hain.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 80",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "Ikeda Real Estate Group now ------- text messages to update clients about properties of interest.",
+  "options": [
+   "uses",
+   "users",
+   "useful",
+   "using"
+  ],
+  "answer": 0,
+  "explain": "Câu thiếu động từ chính; chủ ngữ số ít → uses.",
+  "vi": "Tập đoàn bất động sản Ikeda hiện dùng tin nhắn để cập nhật cho khách về các bất động sản họ quan tâm.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 81",
+  "topicId": "agreement"
+ },
+ {
+  "q": "Our office offers ------- hours to provide our customers with additional flexibility.",
+  "options": [
+   "extending",
+   "extends",
+   "extend",
+   "extended"
+  ],
+  "answer": 3,
+  "explain": "Trước danh từ \"hours\" cần tính từ; giờ \"được kéo dài\" → extended hours.",
+  "vi": "Văn phòng chúng tôi mở cửa thêm giờ để khách hàng linh hoạt hơn.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 82",
+  "topicId": "participles"
+ },
+ {
+  "q": "Corracar Ltd. is ------- looking for new ways to expand its transportation network.",
+  "options": [
+   "continued",
+   "continuation",
+   "continual",
+   "continually"
+  ],
+  "answer": 3,
+  "explain": "Giữa \"is\" và V-ing \"looking\" cần trạng từ → continually.",
+  "vi": "Corracar Ltd. liên tục tìm cách mới để mở rộng mạng lưới vận tải.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 83",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The merchandise at Logan's Clothing requires ------- at the beginning of each season.",
+  "options": [
+   "reorganize",
+   "reorganization",
+   "reorganizes",
+   "reorganized"
+  ],
+  "answer": 1,
+  "explain": "Tân ngữ của \"requires\" cần danh từ → reorganization.",
+  "vi": "Hàng hóa tại Logan's Clothing cần được sắp xếp lại vào đầu mỗi mùa.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 84",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Mr. Lau looks forward to meeting the ------- students at the Career Day event.",
+  "options": [
+   "ambitious",
+   "ambition",
+   "ambitiously",
+   "ambitions"
+  ],
+  "answer": 0,
+  "explain": "Giữa \"the\" và danh từ \"students\" cần tính từ → ambitious (đầy hoài bão).",
+  "vi": "Ông Lau mong được gặp những sinh viên đầy hoài bão tại Ngày hội Nghề nghiệp.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 85",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Please ------- daily spending records, since online balance statements may not reflect recent account activity.",
+  "options": [
+   "kept",
+   "keep",
+   "keeps",
+   "keeping"
+  ],
+  "answer": 1,
+  "explain": "Sau \"Please\" là câu mệnh lệnh → V nguyên mẫu keep.",
+  "vi": "Vui lòng ghi chép chi tiêu hằng ngày, vì sao kê số dư trực tuyến có thể chưa phản ánh giao dịch gần đây.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 86",
+  "topicId": "verb-forms"
+ },
+ {
+  "q": "The National Health Agency's latest report ------- that recently adopted health-care regulations have been successful.",
+  "options": [
+   "concludes",
+   "concluding",
+   "conclusion",
+   "to conclude"
+  ],
+  "answer": 0,
+  "explain": "Câu thiếu động từ chính; chủ ngữ \"report\" số ít → concludes.",
+  "vi": "Báo cáo mới nhất của Cơ quan Y tế Quốc gia kết luận rằng các quy định y tế vừa áp dụng đã thành công.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 87",
+  "topicId": "agreement"
+ },
+ {
+  "q": "Mr. Pierce requested that all employees meet in ------- office at noon.",
+  "options": [
+   "himself",
+   "his",
+   "him",
+   "he"
+  ],
+  "answer": 1,
+  "explain": "Trước danh từ \"office\" cần tính từ sở hữu → his.",
+  "vi": "Ông Pierce yêu cầu tất cả nhân viên họp ở văn phòng của ông vào buổi trưa.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 88",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "We greatly appreciate your ------- in preparing your office for the upcoming move.",
+  "options": [
+   "cooperates",
+   "cooperated",
+   "cooperation",
+   "cooperate"
+  ],
+  "answer": 2,
+  "explain": "Sau tính từ sở hữu \"your\" cần danh từ → cooperation.",
+  "vi": "Chúng tôi rất cảm kích sự hợp tác của bạn trong việc chuẩn bị văn phòng cho đợt chuyển sắp tới.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 89",
+  "topicId": "word-form"
+ },
+ {
+  "q": "As of October 1, Ms. Givens will be planning our department's travel -------.",
+  "options": [
+   "budgeted",
+   "budget",
+   "budgetary",
+   "budgeter"
+  ],
+  "answer": 1,
+  "explain": "Danh từ ghép \"travel budget\" (ngân sách công tác) làm tân ngữ của \"planning\" → budget.",
+  "vi": "Từ ngày 1/10, cô Givens sẽ lập ngân sách công tác của phòng chúng ta.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 90",
+  "topicId": "nouns-articles"
+ },
+ {
+  "q": "Join us for dinner on Friday ------- Mr. Yi's promotion to Vice President of Marketing.",
+  "options": [
+   "to celebrate",
+   "celebrates",
+   "will celebrate",
+   "celebrated"
+  ],
+  "answer": 0,
+  "explain": "Câu mệnh lệnh đã có động từ \"Join\"; chỉ mục đích → to celebrate.",
+  "vi": "Mời bạn dùng bữa tối thứ Sáu cùng chúng tôi để mừng ông Yi được thăng chức Phó Giám đốc Tiếp thị.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 91",
+  "topicId": "verb-forms"
+ },
+ {
+  "q": "Ms. Chu will explain how the factory workers can protect ------- equipment from damage.",
+  "options": [
+   "theirs",
+   "them",
+   "themselves",
+   "their"
+  ],
+  "answer": 3,
+  "explain": "Trước danh từ \"equipment\" cần tính từ sở hữu → their.",
+  "vi": "Cô Chu sẽ hướng dẫn công nhân nhà máy cách bảo vệ thiết bị của họ khỏi hư hỏng.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 92",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "Giffords Global Investors Magazine experienced its highest numbers in ------- sales in the last quarter.",
+  "options": [
+   "digits",
+   "digital",
+   "digit",
+   "digitize"
+  ],
+  "answer": 1,
+  "explain": "Trước danh từ \"sales\" cần tính từ → digital (bản điện tử).",
+  "vi": "Tạp chí Giffords Global Investors đạt doanh số bản điện tử cao nhất trong quý vừa qua.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 93",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The renovated office building did not look the way Ms. Garcia ------- it would.",
+  "options": [
+   "imagine",
+   "imagining",
+   "imagined",
+   "imagination"
+  ],
+  "answer": 2,
+  "explain": "Mệnh đề thiếu động từ, ngữ cảnh quá khứ (did not look, would) → imagined.",
+  "vi": "Tòa văn phòng sau cải tạo trông không giống như cô Garcia đã hình dung.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 94",
+  "topicId": "tenses"
+ },
+ {
+  "q": "Reception desk personnel are thoroughly trained to answer any ------- that hotel guests may have.",
+  "options": [
+   "questioner",
+   "questioned",
+   "questions",
+   "questionable"
+  ],
+  "answer": 2,
+  "explain": "Tân ngữ của \"answer\" cần danh từ chỉ vật → questions.",
+  "vi": "Nhân viên lễ tân được đào tạo kỹ để trả lời mọi câu hỏi của khách.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 95",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The general manager has implemented a system to fill online orders of costume jewelry lines more -------.",
+  "options": [
+   "quick",
+   "quickest",
+   "quicker",
+   "quickly"
+  ],
+  "answer": 3,
+  "explain": "Bổ nghĩa cho động từ \"fill\" (so sánh hơn với more) cần trạng từ → more quickly.",
+  "vi": "Tổng giám đốc đã áp dụng một hệ thống giúp xử lý đơn hàng trang sức trực tuyến nhanh hơn.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 96",
+  "topicId": "comparison"
+ },
+ {
+  "q": "Gribson & Kim's ------- brand identity accurately conveys the company's image and values.",
+  "options": [
+   "powers",
+   "powered",
+   "powerful",
+   "powerfully"
+  ],
+  "answer": 2,
+  "explain": "Sau sở hữu cách, trước cụm danh từ \"brand identity\" cần tính từ → powerful.",
+  "vi": "Bản sắc thương hiệu mạnh mẽ của Gribson & Kim truyền tải chính xác hình ảnh và giá trị của công ty.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 97",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Marliet Marketing can help any business ------- its products through multimedia advertising packages.",
+  "options": [
+   "promote",
+   "promoted",
+   "promotable",
+   "promoter"
+  ],
+  "answer": 0,
+  "explain": "help + O + (to) V → promote.",
+  "vi": "Marliet Marketing có thể giúp mọi doanh nghiệp quảng bá sản phẩm qua các gói quảng cáo đa phương tiện.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 98",
+  "topicId": "verb-forms"
+ },
+ {
+  "q": "To appeal to younger consumers throughout Asia, the sportswear company is shifting its marketing tactics -------.",
+  "options": [
+   "drama",
+   "dramatic",
+   "dramatically",
+   "more dramatic"
+  ],
+  "answer": 2,
+  "explain": "Câu đã đủ thành phần; bổ nghĩa cho \"is shifting\" cần trạng từ → dramatically.",
+  "vi": "Để thu hút người tiêu dùng trẻ khắp châu Á, công ty đồ thể thao đang thay đổi mạnh mẽ chiến lược tiếp thị.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 99",
+  "topicId": "word-form"
+ },
+ {
+  "q": "There is coffee in the break room for anyone who ------- a cup before the meeting.",
+  "options": [
+   "want",
+   "wants",
+   "wanting",
+   "to want"
+  ],
+  "answer": 1,
+  "explain": "\"who\" thay cho \"anyone\" (số ít) → wants.",
+  "vi": "Có cà phê trong phòng nghỉ cho bất kỳ ai muốn uống một tách trước cuộc họp.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 100",
+  "topicId": "agreement"
+ },
+ {
+  "q": "For questions about your hotel reservation, please telephone ------- booking department at 555-0109.",
+  "options": [
+   "we",
+   "us",
+   "our",
+   "ourselves"
+  ],
+  "answer": 2,
+  "explain": "Trước cụm danh từ \"booking department\" cần tính từ sở hữu → our.",
+  "vi": "Nếu có thắc mắc về đặt phòng khách sạn, vui lòng gọi bộ phận đặt phòng của chúng tôi theo số 555-0109.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 101",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "Janet Rhodes was commended for ------- defending the company's reputation.",
+  "options": [
+   "assertively",
+   "assert",
+   "assertive",
+   "assertion"
+  ],
+  "answer": 0,
+  "explain": "Bổ nghĩa cho V-ing \"defending\" cần trạng từ → assertively (quyết liệt).",
+  "vi": "Janet Rhodes được khen ngợi vì đã quyết liệt bảo vệ danh tiếng công ty.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 102",
+  "topicId": "word-form"
+ },
+ {
+  "q": "A second order for 500 recycled paper cups ------- last week.",
+  "options": [
+   "was placed",
+   "was placing",
+   "to place",
+   "placed"
+  ],
+  "answer": 0,
+  "explain": "Đơn hàng \"được đặt\", không có tân ngữ → bị động; \"last week\" → was placed.",
+  "vi": "Đơn hàng thứ hai gồm 500 cốc giấy tái chế đã được đặt tuần trước.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 103",
+  "topicId": "passive"
+ },
+ {
+  "q": "------- will receive a weekly e-mail reminding them to approve time sheets.",
+  "options": [
+   "Supervises",
+   "Supervisory",
+   "Supervisors",
+   "Supervising"
+  ],
+  "answer": 2,
+  "explain": "Làm chủ ngữ, nhận e-mail và \"them\" chỉ người → danh từ chỉ người số nhiều Supervisors.",
+  "vi": "Các giám sát viên sẽ nhận e-mail hằng tuần nhắc họ duyệt bảng chấm công.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 104",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Among other -------, purchasing departments negotiate contracts to procure goods at the best possible prices.",
+  "options": [
+   "tasks",
+   "task",
+   "tasking",
+   "tasked"
+  ],
+  "answer": 0,
+  "explain": "Sau \"Among other\" cần danh từ số nhiều → tasks.",
+  "vi": "Bên cạnh các nhiệm vụ khác, bộ phận mua hàng đàm phán hợp đồng để mua hàng với giá tốt nhất.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 105",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The bridge project bids turned out to be ------- higher than expected.",
+  "options": [
+   "considering",
+   "consider",
+   "consideration",
+   "considerably"
+  ],
+  "answer": 3,
+  "explain": "Bổ nghĩa cho so sánh hơn \"higher\" cần trạng từ → considerably.",
+  "vi": "Các hồ sơ dự thầu dự án cây cầu hóa ra cao hơn dự kiến đáng kể.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 106",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Filber Woodworking reminds customers that direct sunlight will cause ------- damage to furniture.",
+  "options": [
+   "lasting",
+   "lasts",
+   "last",
+   "lastly"
+  ],
+  "answer": 0,
+  "explain": "Trước danh từ \"damage\" cần tính từ → lasting (lâu dài).",
+  "vi": "Filber Woodworking nhắc khách hàng rằng ánh nắng trực tiếp sẽ gây hư hại lâu dài cho đồ gỗ.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 107",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Bronco Building Equipment uses data to make ------- decisions and plot future operations.",
+  "options": [
+   "strategized",
+   "strategic",
+   "strategize",
+   "strategically"
+  ],
+  "answer": 1,
+  "explain": "Trước danh từ \"decisions\" cần tính từ → strategic.",
+  "vi": "Bronco Building Equipment dùng dữ liệu để đưa ra quyết định chiến lược và hoạch định hoạt động tương lai.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 108",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Complete the form carefully to ensure the ------- processing of your application.",
+  "options": [
+   "rapidly",
+   "more rapidly",
+   "most rapid",
+   "rapidity"
+  ],
+  "answer": 2,
+  "explain": "Giữa \"the\" và danh từ \"processing\" cần tính từ → the most rapid (nhanh nhất).",
+  "vi": "Hãy điền mẫu đơn cẩn thận để đơn của bạn được xử lý nhanh nhất.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 109",
+  "topicId": "comparison"
+ },
+ {
+  "q": "The Liu Supermarket ------- that Jennifer Chan will take over as CEO next month came as a surprise.",
+  "options": [
+   "announced",
+   "announcement",
+   "announcing",
+   "announcer"
+  ],
+  "answer": 1,
+  "explain": "Động từ chính là \"came\"; chủ ngữ là cụm danh từ \"The Liu Supermarket ___\" + mệnh đề that → announcement.",
+  "vi": "Thông báo của Siêu thị Liu rằng Jennifer Chan sẽ làm CEO từ tháng tới đã gây bất ngờ.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 110",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Donell and Franklyn Investments promises incomparable loyalty and ------- to its clients.",
+  "options": [
+   "transparent",
+   "transparency",
+   "transparencies",
+   "transparently"
+  ],
+  "answer": 1,
+  "explain": "Song song với danh từ \"loyalty\" qua \"and\" → danh từ không đếm được transparency.",
+  "vi": "Donell and Franklyn Investments cam kết sự trung thành và minh bạch vượt trội với khách hàng.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 111",
+  "topicId": "word-form"
+ },
+ {
+  "q": "A ------- salesperson assisted Ms. Han with choosing a new computer.",
+  "options": [
+   "help",
+   "helpfully",
+   "helpful",
+   "helped"
+  ],
+  "answer": 2,
+  "explain": "Giữa \"A\" và danh từ \"salesperson\" cần tính từ → helpful.",
+  "vi": "Một nhân viên bán hàng nhiệt tình đã giúp cô Han chọn máy tính mới.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 112",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The occurrence of heavy rains during the month of May is fairly -------.",
+  "options": [
+   "predict",
+   "predicts",
+   "predicting",
+   "predictable"
+  ],
+  "answer": 3,
+  "explain": "Sau \"is fairly\" cần tính từ → predictable (có thể dự đoán).",
+  "vi": "Việc mưa lớn vào tháng Năm khá dễ dự đoán.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 113",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The lights in the cinema ------- before a movie begins.",
+  "options": [
+   "dim",
+   "dimming",
+   "dimmer",
+   "dims"
+  ],
+  "answer": 0,
+  "explain": "Câu thiếu động từ chính; chủ ngữ \"The lights\" số nhiều → dim (mờ đi).",
+  "vi": "Đèn trong rạp tối dần trước khi phim bắt đầu.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 114",
+  "topicId": "agreement"
+ },
+ {
+  "q": "Greentrim's product sales rose ------- following the introduction of its new shipping policy.",
+  "options": [
+   "sharp",
+   "sharper",
+   "sharply",
+   "sharpest"
+  ],
+  "answer": 2,
+  "explain": "Bổ nghĩa cho động từ \"rose\" cần trạng từ → sharply.",
+  "vi": "Doanh số sản phẩm của Greentrim tăng mạnh sau khi áp dụng chính sách vận chuyển mới.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 115",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Monday will be the best day for ------- to clean the carpet in the lobby.",
+  "options": [
+   "we",
+   "us",
+   "ours",
+   "ourselves"
+  ],
+  "answer": 1,
+  "explain": "Sau giới từ \"for\" cần đại từ tân ngữ → us (for us to V).",
+  "vi": "Thứ Hai sẽ là ngày thuận tiện nhất để chúng tôi giặt thảm ở sảnh.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 116",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "------- clothing must be worn by all personnel entering the construction zone.",
+  "options": [
+   "Protective",
+   "Protecting",
+   "Protect",
+   "Protects"
+  ],
+  "answer": 0,
+  "explain": "Trước danh từ \"clothing\" cần tính từ → Protective (bảo hộ).",
+  "vi": "Mọi nhân viên vào khu vực thi công phải mặc đồ bảo hộ.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 117",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Any letter ------- sensitive information should be sent using a courier service.",
+  "options": [
+   "contains",
+   "containing",
+   "will contain",
+   "has contained"
+  ],
+  "answer": 1,
+  "explain": "Động từ chính là \"should be sent\"; rút gọn mệnh đề quan hệ chủ động → containing.",
+  "vi": "Bất kỳ thư nào chứa thông tin nhạy cảm nên được gửi qua dịch vụ chuyển phát.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 118",
+  "topicId": "participles"
+ },
+ {
+  "q": "Saul's Pizzeria changed its menu options after receiving ------- negative customer feedback.",
+  "options": [
+   "increase",
+   "increases",
+   "to increase",
+   "increasingly"
+  ],
+  "answer": 3,
+  "explain": "Bổ nghĩa cho tính từ \"negative\" cần trạng từ → increasingly (ngày càng).",
+  "vi": "Tiệm pizza Saul's đã thay đổi thực đơn sau khi nhận phản hồi ngày càng tiêu cực từ khách hàng.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 119",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The study of consumer behavior will be repeated in order to ensure the ------- of the results.",
+  "options": [
+   "rely",
+   "relies",
+   "reliable",
+   "reliability"
+  ],
+  "answer": 3,
+  "explain": "Giữa \"the\" và \"of\" cần danh từ → reliability (độ tin cậy).",
+  "vi": "Nghiên cứu hành vi người tiêu dùng sẽ được làm lại để bảo đảm độ tin cậy của kết quả.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 120",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Mr. Sokolov ------- a positive review of his stay at the Olana Hotel.",
+  "options": [
+   "write",
+   "wrote",
+   "writing",
+   "was written"
+  ],
+  "answer": 1,
+  "explain": "Câu thiếu động từ chính; có tân ngữ → chủ động; chủ ngữ số ít nên không dùng write → wrote.",
+  "vi": "Ông Sokolov đã viết một bài đánh giá tích cực về kỳ lưu trú tại khách sạn Olana.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 121",
+  "topicId": "tenses"
+ },
+ {
+  "q": "The manager often leads new employees through the safety procedures -------.",
+  "options": [
+   "her",
+   "herself",
+   "hers",
+   "she"
+  ],
+  "answer": 1,
+  "explain": "Câu đã đủ thành phần; nhấn mạnh \"đích thân\" → đại từ phản thân herself.",
+  "vi": "Người quản lý thường đích thân hướng dẫn nhân viên mới các quy trình an toàn.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 122",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "Professor Phuong will go over the use of the laboratory ------- with the interns next week.",
+  "options": [
+   "instruments",
+   "instrumental",
+   "instrumentally",
+   "instrumented"
+  ],
+  "answer": 0,
+  "explain": "Cần danh từ chính kết thúc cụm \"the laboratory ___\" → instruments (dụng cụ).",
+  "vi": "Giáo sư Phương sẽ hướng dẫn thực tập sinh cách dùng dụng cụ thí nghiệm vào tuần tới.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 123",
+  "topicId": "nouns-articles"
+ },
+ {
+  "q": "The building's new ventilation system circulates heat much ------- than before.",
+  "options": [
+   "even",
+   "most even",
+   "evenly",
+   "more evenly"
+  ],
+  "answer": 3,
+  "explain": "Bổ nghĩa cho động từ \"circulates\", có \"than\" → so sánh hơn của trạng từ: more evenly.",
+  "vi": "Hệ thống thông gió mới của tòa nhà phân phối nhiệt đều hơn nhiều so với trước.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 124",
+  "topicId": "comparison"
+ },
+ {
+  "q": "Studies show that the average audience forms its ------- of the speaker within the first few seconds of the presentation.",
+  "options": [
+   "impress",
+   "impressive",
+   "impressively",
+   "impression"
+  ],
+  "answer": 3,
+  "explain": "Sau tính từ sở hữu \"its\" cần danh từ → impression (ấn tượng).",
+  "vi": "Nghiên cứu cho thấy khán giả thường hình thành ấn tượng về diễn giả trong vài giây đầu của bài thuyết trình.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 125",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Cranford Culinary Academy offers 35 different classes for ------- chefs.",
+  "options": [
+   "aspires",
+   "aspirations",
+   "aspiring",
+   "to aspire"
+  ],
+  "answer": 2,
+  "explain": "Trước danh từ \"chefs\" cần tính từ; aspiring chefs = đầu bếp tương lai, người muốn trở thành đầu bếp.",
+  "vi": "Học viện Ẩm thực Cranford có 35 lớp học khác nhau dành cho những người muốn trở thành đầu bếp.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 126",
+  "topicId": "participles"
+ },
+ {
+  "q": "Mamton Home Furnishings ------- customized furniture in Pennsylvania for more than a century.",
+  "options": [
+   "manufactures",
+   "is manufacturing",
+   "has manufactured",
+   "manufacture"
+  ],
+  "answer": 2,
+  "explain": "\"for more than a century\" → hiện tại hoàn thành: has manufactured.",
+  "vi": "Mamton Home Furnishings đã sản xuất đồ nội thất theo yêu cầu tại Pennsylvania hơn một thế kỷ.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 127",
+  "topicId": "tenses"
+ },
+ {
+  "q": "Dolores Gutierrez excels as an estate planning attorney who helps clients manage their assets -------.",
+  "options": [
+   "effect",
+   "effectively",
+   "effects",
+   "effective"
+  ],
+  "answer": 1,
+  "explain": "Câu đã đủ thành phần; bổ nghĩa cho \"manage\" cần trạng từ → effectively.",
+  "vi": "Dolores Gutierrez là luật sư hoạch định tài sản xuất sắc, giúp khách hàng quản lý tài sản hiệu quả.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 128",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Tomorrow morning, both escalators in the store will be turned off periodically in order to perform ------- maintenance.",
+  "options": [
+   "required",
+   "require",
+   "requiring",
+   "requires"
+  ],
+  "answer": 0,
+  "explain": "Trước danh từ \"maintenance\" cần tính từ; bảo trì \"được yêu cầu, bắt buộc\" → required.",
+  "vi": "Sáng mai, cả hai thang cuốn trong cửa hàng sẽ được tắt định kỳ để bảo trì theo yêu cầu.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 129",
+  "topicId": "participles"
+ },
+ {
+  "q": "Those who wish to volunteer at the annual Sebastian Park flower-planting event this Saturday ------- to arrive early.",
+  "options": [
+   "asks",
+   "are asked",
+   "has been asking",
+   "to ask"
+  ],
+  "answer": 1,
+  "explain": "Chủ ngữ \"Those\" số nhiều, \"được yêu cầu\" → bị động be asked to V: are asked.",
+  "vi": "Những ai muốn làm tình nguyện viên tại sự kiện trồng hoa thường niên ở công viên Sebastian thứ Bảy này được đề nghị đến sớm.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 130",
+  "topicId": "passive"
+ },
+ {
+  "q": "A recent ------- found that property values in the Agate Valley region had increased by 3 percent between January and June.",
+  "options": [
+   "assessment",
+   "assessed",
+   "assessable",
+   "to assess"
+  ],
+  "answer": 0,
+  "explain": "Sau \"A recent\", làm chủ ngữ cho \"found\" cần danh từ → assessment.",
+  "vi": "Một đợt thẩm định gần đây cho thấy giá trị bất động sản ở vùng Agate Valley đã tăng 3% từ tháng Một đến tháng Sáu.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 131",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The Pangea Company will send ------- an e-mail confirming receipt of the application.",
+  "options": [
+   "your",
+   "yourselves",
+   "yourself",
+   "you"
+  ],
+  "answer": 3,
+  "explain": "send + O (người) + O (vật): tân ngữ gián tiếp → you.",
+  "vi": "Công ty Pangea sẽ gửi bạn e-mail xác nhận đã nhận đơn.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 132",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "Tours run every day, but there may be ------- availability on weekends.",
+  "options": [
+   "limit",
+   "limits",
+   "limited",
+   "limitation"
+  ],
+  "answer": 2,
+  "explain": "Trước danh từ \"availability\" cần tính từ → limited (có hạn).",
+  "vi": "Các tour chạy hằng ngày, nhưng cuối tuần có thể còn ít chỗ.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 133",
+  "topicId": "participles"
+ },
+ {
+  "q": "Building management ------- asks employees to avoid socializing in the lobby.",
+  "options": [
+   "respects",
+   "respected",
+   "respectful",
+   "respectfully"
+  ],
+  "answer": 3,
+  "explain": "Bổ nghĩa cho động từ \"asks\" cần trạng từ → respectfully.",
+  "vi": "Ban quản lý tòa nhà trân trọng đề nghị nhân viên tránh tụ tập trò chuyện ở sảnh.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 134",
+  "topicId": "word-form"
+ },
+ {
+  "q": "As consumers buy more products online, retailers are finding ways ------- orders more quickly.",
+  "options": [
+   "have delivered",
+   "are delivering",
+   "to deliver",
+   "delivers"
+  ],
+  "answer": 2,
+  "explain": "way(s) + to V (cách để làm gì) → to deliver.",
+  "vi": "Khi người tiêu dùng mua sắm trực tuyến nhiều hơn, các nhà bán lẻ đang tìm cách giao hàng nhanh hơn.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 135",
+  "topicId": "verb-forms"
+ },
+ {
+  "q": "Your current online banking session -------, so please log on to your account again.",
+  "options": [
+   "has expired",
+   "expiring",
+   "expiration",
+   "to expire"
+  ],
+  "answer": 0,
+  "explain": "Câu thiếu động từ chính; phiên vừa hết hạn, kết quả ở hiện tại → has expired.",
+  "vi": "Phiên ngân hàng trực tuyến hiện tại của bạn đã hết hạn, vui lòng đăng nhập lại.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 136",
+  "topicId": "tenses"
+ },
+ {
+  "q": "Mr. Wu was responsible for the latest design ------- at Shu Faucet Company.",
+  "options": [
+   "innovative",
+   "innovatively",
+   "innovate",
+   "innovation"
+  ],
+  "answer": 3,
+  "explain": "Cụm danh từ \"the latest design ___\" cần danh từ chính → innovation.",
+  "vi": "Ông Wu chịu trách nhiệm về cải tiến thiết kế mới nhất tại công ty Shu Faucet.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 137",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Each year, the relationship between what people eat and the state of ------- health is more fully understood.",
+  "options": [
+   "they",
+   "their",
+   "theirs",
+   "them"
+  ],
+  "answer": 1,
+  "explain": "Trước danh từ \"health\" cần tính từ sở hữu → their.",
+  "vi": "Mỗi năm, mối quan hệ giữa chế độ ăn và tình trạng sức khỏe của con người lại được hiểu rõ hơn.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 138",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "Poet Yoshino Nagao will read from her latest ------- collection at Argyle Library on Friday.",
+  "options": [
+   "publisher",
+   "publish",
+   "published",
+   "publishes"
+  ],
+  "answer": 2,
+  "explain": "Trước danh từ \"collection\" cần tính từ; tập thơ \"được xuất bản\" → published.",
+  "vi": "Nhà thơ Yoshino Nagao sẽ đọc trích đoạn tập thơ mới xuất bản tại thư viện Argyle vào thứ Sáu.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 139",
+  "topicId": "participles"
+ },
+ {
+  "q": "Retailers have been reporting ------- strong sales of swimwear for this time of year.",
+  "options": [
+   "surprised",
+   "surprises",
+   "to surprise",
+   "surprisingly"
+  ],
+  "answer": 3,
+  "explain": "Bổ nghĩa cho tính từ \"strong\" cần trạng từ → surprisingly.",
+  "vi": "Các nhà bán lẻ báo cáo doanh số đồ bơi mạnh đến bất ngờ so với thời điểm này trong năm.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 140",
+  "topicId": "word-form"
+ },
+ {
+  "q": "As the city's largest -------, Bailin Hospital provides more than 1,000 jobs at its west campus alone.",
+  "options": [
+   "employment",
+   "employable",
+   "employing",
+   "employer"
+  ],
+  "answer": 3,
+  "explain": "Đồng vị với \"Bailin Hospital\" (một tổ chức tạo việc làm) → employer (nhà tuyển dụng).",
+  "vi": "Là đơn vị sử dụng lao động lớn nhất thành phố, riêng cơ sở phía tây của bệnh viện Bailin đã tạo hơn 1.000 việc làm.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 141",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Because of an ordering error, Vival Market received an ------- of 200 bags of rice.",
+  "options": [
+   "exceeding",
+   "exceedingly",
+   "excess",
+   "excessive"
+  ],
+  "answer": 2,
+  "explain": "Giữa \"an\" và \"of\" cần danh từ → excess (lượng dư).",
+  "vi": "Do đặt hàng sai, chợ Vival nhận thừa 200 bao gạo.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 142",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Researchers must sign in at the visitor registration table upon ------- the Briston Literary Archive.",
+  "options": [
+   "entered",
+   "entering",
+   "entry",
+   "enter"
+  ],
+  "answer": 1,
+  "explain": "Sau giới từ \"upon\", có tân ngữ phía sau → V-ing: entering.",
+  "vi": "Nhà nghiên cứu phải đăng ký tại bàn tiếp khách khi vào Kho lưu trữ Văn học Briston.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 143",
+  "topicId": "verb-forms"
+ },
+ {
+  "q": "An interview with author Tito Flores about ------- new book will be broadcast tonight.",
+  "options": [
+   "himself",
+   "him",
+   "his",
+   "he"
+  ],
+  "answer": 2,
+  "explain": "Trước cụm danh từ \"new book\" cần tính từ sở hữu → his.",
+  "vi": "Cuộc phỏng vấn tác giả Tito Flores về cuốn sách mới của ông sẽ được phát sóng tối nay.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 144",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "Mr. Ruotolo's ------- on the new tax changes is scheduled for 10:00 A.M.",
+  "options": [
+   "present",
+   "presented",
+   "presentable",
+   "presentation"
+  ],
+  "answer": 3,
+  "explain": "Sau sở hữu cách cần danh từ làm chủ ngữ → presentation.",
+  "vi": "Bài thuyết trình của ông Ruotolo về các thay đổi thuế mới được lên lịch lúc 10 giờ sáng.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 145",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Mr. Johansson ------- accepted the job offer he received from Saco Bike Works.",
+  "options": [
+   "quicken",
+   "quickly",
+   "quicker",
+   "quickness"
+  ],
+  "answer": 1,
+  "explain": "Giữa chủ ngữ và động từ \"accepted\" cần trạng từ → quickly.",
+  "vi": "Ông Johansson nhanh chóng nhận lời mời làm việc từ Saco Bike Works.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 146",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The second-generation XR1280 unit is ------- to its predecessor, except for its reduced weight.",
+  "options": [
+   "equally",
+   "equal",
+   "equals",
+   "to equal"
+  ],
+  "answer": 1,
+  "explain": "Sau \"is\" cần tính từ; be equal to = tương đương với → equal.",
+  "vi": "Thiết bị XR1280 thế hệ thứ hai tương đương với thế hệ trước, ngoại trừ trọng lượng nhẹ hơn.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 147",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Sales of our computer software were good last quarter, but sales for our mobile applications have been even -------.",
+  "options": [
+   "strong",
+   "stronger",
+   "strongly",
+   "strongest"
+  ],
+  "answer": 1,
+  "explain": "\"even\" + so sánh hơn; sau \"have been\" cần tính từ → stronger.",
+  "vi": "Doanh số phần mềm máy tính quý trước tốt, nhưng doanh số ứng dụng di động còn mạnh hơn nữa.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 148",
+  "topicId": "comparison"
+ },
+ {
+  "q": "Please review the projected sales figures in the spreadsheets that ------- to the e-mail.",
+  "options": [
+   "is attaching",
+   "had attached",
+   "attachment",
+   "are attached"
+  ],
+  "answer": 3,
+  "explain": "\"that\" thay cho \"spreadsheets\" (số nhiều), bảng tính \"được đính kèm\" → are attached.",
+  "vi": "Vui lòng xem số liệu doanh số dự kiến trong các bảng tính đính kèm e-mail.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 149",
+  "topicId": "passive"
+ },
+ {
+  "q": "To keep ------- park beautiful, please place nonrecyclables in the available trash cans.",
+  "options": [
+   "our",
+   "we",
+   "us",
+   "ours"
+  ],
+  "answer": 0,
+  "explain": "Trước danh từ \"park\" cần tính từ sở hữu → our.",
+  "vi": "Để giữ công viên của chúng ta luôn đẹp, vui lòng bỏ rác không tái chế vào thùng rác có sẵn.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 151",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "If your parking permit is damaged, bring it to the entrance station for a -------.",
+  "options": [
+   "replacement",
+   "replacing",
+   "replace",
+   "replaces"
+  ],
+  "answer": 0,
+  "explain": "Sau \"a\" và giới từ \"for\" cần danh từ → replacement (bản thay thế).",
+  "vi": "Nếu thẻ gửi xe bị hỏng, hãy mang đến trạm ở cổng vào để đổi thẻ mới.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 152",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Ms. Jones has provided a ------- estimate of the costs of expanding distribution statewide.",
+  "options": [
+   "conserve",
+   "conserves",
+   "conservative",
+   "conservatively"
+  ],
+  "answer": 2,
+  "explain": "Giữa \"a\" và danh từ \"estimate\" cần tính từ → conservative (thận trọng).",
+  "vi": "Cô Jones đã đưa ra ước tính thận trọng về chi phí mở rộng phân phối ra toàn bang.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 153",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Ms. Garcia was delighted to receive ------- that her company soon will be featured in the In Town Times magazine.",
+  "options": [
+   "notify",
+   "notification",
+   "notifying",
+   "notifies"
+  ],
+  "answer": 1,
+  "explain": "Tân ngữ của \"receive\" cần danh từ → notification (thông báo).",
+  "vi": "Cô Garcia rất vui khi nhận được thông báo rằng công ty cô sắp được giới thiệu trên tạp chí In Town Times.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 154",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Drivers on the Partan Expressway are reminded to drive ------- throughout July because of the ongoing construction work.",
+  "options": [
+   "caution",
+   "cautiously",
+   "cautious",
+   "cautiousness"
+  ],
+  "answer": 1,
+  "explain": "Bổ nghĩa cho động từ \"drive\" cần trạng từ → cautiously.",
+  "vi": "Tài xế trên đường cao tốc Partan được nhắc lái xe thận trọng suốt tháng Bảy vì đang thi công.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 155",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The ------- initiative aims to provide public transportation for commuters living in the outer suburbs.",
+  "options": [
+   "proposed",
+   "proposing",
+   "proposal",
+   "propose"
+  ],
+  "answer": 0,
+  "explain": "Giữa \"The\" và danh từ \"initiative\" cần tính từ; sáng kiến \"được đề xuất\" → proposed.",
+  "vi": "Sáng kiến được đề xuất nhằm cung cấp phương tiện công cộng cho người đi làm sống ở vùng ngoại ô xa.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 156",
+  "topicId": "participles"
+ },
+ {
+  "q": "Proceeds from the sale of Delcrest Corporation were ------- equally among the founder's three daughters.",
+  "options": [
+   "divisions",
+   "dividing",
+   "divide",
+   "divided"
+  ],
+  "answer": 3,
+  "explain": "Sau \"were\", tiền \"được chia\" → bị động were divided.",
+  "vi": "Tiền thu được từ việc bán tập đoàn Delcrest được chia đều cho ba người con gái của nhà sáng lập.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 157",
+  "topicId": "passive"
+ },
+ {
+  "q": "Ricardo Sosa, the executive chef at Restaurant Ninal, responds to guests' suggestions -------.",
+  "options": [
+   "respect",
+   "respects",
+   "respectfully",
+   "respected"
+  ],
+  "answer": 2,
+  "explain": "Câu đã đủ thành phần; bổ nghĩa cho \"responds\" cần trạng từ → respectfully.",
+  "vi": "Ricardo Sosa, bếp trưởng nhà hàng Ninal, phản hồi góp ý của thực khách một cách lịch sự.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 158",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The equipment-use guidelines ------- on our internal corporate Web site.",
+  "options": [
+   "may find",
+   "can be found",
+   "have found",
+   "have to find"
+  ],
+  "answer": 1,
+  "explain": "Hướng dẫn \"được tìm thấy\", không có tân ngữ → bị động với modal: can be found.",
+  "vi": "Có thể xem hướng dẫn sử dụng thiết bị trên trang web nội bộ của công ty.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 159",
+  "topicId": "passive"
+ },
+ {
+  "q": "South Regent Aviation is adopting measures to reduce fuel expenses by ------- cargo loads.",
+  "options": [
+   "light",
+   "lighten",
+   "lightly",
+   "lightening"
+  ],
+  "answer": 3,
+  "explain": "Sau giới từ \"by\", có tân ngữ \"cargo loads\" → V-ing: lightening (giảm nhẹ).",
+  "vi": "Hãng hàng không South Regent đang áp dụng biện pháp giảm chi phí nhiên liệu bằng cách giảm tải hàng hóa.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 160",
+  "topicId": "verb-forms"
+ },
+ {
+  "q": "The chief engineer noted that constructing another bridge would be more ------- than repairing the existing structure.",
+  "options": [
+   "economy",
+   "economics",
+   "economically",
+   "economical"
+  ],
+  "answer": 3,
+  "explain": "Sau \"would be more … than\" cần tính từ → economical (tiết kiệm).",
+  "vi": "Kỹ sư trưởng lưu ý rằng xây một cây cầu khác sẽ tiết kiệm hơn sửa công trình hiện có.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 161",
+  "topicId": "comparison"
+ },
+ {
+  "q": "The new interns have been very mindful of ------- parking regulations.",
+  "options": [
+   "theirs",
+   "ours",
+   "our",
+   "they"
+  ],
+  "answer": 2,
+  "explain": "Trước cụm danh từ \"parking regulations\" cần tính từ sở hữu → our.",
+  "vi": "Các thực tập sinh mới rất chú ý tuân thủ quy định đỗ xe của chúng ta.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 162",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "Mr. Gupta explained the ------- of the upgraded customer database to the sales team.",
+  "options": [
+   "beneficial",
+   "benefits",
+   "benefited",
+   "benefiting"
+  ],
+  "answer": 1,
+  "explain": "Giữa \"the\" và \"of\" cần danh từ → benefits (lợi ích).",
+  "vi": "Ông Gupta đã giải thích những lợi ích của cơ sở dữ liệu khách hàng được nâng cấp cho đội bán hàng.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 163",
+  "topicId": "word-form"
+ },
+ {
+  "q": "If you have recently ------- a digital camera and want to learn how to use it, this course is for you.",
+  "options": [
+   "purchased",
+   "purchase",
+   "purchasing",
+   "to purchase"
+  ],
+  "answer": 0,
+  "explain": "have + recently + V3 (hiện tại hoàn thành) → purchased.",
+  "vi": "Nếu bạn vừa mua máy ảnh kỹ thuật số và muốn học cách sử dụng, khóa học này dành cho bạn.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 164",
+  "topicId": "tenses"
+ },
+ {
+  "q": "The study showed that customers aged 35 to 44 paid with a Sonoka credit card ------- than customers in any other age-group.",
+  "options": [
+   "frequently",
+   "frequent",
+   "more frequently",
+   "frequency"
+  ],
+  "answer": 2,
+  "explain": "Có \"than\", bổ nghĩa cho động từ \"paid\" → so sánh hơn của trạng từ: more frequently.",
+  "vi": "Nghiên cứu cho thấy khách hàng từ 35 đến 44 tuổi thanh toán bằng thẻ Sonoka thường xuyên hơn mọi nhóm tuổi khác.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 165",
+  "topicId": "comparison"
+ },
+ {
+  "q": "The hotel's ------- shuttle bus will take guests to Hong Kong's major landmarks.",
+  "options": [
+   "compliments",
+   "complimentary",
+   "compliment",
+   "complimenting"
+  ],
+  "answer": 1,
+  "explain": "Trước danh từ \"shuttle bus\" cần tính từ → complimentary (miễn phí).",
+  "vi": "Xe đưa đón miễn phí của khách sạn sẽ đưa khách đến các địa danh lớn của Hồng Kông.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 166",
+  "topicId": "vocab-in-context"
+ },
+ {
+  "q": "KCLN Associates will enter into a business ------- with the contractor as soon as some of the terms are renegotiated.",
+  "options": [
+   "agreed",
+   "agreement",
+   "agreeable",
+   "agreeing"
+  ],
+  "answer": 1,
+  "explain": "Cụm danh từ \"a business ___\" cần danh từ chính → agreement (thỏa thuận).",
+  "vi": "KCLN Associates sẽ ký thỏa thuận kinh doanh với nhà thầu ngay khi một số điều khoản được đàm phán lại.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 167",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Viewers can easily ------- to the main character in the popular television series Autumn Mystery.",
+  "options": [
+   "related",
+   "relatable",
+   "relating",
+   "relate"
+  ],
+  "answer": 3,
+  "explain": "Sau \"can\" cần V nguyên mẫu → relate (relate to = đồng cảm với).",
+  "vi": "Khán giả dễ dàng đồng cảm với nhân vật chính trong loạt phim truyền hình nổi tiếng Autumn Mystery.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 168",
+  "topicId": "modals"
+ },
+ {
+  "q": "The rear entrance to RC Bank will be closed for repairs and not ------- next Monday.",
+  "options": [
+   "accessible",
+   "accessing",
+   "access",
+   "accesses"
+  ],
+  "answer": 0,
+  "explain": "Lược bỏ \"will not be\"; sau be cần tính từ → accessible (có thể vào được).",
+  "vi": "Lối vào phía sau ngân hàng RC sẽ đóng để sửa chữa và không thể vào được vào thứ Hai tới.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 169",
+  "topicId": "word-form"
+ },
+ {
+  "q": "We can buy office ------- such as desks and printers from any of our company's approved vendors.",
+  "options": [
+   "equip",
+   "equipping",
+   "equipment",
+   "equipped"
+  ],
+  "answer": 2,
+  "explain": "Tân ngữ của \"buy\", danh từ ghép \"office equipment\" (thiết bị văn phòng) → equipment.",
+  "vi": "Chúng ta có thể mua thiết bị văn phòng như bàn và máy in từ bất kỳ nhà cung cấp nào được công ty duyệt.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 170",
+  "topicId": "nouns-articles"
+ },
+ {
+  "q": "The Tonsin Writers League is a reputable organization with highly ------- members.",
+  "options": [
+   "accomplishes",
+   "accomplishment",
+   "accomplished",
+   "accomplish"
+  ],
+  "answer": 2,
+  "explain": "Sau trạng từ \"highly\", trước danh từ \"members\" cần tính từ → accomplished (tài năng, thành đạt).",
+  "vi": "Hội Nhà văn Tonsin là tổ chức uy tín với các thành viên rất tài năng.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 171",
+  "topicId": "participles"
+ },
+ {
+  "q": "The event planner determined that Tuesday's forum will require ------- chairs.",
+  "options": [
+   "addition",
+   "additions",
+   "additional",
+   "additionally"
+  ],
+  "answer": 2,
+  "explain": "Trước danh từ \"chairs\" cần tính từ → additional (thêm).",
+  "vi": "Người tổ chức sự kiện xác định diễn đàn hôm thứ Ba sẽ cần thêm ghế.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 172",
+  "topicId": "word-form"
+ },
+ {
+  "q": "All sales staff are asked to acknowledge their ------- in Monday's workshop.",
+  "options": [
+   "participate",
+   "participates",
+   "participated",
+   "participation"
+  ],
+  "answer": 3,
+  "explain": "Sau tính từ sở hữu \"their\" cần danh từ → participation.",
+  "vi": "Tất cả nhân viên bán hàng được đề nghị xác nhận việc tham gia hội thảo thứ Hai.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 173",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The commercial for Zhou's Cafe was ------- Sunn Agency's best advertisement of the year.",
+  "options": [
+   "easy",
+   "ease",
+   "easiest",
+   "easily"
+  ],
+  "answer": 3,
+  "explain": "Trạng từ \"easily\" nhấn mạnh so sánh nhất (easily the best = rõ ràng là tốt nhất).",
+  "vi": "Quảng cáo cho quán Zhou's Cafe rõ ràng là quảng cáo hay nhất trong năm của Sunn Agency.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 174",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Talk-Talk Cell Phone Company will soon be merging with its main -------.",
+  "options": [
+   "competitor",
+   "competing",
+   "competitive",
+   "competitively"
+  ],
+  "answer": 0,
+  "explain": "Sau \"its main\" cần danh từ → competitor (đối thủ cạnh tranh).",
+  "vi": "Công ty điện thoại Talk-Talk sắp sáp nhập với đối thủ cạnh tranh chính.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 175",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Ms. Ellis designed one of the most ------- marketing campaigns the department had seen.",
+  "options": [
+   "create",
+   "creation",
+   "creative",
+   "creatively"
+  ],
+  "answer": 2,
+  "explain": "\"the most\" + tính từ trước danh từ \"marketing campaigns\" → creative.",
+  "vi": "Cô Ellis đã thiết kế một trong những chiến dịch tiếp thị sáng tạo nhất mà phòng từng thấy.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 176",
+  "topicId": "comparison"
+ },
+ {
+  "q": "Viewing the beautiful landscape outside her door ------- inspires Elia Colao to paint.",
+  "options": [
+   "continually",
+   "continue",
+   "continual",
+   "continued"
+  ],
+  "answer": 0,
+  "explain": "Đứng trước và bổ nghĩa cho động từ chính \"inspires\" cần trạng từ → continually.",
+  "vi": "Ngắm cảnh đẹp ngoài cửa nhà luôn truyền cảm hứng vẽ tranh cho Elia Colao.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 177",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Many businesses promote carpooling ------- traffic congestion.",
+  "options": [
+   "is prevented",
+   "prevent",
+   "to prevent",
+   "prevented"
+  ],
+  "answer": 2,
+  "explain": "Câu đã có động từ chính \"promote\"; chỉ mục đích → to prevent.",
+  "vi": "Nhiều doanh nghiệp khuyến khích đi chung xe để tránh ùn tắc giao thông.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 178",
+  "topicId": "verb-forms"
+ },
+ {
+  "q": "We apologize for having used the wrong colors on the Slarott Architecture brochures and will deliver ------- on Friday.",
+  "options": [
+   "replacing",
+   "replaces",
+   "replaced",
+   "replacements"
+  ],
+  "answer": 3,
+  "explain": "Tân ngữ của \"deliver\" cần danh từ → replacements (bản thay thế).",
+  "vi": "Chúng tôi xin lỗi vì đã in sai màu trên tờ rơi của Slarott Architecture và sẽ giao bản thay thế vào thứ Sáu.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 179",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Local merchants are hopeful that if this new business succeeds, ------- will also benefit.",
+  "options": [
+   "theirs",
+   "them",
+   "their",
+   "themselves"
+  ],
+  "answer": 0,
+  "explain": "Cần chủ ngữ thay cho \"their businesses\" → đại từ sở hữu theirs.",
+  "vi": "Các tiểu thương địa phương hy vọng nếu doanh nghiệp mới này thành công thì cửa hàng của họ cũng được hưởng lợi.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 180",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "After the lease -------, customers have the option of purchasing the car or returning it to their local dealer.",
+  "options": [
+   "expired",
+   "is expiring",
+   "will be expiring",
+   "expires"
+  ],
+  "answer": 3,
+  "explain": "Mệnh đề thời gian (After) dùng hiện tại đơn thay tương lai; chủ ngữ số ít → expires.",
+  "vi": "Sau khi hết hạn thuê, khách hàng có thể mua xe hoặc trả lại cho đại lý địa phương.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 181",
+  "topicId": "tenses"
+ },
+ {
+  "q": "------- account will be credited after we receive the returned merchandise.",
+  "options": [
+   "You",
+   "Yours",
+   "Your",
+   "Yourself"
+  ],
+  "answer": 2,
+  "explain": "Trước danh từ \"account\" cần tính từ sở hữu → Your.",
+  "vi": "Tài khoản của bạn sẽ được hoàn tiền sau khi chúng tôi nhận lại hàng trả.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 182",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "The newspaper has seen an ------- in the number of subscribers who read the online version.",
+  "options": [
+   "increase",
+   "increases",
+   "increasingly",
+   "increased"
+  ],
+  "answer": 0,
+  "explain": "Giữa \"an\" và \"in\" cần danh từ số ít → increase.",
+  "vi": "Tờ báo ghi nhận sự gia tăng số người đăng ký đọc bản trực tuyến.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 183",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Prethart Tool Company has created a more ------- drill than its previous models.",
+  "options": [
+   "powerful",
+   "powers",
+   "powerfully",
+   "power"
+  ],
+  "answer": 0,
+  "explain": "\"a more ___ drill\" → tính từ trước danh từ: powerful.",
+  "vi": "Công ty Prethart Tool đã tạo ra mẫu máy khoan mạnh hơn các mẫu trước.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 184",
+  "topicId": "comparison"
+ },
+ {
+  "q": "Mr. Jones ------- Ms. Cheng's clients while she is on a business trip to Hong Kong.",
+  "options": [
+   "will assist",
+   "assisted",
+   "to assist",
+   "is assisted"
+  ],
+  "answer": 0,
+  "explain": "Có tân ngữ → chủ động; mệnh đề \"while she is…\" nói về tương lai → will assist.",
+  "vi": "Ông Jones sẽ hỗ trợ khách hàng của cô Cheng trong thời gian cô đi công tác Hồng Kông.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 185",
+  "topicId": "tenses"
+ },
+ {
+  "q": "Sidewalks in the town of Newburgh are ------- one meter wide.",
+  "options": [
+   "general",
+   "generally",
+   "generalize",
+   "generalization"
+  ],
+  "answer": 1,
+  "explain": "Bổ nghĩa cho cụm \"one meter wide\" cần trạng từ → generally (thường thì).",
+  "vi": "Vỉa hè ở thị trấn Newburgh thường rộng một mét.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 186",
+  "topicId": "word-form"
+ },
+ {
+  "q": "If you are not ------- with your Electoshine toothbrush, you may return it for a full refund.",
+  "options": [
+   "satisfaction",
+   "satisfying",
+   "satisfied",
+   "satisfy"
+  ],
+  "answer": 2,
+  "explain": "Người cảm thấy hài lòng: be satisfied with → satisfied.",
+  "vi": "Nếu bạn không hài lòng với bàn chải Electoshine, bạn có thể trả lại để được hoàn tiền toàn bộ.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 187",
+  "topicId": "participles"
+ },
+ {
+  "q": "Book fair volunteers may be asked to work longer shifts if the need -------.",
+  "options": [
+   "arise",
+   "arises",
+   "had arisen",
+   "arising"
+  ],
+  "answer": 1,
+  "explain": "Mệnh đề \"if\" loại 1 dùng hiện tại đơn; \"the need\" số ít → arises.",
+  "vi": "Tình nguyện viên hội sách có thể được đề nghị làm ca dài hơn nếu có nhu cầu.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 188",
+  "topicId": "conditionals"
+ },
+ {
+  "q": "Attendees said the fireworks were the most ------- part of the festival.",
+  "options": [
+   "impression",
+   "impressive",
+   "impresses",
+   "impressed"
+  ],
+  "answer": 1,
+  "explain": "\"the most\" + tính từ trước danh từ \"part\"; màn pháo hoa \"gây ấn tượng\" → impressive.",
+  "vi": "Người tham dự cho biết bắn pháo hoa là phần ấn tượng nhất của lễ hội.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 189",
+  "topicId": "comparison"
+ },
+ {
+  "q": "The new software makes it possible to track purchases ------- at multiple points-of-sale.",
+  "options": [
+   "rely",
+   "reliable",
+   "reliant",
+   "reliably"
+  ],
+  "answer": 3,
+  "explain": "Câu đã đủ thành phần; bổ nghĩa cho \"track\" cần trạng từ → reliably.",
+  "vi": "Phần mềm mới giúp theo dõi giao dịch mua một cách chính xác tại nhiều điểm bán.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 190",
+  "topicId": "word-form"
+ },
+ {
+  "q": "By creating innovative packaging -------, EK2 Beverages hopes consumers will reuse their water bottles.",
+  "options": [
+   "designed",
+   "designs",
+   "designing",
+   "designers"
+  ],
+  "answer": 1,
+  "explain": "Tân ngữ của \"creating\", sau tính từ \"innovative\" → danh từ chỉ vật designs (mẫu thiết kế).",
+  "vi": "Bằng cách tạo ra mẫu bao bì sáng tạo, EK2 Beverages hy vọng người tiêu dùng sẽ tái sử dụng chai nước.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 191",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Yerrow Cameras' lenses have a long telephoto reach yet an ------- lightweight casing.",
+  "options": [
+   "exceptions",
+   "exception",
+   "excepting",
+   "exceptionally"
+  ],
+  "answer": 3,
+  "explain": "Bổ nghĩa cho tính từ \"lightweight\" cần trạng từ → exceptionally.",
+  "vi": "Ống kính của Yerrow Cameras có tầm tele xa nhưng vỏ lại cực kỳ nhẹ.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 192",
+  "topicId": "word-form"
+ },
+ {
+  "q": "A favorable report on the ------- of Seesom Eyewear convinced the partners to invest in the company.",
+  "options": [
+   "profitability",
+   "profitable",
+   "profited",
+   "profitably"
+  ],
+  "answer": 0,
+  "explain": "Giữa \"the\" và \"of\" cần danh từ → profitability (khả năng sinh lời).",
+  "vi": "Báo cáo khả quan về khả năng sinh lời của Seesom Eyewear đã thuyết phục các đối tác đầu tư.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 193",
+  "topicId": "word-form"
+ },
+ {
+  "q": "If customers lose their original warranty -------, they can download a new one from the Web site.",
+  "options": [
+   "certify",
+   "certificate",
+   "certifiable",
+   "certifiably"
+  ],
+  "answer": 1,
+  "explain": "Danh từ ghép \"warranty certificate\" (phiếu bảo hành) làm tân ngữ của \"lose\" → certificate.",
+  "vi": "Nếu khách hàng làm mất phiếu bảo hành gốc, họ có thể tải bản mới trên trang web.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 194",
+  "topicId": "nouns-articles"
+ },
+ {
+  "q": "None of the employees ------- that Mr. Annan planned to retire at the end of the year.",
+  "options": [
+   "knowingly",
+   "known",
+   "knew",
+   "to know"
+  ],
+  "answer": 2,
+  "explain": "Câu thiếu động từ chính, ngữ cảnh quá khứ (planned) → knew.",
+  "vi": "Không nhân viên nào biết ông Annan định nghỉ hưu vào cuối năm.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 195",
+  "topicId": "tenses"
+ },
+ {
+  "q": "Apply to Joneston Stores today so as not to miss ------- chance to join a great sales team.",
+  "options": [
+   "you",
+   "your",
+   "yours",
+   "yourself"
+  ],
+  "answer": 1,
+  "explain": "Trước danh từ \"chance\" cần tính từ sở hữu → your.",
+  "vi": "Hãy ứng tuyển vào Joneston Stores ngay hôm nay để không bỏ lỡ cơ hội gia nhập một đội bán hàng tuyệt vời.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 196",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "Keeping the Deal, Jan Butler's latest volume on management style, is her most commercially ------- book to date.",
+  "options": [
+   "successfully",
+   "successful",
+   "succeed",
+   "success"
+  ],
+  "answer": 1,
+  "explain": "\"most commercially ___ book\": trạng từ bổ nghĩa cho tính từ đứng trước danh từ → successful.",
+  "vi": "Keeping the Deal, cuốn sách mới nhất của Jan Butler về phong cách quản lý, là cuốn thành công nhất về thương mại của bà đến nay.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 197",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Lakeside Shopping Center has undergone ------- renovations in the last decade.",
+  "options": [
+   "multiple",
+   "multiply",
+   "multiples",
+   "multiplied"
+  ],
+  "answer": 0,
+  "explain": "Trước danh từ \"renovations\" cần tính từ → multiple (nhiều).",
+  "vi": "Trung tâm mua sắm Lakeside đã qua nhiều lần cải tạo trong thập kỷ qua.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 198",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Relocating for work is ------- a difficult decision, but it can be rewarding.",
+  "options": [
+   "understandably",
+   "understanding",
+   "understood",
+   "understand"
+  ],
+  "answer": 0,
+  "explain": "Bổ nghĩa cho cụm \"a difficult decision\" cần trạng từ → understandably (dễ hiểu là).",
+  "vi": "Chuyển nơi ở vì công việc dĩ nhiên là quyết định khó khăn, nhưng có thể rất xứng đáng.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 199",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Last week Parmax Corporation ------- a disagreement with its main competitor concerning patent infringement.",
+  "options": [
+   "settling",
+   "settler",
+   "settle",
+   "settled"
+  ],
+  "answer": 3,
+  "explain": "Câu thiếu động từ chính; \"Last week\" → quá khứ đơn settled.",
+  "vi": "Tuần trước, tập đoàn Parmax đã giải quyết bất đồng với đối thủ chính về vi phạm bằng sáng chế.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 200",
+  "topicId": "tenses"
+ },
+ {
+  "q": "Khoury Dairy's upgraded milk-bottling system has ------- increased productivity in the Tallahassee plant.",
+  "options": [
+   "consistency",
+   "consistencies",
+   "consistent",
+   "consistently"
+  ],
+  "answer": 3,
+  "explain": "Giữa \"has\" và V3 \"increased\" cần trạng từ → consistently.",
+  "vi": "Hệ thống đóng chai sữa nâng cấp của Khoury Dairy đã liên tục làm tăng năng suất tại nhà máy Tallahassee.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 201",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The Rinka 2000 blender has not received a single ------- in the New Products Web forum.",
+  "options": [
+   "complained",
+   "complaint",
+   "complaining",
+   "complain"
+  ],
+  "answer": 1,
+  "explain": "Sau \"a single\" cần danh từ số ít → complaint.",
+  "vi": "Máy xay Rinka 2000 chưa nhận một lời phàn nàn nào trên diễn đàn Sản phẩm mới.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 202",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The director of Wingstom Foods commended Ms. Weiss for increasing ------- in the bakery division.",
+  "options": [
+   "produced",
+   "producing",
+   "production",
+   "productive"
+  ],
+  "answer": 2,
+  "explain": "Tân ngữ của \"increasing\" cần danh từ → production (sản lượng).",
+  "vi": "Giám đốc Wingstom Foods khen cô Weiss vì đã tăng sản lượng ở bộ phận bánh.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 203",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Greg Owens, founder of multinational Hermes Taxi Service, used to drive a taxi -------.",
+  "options": [
+   "he",
+   "his",
+   "himself",
+   "his own"
+  ],
+  "answer": 2,
+  "explain": "Câu đã đủ thành phần; nhấn mạnh \"tự mình\" → himself.",
+  "vi": "Greg Owens, người sáng lập hãng taxi đa quốc gia Hermes, từng tự mình lái taxi.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 204",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "While the director of communications is away, all e-mails and calls will be forwarded to ------- assistant.",
+  "options": [
+   "she",
+   "her",
+   "hers",
+   "herself"
+  ],
+  "answer": 1,
+  "explain": "Trước danh từ \"assistant\" cần tính từ sở hữu → her.",
+  "vi": "Trong thời gian giám đốc truyền thông vắng mặt, mọi e-mail và cuộc gọi sẽ được chuyển cho trợ lý của bà.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 205",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "Mr. Wagner will arrange the schedule of events for the ------- of the flagship store.",
+  "options": [
+   "opening",
+   "openness",
+   "openly",
+   "opens"
+  ],
+  "answer": 0,
+  "explain": "Giữa \"the\" và \"of\" cần danh từ; khai trương cửa hàng → opening.",
+  "vi": "Ông Wagner sẽ lên lịch các hoạt động cho lễ khai trương cửa hàng chủ lực.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 206",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Chunto Consultancy Service recommended a ------- way of balancing the annual budget.",
+  "options": [
+   "succeed",
+   "success",
+   "successful",
+   "successfully"
+  ],
+  "answer": 2,
+  "explain": "Giữa \"a\" và danh từ \"way\" cần tính từ → successful.",
+  "vi": "Công ty tư vấn Chunto đề xuất một cách hiệu quả để cân đối ngân sách hằng năm.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 207",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Hikers are invited ------- the information center for trail maps of Far Valley Park.",
+  "options": [
+   "visiting",
+   "to visit",
+   "visits",
+   "having visited"
+  ],
+  "answer": 1,
+  "explain": "be invited + to V → to visit.",
+  "vi": "Người đi bộ đường dài được mời ghé trung tâm thông tin để lấy bản đồ đường mòn công viên Far Valley.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 208",
+  "topicId": "passive"
+ },
+ {
+  "q": "Major airlines have been ------- using self-serve ticketing systems to reduce wait times.",
+  "options": [
+   "increases",
+   "increasing",
+   "increased",
+   "increasingly"
+  ],
+  "answer": 3,
+  "explain": "Giữa \"have been\" và V-ing \"using\" cần trạng từ → increasingly.",
+  "vi": "Các hãng hàng không lớn ngày càng sử dụng hệ thống tự làm thủ tục để giảm thời gian chờ.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 209",
+  "topicId": "word-form"
+ },
+ {
+  "q": "This booklet is intended to inform drivers of ------- on bridge travel for oversized vehicles.",
+  "options": [
+   "restricts",
+   "restricting",
+   "restrictive",
+   "restrictions"
+  ],
+  "answer": 3,
+  "explain": "Sau giới từ \"of\" cần danh từ → restrictions (hạn chế).",
+  "vi": "Tập sách này nhằm thông báo cho tài xế về các hạn chế khi xe quá khổ đi qua cầu.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 210",
+  "topicId": "word-form"
+ },
+ {
+  "q": "No one at the Anshelt Corporation campaigned ------- for expansion of the internship program than Melody Ahn.",
+  "options": [
+   "energetic",
+   "most energetic",
+   "energetically",
+   "more energetically"
+  ],
+  "answer": 3,
+  "explain": "Có \"than\", bổ nghĩa cho động từ \"campaigned\" → more energetically.",
+  "vi": "Không ai ở tập đoàn Anshelt vận động mở rộng chương trình thực tập nhiệt tình hơn Melody Ahn.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 211",
+  "topicId": "comparison"
+ },
+ {
+  "q": "The digital advertising campaign has generated ------- interest in the clothing line.",
+  "options": [
+   "substance",
+   "substances",
+   "substantial",
+   "substantially"
+  ],
+  "answer": 2,
+  "explain": "Trước danh từ \"interest\" cần tính từ → substantial (đáng kể).",
+  "vi": "Chiến dịch quảng cáo kỹ thuật số đã tạo được sự quan tâm đáng kể đến dòng quần áo.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 212",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Although the desk was slightly damaged during assembly, it is still -------.",
+  "options": [
+   "function",
+   "functional",
+   "functionally",
+   "functioned"
+  ],
+  "answer": 1,
+  "explain": "Sau \"is still\" cần tính từ → functional (dùng được).",
+  "vi": "Dù cái bàn bị hỏng nhẹ khi lắp ráp, nó vẫn dùng được.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 213",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Now that Ms. Nakamura ------- to the London headquarters, a new manager is running our Tokyo office.",
+  "options": [
+   "has transferred",
+   "transferring",
+   "transfer",
+   "to transfer"
+  ],
+  "answer": 0,
+  "explain": "Mệnh đề sau \"Now that\" cần động từ chia; việc đã xảy ra, ảnh hưởng hiện tại → has transferred.",
+  "vi": "Vì cô Nakamura đã chuyển sang trụ sở London, một quản lý mới đang điều hành văn phòng Tokyo.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 214",
+  "topicId": "tenses"
+ },
+ {
+  "q": "The Oakwood Restaurant ------- a special dinner menu on Saturdays for the past decade.",
+  "options": [
+   "is offering",
+   "has been offering",
+   "will be offering",
+   "would have been offering"
+  ],
+  "answer": 1,
+  "explain": "\"for the past decade\" → hiện tại hoàn thành tiếp diễn: has been offering.",
+  "vi": "Nhà hàng Oakwood đã phục vụ thực đơn bữa tối đặc biệt vào các thứ Bảy suốt mười năm qua.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 215",
+  "topicId": "tenses"
+ },
+ {
+  "q": "Mr. Guo ------- with an electrician yesterday about the rewiring project.",
+  "options": [
+   "consults",
+   "is consulting",
+   "to consult",
+   "consulted"
+  ],
+  "answer": 3,
+  "explain": "\"yesterday\" → quá khứ đơn consulted.",
+  "vi": "Hôm qua ông Guo đã trao đổi với thợ điện về dự án đi lại dây điện.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 216",
+  "topicId": "tenses"
+ },
+ {
+  "q": "Ms. Lan Le will complete ------- internship at the George Cake Shop next week.",
+  "options": [
+   "she",
+   "her",
+   "hers",
+   "herself"
+  ],
+  "answer": 1,
+  "explain": "Trước danh từ \"internship\" cần tính từ sở hữu → her.",
+  "vi": "Cô Lan Lê sẽ hoàn thành kỳ thực tập tại tiệm bánh George vào tuần sau.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 217",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "Skymills Insurance ------- grew from a small business to a midsize company with 350 employees.",
+  "options": [
+   "quick",
+   "quickly",
+   "quicker",
+   "quickest"
+  ],
+  "answer": 1,
+  "explain": "Bổ nghĩa cho động từ \"grew\" cần trạng từ → quickly.",
+  "vi": "Bảo hiểm Skymills nhanh chóng phát triển từ doanh nghiệp nhỏ thành công ty vừa với 350 nhân viên.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 218",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Local shop owners are invited to the ------- of Clyde Bank's downtown branch.",
+  "options": [
+   "open",
+   "opened",
+   "opening",
+   "openly"
+  ],
+  "answer": 2,
+  "explain": "Giữa \"the\" và \"of\" cần danh từ → opening (lễ khai trương).",
+  "vi": "Chủ cửa hàng địa phương được mời dự lễ khai trương chi nhánh trung tâm của ngân hàng Clyde.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 219",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Hiring an ------- for Ms. Tsai must be our top priority, as her workload has increased.",
+  "options": [
+   "assist",
+   "assistant",
+   "assisted",
+   "assistance"
+  ],
+  "answer": 1,
+  "explain": "Sau \"an\" cần danh từ đếm được số ít chỉ người → assistant.",
+  "vi": "Tuyển trợ lý cho cô Tsai phải là ưu tiên hàng đầu vì khối lượng công việc của cô đã tăng.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 220",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The ------- Ladoff Building was constructed in 1923 and stood two stories tall.",
+  "options": [
+   "origin",
+   "originated",
+   "originally",
+   "original"
+  ],
+  "answer": 3,
+  "explain": "Giữa \"The\" và cụm danh từ \"Ladoff Building\" cần tính từ → original (ban đầu).",
+  "vi": "Tòa nhà Ladoff ban đầu được xây năm 1923 và cao hai tầng.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 221",
+  "topicId": "word-form"
+ },
+ {
+  "q": "So far, the Grantley store ------- 20 percent more mobile phones than it did last year.",
+  "options": [
+   "will sell",
+   "was sold",
+   "has sold",
+   "are selling"
+  ],
+  "answer": 2,
+  "explain": "\"So far\" → hiện tại hoàn thành; có tân ngữ → chủ động has sold.",
+  "vi": "Đến nay, cửa hàng Grantley đã bán nhiều hơn năm ngoái 20% điện thoại di động.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 222",
+  "topicId": "tenses"
+ },
+ {
+  "q": "In the event of a power failure, unplug computers until power is ------- restored.",
+  "options": [
+   "fully",
+   "fullness",
+   "fullest",
+   "full"
+  ],
+  "answer": 0,
+  "explain": "Giữa \"is\" và V3 \"restored\" cần trạng từ → fully.",
+  "vi": "Khi mất điện, hãy rút phích máy tính cho đến khi có điện lại hoàn toàn.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 223",
+  "topicId": "word-form"
+ },
+ {
+  "q": "At the panel discussion, Ms. Yang made a ------- argument for environmentally responsible business practices.",
+  "options": [
+   "convince",
+   "convincing",
+   "convinced",
+   "convincingly"
+  ],
+  "answer": 1,
+  "explain": "Trước danh từ \"argument\" cần tính từ; lập luận \"gây thuyết phục\" → convincing.",
+  "vi": "Tại buổi thảo luận, cô Yang đưa ra lập luận thuyết phục ủng hộ kinh doanh có trách nhiệm với môi trường.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 224",
+  "topicId": "participles"
+ },
+ {
+  "q": "Although the team members ------- were not available after the game, the coach was happy to be interviewed.",
+  "options": [
+   "themselves",
+   "they",
+   "theirs",
+   "them"
+  ],
+  "answer": 0,
+  "explain": "Câu đã đủ thành phần; nhấn mạnh chủ ngữ \"the team members\" → themselves.",
+  "vi": "Dù bản thân các cầu thủ không có mặt sau trận đấu, huấn luyện viên vẫn vui vẻ trả lời phỏng vấn.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 225",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "Managers are encouraged to give their staff ------- feedback during the annual performance-review meetings.",
+  "options": [
+   "construction",
+   "constructively",
+   "constructive",
+   "constructing"
+  ],
+  "answer": 2,
+  "explain": "Trước danh từ \"feedback\" cần tính từ → constructive (mang tính xây dựng).",
+  "vi": "Quản lý được khuyến khích góp ý mang tính xây dựng cho nhân viên trong các buổi đánh giá năng lực hằng năm.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 226",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The company's transition from paper paychecks to electronic paychecks was ------- smooth.",
+  "options": [
+   "impressive",
+   "impression",
+   "impressively",
+   "impress"
+  ],
+  "answer": 2,
+  "explain": "Bổ nghĩa cho tính từ \"smooth\" cần trạng từ → impressively.",
+  "vi": "Việc công ty chuyển từ phiếu lương giấy sang phiếu lương điện tử diễn ra suôn sẻ đáng nể.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 227",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Neither of the ------- in the debate was willing to take a stand on the riverfront development controversy.",
+  "options": [
+   "politicians",
+   "politicize",
+   "political",
+   "politically"
+  ],
+  "answer": 0,
+  "explain": "Neither of the + danh từ số nhiều → politicians.",
+  "vi": "Không chính trị gia nào trong buổi tranh luận chịu bày tỏ lập trường về tranh cãi phát triển khu ven sông.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 228",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Kanelek Limited and Evensohn LLC have entered a strategic partnership to ------- their market share.",
+  "options": [
+   "increased",
+   "increasing",
+   "increases",
+   "increase"
+  ],
+  "answer": 3,
+  "explain": "Chỉ mục đích \"to + V nguyên mẫu\" → increase.",
+  "vi": "Kanelek Limited và Evensohn LLC đã hợp tác chiến lược để tăng thị phần.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 229",
+  "topicId": "verb-forms"
+ },
+ {
+  "q": "Our ------- is responsible for performing quality-control reviews during production.",
+  "options": [
+   "divided",
+   "division",
+   "divisive",
+   "dividing"
+  ],
+  "answer": 1,
+  "explain": "Sau \"Our\", làm chủ ngữ cần danh từ → division (bộ phận).",
+  "vi": "Bộ phận của chúng tôi chịu trách nhiệm kiểm tra chất lượng trong quá trình sản xuất.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 230",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Interviewees are asked not to talk among ------- while waiting in the reception area.",
+  "options": [
+   "themselves",
+   "theirs",
+   "them",
+   "their"
+  ],
+  "answer": 0,
+  "explain": "among themselves = với nhau (chủ ngữ và tân ngữ là một) → themselves.",
+  "vi": "Người dự phỏng vấn được đề nghị không nói chuyện với nhau khi chờ ở khu lễ tân.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 231",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "Olayinka Boutique ------- hosts special shopping events for members of its loyalty club.",
+  "options": [
+   "occasion",
+   "occasions",
+   "occasional",
+   "occasionally"
+  ],
+  "answer": 3,
+  "explain": "Đứng trước động từ \"hosts\" cần trạng từ → occasionally (thỉnh thoảng).",
+  "vi": "Cửa hàng Olayinka thỉnh thoảng tổ chức sự kiện mua sắm đặc biệt cho thành viên câu lạc bộ khách hàng thân thiết.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 232",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The Delmar Highway Department ------- an online list of current road closures.",
+  "options": [
+   "maintenance",
+   "maintains",
+   "maintaining",
+   "is maintained"
+  ],
+  "answer": 1,
+  "explain": "Câu thiếu động từ chính; có tân ngữ → chủ động, chủ ngữ số ít → maintains.",
+  "vi": "Sở Đường bộ Delmar duy trì danh sách trực tuyến các tuyến đường đang bị đóng.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 233",
+  "topicId": "agreement"
+ },
+ {
+  "q": "The doorways, which arch so -------, were left intact during the renovation of the historic Dersten Building.",
+  "options": [
+   "graceful",
+   "grace",
+   "gracefully",
+   "graces"
+  ],
+  "answer": 2,
+  "explain": "Bổ nghĩa cho động từ \"arch\" cần trạng từ → gracefully.",
+  "vi": "Những ô cửa uốn vòm duyên dáng được giữ nguyên trong đợt cải tạo tòa nhà lịch sử Dersten.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 234",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Norvo Financial has built an ------- client base in a short period of time.",
+  "options": [
+   "impressive",
+   "impress",
+   "impressively",
+   "impresses"
+  ],
+  "answer": 0,
+  "explain": "Giữa \"an\" và cụm danh từ \"client base\" cần tính từ → impressive.",
+  "vi": "Norvo Financial đã xây dựng lượng khách hàng ấn tượng trong thời gian ngắn.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 235",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Ms. Kwon made it absolutely ------- that hiring decisions require her approval.",
+  "options": [
+   "clearing",
+   "clear",
+   "clearly",
+   "cleared"
+  ],
+  "answer": 1,
+  "explain": "make it + tính từ + that… → clear.",
+  "vi": "Cô Kwon nói rõ rằng mọi quyết định tuyển dụng đều cần cô phê duyệt.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 236",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Sookie Choi's latest children's book is being ------- by Chung-He Park.",
+  "options": [
+   "illustrating",
+   "illustrated",
+   "illustration",
+   "illustrates"
+  ],
+  "answer": 1,
+  "explain": "Bị động tiếp diễn \"is being + V3\" + \"by\" → illustrated.",
+  "vi": "Cuốn sách thiếu nhi mới nhất của Sookie Choi đang được Chung-He Park vẽ minh họa.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 237",
+  "topicId": "passive"
+ },
+ {
+  "q": "All employees are expected to behave ------- when they are traveling on company business.",
+  "options": [
+   "responsible",
+   "responsibly",
+   "responsibility",
+   "responsibleness"
+  ],
+  "answer": 1,
+  "explain": "Bổ nghĩa cho động từ \"behave\" cần trạng từ → responsibly.",
+  "vi": "Mọi nhân viên phải cư xử có trách nhiệm khi đi công tác.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 238",
+  "topicId": "word-form"
+ },
+ {
+  "q": "------- for press coverage of the music festival will receive official responses by June 30.",
+  "options": [
+   "Applies",
+   "Application",
+   "Applicants",
+   "Applying"
+  ],
+  "answer": 2,
+  "explain": "Chủ ngữ là người nhận phản hồi, động từ \"will receive\" → Applicants (người đăng ký).",
+  "vi": "Những người đăng ký đưa tin lễ hội âm nhạc sẽ nhận phản hồi chính thức trước ngày 30/6.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 239",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Ms. Jha assured the client that ------- would deliver the contract that afternoon.",
+  "options": [
+   "her",
+   "she",
+   "hers",
+   "herself"
+  ],
+  "answer": 1,
+  "explain": "Chủ ngữ của mệnh đề \"that ___ would deliver\" → she.",
+  "vi": "Cô Jha cam đoan với khách hàng rằng cô sẽ giao hợp đồng ngay chiều hôm đó.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 240",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "During negotiations, management appeared ------- to the idea of increasing the staff's wages.",
+  "options": [
+   "agree",
+   "agreement",
+   "agreeable",
+   "agrees"
+  ],
+  "answer": 2,
+  "explain": "Sau động từ nối \"appeared\" cần tính từ; be agreeable to = sẵn lòng đồng ý.",
+  "vi": "Trong lúc đàm phán, ban lãnh đạo có vẻ đồng ý với ý tưởng tăng lương cho nhân viên.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 241",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The review board published a list of companies ------- considers to be the most charitable.",
+  "options": [
+   "it",
+   "its",
+   "itself",
+   "its own"
+  ],
+  "answer": 0,
+  "explain": "Mệnh đề quan hệ lược \"that\"; cần chủ ngữ cho \"considers\", thay cho \"the review board\" → it.",
+  "vi": "Hội đồng đánh giá công bố danh sách các công ty mà họ cho là làm từ thiện nhiều nhất.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 242",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "The evening's dance ------- was made possible with support from Taglet's Emporium.",
+  "options": [
+   "presented",
+   "presents",
+   "presenting",
+   "presentation"
+  ],
+  "answer": 3,
+  "explain": "Cụm danh từ làm chủ ngữ \"The evening's dance ___\" cần danh từ chính → presentation (buổi trình diễn).",
+  "vi": "Buổi trình diễn múa tối nay được tổ chức nhờ sự tài trợ của Taglet's Emporium.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 243",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Because experts ------- a strong allergy season, Chowlan Pharmacy has increased its stock of preventative medicine.",
+  "options": [
+   "predict",
+   "prediction",
+   "are predicted",
+   "predictably"
+  ],
+  "answer": 0,
+  "explain": "Mệnh đề sau \"Because\" thiếu động từ; có tân ngữ → chủ động predict.",
+  "vi": "Vì giới chuyên gia dự báo mùa dị ứng sẽ nặng, nhà thuốc Chowlan đã tăng dự trữ thuốc phòng ngừa.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 244",
+  "topicId": "tenses"
+ },
+ {
+  "q": "Liao Uniform Services has been a leading ------- of medical apparel for more than 30 years.",
+  "options": [
+   "supplies",
+   "supplying",
+   "supplier",
+   "supplied"
+  ],
+  "answer": 2,
+  "explain": "Sau \"a leading\" cần danh từ số ít, đồng nhất với chủ ngữ công ty → supplier (nhà cung cấp).",
+  "vi": "Liao Uniform Services là nhà cung cấp trang phục y tế hàng đầu hơn 30 năm nay.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 245",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The speed limit on all ------- streets in Benton has been changed to 40 kilometers per hour.",
+  "options": [
+   "residential",
+   "residing",
+   "residences",
+   "residentially"
+  ],
+  "answer": 0,
+  "explain": "Trước danh từ \"streets\" cần tính từ → residential (khu dân cư).",
+  "vi": "Giới hạn tốc độ trên mọi tuyến phố khu dân cư ở Benton đã đổi thành 40 km/giờ.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 246",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The salmon dish at Salia's Cafe ------- with a brown sugar, mustard, and pepper glaze.",
+  "options": [
+   "to serve",
+   "will serve",
+   "is served",
+   "was serving"
+  ],
+  "answer": 2,
+  "explain": "Món ăn \"được phục vụ\", không có tân ngữ → bị động is served.",
+  "vi": "Món cá hồi ở Salia's Cafe được phục vụ kèm sốt đường nâu, mù tạt và tiêu.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 247",
+  "topicId": "passive"
+ },
+ {
+  "q": "Mr. Fitzpatrick memorized his lines ------- weeks before the filming of the movie began.",
+  "options": [
+   "perfectly",
+   "perfected",
+   "perfect",
+   "perfecting"
+  ],
+  "answer": 0,
+  "explain": "Câu đã đủ thành phần; bổ nghĩa cho \"memorized\" cần trạng từ → perfectly.",
+  "vi": "Ông Fitzpatrick đã thuộc lời thoại hoàn hảo nhiều tuần trước khi bộ phim bấm máy.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 248",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Dr. Wu provides patients with exceptional dental care at an ------- price.",
+  "options": [
+   "affords",
+   "affordable",
+   "affordably",
+   "affordability"
+  ],
+  "answer": 1,
+  "explain": "Giữa \"an\" và danh từ \"price\" cần tính từ → affordable (phải chăng).",
+  "vi": "Bác sĩ Wu chăm sóc răng miệng tuyệt vời cho bệnh nhân với giá phải chăng.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 249",
+  "topicId": "word-form"
+ },
+ {
+  "q": "All safety policies will be ------- reviewed by the Human Resources Department before publication.",
+  "options": [
+   "extensively",
+   "extensive",
+   "extension",
+   "extending"
+  ],
+  "answer": 0,
+  "explain": "Giữa \"be\" và V3 \"reviewed\" cần trạng từ → extensively (kỹ lưỡng).",
+  "vi": "Mọi chính sách an toàn sẽ được phòng Nhân sự xem xét kỹ lưỡng trước khi ban hành.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 250",
+  "topicId": "word-form"
+ },
+ {
+  "q": "All four walls of the greenhouse ------- of fully tempered glass.",
+  "options": [
+   "construct",
+   "constructing",
+   "have constructed",
+   "will be constructed"
+  ],
+  "answer": 3,
+  "explain": "Tường \"được xây\", không có tân ngữ → bị động will be constructed.",
+  "vi": "Cả bốn bức tường của nhà kính sẽ được làm hoàn toàn bằng kính cường lực.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 251",
+  "topicId": "passive"
+ },
+ {
+  "q": "Sunwirth Sneakers has several ------- in the greater metropolitan area.",
+  "options": [
+   "locations",
+   "locate",
+   "located",
+   "location"
+  ],
+  "answer": 0,
+  "explain": "several + danh từ số nhiều → locations (cửa hàng, địa điểm).",
+  "vi": "Sunwirth Sneakers có vài cửa hàng trong khu vực đô thị mở rộng.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 252",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The new software at Patel Industries has been working ------- since it was installed last year.",
+  "options": [
+   "reliable",
+   "to rely",
+   "more reliable",
+   "reliably"
+  ],
+  "answer": 3,
+  "explain": "Bổ nghĩa cho động từ \"working\" cần trạng từ → reliably (ổn định).",
+  "vi": "Phần mềm mới ở Patel Industries hoạt động ổn định kể từ khi được cài năm ngoái.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 253",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The Scratch software will help us migrate our client records -------.",
+  "options": [
+   "simple",
+   "simpler",
+   "simply",
+   "simplicity"
+  ],
+  "answer": 2,
+  "explain": "Câu đã đủ thành phần; bổ nghĩa cho \"migrate\" cần trạng từ → simply.",
+  "vi": "Phần mềm Scratch sẽ giúp chúng ta chuyển dữ liệu khách hàng một cách đơn giản.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 254",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The comedian said that ------- sense of humor was inherited from a grandparent.",
+  "options": [
+   "herself",
+   "her",
+   "she",
+   "hers"
+  ],
+  "answer": 1,
+  "explain": "Trước cụm danh từ \"sense of humor\" cần tính từ sở hữu → her.",
+  "vi": "Nữ diễn viên hài cho biết khiếu hài hước của cô được thừa hưởng từ ông hoặc bà.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 255",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "The new microwave soup containers are ------- than the previous ones.",
+  "options": [
+   "rigid",
+   "most rigidly",
+   "rigidly",
+   "more rigid"
+  ],
+  "answer": 3,
+  "explain": "Sau \"are\" cần tính từ; có \"than\" → so sánh hơn more rigid.",
+  "vi": "Hộp đựng súp dùng cho lò vi sóng mới cứng hơn loại trước.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 256",
+  "topicId": "comparison"
+ },
+ {
+  "q": "Konixer Printers is conducting a thorough ------- of current requests for equipment upgrades.",
+  "options": [
+   "evaluate",
+   "evaluation",
+   "evaluator",
+   "evaluative"
+  ],
+  "answer": 1,
+  "explain": "Sau \"a thorough\", trước \"of\" cần danh từ chỉ việc → evaluation.",
+  "vi": "Konixer Printers đang đánh giá kỹ lưỡng các yêu cầu nâng cấp thiết bị hiện có.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 257",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Justlox, Inc., is planning to ------- redesign Model 5436 with its partners in Britain to ensure a better product.",
+  "options": [
+   "collaboration",
+   "collaborative",
+   "collaboratively",
+   "collaborate"
+  ],
+  "answer": 2,
+  "explain": "Giữa \"to\" và động từ \"redesign\" cần trạng từ bổ nghĩa cho động từ → collaboratively (một cách hợp tác).",
+  "vi": "Justlox, Inc. dự định cùng các đối tác ở Anh thiết kế lại mẫu 5436 để có sản phẩm tốt hơn.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 258",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The rising employment rate is one factor contributing to ------- in the housing construction trade.",
+  "options": [
+   "grow",
+   "growth",
+   "grew",
+   "grown"
+  ],
+  "answer": 1,
+  "explain": "Sau \"contributing to\" (to là giới từ) cần danh từ → growth.",
+  "vi": "Tỷ lệ việc làm tăng là một yếu tố góp phần vào sự tăng trưởng của ngành xây dựng nhà ở.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 259",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The color of the new chairs was not ------- on the invoice.",
+  "options": [
+   "specify",
+   "specified",
+   "specifying",
+   "specification"
+  ],
+  "answer": 1,
+  "explain": "Màu sắc \"được ghi rõ\" → bị động was not specified.",
+  "vi": "Màu của những chiếc ghế mới không được ghi rõ trên hóa đơn.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 260",
+  "topicId": "passive"
+ },
+ {
+  "q": "A successful digital marketing campaign has helped Fossler Electronics ------- its profit margins.",
+  "options": [
+   "stabilized",
+   "stability",
+   "stabilizing",
+   "stabilize"
+  ],
+  "answer": 3,
+  "explain": "help + O + (to) V → stabilize.",
+  "vi": "Một chiến dịch tiếp thị số thành công đã giúp Fossler Electronics ổn định biên lợi nhuận.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 261",
+  "topicId": "verb-forms"
+ },
+ {
+  "q": "Applicants for the data manager position are expected to have a minimum of three years' ------- experience.",
+  "options": [
+   "supervisors",
+   "supervisory",
+   "supervise",
+   "supervises"
+  ],
+  "answer": 1,
+  "explain": "Trước danh từ \"experience\" cần tính từ → supervisory (giám sát, quản lý).",
+  "vi": "Ứng viên cho vị trí quản lý dữ liệu cần có tối thiểu ba năm kinh nghiệm quản lý.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 262",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The mayor's speech at Monday's business breakfast ------- and will be broadcast later this week.",
+  "options": [
+   "record",
+   "recording",
+   "being recorded",
+   "was recorded"
+  ],
+  "answer": 3,
+  "explain": "Bài phát biểu \"được ghi hình\" (song song với will be broadcast), đã xảy ra thứ Hai → was recorded.",
+  "vi": "Bài phát biểu của thị trưởng tại bữa sáng doanh nghiệp hôm thứ Hai đã được ghi hình và sẽ phát sóng cuối tuần này.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 263",
+  "topicId": "passive"
+ },
+ {
+  "q": "The free clinic was founded by a group of doctors to give ------- for various medical conditions.",
+  "options": [
+   "treatment",
+   "treat",
+   "treated",
+   "treating"
+  ],
+  "answer": 0,
+  "explain": "Tân ngữ của \"give\" cần danh từ → treatment (điều trị).",
+  "vi": "Phòng khám miễn phí do một nhóm bác sĩ thành lập để điều trị nhiều bệnh khác nhau.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 264",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The artist sent ------- best pieces to the gallery to be reviewed by the owner.",
+  "options": [
+   "him",
+   "himself",
+   "his",
+   "he"
+  ],
+  "answer": 2,
+  "explain": "Trước cụm danh từ \"best pieces\" cần tính từ sở hữu → his.",
+  "vi": "Họa sĩ đã gửi những tác phẩm đẹp nhất của mình đến phòng tranh để chủ phòng tranh xem xét.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 265",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "The figures that accompany the statement should be ------- to the spending category.",
+  "options": [
+   "relevance",
+   "relevantly",
+   "more relevantly",
+   "relevant"
+  ],
+  "answer": 3,
+  "explain": "Sau \"should be\" cần tính từ; be relevant to = liên quan đến → relevant.",
+  "vi": "Các số liệu kèm theo bản kê phải liên quan đến hạng mục chi tiêu.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 266",
+  "topicId": "word-form"
+ },
+ {
+  "q": "During the peak season, it is ------- to hire additional workers for the weekend shifts.",
+  "options": [
+   "necessitate",
+   "necessarily",
+   "necessary",
+   "necessity"
+  ],
+  "answer": 2,
+  "explain": "It is + tính từ + to V → necessary.",
+  "vi": "Vào mùa cao điểm, cần tuyển thêm nhân công cho các ca cuối tuần.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 267",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The company ------- lowered its prices to outsell its competitors and attract more customers.",
+  "options": [
+   "strategy",
+   "strategically",
+   "strategies",
+   "strategic"
+  ],
+  "answer": 1,
+  "explain": "Giữa chủ ngữ và động từ \"lowered\" cần trạng từ → strategically.",
+  "vi": "Công ty đã hạ giá một cách chiến lược để bán chạy hơn đối thủ và thu hút thêm khách hàng.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 268",
+  "topicId": "word-form"
+ },
+ {
+  "q": "For optimal safety on the road, avoid ------- the view of the rear window and side-view mirrors.",
+  "options": [
+   "obstructs",
+   "obstructed",
+   "obstruction",
+   "obstructing"
+  ],
+  "answer": 3,
+  "explain": "avoid + V-ing → obstructing.",
+  "vi": "Để an toàn tối đa khi lái xe, tránh che khuất tầm nhìn của kính sau và gương chiếu hậu.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 269",
+  "topicId": "verb-forms"
+ },
+ {
+  "q": "The sprinklers for the lawn's irrigation system are ------- controlled.",
+  "options": [
+   "mechanically",
+   "mechanic",
+   "mechanism",
+   "mechanical"
+  ],
+  "answer": 0,
+  "explain": "Giữa \"are\" và V3 \"controlled\" cần trạng từ → mechanically.",
+  "vi": "Các vòi phun của hệ thống tưới cỏ được điều khiển bằng cơ học.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 270",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The governmental department used to provide financial aid, but now it offers ------- services only.",
+  "options": [
+   "legal",
+   "legalize",
+   "legally",
+   "legalizes"
+  ],
+  "answer": 0,
+  "explain": "Trước danh từ \"services\" cần tính từ, song song với \"financial aid\" → legal (pháp lý).",
+  "vi": "Cơ quan nhà nước này từng hỗ trợ tài chính, nhưng nay chỉ cung cấp dịch vụ pháp lý.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 271",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The upscale boutique Jane's Closet is known for selling the most stylish ------- for young professionals.",
+  "options": [
+   "accessorized",
+   "accessorize",
+   "accessorizes",
+   "accessories"
+  ],
+  "answer": 3,
+  "explain": "Sau \"the most stylish\" cần danh từ → accessories (phụ kiện).",
+  "vi": "Cửa hàng cao cấp Jane's Closet nổi tiếng bán phụ kiện thời trang nhất cho người trẻ đi làm.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 272",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The company started to recognize the increasing ------- of using resources responsibly.",
+  "options": [
+   "more important",
+   "importantly",
+   "importance",
+   "important"
+  ],
+  "answer": 2,
+  "explain": "Sau \"the increasing\", trước \"of\" cần danh từ → importance.",
+  "vi": "Công ty bắt đầu nhận ra tầm quan trọng ngày càng lớn của việc sử dụng tài nguyên có trách nhiệm.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 273",
+  "topicId": "word-form"
+ },
+ {
+  "q": "With the help of one of the IT technicians, the missing accounting files have been -------.",
+  "options": [
+   "recover",
+   "recovers",
+   "recovering",
+   "recovered"
+  ],
+  "answer": 3,
+  "explain": "Tệp \"được khôi phục\" → bị động have been recovered.",
+  "vi": "Nhờ một kỹ thuật viên IT, các tệp kế toán bị mất đã được khôi phục.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 274",
+  "topicId": "passive"
+ },
+ {
+  "q": "Aurora Furnishings is finding it difficult to make a profit in its ------- competitive market.",
+  "options": [
+   "increases",
+   "increased",
+   "increasingly",
+   "increase"
+  ],
+  "answer": 2,
+  "explain": "Bổ nghĩa cho tính từ \"competitive\" cần trạng từ → increasingly.",
+  "vi": "Aurora Furnishings đang gặp khó khăn để có lãi trong thị trường ngày càng cạnh tranh.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 275",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The April edition of Fishing and More magazine looks ------- different from previous issues because of the new art editor.",
+  "options": [
+   "completed",
+   "complete",
+   "completely",
+   "completing"
+  ],
+  "answer": 2,
+  "explain": "Bổ nghĩa cho tính từ \"different\" cần trạng từ → completely.",
+  "vi": "Số tháng Tư của tạp chí Fishing and More trông hoàn toàn khác các số trước nhờ biên tập viên mỹ thuật mới.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 276",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The customer's order ------- will be sent by e-mail within twenty-four hours.",
+  "options": [
+   "confirmation",
+   "confirms",
+   "confirmed",
+   "confirm"
+  ],
+  "answer": 0,
+  "explain": "Danh từ ghép \"order confirmation\" (xác nhận đơn hàng) làm chủ ngữ → confirmation.",
+  "vi": "Xác nhận đơn hàng của khách sẽ được gửi qua e-mail trong vòng 24 giờ.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 277",
+  "topicId": "nouns-articles"
+ },
+ {
+  "q": "The maintenance team's repair requests should be ------- in groups according to the urgency.",
+  "options": [
+   "organizing",
+   "organize",
+   "organized",
+   "organizes"
+  ],
+  "answer": 2,
+  "explain": "Yêu cầu \"được sắp xếp\" → bị động should be organized.",
+  "vi": "Các yêu cầu sửa chữa của đội bảo trì nên được sắp xếp theo nhóm dựa trên mức độ khẩn cấp.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 278",
+  "topicId": "passive"
+ },
+ {
+  "q": "Due to the high volume of foot traffic, the shop must polish its floors more ------- than usual during the peak season.",
+  "options": [
+   "frequent",
+   "frequented",
+   "frequency",
+   "frequently"
+  ],
+  "answer": 3,
+  "explain": "Bổ nghĩa cho động từ \"polish\" (so sánh more … than) cần trạng từ → frequently.",
+  "vi": "Do lượng khách qua lại đông, cửa hàng phải đánh bóng sàn thường xuyên hơn mọi khi vào mùa cao điểm.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 279",
+  "topicId": "comparison"
+ },
+ {
+  "q": "Financial advisors report that older investors tend to be ------- than their younger counterparts.",
+  "options": [
+   "cautious",
+   "cautioned",
+   "more cautious",
+   "caution"
+  ],
+  "answer": 2,
+  "explain": "Có \"than\" → so sánh hơn more cautious.",
+  "vi": "Các cố vấn tài chính cho biết nhà đầu tư lớn tuổi thường thận trọng hơn nhà đầu tư trẻ.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 280",
+  "topicId": "comparison"
+ },
+ {
+  "q": "Mr. Albrecht's ------- in replying to the HR director's e-mail demonstrated that he was highly interested in the position.",
+  "options": [
+   "promptness",
+   "prompted",
+   "prompt",
+   "promptly"
+  ],
+  "answer": 0,
+  "explain": "Sau sở hữu cách, làm chủ ngữ cần danh từ → promptness (sự nhanh chóng).",
+  "vi": "Việc ông Albrecht trả lời e-mail của giám đốc nhân sự nhanh chóng cho thấy ông rất quan tâm đến vị trí này.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 281",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The accountants were unable to produce a full report by the deadline but promised that ------- would give a summary of the important points.",
+  "options": [
+   "their",
+   "themselves",
+   "they",
+   "theirs"
+  ],
+  "answer": 2,
+  "explain": "Chủ ngữ của mệnh đề \"that ___ would give\" → they.",
+  "vi": "Các kế toán viên không kịp làm báo cáo đầy đủ trước hạn nhưng hứa sẽ gửi bản tóm tắt các điểm quan trọng.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 282",
+  "topicId": "pronouns"
+ },
+ {
+  "q": "Despite having some problems with the sound system during the performance, the concert was an ------- experience for everyone.",
+  "options": [
+   "enjoyable",
+   "enjoyment",
+   "enjoys",
+   "enjoyably"
+  ],
+  "answer": 0,
+  "explain": "Giữa \"an\" và danh từ \"experience\" cần tính từ → enjoyable.",
+  "vi": "Dù hệ thống âm thanh gặp trục trặc trong buổi diễn, buổi hòa nhạc vẫn là trải nghiệm thú vị với mọi người.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 283",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The Parks and Recreation Department offers ------- opportunities for volunteers to improve the community.",
+  "options": [
+   "reward",
+   "rewards",
+   "rewarded",
+   "rewarding"
+  ],
+  "answer": 3,
+  "explain": "Trước danh từ \"opportunities\" cần tính từ → rewarding (đáng giá, bổ ích).",
+  "vi": "Sở Công viên và Giải trí mang đến những cơ hội bổ ích để tình nguyện viên cải thiện cộng đồng.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 284",
+  "topicId": "participles"
+ },
+ {
+  "q": "The restaurant has a ------- decorated room that is perfect for hosting children's parties.",
+  "options": [
+   "cheerful",
+   "cheerfully",
+   "cheerfulness",
+   "cheer"
+  ],
+  "answer": 1,
+  "explain": "Bổ nghĩa cho phân từ \"decorated\" cần trạng từ → cheerfully.",
+  "vi": "Nhà hàng có một phòng trang trí vui mắt rất phù hợp để tổ chức tiệc cho trẻ em.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 285",
+  "topicId": "word-form"
+ },
+ {
+  "q": "As long as there are no further delays, the factory will be fully ------- by June 18.",
+  "options": [
+   "operational",
+   "operate",
+   "operates",
+   "operation"
+  ],
+  "answer": 0,
+  "explain": "Sau \"will be fully\" cần tính từ → operational (đi vào hoạt động).",
+  "vi": "Nếu không có thêm trì hoãn, nhà máy sẽ hoạt động hoàn toàn trước ngày 18/6.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 286",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Thanks to his experience, Mr. Warren is ------- capable of completing the job on his own.",
+  "options": [
+   "certainly",
+   "certain",
+   "certainty",
+   "certify"
+  ],
+  "answer": 0,
+  "explain": "Bổ nghĩa cho tính từ \"capable\" cần trạng từ → certainly.",
+  "vi": "Nhờ kinh nghiệm, ông Warren chắc chắn có thể tự hoàn thành công việc.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 287",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The notice indicated that a first-aid training course will be provided free of charge to ------- next month.",
+  "options": [
+   "residents",
+   "residence",
+   "residential",
+   "resides"
+  ],
+  "answer": 0,
+  "explain": "Sau giới từ \"to\", người nhận khóa học → danh từ chỉ người residents.",
+  "vi": "Thông báo cho biết khóa sơ cứu sẽ được tổ chức miễn phí cho cư dân vào tháng tới.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 288",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The charity's new reading program is ------- to increase literacy rates in developing countries over the next ten years.",
+  "options": [
+   "project",
+   "projecting",
+   "projected",
+   "projects"
+  ],
+  "answer": 2,
+  "explain": "be projected to V = được dự kiến sẽ → projected.",
+  "vi": "Chương trình đọc sách mới của tổ chức từ thiện được dự kiến sẽ nâng tỷ lệ biết chữ ở các nước đang phát triển trong mười năm tới.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 289",
+  "topicId": "passive"
+ },
+ {
+  "q": "Engaging in social -------, Ms. Mason quickly expanded her network after moving to a new city.",
+  "options": [
+   "active",
+   "activities",
+   "activates",
+   "activated"
+  ],
+  "answer": 1,
+  "explain": "Sau tính từ \"social\" cần danh từ → activities.",
+  "vi": "Nhờ tham gia các hoạt động xã hội, cô Mason nhanh chóng mở rộng các mối quan hệ sau khi chuyển đến thành phố mới.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 290",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The Zans Corporation ------- manufacturing all of its luxury wallets domestically next year.",
+  "options": [
+   "was starting",
+   "started",
+   "will start",
+   "has started"
+  ],
+  "answer": 2,
+  "explain": "\"next year\" → tương lai will start.",
+  "vi": "Tập đoàn Zans sẽ bắt đầu sản xuất toàn bộ ví cao cấp trong nước từ năm sau.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 291",
+  "topicId": "tenses"
+ },
+ {
+  "q": "The clerk said that ------- fifteen customers had been waiting outside the store for it to open.",
+  "options": [
+   "rougher",
+   "roughly",
+   "rough",
+   "roughness"
+  ],
+  "answer": 1,
+  "explain": "Bổ nghĩa cho số lượng \"fifteen\" cần trạng từ → roughly (khoảng).",
+  "vi": "Nhân viên cho biết có khoảng mười lăm khách đã đợi bên ngoài để cửa hàng mở cửa.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 292",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The ------- of the disease can be significantly slowed by taking the medicine developed by Dr. Toff's team.",
+  "options": [
+   "progressed",
+   "progression",
+   "progressive",
+   "progressively"
+  ],
+  "answer": 1,
+  "explain": "Giữa \"The\" và \"of\" cần danh từ → progression (sự tiến triển).",
+  "vi": "Sự tiến triển của bệnh có thể được làm chậm đáng kể nhờ thuốc do nhóm của bác sĩ Toff phát triển.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 293",
+  "topicId": "word-form"
+ },
+ {
+  "q": "The company plans on ------- the salespeople for the expenses they incurred while attending the conference.",
+  "options": [
+   "reimbursement",
+   "reimbursed",
+   "reimburse",
+   "reimbursing"
+  ],
+  "answer": 3,
+  "explain": "Sau giới từ \"on\", có tân ngữ phía sau → V-ing: reimbursing.",
+  "vi": "Công ty dự định hoàn lại cho nhân viên bán hàng chi phí phát sinh khi dự hội nghị.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 294",
+  "topicId": "verb-forms"
+ },
+ {
+  "q": "Ms. Carlton felt comfortable crossing the road because there were no vehicles coming in her -------.",
+  "options": [
+   "directly",
+   "direction",
+   "direct",
+   "directs"
+  ],
+  "answer": 1,
+  "explain": "Sau tính từ sở hữu \"her\" cần danh từ → direction (hướng).",
+  "vi": "Cô Carlton thấy yên tâm khi qua đường vì không có xe nào chạy về phía cô.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 295",
+  "topicId": "word-form"
+ },
+ {
+  "q": "A sturdy support beam was added to the first story of the building for ------- reasons.",
+  "options": [
+   "structures",
+   "structurally",
+   "structure",
+   "structural"
+  ],
+  "answer": 3,
+  "explain": "Trước danh từ \"reasons\" cần tính từ → structural (về kết cấu).",
+  "vi": "Một xà đỡ chắc chắn đã được thêm vào tầng một của tòa nhà vì lý do kết cấu.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 296",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Mr. Burrows was praised for creating ------- user manuals which can be easily understood.",
+  "options": [
+   "inform",
+   "informant",
+   "informs",
+   "informative"
+  ],
+  "answer": 3,
+  "explain": "Trước cụm danh từ \"user manuals\" cần tính từ → informative.",
+  "vi": "Ông Burrows được khen vì đã soạn những sách hướng dẫn sử dụng nhiều thông tin, dễ hiểu.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 297",
+  "topicId": "word-form"
+ },
+ {
+  "q": "When you return an item by mail, be sure the receipt is ------- to the request form to expedite processing.",
+  "options": [
+   "attachment",
+   "attached",
+   "attaching",
+   "attach"
+  ],
+  "answer": 1,
+  "explain": "Hóa đơn \"được đính kèm\" → bị động is attached.",
+  "vi": "Khi gửi trả hàng qua bưu điện, hãy đính kèm hóa đơn vào mẫu yêu cầu để xử lý nhanh hơn.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 298",
+  "topicId": "participles"
+ },
+ {
+  "q": "Ben Sanders ------- designed the suitcase to fold up easily for compact storage.",
+  "options": [
+   "innovatively",
+   "innovate",
+   "innovative",
+   "innovation"
+  ],
+  "answer": 0,
+  "explain": "Giữa chủ ngữ và động từ \"designed\" cần trạng từ → innovatively.",
+  "vi": "Ben Sanders đã thiết kế sáng tạo chiếc vali có thể gấp gọn dễ dàng để cất giữ.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 299",
+  "topicId": "word-form"
+ },
+ {
+  "q": "Mr. Hotei had to undergo several medical tests before receiving ------- diagnosis from the physician.",
+  "options": [
+   "he",
+   "him",
+   "himself",
+   "his"
+  ],
+  "answer": 3,
+  "explain": "Trước danh từ \"diagnosis\" cần tính từ sở hữu → his.",
+  "vi": "Ông Hotei phải làm nhiều xét nghiệm trước khi nhận chẩn đoán từ bác sĩ.",
+  "source": "300 câu ngữ pháp TOEIC – Nguyễn Đức · câu 300",
+  "topicId": "pronouns"
  }
 ]
