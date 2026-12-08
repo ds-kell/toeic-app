@@ -1,4 +1,6 @@
-// Sinh sẵn file phát âm (MP3) cho từ vựng + câu ví dụ bằng Kokoro-82M (Apache-2.0), chạy offline trên máy.
+// Sinh sẵn file phát âm cho từ vựng + câu ví dụ bằng Kokoro-82M (Apache-2.0), chạy offline trên máy.
+// Thêm: mọi từ (dạng gốc trong từ điển) xuất hiện trong bài Part 5, bài đọc, bài học, để chạm tra từ
+// là có tiếng mà không cần giọng đọc của máy. Nhóm này chỉ sinh giọng Mỹ (app tự lấy giọng kia khi thiếu).
 //
 //   node scripts/gen-audio.mjs <thư-mục-có-kokoro-js> [số-tiến-trình=6]
 //
@@ -13,6 +15,7 @@ import { spawn, spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { createRequire } from 'node:module';
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { DatabaseSync } from 'node:sqlite';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -41,6 +44,56 @@ function collectTexts() {
     }
   }
   return texts;
+}
+
+// Dạng gốc của từ trong câu: giống baseForms() trong src/lib/dictionary.ts
+function baseForms(raw) {
+  const w = raw.toLowerCase().replace(/[’']s$/, '').replace(/[^a-z-]/g, '');
+  if (!w) return [];
+  const out = [w];
+  const add = (x) => x.length > 1 && !out.includes(x) && out.push(x);
+  if (w.endsWith('ies')) add(w.slice(0, -3) + 'y');
+  if (w.endsWith('ied')) add(w.slice(0, -3) + 'y');
+  if (w.endsWith('es')) add(w.slice(0, -2));
+  if (w.endsWith('s') && !w.endsWith('ss')) add(w.slice(0, -1));
+  for (const suf of ['ed', 'ing']) {
+    if (!w.endsWith(suf)) continue;
+    const stem = w.slice(0, -suf.length);
+    add(stem);
+    add(stem + 'e');
+    if (/([b-df-hj-np-tv-z])\1$/.test(stem)) add(stem.slice(0, -1));
+  }
+  if (w.endsWith('ily')) add(w.slice(0, -3) + 'y');
+  if (w.endsWith('ly')) add(w.slice(0, -2));
+  return out;
+}
+
+/** Từ có thể chạm để tra trong nội dung app → đúng chữ mà ô tra từ sẽ đọc (entry.word trong từ điển). */
+function collectLookupWords() {
+  const VI = /[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ]/i;
+  const strings = [];
+  const walk = (x) => {
+    if (typeof x === 'string') strings.push(x);
+    else if (Array.isArray(x)) x.forEach(walk);
+    else if (x && typeof x === 'object') Object.values(x).forEach(walk);
+  };
+  for (const f of ['exam-part5.json', 'reading.json', 'toeic600.json', 'exam-vocab.json', 'phrases.json']) walk(JSON.parse(readFileSync(join(ROOT, 'src/data', f), 'utf8')));
+  for (const f of ['grammar.ts', 'grammar-lessons.ts']) for (const m of readFileSync(join(ROOT, 'src/data', f), 'utf8').matchAll(/'((?:[^'\\\n]|\\.)*)'/g)) strings.push(m[1]);
+  const tokens = new Set();
+  for (const s of strings) if (!VI.test(s)) for (const m of s.matchAll(/[A-Za-z][A-Za-z'’-]*/g)) tokens.add(m[0]);
+  const db = new DatabaseSync(join(ROOT, 'assets/dict.db'), { readOnly: true });
+  const q = db.prepare('SELECT e.word FROM entries e WHERE e.word = ? COLLATE NOCASE AND EXISTS (SELECT 1 FROM senses WHERE entry_id = e.id) ORDER BY e.word = ? DESC LIMIT 1');
+  const out = new Map();
+  for (const t of tokens)
+    for (const f of baseForms(t)) {
+      const r = q.get(f, f);
+      if (!r) continue;
+      const s = spokenText(r.word);
+      if (s.length > 1) out.set(audioKey(s), s);
+      break;
+    }
+  db.close();
+  return out;
 }
 
 // ---------- Tiến trình con: sinh một phần việc ----------
@@ -89,13 +142,15 @@ function encodeAac(f32, rate, out) {
 // ---------- Tiến trình chính ----------
 async function main(gen, n) {
   const texts = collectTexts();
+  const lookup = collectLookupWords();
+  for (const k of texts.keys()) lookup.delete(k);
   const jobs = [];
   const index = [];
   for (const [acc, voice] of Object.entries(VOICES)) {
     const dir = join(ROOT, 'assets/audio', acc);
     mkdirSync(dir, { recursive: true });
     const keep = new Set();
-    for (const [key, text] of texts) {
+    for (const [key, text] of acc === 'us' ? [...texts, ...lookup] : texts) {
       const f = fileOf(key);
       keep.add(f);
       index.push([`${acc}:${key}`, `${acc}/${f}`]);
@@ -103,7 +158,7 @@ async function main(gen, n) {
     }
     for (const f of readdirSync(dir)) if (!keep.has(f)) rmSync(join(dir, f)); // dọn file thừa
   }
-  console.log(`${texts.size} đoạn × ${Object.keys(VOICES).length} giọng · cần sinh ${jobs.length} file · ${n} tiến trình`);
+  console.log(`${texts.size} đoạn × ${Object.keys(VOICES).length} giọng + ${lookup.size} từ tra (giọng Mỹ) · cần sinh ${jobs.length} file · ${n} tiến trình`);
 
   if (jobs.length) {
     const tmp = join(ROOT, '.expo', 'gen-audio');
