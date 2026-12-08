@@ -5,6 +5,7 @@ import { useEffect } from 'react';
 import { syncFeedbackSettings } from '@/lib/feedback';
 import { initSpeech } from '@/lib/speech';
 import { StoreProvider, useStore } from '@/lib/store';
+import { syncWidgets } from '@/lib/widgetSync';
 import { useColors, useIsDark } from '@/theme';
 
 SplashScreen.preventAutoHideAsync().catch(() => {});
@@ -24,6 +25,11 @@ function RootStack() {
   useEffect(() => {
     if (ready) SplashScreen.hideAsync().catch(() => {});
   }, [ready]);
+
+  // Widget từ khó + thông báo màn hình khoá (Android; nơi khác là no-op)
+  useEffect(() => {
+    if (ready) syncWidgets(state);
+  }, [ready, state]);
 
   if (!ready) return null;
 

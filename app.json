@@ -63,7 +63,25 @@
           "enableBackgroundRecording": false
         }
       ],
-      "expo-asset"
+      "expo-asset",
+      [
+        "./plugins/withAndroidWidgetsOnly",
+        {
+          "widgets": [
+            {
+              "name": "HardWords",
+              "displayName": "Từ khó TOEIC",
+              "description": "Từ hay sai kèm phiên âm và nghĩa",
+              "android": {
+                "targetCellWidth": 4,
+                "targetCellHeight": 2,
+                "minWidth": 250,
+                "minHeight": 110
+              }
+            }
+          ]
+        }
+      ]
     ],
     "experiments": {
       "typedRoutes": true,

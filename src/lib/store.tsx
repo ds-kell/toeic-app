@@ -15,6 +15,8 @@ export type Settings = {
   speechRate: number;
   accent: 'en-US' | 'en-GB';
   haptics: boolean;
+  /** Android: thông báo ghim từ khó trên màn hình khoá */
+  lockWords: boolean;
 };
 
 export type State = {
@@ -29,6 +31,8 @@ export type State = {
   /** Kết quả lần làm gần nhất của mỗi bài đọc Part 6/7 (id bài → số câu đúng/tổng) */
   reading: Record<string, { correct: number; total: number; at: number }>;
   vocabQuiz: { answered: number; correct: number };
+  /** Số lần trả lời sai của từng từ (bài học, trắc nghiệm, nghe, gõ) → chọn "từ khó" cho widget */
+  misses: Record<string, number>;
   settings: Settings;
 };
 
@@ -45,6 +49,7 @@ export const initialState: State = {
   tests: [],
   reading: {},
   vocabQuiz: { answered: 0, correct: 0 },
+  misses: {},
   settings: {
     newPerDay: 10,
     dailyGoal: 50,
@@ -53,6 +58,7 @@ export const initialState: State = {
     speechRate: 0.9,
     accent: 'en-US',
     haptics: true,
+    lockWords: false,
   },
 };
 
@@ -204,6 +210,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       return {
         ...s,
         cards,
+        misses: correct ? s.misses : { ...s.misses, [wordId]: (s.misses[wordId] ?? 0) + 1 },
         vocabQuiz: { answered: s.vocabQuiz.answered + 1, correct: s.vocabQuiz.correct + (correct ? 1 : 0) },
         daily: bumpDay(s, { xp: correct ? XP.vocabCorrect : XP.wrong }),
       };

@@ -4,6 +4,7 @@ import { Alert, Platform, Switch, View } from 'react-native';
 import { Button, Card, Divider, Row, Screen, Segmented, SectionTitle, T } from '@/components/ui';
 import { exportBackup, pickBackup } from '@/lib/backup';
 import { SpeechCheck } from '@/components/SpeechCheck';
+import { WidgetSettings } from '@/components/WidgetSettings';
 import { haptic, speak } from '@/lib/feedback';
 import { setSpeechPrefs } from '@/lib/speech';
 import { applyReminder } from '@/lib/reminders';
@@ -142,6 +143,8 @@ export default function Settings() {
             }
           />
         </Card>
+
+        <WidgetSettings />
 
         <SectionTitle>Dữ liệu</SectionTitle>
         <Card style={{ paddingVertical: space.xs }}>
