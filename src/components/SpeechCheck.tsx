@@ -29,7 +29,9 @@ export function SpeechCheck({ accent }: { accent: Accent }) {
     : status.kind === 'ok'
       ? status.voice
         ? `Đang dùng: ${status.voice.name} (${status.voice.language})${status.exactAccent ? '' : ' · máy chưa có giọng đúng accent đã chọn'}`
-        : 'Dùng giọng mặc định của trình duyệt'
+        : Platform.OS === 'web'
+          ? 'Dùng giọng mặc định của trình duyệt'
+          : 'Dùng giọng tiếng Anh mặc định của công cụ đọc trong máy'
       : explainStatus(status);
 
   return (

@@ -3,7 +3,7 @@
 // Hai lỗi nền tảng đã xử lý ở đây:
 // - Android: expo-speech dựng Locale bằng Locale.Builder().setLanguage(language). Hàm đó chỉ nhận mã
 //   ngắn như "en"; "en-US" bị coi là sai → lặng lẽ rơi về ngôn ngữ của máy (thường là tiếng Việt),
-//   nên đọc sai giọng hoặc câm hẳn. → truyền "en" và chọn giọng Mỹ/Anh qua `voice`.
+//   nên đọc sai giọng hoặc câm hẳn. → truyền "en". Không chọn `voice` cụ thể (xem getSpeechStatus).
 // - iOS: không cấu hình audio session thì gạt nút im lặng là giọng đọc mất tiếng.
 //   → expo-audio đặt playsInSilentMode (session dùng chung cả app nên áp cho expo-speech luôn).
 //
@@ -86,6 +86,9 @@ export async function getSpeechStatus(force = false): Promise<SpeechStatus> {
   if (!list.length) return Platform.OS === 'web' ? { kind: 'ok', voice: null, exactAccent: false } : { kind: 'unavailable' };
   const picked = pickVoice(list, accent);
   if (!picked) return { kind: 'no-english' };
+  // Android: danh sách giọng gồm cả giọng CHƯA TẢI về máy (Google TTS liệt kê hết). Ép một giọng
+  // chưa tải → đọc câm, không báo lỗi. Nên chỉ đặt ngôn ngữ "en" và để công cụ đọc tự chọn giọng đã cài.
+  if (Platform.OS === 'android') return { kind: 'ok', voice: null, exactAccent: false };
   return { kind: 'ok', voice: picked.voice, exactAccent: picked.exact };
 }
 
