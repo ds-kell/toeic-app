@@ -3,7 +3,14 @@ import { lookupWord } from './session';
 import { type State } from './store';
 
 /** Dữ liệu gọn gửi sang widget (props phải là JSON đơn giản). */
-export type WidgetWord = { w: string; ipa: string; pos: string; vi: string };
+export type WidgetWord = {
+  w: string;
+  ipa: string;
+  pos: string;
+  vi: string;
+  /** Android: tên tài nguyên res/raw của file phát âm làm sẵn (rỗng → widget dùng TTS của máy) */
+  a?: string;
+};
 
 /** Điểm khó: sai nhiều + hay quên + bị chấm "Khó" (ease giảm). 0 = không khó. */
 export function hardScore(state: State, id: string): number {

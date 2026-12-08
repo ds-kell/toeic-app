@@ -2,7 +2,9 @@
 import { AndroidImportance, AndroidNotificationVisibility, getPermissionsAsync, requestPermissionsAsync, setNotificationChannelAsync } from 'expo-notifications';
 import HardWordsWidget, { type HardWordsProps } from '@/widgets/HardWordsWidget';
 import { LockWord } from '@/widgets/LockWordNotification';
+import { Image } from 'react-native';
 import { hardWords } from './hardWords';
+import { findClip } from './speech';
 import { type State } from './store';
 
 export const widgetsSupported = true;
@@ -19,10 +21,23 @@ function startIndex(n: number) {
   return n ? Math.floor(Date.now() / 3_600_000) % n : 0;
 }
 
+/**
+ * Tên tài nguyên res/raw của file phát âm làm sẵn. Bản release Android đóng gói asset âm thanh vào
+ * res/raw, và resolveAssetSource trả về đúng tên đó (vd "assets_audio_us_43c88f6f2c6e").
+ * Bản dev (Metro) trả về URL http → bỏ qua, widget dùng giọng máy.
+ */
+function rawName(text: string, accent: State['settings']['accent']): string {
+  const clip = findClip(text, accent);
+  if (clip === undefined) return '';
+  const uri = Image.resolveAssetSource(clip)?.uri ?? '';
+  return /^[a-z0-9_]+$/.test(uri) ? uri : '';
+}
+
 function build(state: State): HardWordsProps {
+  const accent = state.settings.accent;
   const all = hardWords(state, 200);
-  const words = all.slice(0, MAX);
-  return { words, i: startIndex(words.length), total: all.length };
+  const words = all.slice(0, MAX).map((w) => ({ ...w, a: rawName(w.w, accent) }));
+  return { words, i: startIndex(words.length), total: all.length, accent };
 }
 
 async function ensureChannel() {
@@ -57,7 +72,7 @@ export function syncWidgets(state: State) {
   if (timer) clearTimeout(timer);
   timer = setTimeout(() => {
     const props = build(state);
-    const key = JSON.stringify([props.words, props.total, state.settings.lockWords]);
+    const key = JSON.stringify([props.words, props.total, props.accent, state.settings.lockWords]);
     if (key === lastKey) return;
     lastKey = key;
     try {
