@@ -1,10 +1,11 @@
 import { useLocalSearchParams } from 'expo-router';
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { KeyboardAvoidingView, Platform, ScrollView, TextInput, View } from 'react-native';
 import { Choice, FeedbackBar, LearnShell, SessionDone } from '@/components/learn';
+import { LetterFill } from '@/components/LetterFill';
 import { Button, Card, IconButton, Pill, T } from '@/components/ui';
 import { haptic, speak } from '@/lib/feedback';
-import { buildVocabQuiz, normalizeAnswer, VOCAB_MODES, type VocabMode } from '@/lib/session';
+import { buildVocabQuiz, lettersCorrect, normalizeAnswer, requeue, VOCAB_MODES, type VocabMode, type VocabQuestion } from '@/lib/session';
 import { useStore, XP } from '@/lib/store';
 import { radius, space, useColors } from '@/theme';
 
@@ -12,89 +13,134 @@ const PROMPT: Record<VocabMode, string> = {
   meaning: 'Chọn nghĩa đúng',
   reverse: 'Chọn từ tiếng Anh đúng',
   listen: 'Nghe và chọn từ đúng',
+  letters: 'Điền chữ còn thiếu',
   spell: 'Gõ từ tiếng Anh',
 };
+
+/** Các chế độ có phát âm tự động khi hiện câu hỏi */
+const AUTO_SPEAK: VocabMode[] = ['listen', 'letters', 'spell'];
 
 export default function VocabQuiz() {
   const c = useColors();
   const params = useLocalSearchParams<{ mode?: VocabMode | 'mix'; topic?: string }>();
   const { state, answerVocab } = useStore();
-  const [qs] = useState(() => buildVocabQuiz(state, params.mode ?? 'mix', params.topic));
-  const [i, setI] = useState(0);
-  const [picked, setPicked] = useState<string | null>(null); // id đã chọn hoặc chữ đã gõ
+  const [initial] = useState(() => buildVocabQuiz(state, params.mode ?? 'mix', params.topic));
+  // Hàng đợi: câu sai được chèn lại sau vài câu, tới khi đúng mới thôi
+  const [queue, setQueue] = useState<VocabQuestion[]>(initial);
+  const [cleared, setCleared] = useState(0); // số câu gốc đã trả lời đúng (cho thanh tiến độ)
+  const [picked, setPicked] = useState<string | null>(null); // id đã chọn / chữ đã gõ / chữ đã điền
   const [typed, setTyped] = useState('');
-  const [score, setScore] = useState(0);
+  // Ô chữ đã điền, gắn với key câu hỏi → sang câu mới tự rỗng, không cần reset trong effect
+  const [fill, setFill] = useState<{ key: string; slots: (number | null)[] } | null>(null);
+  const [firstTry, setFirstTry] = useState(0); // đúng ngay lần đầu
+  const attempts = useRef(0);
+  const missed = useRef(new Set<string>()); // key câu gốc từng trả lời sai
 
-  const q = qs[i];
+  const q = queue[0];
+  const total = initial.length;
+  const words = new Set(initial.map((x) => x.word.id)).size;
 
   useEffect(() => {
-    if (q && (q.mode === 'listen' || q.mode === 'spell')) {
+    if (!q) return;
+    if (AUTO_SPEAK.includes(q.mode)) {
       const t = setTimeout(() => speak(q.word.word), 300);
       return () => clearTimeout(t);
     }
   }, [q]);
 
-  if (qs.length < 4) {
+  if (initial.length < 4) {
     return <SessionDone icon="info" color={c.primary} title="Chưa đủ từ" lines={['Cần ít nhất 4 từ để tạo bài luyện.']} />;
   }
 
   if (!q) {
-    const pct = Math.round((score / qs.length) * 100);
+    const pct = Math.round((firstTry / total) * 100);
     return (
       <SessionDone
         icon={pct >= 80 ? 'trophy' : 'star'}
         color={pct >= 80 ? c.gold : c.primary}
         title={pct >= 80 ? 'Tuyệt vời!' : 'Hoàn thành!'}
-        lines={[`Đúng ${score}/${qs.length} (${pct}%)`, `+${score * XP.vocabCorrect + (qs.length - score) * XP.wrong} XP`, ...(score < qs.length ? ['Từ trả lời sai được đưa vào hàng ôn tập'] : [])]}
+        lines={[
+          `${words} từ · mỗi từ luyện ${Math.round(total / words)} lần`,
+          `Đúng ngay lần đầu ${firstTry}/${total} (${pct}%)`,
+          `+${firstTry * XP.vocabCorrect} XP`,
+          ...(firstTry < total ? ['Từ trả lời sai được đưa vào hàng ôn tập'] : []),
+        ]}
       />
     );
   }
 
+  const baseKey = q.key.split('~')[0];
+  const slots = fill?.key === q.key ? fill.slots : (q.hidden ?? []).map(() => null);
+  const setSlots = (s: (number | null)[]) => setFill({ key: q.key, slots: s });
   const answered = picked !== null;
-  const ok = q.mode === 'spell' ? normalizeAnswer(picked ?? '') === normalizeAnswer(q.word.word) : picked === q.word.id;
+  const isRight = (value: string) =>
+    q.mode === 'spell'
+      ? normalizeAnswer(value) === normalizeAnswer(q.word.word)
+      : q.mode === 'letters'
+        ? lettersCorrect(q.word.word, q.hidden ?? [], value.split('\u0000'))
+        : value === q.word.id;
+  const ok = answered && isRight(picked);
+  const lettersValue = slots.map((s) => (s === null ? '' : q.tiles?.[s] ?? '')).join('\u0000');
+  const lettersComplete = q.mode === 'letters' && slots.length > 0 && slots.every((s) => s !== null);
 
   const submit = (value: string) => {
     if (answered) return;
     setPicked(value);
-    const right = q.mode === 'spell' ? normalizeAnswer(value) === normalizeAnswer(q.word.word) : value === q.word.id;
+    const right = isRight(value);
     if (right) {
       haptic.success();
-      setScore((s) => s + 1);
-    } else haptic.error();
-    if (q.mode !== 'listen' && q.mode !== 'spell') speak(q.word.word);
+      if (!missed.current.has(baseKey)) setFirstTry((s) => s + 1);
+    } else {
+      haptic.error();
+      missed.current.add(baseKey);
+    }
+    if (q.mode === 'meaning' || q.mode === 'reverse') speak(q.word.word);
     answerVocab(q.word.id, right);
   };
 
   const next = () => {
+    const right = ok;
     setPicked(null);
     setTyped('');
-    setI((x) => x + 1);
+    setQueue((cur) => {
+      const [head, ...rest] = cur;
+      if (right) return rest;
+      attempts.current += 1;
+      return requeue(rest, head, attempts.current);
+    });
+    if (right) setCleared((x) => x + 1);
   };
 
   const modeTitle = VOCAB_MODES.find((m) => m.id === q.mode)?.title ?? '';
+  const retry = q.key.includes('~');
 
   return (
     <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
       <LearnShell
-        progress={(i + (answered ? 1 : 0)) / qs.length}
-        right={<T kind="sub">{`${i + 1}/${qs.length}`}</T>}
+        progress={(cleared + (ok ? 1 : 0)) / total}
+        right={<T kind="sub">{`${cleared}/${total}`}</T>}
         footer={
           answered ? (
             <FeedbackBar
               ok={ok}
-              title={ok ? 'Chính xác!' : 'Chưa đúng'}
+              title={ok ? 'Chính xác!' : 'Chưa đúng, lát nữa làm lại nhé'}
               detail={`${q.word.word} ${q.word.ipa ? q.word.ipa + ' ' : ''}— ${q.word.vi}`}
-              nextLabel={i + 1 < qs.length ? 'Tiếp tục' : 'Xem kết quả'}
+              nextLabel={queue.length > 1 || !ok ? 'Tiếp tục' : 'Xem kết quả'}
               onNext={next}
             />
           ) : q.mode === 'spell' ? (
             <Button title="Kiểm tra" onPress={() => submit(typed)} disabled={!typed.trim()} />
+          ) : q.mode === 'letters' ? (
+            <Button title="Kiểm tra" onPress={() => submit(lettersValue)} disabled={!lettersComplete} />
           ) : null
         }
       >
         <ScrollView contentContainerStyle={{ padding: space.lg, gap: space.lg }} keyboardShouldPersistTaps="handled">
           <View style={{ gap: 6 }}>
-            <Pill label={modeTitle.toUpperCase()} color={c.purple} bg={c.purpleSoft} />
+            <View style={{ flexDirection: 'row', gap: space.sm }}>
+              <Pill label={modeTitle.toUpperCase()} color={c.purple} bg={c.purpleSoft} />
+              {retry ? <Pill label="LÀM LẠI" color={c.warn} bg={c.warnSoft} /> : null}
+            </View>
             <T kind="title">{PROMPT[q.mode]}</T>
           </View>
 
@@ -113,6 +159,18 @@ export default function VocabQuiz() {
                 {q.word.vi}
               </T>
               {q.word.emoji ? <T style={{ fontSize: 40, lineHeight: 50 }}>{q.word.emoji}</T> : q.word.pos ? <Pill label={q.word.pos} /> : null}
+            </Card>
+          ) : q.mode === 'letters' ? (
+            <Card style={{ alignItems: 'center', gap: space.sm }}>
+              <T kind="h2" color={c.primary} center>
+                {q.word.vi}
+              </T>
+              <View style={{ flexDirection: 'row', alignItems: 'center', gap: space.sm }}>
+                {q.word.pos && q.word.pos !== 'phr' ? <Pill label={q.word.pos} /> : null}
+                {q.word.ipa ? <T kind="sub">{q.word.ipa}</T> : null}
+                <IconButton icon="speaker" label="Nghe" onPress={() => speak(q.word.word)} size={18} />
+                <IconButton icon="headphones" label="Nghe chậm" onPress={() => speak(q.word.word, 0.55)} size={18} />
+              </View>
             </Card>
           ) : (
             <View style={{ alignItems: 'center', gap: space.md }}>
@@ -133,8 +191,19 @@ export default function VocabQuiz() {
           )}
 
           {/* Đáp án */}
-          {q.mode === 'spell' ? (
+          {q.mode === 'letters' && q.hidden && q.tiles ? (
+            <LetterFill
+              key={q.key}
+              word={q.word.word}
+              hidden={q.hidden}
+              tiles={q.tiles}
+              slots={slots}
+              onChange={setSlots}
+              result={answered ? (ok ? 'right' : 'wrong') : undefined}
+            />
+          ) : q.mode === 'spell' ? (
             <TextInput
+              key={q.key}
               value={answered ? picked ?? '' : typed}
               onChangeText={setTyped}
               editable={!answered}

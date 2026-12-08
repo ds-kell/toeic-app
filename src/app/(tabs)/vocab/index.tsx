@@ -10,7 +10,7 @@ import { dueIds, topicProgress, VOCAB_MODES, type VocabMode } from '@/lib/sessio
 import { useStore } from '@/lib/store';
 import { radius, space, useColors } from '@/theme';
 
-const MODE_ICON: Record<VocabMode, IconName> = { meaning: 'translate', reverse: 'cards', listen: 'headphones', spell: 'keyboard' };
+const MODE_ICON: Record<VocabMode, IconName> = { meaning: 'translate', reverse: 'cards', listen: 'headphones', letters: 'pencil', spell: 'keyboard' };
 
 export default function VocabHome() {
   const c = useColors();
@@ -23,7 +23,7 @@ export default function VocabHome() {
   const cards = Object.values(state.cards);
   const seenWords = WORDS.filter((w) => state.cards[w.id]).length;
   const mature = cards.filter(isMature).length;
-  const modeColor: Record<VocabMode, string> = { meaning: c.primary, reverse: c.purple, listen: c.good, spell: c.fire };
+  const modeColor: Record<VocabMode, string> = { meaning: c.primary, reverse: c.purple, listen: c.good, letters: c.warn, spell: c.fire };
 
   return (
     <>
