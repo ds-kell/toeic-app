@@ -2,25 +2,28 @@
 //
 //   node scripts/gen-audio.mjs <thư-mục-có-kokoro-js> [số-tiến-trình=6]
 //
-// <thư-mục-có-kokoro-js>: một thư mục riêng đã `npm install kokoro-js @breezystack/lamejs`
+// <thư-mục-có-kokoro-js>: một thư mục riêng đã `npm install kokoro-js`
 // (không đưa vào dependencies của app). Lần đầu tải model ~90MB từ Hugging Face.
+// Mã hoá AAC (.m4a) bằng `afconvert` có sẵn trên macOS. Không dùng lamejs: nó
+// hỏng với 24 kHz của Kokoro (ra file gần như câm, hoặc lỗi khi flush).
 //
-// Ra:  assets/audio/{us,gb}/<hash>.mp3   +   src/data/audio-index.ts
+// Ra:  assets/audio/{us,gb}/<hash>.m4a   +   src/data/audio-index.ts
 // Chạy lại thì chỉ sinh file còn thiếu và xoá file không còn dùng.
-import { spawn } from 'node:child_process';
+import { spawn, spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { createRequire } from 'node:module';
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { fileURLToPath, pathToFileURL } from 'node:url';
+import { fileURLToPath } from 'node:url';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const VOICES = { us: 'af_heart', gb: 'bf_emma' };
-const KBPS = 32;
+const BITRATE = 40000;
+const EXT = '.m4a';
 
 // Giống src/lib/audio-key.ts
 const audioKey = (t) => t.toLowerCase().replace(/[‘’]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, ' ').trim();
-const fileOf = (key) => createHash('sha1').update(key).digest('hex').slice(0, 12) + '.mp3';
+const fileOf = (key) => createHash('sha1').update(key).digest('hex').slice(0, 12) + EXT;
 
 function collectTexts() {
   const read = (f) => JSON.parse(readFileSync(join(ROOT, 'src/data', f), 'utf8'));
@@ -40,14 +43,12 @@ function collectTexts() {
 async function worker(gen, jobsFile) {
   const req = createRequire(join(gen, 'package.json'));
   const { KokoroTTS } = req('kokoro-js');
-  // lamejs là gói ESM: require() chỉ ra bản IIFE rỗng → import thẳng file ESM
-  const { Mp3Encoder } = await import(pathToFileURL(join(gen, 'node_modules/@breezystack/lamejs/dist/lamejs.js')).href);
   const tts = await KokoroTTS.from_pretrained('onnx-community/Kokoro-82M-v1.0-ONNX', { dtype: 'q8', device: 'cpu' });
   const jobs = JSON.parse(readFileSync(jobsFile, 'utf8'));
   for (const { text, voice, out } of jobs) {
     const audio = await tts.generate(text, { voice });
     const pcm = trim(audio.audio, audio.sampling_rate);
-    writeFileSync(out, encodeMp3(Mp3Encoder, pcm, audio.sampling_rate));
+    encodeAac(pcm, audio.sampling_rate, out);
     process.stdout.write('.');
   }
 }
@@ -63,18 +64,22 @@ function trim(samples, rate) {
   return samples.subarray(Math.max(0, a - pad), Math.min(samples.length, b + pad));
 }
 
-function encodeMp3(Mp3Encoder, f32, rate) {
-  const enc = new Mp3Encoder(1, rate, KBPS);
-  const i16 = new Int16Array(f32.length);
-  for (let i = 0; i < f32.length; i++) i16[i] = Math.max(-1, Math.min(1, f32[i])) * 0x7fff;
-  const parts = [];
-  for (let i = 0; i < i16.length; i += 1152) {
-    const buf = enc.encodeBuffer(i16.subarray(i, i + 1152));
-    if (buf.length) parts.push(Buffer.from(buf));
-  }
-  const end = enc.flush();
-  if (end.length) parts.push(Buffer.from(end));
-  return Buffer.concat(parts);
+/** PCM float → WAV tạm → AAC (.m4a). Kiểm tra lại độ to để không bao giờ ra file câm. */
+function encodeAac(f32, rate, out) {
+  const peak = f32.reduce((m, x) => Math.max(m, Math.abs(x)), 0);
+  if (peak < 0.05) throw new Error(`Kokoro ra âm quá nhỏ (peak ${peak}) cho ${out}`);
+  const wav = out + '.wav';
+  const data = Buffer.alloc(f32.length * 2);
+  for (let i = 0; i < f32.length; i++) data.writeInt16LE(Math.round(Math.max(-1, Math.min(1, f32[i])) * 0x7fff), i * 2);
+  const h = Buffer.alloc(44);
+  h.write('RIFF', 0); h.writeUInt32LE(36 + data.length, 4); h.write('WAVEfmt ', 8);
+  h.writeUInt32LE(16, 16); h.writeUInt16LE(1, 20); h.writeUInt16LE(1, 22);
+  h.writeUInt32LE(rate, 24); h.writeUInt32LE(rate * 2, 28); h.writeUInt16LE(2, 32); h.writeUInt16LE(16, 34);
+  h.write('data', 36); h.writeUInt32LE(data.length, 40);
+  writeFileSync(wav, Buffer.concat([h, data]));
+  const r = spawnSync('afconvert', ['-f', 'm4af', '-d', 'aac', '-b', String(BITRATE), wav, out]);
+  rmSync(wav, { force: true });
+  if (r.status !== 0) throw new Error(`afconvert lỗi: ${r.stderr}`);
 }
 
 // ---------- Tiến trình chính ----------
@@ -118,7 +123,7 @@ async function main(gen, n) {
   const lines = index.map(([k, f]) => `  ${JSON.stringify(k)}: require('../../assets/audio/${f}'),`);
   writeFileSync(
     join(ROOT, 'src/data/audio-index.ts'),
-    `// TỰ SINH bởi scripts/gen-audio.mjs, đừng sửa tay.\n// Khoá: "<us|gb>:<audioKey(văn bản)>" → file MP3 làm sẵn (Kokoro-82M, Apache-2.0).\nexport const AUDIO: Record<string, number> = {\n${lines.join('\n')}\n};\n`,
+    `// TỰ SINH bởi scripts/gen-audio.mjs, đừng sửa tay.\n// Khoá: "<us|gb>:<audioKey(văn bản)>" → file âm thanh làm sẵn (Kokoro-82M, Apache-2.0).\nexport const AUDIO: Record<string, number> = {\n${lines.join('\n')}\n};\n`,
   );
   console.log(`✔ src/data/audio-index.ts: ${index.length} mục`);
 }

@@ -7,7 +7,7 @@
 // - iOS: không cấu hình audio session thì gạt nút im lặng là giọng đọc mất tiếng.
 //   → expo-audio đặt playsInSilentMode (session dùng chung cả app nên áp cho expo-speech luôn).
 //
-// Ưu tiên phát file MP3 làm sẵn (scripts/gen-audio.mjs, giọng Kokoro) cho từ vựng + câu ví dụ:
+// Ưu tiên phát file âm thanh làm sẵn (scripts/gen-audio.mjs, giọng Kokoro) cho từ vựng + câu ví dụ:
 // không phụ thuộc giọng đọc của máy, không cần cài đặt gì. Chỉ những chữ không có file sẵn
 // (từ tra trong từ điển, sổ tay…) mới dùng TTS của máy.
 import { createAudioPlayer, setAudioModeAsync, type AudioPlayer } from 'expo-audio';
@@ -129,7 +129,7 @@ function warnOnce(s: SpeechStatus) {
 
 let player: AudioPlayer | null = null;
 
-/** File MP3 làm sẵn cho văn bản này (ưu tiên đúng accent, thiếu thì lấy accent kia). */
+/** File âm thanh làm sẵn cho văn bản này (ưu tiên đúng accent, thiếu thì lấy accent kia). */
 export function findClip(text: string, want: Accent = accent): number | undefined {
   const k = audioKey(text);
   const [a, b] = want === 'en-GB' ? ['gb', 'us'] : ['us', 'gb'];
