@@ -1,4 +1,6 @@
 // Widget màn hình chính Android: từ khó / hay sai kèm phiên âm, nghĩa; nút ‹ 🔊 › để đổi từ và nghe.
+// Có 2 bản dùng chung giao diện: "HardWords" (nền đặc theo sáng/tối) và "HardWordsGlass"
+// (prop glass = true: nền tối bán trong suốt, chữ sáng, nhìn xuyên thấy hình nền).
 // Lưu ý directive 'widget': hàm chạy trong runtime riêng của widget → mọi hằng số/hàm phụ phải
 // khai báo BÊN TRONG hàm, chỉ dùng component của @expo/ui/jetpack-compose, không hook, không import khác.
 //
@@ -12,14 +14,18 @@ import { background, cornerRadius, fillMaxSize, fillMaxWidth, height, paddingAll
 import { createWidget, type WidgetEnvironment } from 'expo-widgets';
 import { type WidgetWord } from '@/lib/hardWords';
 
-export type HardWordsProps = { words: WidgetWord[]; i: number; total: number; accent?: string };
+export type HardWordsProps = { words: WidgetWord[]; i: number; total: number; accent?: string; glass?: boolean };
 
 const HardWords = (props: HardWordsProps, environment: WidgetEnvironment) => {
   'widget';
   const dark = environment.colorScheme === 'dark';
-  const c = dark
-    ? { bg: '#161B26', text: '#F3F4F6', sub: '#9CA3AF', primary: '#60A5FA', btn: '#1E2431' }
-    : { bg: '#FFFFFF', text: '#111827', sub: '#6B7280', primary: '#2563EB', btn: '#EEF2FF' };
+  // Màu có alpha viết dạng rgba(): chuỗi hex 8 số bị hiểu khác nhau (#RRGGBBAA / #AARRGGBB) tuỳ bản thư viện.
+  // Bản glass: nền tối ~45% để chữ trắng vẫn đọc được trên cả hình nền sáng, không bị trắng tinh.
+  const c = props.glass
+    ? { bg: 'rgba(15, 23, 42, 0.45)', text: '#FFFFFF', sub: 'rgba(255, 255, 255, 0.75)', primary: '#93C5FD', btn: 'rgba(255, 255, 255, 0.16)' }
+    : dark
+      ? { bg: '#161B26', text: '#F3F4F6', sub: '#9CA3AF', primary: '#60A5FA', btn: '#1E2431' }
+      : { bg: '#FFFFFF', text: '#111827', sub: '#6B7280', primary: '#2563EB', btn: '#EEF2FF' };
   const words = props.words ?? [];
   const n = words.length;
 
@@ -99,3 +105,12 @@ const HardWords = (props: HardWordsProps, environment: WidgetEnvironment) => {
 };
 
 export default createWidget<HardWordsProps>('HardWords', HardWords, { words: [], i: 0, total: 0, accent: 'en-US' });
+
+/** Bản nền bán trong suốt: cùng giao diện, chỉ khác bảng màu (prop glass). */
+export const HardWordsGlassWidget = createWidget<HardWordsProps>('HardWordsGlass', HardWords, {
+  words: [],
+  i: 0,
+  total: 0,
+  accent: 'en-US',
+  glass: true,
+});

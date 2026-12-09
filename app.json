@@ -78,6 +78,17 @@
                 "minWidth": 250,
                 "minHeight": 110
               }
+            },
+            {
+              "name": "HardWordsGlass",
+              "displayName": "Từ khó TOEIC (nền mờ)",
+              "description": "Như widget Từ khó nhưng nền bán trong suốt, thấy hình nền phía sau",
+              "android": {
+                "targetCellWidth": 4,
+                "targetCellHeight": 2,
+                "minWidth": 250,
+                "minHeight": 110
+              }
             }
           ]
         }

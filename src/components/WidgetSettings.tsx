@@ -38,7 +38,7 @@ export function WidgetSettings() {
         />
         <Divider />
         <T kind="sub">
-          Widget màn hình chính: giữ tay vào chỗ trống trên màn hình chính → Tiện ích (Widgets) → tìm “TOEIC Mỗi Ngày” → kéo widget “Từ khó TOEIC” ra. Bấm ‹ › trên widget để đổi từ.
+          Widget màn hình chính: giữ tay vào chỗ trống trên màn hình chính → Tiện ích (Widgets) → tìm “TOEIC Mỗi Ngày” → kéo widget “Từ khó TOEIC” (nền trắng/tối) hoặc “Từ khó TOEIC (nền mờ)” (thấy hình nền phía sau) ra. Bấm ‹ › trên widget để đổi từ.
         </T>
         <View style={{ gap: 6 }}>
           <T kind="caption">{top.length ? 'ĐANG HIỆN TRÊN WIDGET' : 'CHƯA CÓ TỪ KHÓ'}</T>

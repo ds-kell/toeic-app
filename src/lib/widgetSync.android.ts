@@ -1,6 +1,6 @@
 // Đẩy danh sách từ khó sang widget màn hình chính + thông báo ghim màn hình khoá (Android).
 import { AndroidImportance, AndroidNotificationVisibility, getPermissionsAsync, requestPermissionsAsync, setNotificationChannelAsync } from 'expo-notifications';
-import HardWordsWidget, { type HardWordsProps } from '@/widgets/HardWordsWidget';
+import HardWordsWidget, { HardWordsGlassWidget, type HardWordsProps } from '@/widgets/HardWordsWidget';
 import { LockWord } from '@/widgets/LockWordNotification';
 import { Image } from 'react-native';
 import { hardWords } from './hardWords';
@@ -79,6 +79,11 @@ export function syncWidgets(state: State) {
       HardWordsWidget.updateSnapshot(props);
     } catch {
       // Widget chưa được thêm ra màn hình → bỏ qua
+    }
+    try {
+      HardWordsGlassWidget.updateSnapshot({ ...props, glass: true });
+    } catch {
+      // Như trên
     }
     if (state.settings.lockWords) {
       ensureChannel()
