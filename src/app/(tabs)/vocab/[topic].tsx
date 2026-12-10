@@ -2,6 +2,7 @@ import { router, Stack, useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
 import { Pressable, View } from 'react-native';
 import { Button, Card, Divider, Pill, Screen, SectionTitle, SpeakButton, T } from '@/components/ui';
+import { MemoryTip } from '@/components/MemoryTip';
 import { findTopic, isStructureTopic } from '@/data/vocab';
 import { haptic } from '@/lib/feedback';
 import { isMature } from '@/lib/srs';
@@ -96,6 +97,7 @@ export default function TopicScreen() {
                       {w.ipa ? <T kind="sub">{w.ipa}</T> : null}
                       {w.ex ? <T style={{ fontStyle: 'italic' }}>{w.ex}</T> : null}
                       {w.exVi ? <T kind="sub">{w.exVi}</T> : null}
+                      <MemoryTip word={w} compact />
                       {t.id === 'custom' ? (
                         <Button title="Xoá khỏi sổ tay" icon="trash" variant="ghost" color={c.bad} small onPress={() => removeCustomWord(w.id)} style={{ alignSelf: 'flex-start' }} />
                       ) : null}

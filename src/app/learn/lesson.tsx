@@ -2,13 +2,15 @@ import { useLocalSearchParams } from 'expo-router';
 import { useEffect, useRef, useState } from 'react';
 import { KeyboardAvoidingView, Platform, Pressable, ScrollView, TextInput, View } from 'react-native';
 import { Choice, FeedbackBar, LearnShell, SessionDone } from '@/components/learn';
+import { MemoryTip } from '@/components/MemoryTip';
+import { ReorderTiles } from '@/components/ReorderTiles';
 import { Button, Card, IconButton, Pill, T } from '@/components/ui';
 import { haptic, speak } from '@/lib/feedback';
 import { buildLesson, EXERCISE_TITLE, retry, shortVi, type Exercise } from '@/lib/lesson';
 import { normalizeAnswer, shuffle } from '@/lib/session';
 import { type Grade } from '@/lib/srs';
 import { useStore } from '@/lib/store';
-import type { Word } from '@/data/vocab';
+import { tipOf, type Word } from '@/data/vocab';
 import { radius, space, useColors } from '@/theme';
 
 type Result = { ok: boolean; detail?: string } | null;
@@ -22,6 +24,7 @@ export default function LessonScreen() {
   const [doneCount, setDoneCount] = useState(0);
   const [result, setResult] = useState<Result>(null);
   const [correct, setCorrect] = useState(0);
+  const [dragging, setDragging] = useState(false); // đang kéo ô chữ → khoá cuộn
   const mistakes = useRef<Record<string, number>>({});
   const graded = useRef(false);
 
@@ -97,16 +100,16 @@ export default function LessonScreen() {
           ex.kind === 'intro' ? (
             <Button title="Tiếp tục" onPress={next} />
           ) : result ? (
-            <FeedbackBar ok={result.ok} title={result.ok ? 'Chính xác!' : 'Chưa đúng, lát nữa làm lại nhé'} detail={result.detail ?? detail} nextLabel="Tiếp tục" onNext={next} />
+            <FeedbackBar ok={result.ok} title={result.ok ? 'Chính xác!' : 'Chưa đúng, lát nữa làm lại nhé'} detail={result.detail ?? detail} tip={!result.ok && word ? tipOf(word) : undefined} nextLabel="Tiếp tục" onNext={next} />
           ) : null
         }
       >
-        <ScrollView contentContainerStyle={{ padding: space.lg, gap: space.lg }} keyboardShouldPersistTaps="handled">
+        <ScrollView scrollEnabled={!dragging} contentContainerStyle={{ padding: space.lg, gap: space.lg }} keyboardShouldPersistTaps="handled">
           <View style={{ gap: 6 }}>
             {ex.kind === 'intro' ? <Pill label="TỪ MỚI" color={c.gold} bg={c.gold + '22'} /> : null}
             <T kind="title">{EXERCISE_TITLE[ex.kind]}</T>
           </View>
-          <Body key={ex.uid} ex={ex} result={result} onAnswer={answer} />
+          <Body key={ex.uid} ex={ex} result={result} onAnswer={answer} onDragChange={setDragging} />
         </ScrollView>
       </LearnShell>
     </KeyboardAvoidingView>
@@ -115,7 +118,17 @@ export default function LessonScreen() {
 
 // ---------- Nội dung từng dạng bài ----------
 
-function Body({ ex, result, onAnswer }: { ex: Exercise; result: Result; onAnswer: (ok: boolean, detail?: string) => void }) {
+function Body({
+  ex,
+  result,
+  onAnswer,
+  onDragChange,
+}: {
+  ex: Exercise;
+  result: Result;
+  onAnswer: (ok: boolean, detail?: string) => void;
+  onDragChange: (dragging: boolean) => void;
+}) {
   switch (ex.kind) {
     case 'intro':
       return <Intro word={ex.word} />;
@@ -128,7 +141,7 @@ function Body({ ex, result, onAnswer }: { ex: Exercise; result: Result; onAnswer
       return <TransEnVi ex={ex} result={result} onAnswer={onAnswer} />;
     case 'buildWord':
     case 'buildSentence':
-      return <Build ex={ex} result={result} onAnswer={onAnswer} />;
+      return <Build ex={ex} result={result} onAnswer={onAnswer} onDragChange={onDragChange} />;
     case 'typeBlank':
     case 'spell':
       return <Typing ex={ex} result={result} onAnswer={onAnswer} />;
@@ -174,6 +187,7 @@ function Intro({ word }: { word: Word }) {
           {word.exVi ? <T kind="sub">{word.exVi}</T> : null}
         </Card>
       ) : null}
+      <MemoryTip word={word} />
       <T kind="sub" center>
         Đọc to từ và câu ví dụ vài lần trước khi tiếp tục
       </T>
@@ -302,7 +316,17 @@ function Tile({ label, onPress, used, disabled }: { label: string; onPress: () =
   );
 }
 
-function Build({ ex, result, onAnswer }: { ex: Extract<Exercise, { kind: 'buildWord' | 'buildSentence' }>; result: Result; onAnswer: (ok: boolean, detail?: string) => void }) {
+function Build({
+  ex,
+  result,
+  onAnswer,
+  onDragChange,
+}: {
+  ex: Extract<Exercise, { kind: 'buildWord' | 'buildSentence' }>;
+  result: Result;
+  onAnswer: (ok: boolean, detail?: string) => void;
+  onDragChange: (dragging: boolean) => void;
+}) {
   const c = useColors();
   const [sel, setSel] = useState<number[]>([]);
   const w = ex.word;
@@ -326,22 +350,46 @@ function Build({ ex, result, onAnswer }: { ex: Extract<Exercise, { kind: 'buildW
           </>
         )}
       </Card>
-      <View
-        style={{
-          minHeight: 64,
-          flexDirection: 'row',
-          flexWrap: 'wrap',
-          gap: space.sm,
-          padding: space.sm,
-          borderBottomWidth: 2,
-          borderColor: result ? (result.ok ? c.good : c.bad) : c.line,
-          justifyContent: sentence ? 'flex-start' : 'center',
-        }}
-      >
-        {sel.map((i, k) => (
-          <Tile key={`${i}-${k}`} label={ex.tiles[i]} disabled={!!result} onPress={() => setSel((s) => s.filter((_, j) => j !== k))} />
-        ))}
-      </View>
+      {sentence ? (
+        // Câu: các từ đã chọn kéo thả được để đổi chỗ, chạm để gỡ ra
+        <ReorderTiles
+          labels={sel.map((i) => ex.tiles[i])}
+          disabled={!!result}
+          borderColor={result ? (result.ok ? c.good : c.bad) : c.line}
+          onRemove={(k) => setSel((s) => s.filter((_, j) => j !== k))}
+          onReorder={(from, to) =>
+            setSel((s) => {
+              const next = [...s];
+              const [moved] = next.splice(from, 1);
+              next.splice(to, 0, moved);
+              return next;
+            })
+          }
+          onDragChange={onDragChange}
+        />
+      ) : (
+        <View
+          style={{
+            minHeight: 64,
+            flexDirection: 'row',
+            flexWrap: 'wrap',
+            gap: space.sm,
+            padding: space.sm,
+            borderBottomWidth: 2,
+            borderColor: result ? (result.ok ? c.good : c.bad) : c.line,
+            justifyContent: 'center',
+          }}
+        >
+          {sel.map((i, k) => (
+            <Tile key={`${i}-${k}`} label={ex.tiles[i]} disabled={!!result} onPress={() => setSel((s) => s.filter((_, j) => j !== k))} />
+          ))}
+        </View>
+      )}
+      {sentence && sel.length > 1 && !result ? (
+        <T kind="sub" center>
+          Giữ và kéo một từ để đổi vị trí · chạm để gỡ ra
+        </T>
+      ) : null}
       {result && !result.ok ? (
         <T color={c.good} style={{ fontWeight: '700' }} center={!sentence}>
           {target}

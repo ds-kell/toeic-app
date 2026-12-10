@@ -4,6 +4,7 @@ import { Pressable, ScrollView, View } from 'react-native';
 import Animated, { interpolate, useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated';
 import { LearnShell, SessionDone } from '@/components/learn';
 import { Button, Pill, SpeakButton, T } from '@/components/ui';
+import { MemoryTip } from '@/components/MemoryTip';
 import { haptic, speak } from '@/lib/feedback';
 import { flashIds, lookupWord, type FlashSource } from '@/lib/session';
 import { type Grade, intervalLabel, newCard } from '@/lib/srs';
@@ -177,6 +178,7 @@ export default function Flashcards() {
                 {word.exVi ? <T kind="sub">{word.exVi}</T> : null}
               </View>
             ) : null}
+            <MemoryTip word={word} />
           </ScrollView>
         </Animated.View>
       </Pressable>

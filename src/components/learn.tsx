@@ -127,7 +127,22 @@ export function Choice({
 }
 
 /** Dải phản hồi đúng/sai ở chân màn hình. */
-export function FeedbackBar({ ok, title, detail, onNext, nextLabel }: { ok: boolean; title: string; detail?: string; onNext: () => void; nextLabel: string }) {
+export function FeedbackBar({
+  ok,
+  title,
+  detail,
+  tip,
+  onNext,
+  nextLabel,
+}: {
+  ok: boolean;
+  title: string;
+  detail?: string;
+  /** Mẹo nhớ hiện dưới đáp án (thường chỉ khi trả lời sai) */
+  tip?: string;
+  onNext: () => void;
+  nextLabel: string;
+}) {
   const c = useColors();
   return (
     <Animated.View entering={FadeInDown.duration(220)} style={{ backgroundColor: ok ? c.goodSoft : c.badSoft, borderRadius: radius.lg, padding: space.lg, gap: space.md }}>
@@ -138,6 +153,14 @@ export function FeedbackBar({ ok, title, detail, onNext, nextLabel }: { ok: bool
         </T>
       </View>
       {detail ? <T>{detail}</T> : null}
+      {tip ? (
+        <View style={{ flexDirection: 'row', gap: space.sm, alignItems: 'flex-start' }}>
+          <Icon name="bulb" size={16} color={c.gold} />
+          <T kind="sub" style={{ flex: 1 }}>
+            {tip}
+          </T>
+        </View>
+      ) : null}
       <Button title={nextLabel} color={ok ? c.good : c.bad} onPress={onNext} />
     </Animated.View>
   );

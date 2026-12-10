@@ -7,6 +7,7 @@ import { T } from './ui';
  * Điền chữ còn thiếu: từ hiện thành các ô chữ cái, ô bị che để trống.
  * Bấm ô chữ bên dưới để điền vào chỗ trống kế tiếp; bấm ô đã điền để gỡ ra.
  * `slots[k]` = chỉ số trong `tiles` đang điền vào chỗ che thứ k (null = trống).
+ * `revealed` = các chỗ che (k) do nút Gợi ý điền sẵn: tô màu vàng, không gỡ ra được.
  */
 export function LetterFill({
   word,
@@ -15,6 +16,7 @@ export function LetterFill({
   slots,
   onChange,
   result,
+  revealed = [],
 }: {
   word: string;
   hidden: number[];
@@ -23,6 +25,7 @@ export function LetterFill({
   onChange: (slots: (number | null)[]) => void;
   /** Sau khi chấm: tô đúng/sai từng chữ và hiện chữ đúng */
   result?: 'right' | 'wrong';
+  revealed?: number[];
 }) {
   const c = useColors();
   const chars = [...word];
@@ -39,7 +42,7 @@ export function LetterFill({
     onChange(next);
   };
   const clear = (k: number) => {
-    if (locked || slots[k] === null) return;
+    if (locked || slots[k] === null || revealed.includes(k)) return;
     haptic.tap();
     const next = [...slots];
     next[k] = null;
@@ -65,10 +68,13 @@ export function LetterFill({
               const isBlank = k !== undefined;
               const filled = isBlank && slots[k] !== null ? tiles[slots[k] as number] : null;
               const correct = isBlank && filled?.toLowerCase() === chars[i].toLowerCase();
-              const color = !isBlank ? c.text : result ? (correct ? c.good : c.bad) : c.primary;
+              const hinted = isBlank && revealed.includes(k);
+              const color = !isBlank ? c.text : result ? (correct ? c.good : c.bad) : hinted ? c.gold : c.primary;
               const border = !isBlank
                 ? 'transparent'
-                : result
+                : hinted && !result
+                  ? c.gold
+                  : result
                   ? correct
                     ? c.good
                     : c.bad
@@ -78,7 +84,7 @@ export function LetterFill({
               return (
                 <Pressable
                   key={i}
-                  disabled={!isBlank || locked}
+                  disabled={!isBlank || locked || hinted}
                   onPress={() => isBlank && clear(k)}
                   style={{
                     width: box,

@@ -1,4 +1,5 @@
 import exam from './exam-vocab.json';
+import { MEMORY_TIPS } from './memory-tips';
 import phrases from './phrases.json';
 import data from './toeic600.json';
 
@@ -31,6 +32,11 @@ export const isStructureTopic = (id?: string) => !!id?.startsWith('gram-');
 export const WORD_BY_ID: Record<string, Word> = Object.fromEntries([...WORDS, ...PHRASES].map((w) => [w.id, w]));
 export const WORDS_BY_TOPIC: Record<string, Word[]> = {};
 for (const w of [...WORDS, ...PHRASES]) (WORDS_BY_TOPIC[w.topic] ??= []).push(w);
+
+/** Mẹo nhớ của cụm từ / cấu trúc (nếu có). Tra theo chữ nên từ người dùng tự thêm cũng có tip. */
+export function tipOf(w: Pick<Word, 'word'>): string | undefined {
+  return MEMORY_TIPS[w.word.trim().toLowerCase()];
+}
 
 const TOPIC_BY_ID: Record<string, Topic> = Object.fromEntries([...TOPICS, ...phrases.topics].map((t) => [t.id, t]));
 

@@ -161,15 +161,9 @@ export function syllables(word: string): string[] {
   return merged;
 }
 
-/** Chia câu thành tối đa `max` mảnh (cụm từ liền nhau) để ráp câu. */
-export function sentenceChunks(sentence: string, max = 8): string[] {
-  const tokens = sentence.trim().split(/\s+/);
-  if (tokens.length <= max) return tokens;
-  const size = Math.ceil(tokens.length / max);
-  const out: string[] = [];
-  for (let i = 0; i < tokens.length; i += size)
-    out.push(tokens.slice(i, i + size).join(" "));
-  return out;
+/** Chia câu thành từng từ riêng lẻ để ráp câu (dấu câu dính theo từ: "Friday." là một ô). */
+export function sentenceChunks(sentence: string): string[] {
+  return sentence.trim().split(/\s+/);
 }
 
 let seq = 0;
