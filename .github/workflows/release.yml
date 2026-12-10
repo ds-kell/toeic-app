@@ -32,6 +32,8 @@ jobs:
         with: { node-version: 22, cache: npm }
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: '17' }
+      # Cache ~/.gradle (wrapper, plugin, dependency) để không phải tải lại từ plugin portal mỗi lần.
+      - uses: gradle/actions/setup-gradle@v4
       # Runner ubuntu đã có sẵn Android SDK (ANDROID_HOME). Không dùng android-actions/setup-android:
       # bản v3 cố cài gói 'tools' đã bị gỡ khỏi SDK nên lỗi. Gradle tự tải platform/NDK còn thiếu.
       - name: Android SDK có sẵn
@@ -67,7 +69,14 @@ jobs:
         run: |
           set -o pipefail
           npx expo prebuild -p android --no-install
-          cd android && ./gradlew assembleRelease --console=plain -PreactNativeArchitectures=armeabi-v7a,arm64-v8a 2>&1 | tee ../build.log
+          cd android
+          # Lỗi mạng khi tải plugin/dependency (plugin portal, Maven) → thử lại; lỗi build thật thì dừng ngay.
+          for i in 1 2 3; do
+            ./gradlew assembleRelease --console=plain -PreactNativeArchitectures=armeabi-v7a,arm64-v8a 2>&1 | tee ../build.log && break
+            grep -qiE 'could not resolve|could not (get|head)|was not found in any of the following sources|connect timed out|read timed out' ../build.log || exit 1
+            [ "$i" = 3 ] && exit 1
+            echo "::warning::Gradle lỗi tải plugin/dependency, thử lại lần $((i+1))"; sleep 30
+          done
 
       - name: Kiểm tra chữ ký
         run: |
