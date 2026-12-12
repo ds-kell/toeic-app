@@ -1,17 +1,18 @@
 import { useLocalSearchParams } from 'expo-router';
-import { useEffect, useRef, useState } from 'react';
+import { type ReactNode, useEffect, useRef, useState } from 'react';
 import { KeyboardAvoidingView, Platform, Pressable, ScrollView, TextInput, View } from 'react-native';
 import { Choice, FeedbackBar, LearnShell, SessionDone } from '@/components/learn';
-import { CopyType } from '@/components/CopyType';
-import { MemoryTip } from '@/components/MemoryTip';
+import { Icon, type IconName } from '@/components/Icon';
+import { LetterFill } from '@/components/LetterFill';
 import { ReorderTiles } from '@/components/ReorderTiles';
 import { Button, Card, IconButton, Pill, T } from '@/components/ui';
 import { haptic, speak } from '@/lib/feedback';
 import { buildLesson, EXERCISE_TITLE, retry, shortVi, type Exercise } from '@/lib/lesson';
-import { normalizeAnswer, shuffle } from '@/lib/session';
+import { lettersCorrect, normalizeAnswer, shuffle } from '@/lib/session';
 import { type Grade } from '@/lib/srs';
 import { useStore } from '@/lib/store';
-import { tipOf, type Word } from '@/data/vocab';
+import { type Word } from '@/data/vocab';
+import { noteOf } from '@/data/word-notes';
 import { radius, space, useColors } from '@/theme';
 
 type Result = { ok: boolean; detail?: string } | null;
@@ -101,7 +102,7 @@ export default function LessonScreen() {
           ex.kind === 'intro' ? (
             <Button title="Tiếp tục" onPress={next} />
           ) : result ? (
-            <FeedbackBar ok={result.ok} title={result.ok ? 'Chính xác!' : 'Chưa đúng, lát nữa làm lại nhé'} detail={result.detail ?? detail} tip={!result.ok && word ? tipOf(word) : undefined} nextLabel="Tiếp tục" onNext={next} />
+            <FeedbackBar ok={result.ok} title={result.ok ? 'Chính xác!' : 'Chưa đúng, lát nữa làm lại nhé'} detail={result.detail ?? detail} tip={!result.ok && word ? noteOf(word.word).t : undefined} nextLabel="Tiếp tục" onNext={next} />
           ) : null
         }
       >
@@ -146,6 +147,8 @@ function Body({
     case 'typeBlank':
     case 'spell':
       return <Typing ex={ex} result={result} onAnswer={onAnswer} />;
+    case 'write':
+      return <WriteWord ex={ex} result={result} onAnswer={onAnswer} />;
     case 'match':
       return <Match words={ex.words} onAnswer={onAnswer} />;
   }
@@ -159,9 +162,27 @@ function useSpeakOnMount(text: string, enabled = true) {
   }, [text, enabled]);
 }
 
+function NoteSection({ icon, title, children }: { icon: IconName; title: string; children: ReactNode }) {
+  const c = useColors();
+  return (
+    <View style={{ gap: 4 }}>
+      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
+        <Icon name={icon} size={14} color={c.primary} />
+        <T kind="caption" color={c.primary}>
+          {title}
+        </T>
+      </View>
+      {children}
+    </View>
+  );
+}
+
+/** Thẻ từ mới: từ + nghĩa, phân tích từ, biến thể, bối cảnh & lưu ý, cách nhớ (mục nào không có thì ẩn). */
 function Intro({ word }: { word: Word }) {
   const c = useColors();
   useSpeakOnMount(word.word);
+  const note = noteOf(word.word);
+  const hasContext = !!(word.ex || note.n);
   return (
     <View style={{ gap: space.lg }}>
       <Card style={{ alignItems: 'center', gap: space.sm, paddingVertical: space.xl }}>
@@ -178,24 +199,149 @@ function Intro({ word }: { word: Word }) {
         <T kind="h2" color={c.primary} center>
           {word.vi}
         </T>
+        {word.def ? (
+          <T kind="sub" center style={{ fontStyle: 'italic' }}>
+            {word.def}
+          </T>
+        ) : null}
       </Card>
-      {word.ex ? (
-        <Card style={{ gap: space.sm }}>
-          <View style={{ flexDirection: 'row', alignItems: 'flex-start', gap: space.sm }}>
-            <T style={{ flex: 1, fontStyle: 'italic' }}>{word.ex}</T>
-            <IconButton icon="speaker" label="Nghe câu" onPress={() => speak(word.ex!)} size={16} />
-          </View>
-          {word.exVi ? <T kind="sub">{word.exVi}</T> : null}
+
+      {note.p || note.f ? (
+        <Card style={{ gap: space.md }}>
+          {note.p ? (
+            <NoteSection icon="search" title="PHÂN TÍCH TỪ">
+              <T>{note.p}</T>
+            </NoteSection>
+          ) : null}
+          {note.f ? (
+            <NoteSection icon="cards" title="BIẾN THỂ / HỌ TỪ">
+              <T>{note.f}</T>
+            </NoteSection>
+          ) : null}
         </Card>
       ) : null}
-      <MemoryTip word={word} />
-      <CopyType key={word.id} word={word.word} />
-      <T kind="sub" center>
-        Đọc to từ và câu ví dụ vài lần trước khi tiếp tục
-      </T>
+
+      {hasContext ? (
+        <Card style={{ gap: space.md }}>
+          <NoteSection icon="info" title="BỐI CẢNH & LƯU Ý">
+            {word.ex ? (
+              <View style={{ gap: 2 }}>
+                <View style={{ flexDirection: 'row', alignItems: 'flex-start', gap: space.sm }}>
+                  <T style={{ flex: 1, fontStyle: 'italic' }}>{word.ex}</T>
+                  <IconButton icon="speaker" label="Nghe câu" onPress={() => speak(word.ex!)} size={16} />
+                </View>
+                {word.exVi ? <T kind="sub">{word.exVi}</T> : null}
+              </View>
+            ) : null}
+            {note.n ? <T style={{ marginTop: word.ex ? space.sm : 0 }}>{note.n}</T> : null}
+          </NoteSection>
+        </Card>
+      ) : null}
+
+      {note.t ? (
+        <Card tone="warn" style={{ gap: 4 }}>
+          <NoteSection icon="bulb" title="CÁCH NHỚ">
+            <T>{note.t}</T>
+          </NoteSection>
+        </Card>
+      ) : null}
     </View>
   );
 }
+
+/**
+ * Viết lại từ + nghĩa: gõ từ tiếng Anh (gợi ý chữ đầu, phiên âm bên dưới) và ghép nghĩa tiếng Việt
+ * từ các chữ cái không dấu xáo trộn. Chấm xong FeedbackBar hiện nghĩa đầy đủ có dấu.
+ */
+function WriteWord({ ex, result, onAnswer }: { ex: Extract<Exercise, { kind: 'write' }>; result: Result; onAnswer: (ok: boolean) => void }) {
+  const c = useColors();
+  const w = ex.word;
+  const [typed, setTyped] = useState('');
+  const [slots, setSlots] = useState<(number | null)[]>(() => ex.hidden.map(() => null));
+  useSpeakOnMount(w.word);
+  const hint = w.word
+    .trim()
+    .split('')
+    .map((ch, i) => (i === 0 || ch === ' ' || ch === '-' ? ch : '_'))
+    .join(' ');
+  const filled = slots.map((s) => (s === null ? '' : ex.tiles[s]));
+  const complete = slots.every((s) => s !== null);
+  const wordOk = normalizeAnswer(typed) === normalizeAnswer(w.word);
+  const meaningOk = lettersCorrect(ex.plain, ex.hidden, filled);
+  const check = () => onAnswer(wordOk && meaningOk);
+
+  return (
+    <View style={{ gap: space.lg }}>
+      <Card style={{ alignItems: 'center', gap: space.sm }}>
+        {w.emoji ? <T style={{ fontSize: 40, lineHeight: 50 }}>{w.emoji}</T> : null}
+        <View style={{ flexDirection: 'row', gap: space.lg, alignItems: 'center' }}>
+          <IconButton icon="speaker" label="Nghe lại" size={28} onPress={() => speak(w.word)} />
+          <IconButton icon="headphones" label="Nghe chậm" size={20} onPress={() => speak(w.word, 0.55)} />
+        </View>
+        {w.pos && w.pos !== 'phr' ? <Pill label={w.pos} /> : null}
+      </Card>
+
+      <View style={{ gap: 6 }}>
+        <T kind="caption">1. TỪ TIẾNG ANH</T>
+        <T kind="sub" center style={{ letterSpacing: 1 }}>
+          Gợi ý: {hint}
+        </T>
+        <TextInput
+          value={typed}
+          onChangeText={setTyped}
+          editable={!result}
+          autoCapitalize="none"
+          autoCorrect={false}
+          spellCheck={false}
+          returnKeyType="done"
+          placeholder="Gõ tiếng Anh…"
+          placeholderTextColor={c.sub}
+          style={{
+            backgroundColor: result ? (wordOk ? c.goodSoft : c.badSoft) : c.card,
+            borderColor: result ? (wordOk ? c.good : c.bad) : c.line,
+            borderWidth: 1.5,
+            borderRadius: radius.md,
+            padding: space.md,
+            fontSize: 20,
+            fontWeight: '600',
+            color: c.text,
+            textAlign: 'center',
+          }}
+        />
+        {w.ipa ? (
+          <T kind="sub" center>
+            Phiên âm: {w.ipa}
+          </T>
+        ) : null}
+        {result && !wordOk ? (
+          <T kind="sub" center color={c.bad}>
+            Đúng là: {w.word}
+          </T>
+        ) : null}
+      </View>
+
+      <View style={{ gap: space.sm }}>
+        <T kind="caption">2. NGHĨA TIẾNG VIỆT (GHÉP CHỮ, KHÔNG DẤU)</T>
+        <LetterFill
+          word={ex.plain}
+          hidden={ex.hidden}
+          tiles={ex.tiles}
+          slots={slots}
+          onChange={setSlots}
+          result={result ? (meaningOk ? 'right' : 'wrong') : undefined}
+        />
+        {result ? (
+          <T kind="h2" center color={meaningOk ? c.good : c.primary}>
+            {w.vi}
+          </T>
+        ) : null}
+      </View>
+
+      {!result ? <Button title="Kiểm tra" onPress={check} disabled={!typed.trim() || !complete} /> : null}
+    </View>
+  );
+}
+
 
 function SentenceWithBlank({ before, after, fill, ok }: { before: string; after: string; fill?: string; ok?: boolean }) {
   const c = useColors();

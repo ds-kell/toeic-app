@@ -26,6 +26,8 @@ export type Exercise = { uid: string } & (
   | { kind: "typeBlank"; word: Word; blank: Blank }
   | { kind: "spell"; word: Word }
   | { kind: "match"; words: Word[] }
+  /** Viết lại từ (gõ) + ghép nghĩa tiếng Việt từ chữ cái không dấu xáo trộn */
+  | { kind: "write"; word: Word; meaning: string; plain: string; hidden: number[]; tiles: string[] }
 );
 
 export type ExerciseKind = Exercise["kind"];
@@ -42,7 +44,50 @@ export const EXERCISE_TITLE: Record<ExerciseKind, string> = {
   typeBlank: "Viết từ còn thiếu",
   spell: "Nghe và viết lại từ",
   match: "Nối từ với nghĩa",
+  write: "Viết lại từ và nghĩa",
 };
+
+/** Bỏ dấu tiếng Việt: "Nền tảng" → "nen tang". */
+export function stripVi(s: string) {
+  return s
+    .normalize("NFD")
+    .replace(/[̀-ͯ]/g, "")
+    .replace(/đ/g, "d")
+    .replace(/Đ/g, "D")
+    .toLowerCase()
+    .replace(/[^a-z ]/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+/** Chọn một nghĩa ngắn để ghép (nghĩa đầu tiên nếu không quá dài, không thì nghĩa ngắn nhất). */
+export function meaningTarget(vi: string): string | null {
+  const parts = vi
+    .replace(/\(.*?\)/g, " ")
+    .replace(/‹[^›]*›/g, " ")
+    .split(/[;,/]/)
+    .map((s) => s.trim())
+    .filter((s) => stripVi(s).replace(/ /g, "").length >= 2);
+  if (!parts.length) return null;
+  const len = (s: string) => stripVi(s).replace(/ /g, "").length;
+  if (len(parts[0]) <= 14) return parts[0];
+  return [...parts].sort((a, b) => len(a) - len(b))[0];
+}
+
+/** Số chữ tối đa phải ghép; nghĩa dài hơn thì chỉ che một phần (giữ chữ đầu mỗi tiếng làm gợi ý). */
+const MEANING_MAX_TILES = 12;
+
+/** Bài ghép nghĩa: các chữ cái (không dấu) bị che phải ghép lại từ ô chữ xáo trộn. */
+export function meaningPuzzle(meaning: string) {
+  const plain = stripVi(meaning);
+  const letters = [...plain].map((ch, i) => (ch === " " ? -1 : i)).filter((i) => i >= 0);
+  let hidden = letters;
+  if (letters.length > 14) {
+    const inner = letters.filter((i) => i > 0 && plain[i - 1] !== " ");
+    hidden = shuffle(inner).slice(0, MEANING_MAX_TILES).sort((a, b) => a - b);
+  }
+  return { plain, hidden, tiles: shuffle(hidden.map((i) => plain[i])) };
+}
 
 /** Nghĩa ngắn gọn (nghĩa đầu tiên) để hiển thị trong ô nối. */
 export function shortVi(vi: string) {
@@ -256,21 +301,25 @@ function make(kind: ExerciseKind, word: Word, ctx: Ctx): Exercise | null {
         (/\s/.test(word.word.trim()) && word.word.length > 20)
         ? null
         : { uid: uid(), kind, word };
+    case "write": {
+      // Cấu trúc có "+ V-ing", "…" không gõ lại được
+      if (ctx.structure || !/^[a-zA-Z][a-zA-Z'’\- ]*$/.test(word.word.trim())) return null;
+      const meaning = meaningTarget(word.vi);
+      return meaning ? { uid: uid(), kind, word, meaning, ...meaningPuzzle(meaning) } : null;
+    }
     default:
       return null;
   }
 }
 
-/** Thang bài tập cho một từ mới, dễ → khó. Bậc nào không tạo được (thiếu câu ví dụ…) thì bỏ qua. */
+/**
+ * Học từ mới hằng ngày: thẻ thông tin đầy đủ → chọn nghĩa → viết lại từ + ghép nghĩa.
+ * Bậc nào không tạo được thì bỏ qua (cấu trúc ngữ pháp không có bài viết → thay bằng chọn từ).
+ */
 const NEW_LADDER: ExerciseKind[][] = [
   ["intro"],
   ["meaning"],
-  ["reverse", "listen"],
-  ["blank"],
-  ["transEnVi"],
-  ["buildWord"],
-  ["buildSentence"],
-  ["typeBlank", "spell"],
+  ["write", "reverse"],
 ];
 
 /** Từ ôn: 3 bài, xen câu và viết. */
