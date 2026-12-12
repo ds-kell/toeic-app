@@ -5,7 +5,7 @@ import type { WordNote } from './index';
 export const NOTES_C: Record<string, WordNote> = {
   // ---------- Thuê xe ----------
   busy: { n: "The line is busy = máy bận; busy schedule = lịch kín" },
-  coincide: { p: "co (cùng) + incide (rơi vào)", n: "coincide with = trùng với (thời gian)", f: "Danh từ: coincidence (sự trùng hợp)" },
+  coincide: { n: "coincide with = trùng với (thời gian)", f: "Danh từ: coincidence (sự trùng hợp)" },
   confusion: { f: "Danh từ của confuse", n: "to avoid confusion = để tránh nhầm lẫn" },
   contact: { n: "contact sb (KHÔNG có with/to) = liên hệ ai; contact information", t: "Bẫy: contact the manager, không phải contact to the manager" },
   disappoint: { f: "disappointed (người thất vọng), disappointing (điều gây thất vọng)" },
@@ -26,7 +26,7 @@ export const NOTES_C: Record<string, WordNote> = {
   judge: { n: "judge a contest = chấm thi; judgment (n) = sự đánh giá" },
   "mix-up": { n: "Sự nhầm lẫn: There was a mix-up with your order." },
   patron: { n: "Khách quen (của nhà hàng, thư viện, bảo tàng): Dear patrons, …" },
-  predict: { p: "pre (trước) + dict (nói)", n: "prediction (n); predictable = có thể đoán trước" },
+  predict: { n: "prediction (n); predictable = có thể đoán trước" },
   randomly: { n: "randomly selected = được chọn ngẫu nhiên" },
   remind: { n: "remind sb to V / remind sb of / about sth = nhắc ai", f: "Danh từ: reminder" },
 
@@ -69,7 +69,7 @@ export const NOTES_C: Record<string, WordNote> = {
   "out of": { n: "out of stock = hết hàng; out of order = hỏng; out of town = đi vắng" },
   outdated: { p: "out + dated (lỗi thời)", n: "outdated equipment = thiết bị lạc hậu (≈ obsolete)" },
   practice: { n: "standard practice = thông lệ; put into practice = áp dụng vào thực tế" },
-  reinforce: { p: "re (lại) + in + force (lực)", n: "reinforce a message = củng cố thông điệp" },
+  reinforce: { n: "reinforce a message = củng cố thông điệp" },
   verbally: { n: "verbally = bằng lời nói (≠ in writing = bằng văn bản)" },
 
   // ---------- Phim ảnh ----------
@@ -92,8 +92,8 @@ export const NOTES_C: Record<string, WordNote> = {
   apprentice: { n: "Người học việc; apprenticeship = thời gian học việc" },
   culinary: { n: "culinary school / arts = trường dạy nấu ăn / nghệ thuật ẩm thực" },
   demand: { n: "in high demand = được săn đón; meet demand = đáp ứng nhu cầu; demanding = khắt khe" },
-  incorporate: { p: "in (vào) + corpor (thân thể) → đưa vào thành một khối", n: "incorporate feedback into the design = đưa góp ý vào thiết kế" },
-  influx: { p: "in (vào) + flux (dòng chảy)", n: "an influx of tourists = một lượng lớn khách đổ về" },
+  incorporate: { n: "incorporate feedback into the design = đưa góp ý vào thiết kế" },
+  influx: { n: "an influx of tourists = một lượng lớn khách đổ về" },
   method: { n: "payment method = phương thức thanh toán" },
   outlet: { n: "retail outlet = cửa hàng bán lẻ; electrical outlet = ổ cắm điện" },
   profession: { f: "professional (adj, n), professionally (adv)" },
@@ -107,7 +107,7 @@ export const NOTES_C: Record<string, WordNote> = {
   compatible: { n: "compatible with = tương thích với" },
   delete: { n: "delete a file = xoá tệp" },
   display: { n: "on display = đang trưng bày; display case = tủ trưng bày" },
-  duplicate: { p: "du (hai) + plic (gấp)", n: "duplicate copy = bản sao; in duplicate = làm thành hai bản" },
+  duplicate: { n: "duplicate copy = bản sao; in duplicate = làm thành hai bản" },
   failure: { f: "Danh từ của fail", n: "power failure = mất điện; failure to V = việc không làm được" },
   "figure out": { n: "figure out = tìm ra, hiểu ra (≈ work out)" },
   ignore: { n: "ignore warnings = phớt lờ cảnh báo" },

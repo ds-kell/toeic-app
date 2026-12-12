@@ -60,6 +60,24 @@ export function stripVi(s: string) {
     .trim();
 }
 
+/** Chữ đệm đầu nghĩa không bắt gõ: "sự chắc chắn" ≈ "chắc chắn". */
+const VI_FILLER = /^(su|viec|mot cach|cai|tinh|nhung|cac) /;
+const viKey = (s: string) => stripVi(s).replace(VI_FILLER, "");
+
+/** Nghĩa tự gõ: đúng nếu khớp một trong các nghĩa của từ (không cần dấu, bỏ qua chữ đệm, phần trong ngoặc tuỳ ý). */
+export function meaningMatches(vi: string, typed: string): boolean {
+  const t = viKey(typed);
+  if (!t) return false;
+  const variants = [vi.replace(/‹[^›]*›/g, " "), vi.replace(/[‹›]/g, " ")];
+  for (const v of variants) {
+    if (viKey(v) === t) return true;
+    for (const part of v.split(/[;,/]/)) {
+      if (viKey(part.replace(/\(.*?\)/g, " ")) === t || viKey(part) === t) return true;
+    }
+  }
+  return false;
+}
+
 /** Chọn một nghĩa ngắn để ghép (nghĩa đầu tiên nếu không quá dài, không thì nghĩa ngắn nhất). */
 export function meaningTarget(vi: string): string | null {
   const parts = vi
@@ -314,7 +332,7 @@ function make(kind: ExerciseKind, word: Word, ctx: Ctx): Exercise | null {
 
 /**
  * Học từ mới hằng ngày: thẻ thông tin đầy đủ → chọn nghĩa → viết lại từ + ghép nghĩa.
- * Bậc nào không tạo được thì bỏ qua (cấu trúc ngữ pháp không có bài viết → thay bằng chọn từ).
+ * Bậc 3 luôn là bài viết; chỉ khi không tạo được (cấu trúc ngữ pháp…) mới thay bằng chọn từ.
  */
 const NEW_LADDER: ExerciseKind[][] = [
   ["intro"],
@@ -329,7 +347,7 @@ const REVIEW_LADDER: ExerciseKind[][] = [
   ["typeBlank", "spell", "buildWord"],
 ];
 
-function ladderFor(word: Word, ladder: ExerciseKind[][], ctx: Ctx): Exercise[] {
+function ladderFor(word: Word, ladder: ExerciseKind[][], ctx: Ctx, randomize: boolean): Exercise[] {
   const out: Exercise[] = [];
   for (const step of ladder) {
     // Bậc có nhiều lựa chọn: thử theo thứ tự ngẫu nhiên (trừ bậc đầu luôn ưu tiên phần tử đầu)
@@ -381,8 +399,8 @@ export function buildLesson(state: State, topic?: string): Lesson {
   }
 
   const ladders = [
-    ...newWords.map((w) => ladderFor(w, NEW_LADDER, ctx)),
-    ...reviewWords.map((w) => ladderFor(w, REVIEW_LADDER, ctx)),
+    ...newWords.map((w) => ladderFor(w, NEW_LADDER, ctx, false)),
+    ...reviewWords.map((w) => ladderFor(w, REVIEW_LADDER, ctx, true)),
   ];
   const exercises: Exercise[] = [];
   // Vòng 1: giới thiệu + chọn nghĩa của từng từ mới đi liền nhau

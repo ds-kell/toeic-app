@@ -50,10 +50,10 @@ export const NOTES_F: Record<string, WordNote> = {
   // ---------- Báo cáo tài chính ----------
   desire: { n: "the desired result = kết quả mong muốn" },
   detail: { n: "Động từ: trình bày chi tiết (The report details …); in detail; detailed (adj)" },
-  forecast: { p: "fore (trước) + cast (ném, dự)", n: "sales forecast = dự báo doanh số; weather forecast" },
+  forecast: { n: "sales forecast = dự báo doanh số; weather forecast" },
   level: { n: "high level of = mức độ cao của; entry-level position = vị trí cho người mới" },
   overall: { n: "overall performance = hiệu suất tổng thể; Overall, … = nhìn chung" },
-  perspective: { p: "per (xuyên qua) + spect (nhìn)", n: "from a customer's perspective = từ góc nhìn khách hàng" },
+  perspective: { n: "from a customer's perspective = từ góc nhìn khách hàng" },
   project: { n: "Động từ (prəˈdʒekt): dự kiến (projected sales = doanh số dự kiến). Danh từ (ˈprɒdʒekt): dự án" },
   realistic: { f: "Từ real → reality", n: "realistic goals = mục tiêu thực tế" },
   target: { n: "sales target = chỉ tiêu doanh số; target audience = đối tượng mục tiêu; meet the target" },
@@ -87,7 +87,7 @@ export const NOTES_F: Record<string, WordNote> = {
   scan: { n: "scan a barcode = quét mã vạch; scanner (máy quét)" },
   subtract: { t: "subtract (trừ) ≠ add (cộng)" },
   tedious: { n: "Tẻ nhạt, nhàm chán (≈ boring, monotonous)" },
-  verify: { p: "ver (thật) + -ify (làm cho)", n: "verify information = xác minh thông tin; verification (n)" },
+  verify: { n: "verify information = xác minh thông tin; verification (n)" },
 
   // ---------- Nhà thuốc ----------
   consult: { n: "consult a doctor / a manual = hỏi ý kiến bác sĩ / tra cứu sách hướng dẫn; consultant = chuyên gia tư vấn" },
@@ -108,7 +108,7 @@ export const NOTES_F: Record<string, WordNote> = {
   avoid: { n: "avoid + V-ing = tránh làm gì", t: "Bẫy: avoid V-ing, không phải to V" },
   demonstrate: { n: "demonstrate how to use = trình diễn cách dùng; demonstration (demo)" },
   develop: { n: "develop a product = phát triển sản phẩm; development (n), developer (người)" },
-  evaluate: { p: "e (ra) + valu (giá trị) + -ate", n: "evaluate performance = đánh giá hiệu suất; evaluation (n)" },
+  evaluate: { p: "value (giá trị) → evaluate = định giá trị, đánh giá", n: "evaluate performance = đánh giá hiệu suất; evaluation (n)" },
   gather: { n: "gather information / data = thu thập; gathering (n) = buổi họp mặt" },
   offer: { n: "job offer = lời mời làm việc; special offer = ưu đãi đặc biệt; offer to V" },
   primarily: { f: "Từ primary", n: "Chủ yếu (≈ mainly)" },

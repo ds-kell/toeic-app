@@ -7,11 +7,12 @@ import { LetterFill } from '@/components/LetterFill';
 import { ReorderTiles } from '@/components/ReorderTiles';
 import { Button, Card, IconButton, Pill, T } from '@/components/ui';
 import { haptic, speak } from '@/lib/feedback';
-import { buildLesson, EXERCISE_TITLE, retry, shortVi, type Exercise } from '@/lib/lesson';
+import { buildLesson, EXERCISE_TITLE, meaningMatches, retry, shortVi, type Exercise } from '@/lib/lesson';
 import { lettersCorrect, normalizeAnswer, shuffle } from '@/lib/session';
 import { type Grade } from '@/lib/srs';
 import { useStore } from '@/lib/store';
 import { type Word } from '@/data/vocab';
+import { grammarOf } from '@/data/word-grammar';
 import { noteOf } from '@/data/word-notes';
 import { radius, space, useColors } from '@/theme';
 
@@ -177,12 +178,13 @@ function NoteSection({ icon, title, children }: { icon: IconName; title: string;
   );
 }
 
-/** Thẻ từ mới: từ + nghĩa, phân tích từ, biến thể, bối cảnh & lưu ý, cách nhớ (mục nào không có thì ẩn). */
+/** Thẻ từ mới: từ + nghĩa, dạng từ, mẫu câu, đồng/trái nghĩa, cấu tạo, họ từ, ví dụ, cách dùng, cách nhớ (mục nào không có thì ẩn). */
 function Intro({ word }: { word: Word }) {
   const c = useColors();
   useSpeakOnMount(word.word);
   const note = noteOf(word.word);
   const hasContext = !!(word.ex || note.n);
+  const gram = grammarOf(word.word, word.pos);
   return (
     <View style={{ gap: space.lg }}>
       <Card style={{ alignItems: 'center', gap: space.sm, paddingVertical: space.xl }}>
@@ -206,15 +208,51 @@ function Intro({ word }: { word: Word }) {
         ) : null}
       </Card>
 
+      {gram.forms.length || gram.pattern ? (
+        <Card style={{ gap: space.md }}>
+          {gram.forms.length ? (
+            <NoteSection icon="book" title="DẠNG TỪ">
+              {gram.forms.map((r) => (
+                <View key={r.label} style={{ flexDirection: 'row', gap: space.sm }}>
+                  <T kind="sub" style={{ width: 128 }}>
+                    {r.label}
+                  </T>
+                  <View style={{ flex: 1 }}>
+                    <T style={{ fontWeight: '600' }}>{r.value}</T>
+                    {r.note ? <T kind="caption" color={c.sub}>{r.note}</T> : null}
+                  </View>
+                </View>
+              ))}
+            </NoteSection>
+          ) : null}
+          {gram.pattern ? (
+            <NoteSection icon="target" title="MẪU CÂU">
+              {gram.pattern.split('; ').map((line) => (
+                <T key={line}>• {line}</T>
+              ))}
+            </NoteSection>
+          ) : null}
+        </Card>
+      ) : null}
+
+      {gram.syn || gram.ant ? (
+        <Card style={{ gap: 4 }}>
+          <NoteSection icon="translate" title="ĐỒNG NGHĨA / TRÁI NGHĨA">
+            {gram.syn ? <T>≈ {gram.syn}</T> : null}
+            {gram.ant ? <T>≠ {gram.ant}</T> : null}
+          </NoteSection>
+        </Card>
+      ) : null}
+
       {note.p || note.f ? (
         <Card style={{ gap: space.md }}>
           {note.p ? (
-            <NoteSection icon="search" title="PHÂN TÍCH TỪ">
+            <NoteSection icon="search" title="CẤU TẠO TỪ">
               <T>{note.p}</T>
             </NoteSection>
           ) : null}
           {note.f ? (
-            <NoteSection icon="cards" title="BIẾN THỂ / HỌ TỪ">
+            <NoteSection icon="cards" title="HỌ TỪ">
               <T>{note.f}</T>
             </NoteSection>
           ) : null}
@@ -223,8 +261,8 @@ function Intro({ word }: { word: Word }) {
 
       {hasContext ? (
         <Card style={{ gap: space.md }}>
-          <NoteSection icon="info" title="BỐI CẢNH & LƯU Ý">
-            {word.ex ? (
+          {word.ex ? (
+            <NoteSection icon="info" title="VÍ DỤ">
               <View style={{ gap: 2 }}>
                 <View style={{ flexDirection: 'row', alignItems: 'flex-start', gap: space.sm }}>
                   <T style={{ flex: 1, fontStyle: 'italic' }}>{word.ex}</T>
@@ -232,9 +270,13 @@ function Intro({ word }: { word: Word }) {
                 </View>
                 {word.exVi ? <T kind="sub">{word.exVi}</T> : null}
               </View>
-            ) : null}
-            {note.n ? <T style={{ marginTop: word.ex ? space.sm : 0 }}>{note.n}</T> : null}
-          </NoteSection>
+            </NoteSection>
+          ) : null}
+          {note.n ? (
+            <NoteSection icon="pencil" title="CÁCH DÙNG">
+              <T>{note.n}</T>
+            </NoteSection>
+          ) : null}
         </Card>
       ) : null}
 
@@ -256,7 +298,10 @@ function Intro({ word }: { word: Word }) {
 function WriteWord({ ex, result, onAnswer }: { ex: Extract<Exercise, { kind: 'write' }>; result: Result; onAnswer: (ok: boolean) => void }) {
   const c = useColors();
   const w = ex.word;
+  const { state, setSettings } = useStore();
+  const mode = state.settings.meaningInput;
   const [typed, setTyped] = useState('');
+  const [typedVi, setTypedVi] = useState('');
   const [slots, setSlots] = useState<(number | null)[]>(() => ex.hidden.map(() => null));
   useSpeakOnMount(w.word);
   const hint = w.word
@@ -265,10 +310,22 @@ function WriteWord({ ex, result, onAnswer }: { ex: Extract<Exercise, { kind: 'wr
     .map((ch, i) => (i === 0 || ch === ' ' || ch === '-' ? ch : '_'))
     .join(' ');
   const filled = slots.map((s) => (s === null ? '' : ex.tiles[s]));
-  const complete = slots.every((s) => s !== null);
+  const complete = mode === 'type' ? !!typedVi.trim() : slots.every((s) => s !== null);
   const wordOk = normalizeAnswer(typed) === normalizeAnswer(w.word);
-  const meaningOk = lettersCorrect(ex.plain, ex.hidden, filled);
+  const meaningOk =
+    mode === 'type' ? meaningMatches(w.vi, typedVi) : lettersCorrect(ex.plain, ex.hidden, filled);
   const check = () => onAnswer(wordOk && meaningOk);
+  const inputStyle = (ok: boolean) => ({
+    backgroundColor: result ? (ok ? c.goodSoft : c.badSoft) : c.card,
+    borderColor: result ? (ok ? c.good : c.bad) : c.line,
+    borderWidth: 1.5,
+    borderRadius: radius.md,
+    padding: space.md,
+    fontSize: 20,
+    fontWeight: '600' as const,
+    color: c.text,
+    textAlign: 'center' as const,
+  });
 
   return (
     <View style={{ gap: space.lg }}>
@@ -296,17 +353,7 @@ function WriteWord({ ex, result, onAnswer }: { ex: Extract<Exercise, { kind: 'wr
           returnKeyType="done"
           placeholder="Gõ tiếng Anh…"
           placeholderTextColor={c.sub}
-          style={{
-            backgroundColor: result ? (wordOk ? c.goodSoft : c.badSoft) : c.card,
-            borderColor: result ? (wordOk ? c.good : c.bad) : c.line,
-            borderWidth: 1.5,
-            borderRadius: radius.md,
-            padding: space.md,
-            fontSize: 20,
-            fontWeight: '600',
-            color: c.text,
-            textAlign: 'center',
-          }}
+          style={inputStyle(wordOk)}
         />
         {w.ipa ? (
           <T kind="sub" center>
@@ -321,15 +368,49 @@ function WriteWord({ ex, result, onAnswer }: { ex: Extract<Exercise, { kind: 'wr
       </View>
 
       <View style={{ gap: space.sm }}>
-        <T kind="caption">2. NGHĨA TIẾNG VIỆT (GHÉP CHỮ, KHÔNG DẤU)</T>
-        <LetterFill
-          word={ex.plain}
-          hidden={ex.hidden}
-          tiles={ex.tiles}
-          slots={slots}
-          onChange={setSlots}
-          result={result ? (meaningOk ? 'right' : 'wrong') : undefined}
-        />
+        <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
+          <T kind="caption">2. NGHĨA TIẾNG VIỆT</T>
+          {!result ? (
+            <Pressable
+              hitSlop={8}
+              onPress={() => setSettings({ meaningInput: mode === 'type' ? 'tiles' : 'type' })}
+              accessibilityRole="button"
+            >
+              <T kind="caption" color={c.primary}>
+                {mode === 'type' ? 'Ghép chữ thay vì gõ' : 'Tự gõ nghĩa'}
+              </T>
+            </Pressable>
+          ) : null}
+        </View>
+        {mode === 'type' ? (
+          <>
+            <TextInput
+              value={typedVi}
+              onChangeText={setTypedVi}
+              editable={!result}
+              autoCorrect={false}
+              spellCheck={false}
+              returnKeyType="done"
+              placeholder="Gõ nghĩa tiếng Việt…"
+              placeholderTextColor={c.sub}
+              style={inputStyle(meaningOk)}
+            />
+            {!result ? (
+              <T kind="sub" center>
+                Có dấu hay không đều được · gõ một nghĩa bất kỳ
+              </T>
+            ) : null}
+          </>
+        ) : (
+          <LetterFill
+            word={ex.plain}
+            hidden={ex.hidden}
+            tiles={ex.tiles}
+            slots={slots}
+            onChange={setSlots}
+            result={result ? (meaningOk ? 'right' : 'wrong') : undefined}
+          />
+        )}
         {result ? (
           <T kind="h2" center color={meaningOk ? c.good : c.primary}>
             {w.vi}

@@ -5,7 +5,7 @@ export const NOTES_E: Record<string, WordNote> = {
   // ---------- Sự kiện ----------
   event: { n: "in the event of = trong trường hợp (≈ in case of)" },
   assist: { n: "assist sb with / in + N/V-ing = hỗ trợ; assistance (n), assistant (người)" },
-  coordinate: { p: "co (cùng) + ordin (sắp xếp)", n: "coordinate an event = điều phối sự kiện; coordinator (người)" },
+  coordinate: { n: "coordinate an event = điều phối sự kiện; coordinator (người)" },
   dimension: { n: "Kích thước (dài × rộng × cao); khía cạnh của vấn đề" },
   exact: { n: "the exact amount = con số chính xác; exactly (adv)" },
   general: { n: "in general = nói chung; general manager = tổng giám đốc / quản lý chung" },
@@ -71,7 +71,7 @@ export const NOTES_E: Record<string, WordNote> = {
   mistake: { n: "by mistake = do nhầm lẫn; make a mistake" },
   order: { n: "place an order = đặt hàng; in order to V = để; out of order = hỏng" },
   promptly: { n: "promptly at 9 = đúng 9 giờ; respond promptly = phản hồi nhanh" },
-  rectify: { p: "rect (thẳng, đúng) + -ify", n: "rectify the error = sửa chữa sai sót (≈ correct)" },
+  rectify: { n: "rectify the error = sửa chữa sai sót (≈ correct)" },
   terms: { n: "terms and conditions = điều khoản; payment terms = điều khoản thanh toán; in terms of = về mặt" },
 
   // ---------- Âm nhạc ----------
@@ -94,7 +94,7 @@ export const NOTES_E: Record<string, WordNote> = {
   comprehensive: { n: "comprehensive coverage / guide = toàn diện, đầy đủ" },
   deluxe: { n: "deluxe room = phòng hạng sang" },
   directory: { n: "staff directory = danh bạ nhân viên; online directory" },
-  duration: { p: "dur (kéo dài) + -ation", n: "for the duration of = trong suốt thời gian" },
+  duration: { n: "for the duration of = trong suốt thời gian" },
   entitle: { n: "be entitled to + N / to V = được quyền hưởng" },
   fare: { n: "Giá vé (tàu, xe, máy bay): bus fare" },
   offset: { n: "offset the cost = bù đắp chi phí" },
@@ -127,7 +127,7 @@ export const NOTES_E: Record<string, WordNote> = {
   expect: { n: "expect to V = mong đợi; be expected to V = được dự kiến; expectation (n)" },
   housekeeper: { n: "housekeeping = bộ phận buồng phòng" },
   notify: { n: "notify sb of sth = thông báo cho ai về việc gì; notification (n)" },
-  preclude: { p: "pre (trước) + clude (đóng)", n: "preclude sb from V-ing = ngăn cản ai làm gì" },
+  preclude: { n: "preclude sb from V-ing = ngăn cản ai làm gì" },
   quote: { n: "Danh từ / động từ: báo giá (get a quote); trích dẫn" },
   rate: { n: "room rate = giá phòng; exchange rate = tỷ giá; at a rate of = với tốc độ" },
   reservation: { f: "Danh từ của reserve", n: "make a reservation = đặt chỗ; have reservations about = còn e ngại" },

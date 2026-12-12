@@ -1,8 +1,8 @@
-// Ghi chú cho thẻ "Từ mới": phân tích từ, biến thể, bối cảnh/lưu ý dùng, cách nhớ.
+// Ghi chú cho thẻ "Từ mới": cấu tạo từ, họ từ, cách dùng, cách nhớ.
 // Soạn tay theo đợt (mỗi file một nhóm chủ đề), tra theo từ viết thường. Mục nào không có thì để trống.
-//   p: phân tích cấu tạo (tiền tố + gốc + hậu tố)
+//   p: cấu tạo từ — chỉ ghi khi tách ra được từ đã biết + tiền/hậu tố quen (không tách gốc Latin)
 //   f: biến thể / họ từ: từ này sinh ra từ từ nào (vd "danh từ của negotiate")
-//   n: bối cảnh & lưu ý: hay gặp trong tình huống TOEIC nào, đi với giới từ gì, bẫy hay gặp
+//   n: cách dùng: đi với giới từ gì, cụm hay gặp trong TOEIC, bẫy Part 5
 //   t: cách nhớ (mẹo liên tưởng)
 import { MEMORY_TIPS } from '../memory-tips';
 import { NOTES_A } from './a';

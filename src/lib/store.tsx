@@ -17,6 +17,8 @@ export type Settings = {
   haptics: boolean;
   /** Android: thông báo ghim từ khó trên màn hình khoá */
   lockWords: boolean;
+  /** Bài viết lại: nghĩa tiếng Việt tự gõ hay ghép chữ */
+  meaningInput: 'type' | 'tiles';
 };
 
 export type State = {
@@ -59,6 +61,7 @@ export const initialState: State = {
     accent: 'en-US',
     haptics: true,
     lockWords: false,
+    meaningInput: 'type',
   },
 };
 

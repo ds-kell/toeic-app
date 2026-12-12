@@ -5,16 +5,16 @@ import type { WordNote } from './index';
 export const NOTES_D: Record<string, WordNote> = {
   // ---------- Phát triển sản phẩm ----------
   anxious: { n: "anxious about = lo lắng về; anxious to V = nóng lòng muốn làm", f: "Danh từ: anxiety" },
-  ascertain: { p: "a + certain (chắc chắn) → làm cho chắc", n: "ascertain the cause = xác minh nguyên nhân (trang trọng của find out)" },
+  ascertain: { p: "certain (chắc chắn) → ascertain = làm cho chắc chắn, xác minh", n: "ascertain the cause = xác minh nguyên nhân (trang trọng của find out)" },
   assume: { n: "assume that = cho rằng; assume responsibility = đảm nhận trách nhiệm", f: "Danh từ: assumption" },
   examine: { n: "examine closely = xem xét kỹ; examination (n)" },
-  decade: { p: "dec (mười)", n: "over the past decade = trong mười năm qua" },
+  decade: { n: "over the past decade = trong mười năm qua" },
   experiment: { n: "conduct an experiment = tiến hành thí nghiệm; experimental (adj)" },
   logical: { f: "Từ logic", n: "a logical choice = lựa chọn hợp lý" },
   research: { n: "Danh từ không đếm được: do research on / into" },
   responsibility: { f: "Danh từ của responsible", n: "take responsibility for = chịu trách nhiệm về" },
   solve: { n: "solve a problem = giải quyết vấn đề; solution (n)" },
-  supervisor: { p: "super (trên) + vis (nhìn) + -or (người) → người nhìn từ trên", n: "report to your supervisor = báo cáo với cấp trên trực tiếp" },
+  supervisor: { p: "supervise (giám sát) + -or (người)", n: "report to your supervisor = báo cáo với cấp trên trực tiếp" },
   systematically: { f: "Từ system → systematic" },
 
   // ---------- Nha khoa ----------
@@ -24,7 +24,7 @@ export const NOTES_D: Record<string, WordNote> = {
   encouragement: { p: "en (làm cho) + courage (can đảm) + -ment" },
   evident: { n: "It is evident that = rõ ràng là; evidence (n) = bằng chứng" },
   habit: { n: "be in the habit of V-ing = có thói quen" },
-  illuminate: { p: "il (vào) + lumin (ánh sáng)", n: "Chiếu sáng; làm sáng tỏ vấn đề" },
+  illuminate: { n: "Chiếu sáng; làm sáng tỏ vấn đề" },
   irritate: { f: "irritated (bị khó chịu), irritating (gây khó chịu)" },
   overview: { p: "over (bao quát) + view (nhìn)", n: "give an overview of = trình bày tổng quan" },
   position: { n: "apply for the position of = ứng tuyển vị trí; in a position to V = có điều kiện làm gì" },
@@ -121,7 +121,7 @@ export const NOTES_D: Record<string, WordNote> = {
   destination: { n: "popular tourist destination = điểm đến nổi tiếng" },
   distinguish: { n: "distinguish A from B = phân biệt A với B; distinguished = lỗi lạc" },
   economize: { f: "Từ economy", n: "economize on fuel = tiết kiệm nhiên liệu" },
-  equivalent: { p: "equi (bằng) + val (giá trị)", n: "equivalent to = tương đương với" },
+  equivalent: { p: "equal (bằng) + value (giá trị) → có giá trị ngang nhau", n: "equivalent to = tương đương với" },
   excursion: { n: "Chuyến tham quan ngắn (≈ trip, outing)" },
   expense: { n: "travel expenses = chi phí đi lại; at the expense of = gây thiệt hại cho; expensive (adj)" },
   extend: { n: "extend a deadline = gia hạn; extend an invitation = gửi lời mời; extension (n) = số máy lẻ / sự gia hạn" },
@@ -159,7 +159,7 @@ export const NOTES_D: Record<string, WordNote> = {
   "sell out": { n: "be sold out = bán hết vé / hàng" },
 
   // ---------- Phòng khám ----------
-  annually: { p: "annu (năm) + al + -ly", n: "Hằng năm (≈ yearly); annual (adj)" },
+  annually: { p: "annual (hằng năm) + -ly", n: "Hằng năm (≈ yearly); annual (adj)" },
   appointment: { f: "Danh từ của appoint", n: "make / reschedule an appointment = đặt / dời lịch hẹn" },
   assess: { n: "assess the damage = đánh giá thiệt hại; assessment (n)" },
   diagnose: { n: "diagnosis (n) = sự chẩn đoán" },

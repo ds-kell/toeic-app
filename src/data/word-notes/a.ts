@@ -6,7 +6,7 @@ export const NOTES_A: Record<string, WordNote> = {
   spread: { f: "Cũng là động từ: spread - spread - spread (bất quy tắc)", n: "the spread of + N = sự lan rộng của (dịch bệnh, tin đồn, virus)" },
   certainty: { p: "certain (chắc chắn) + -ty (đuôi danh từ)", f: "Danh từ của certain", n: "with certainty = một cách chắc chắn; trái nghĩa: uncertainty" },
   guarantee: { n: "guarantee that / guarantee to V; money-back guarantee = cam kết hoàn tiền", t: "Gần nghĩa warranty (bảo hành): đều là lời “bảo đảm”" },
-  technician: { p: "techn (kỹ thuật) + -ician (người làm nghề)", f: "Cùng họ: technical, technique, technology", n: "Hay gặp: A technician will be sent to repair the machine." },
+  technician: { p: "technical (kỹ thuật) + -ian (người làm nghề, như musician)", f: "Cùng họ: technical, technique, technology", n: "Hay gặp: A technician will be sent to repair the machine." },
   organization: { p: "organize (tổ chức) + -ation (đuôi danh từ)", f: "Danh từ của organize", n: "nonprofit organization = tổ chức phi lợi nhuận" },
   response: { f: "Danh từ của respond", n: "in response to = để đáp lại (rất hay ra đề); response rate = tỷ lệ phản hồi", t: "respond TO sth ↔ in response TO sth: cùng đi với to" },
   harbor: { n: "harbor cruise = du thuyền quanh cảng; Anh-Anh viết harbour" },
@@ -18,7 +18,7 @@ export const NOTES_A: Record<string, WordNote> = {
   knowledge: { f: "Từ know (biết)", n: "Không đếm được: knowledge of/about; to the best of my knowledge = theo tôi được biết" },
   reminder: { p: "remind (nhắc) + -er", f: "Danh từ của remind", n: "Mở đầu email hay gặp: This is a reminder that … / send a reminder" },
   expansion: { f: "Danh từ của expand", n: "expansion into new markets = mở rộng sang thị trường mới" },
-  analysis: { p: "ana (tách ra) + lysis (phân giải)", f: "Động từ analyze; người: analyst", n: "Số nhiều: analyses" },
+  analysis: { f: "Động từ analyze; người: analyst", n: "Số nhiều: analyses" },
   advance: { n: "in advance = trước (book in advance = đặt trước); advance notice = báo trước", t: "Động từ advance = tiến lên, thăng tiến → advance trong thời gian = đi trước" },
   array: { n: "a wide array of = rất nhiều loại (≈ a wide range of, a variety of)" },
   trace: { n: "Động từ trace = lần theo: trace a package = tra cứu bưu kiện" },
@@ -45,7 +45,7 @@ export const NOTES_A: Record<string, WordNote> = {
   representative: { f: "Người đại diện, từ represent", n: "sales representative (sales rep); customer service representative", t: "Đuôi -ive nhưng ở đây là danh từ chỉ người" },
 
   // ---------- Động từ ----------
-  absorb: { p: "ab (vào) + sorb (hút)", n: "absorb the cost = gánh chi phí; absorb information = tiếp thu" },
+  absorb: { n: "absorb the cost = gánh chi phí; absorb information = tiếp thu" },
   commence: { n: "Trang trọng của begin/start; commence + V-ing; commencement = lễ tốt nghiệp" },
   familiarize: { p: "familiar (quen thuộc) + -ize (làm cho)", n: "familiarize oneself with = tự làm quen với" },
   instruct: { n: "instruct sb to V; instructions = hướng dẫn; instructor = người hướng dẫn" },
@@ -65,9 +65,9 @@ export const NOTES_A: Record<string, WordNote> = {
   donate: { n: "donate sth to sb; donation = khoản quyên góp; donor = người quyên góp" },
   honor: { n: "in honor of = để vinh danh; honor a coupon = chấp nhận phiếu giảm giá" },
   "count on": { n: "count on sb/sth = trông cậy vào (≈ rely on, depend on)" },
-  anticipate: { p: "anti (trước) + cip (nắm lấy) → nắm trước", n: "anticipate + V-ing/N; anticipated = được mong đợi" },
+  anticipate: { n: "anticipate + V-ing/N; anticipated = được mong đợi" },
   comply: { f: "Danh từ: compliance", n: "comply with regulations = tuân thủ quy định", t: "Đi với with, giống abide by, adhere to" },
-  certify: { p: "cert (chắc chắn) + -ify (làm cho)", n: "certified = được chứng nhận; certificate = giấy chứng nhận" },
+  certify: { n: "certified = được chứng nhận; certificate = giấy chứng nhận" },
 
   // ---------- Tính từ ----------
   cooperative: { f: "Tính từ của cooperate", n: "cooperative attitude = thái độ hợp tác" },
@@ -79,7 +79,7 @@ export const NOTES_A: Record<string, WordNote> = {
   impartial: { p: "im (không) + partial (thiên vị)", n: "impartial judge = người chấm khách quan" },
   exceptional: { f: "Từ exception (ngoại lệ)", n: "exceptional service = dịch vụ xuất sắc, hơn hẳn bình thường" },
   favorable: { f: "Từ favor", n: "favorable reviews / conditions = đánh giá tốt / điều kiện thuận lợi" },
-  permanent: { p: "per (xuyên suốt) + man (ở lại)", n: "permanent position = vị trí chính thức lâu dài ≠ temporary" },
+  permanent: { n: "permanent position = vị trí chính thức lâu dài ≠ temporary" },
   rigorous: { n: "rigorous testing / training = kiểm tra / đào tạo nghiêm ngặt" },
   minor: { n: "minor changes / repairs = thay đổi / sửa chữa nhỏ ≠ major" },
   fashionable: { p: "fashion + -able" },
