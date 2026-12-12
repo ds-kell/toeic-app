@@ -1,9 +1,10 @@
 import { useLocalSearchParams } from 'expo-router';
 import { useEffect, useState } from 'react';
-import { Pressable, ScrollView, View } from 'react-native';
+import { KeyboardAvoidingView, Platform, Pressable, ScrollView, View } from 'react-native';
 import Animated, { interpolate, useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated';
 import { LearnShell, SessionDone } from '@/components/learn';
 import { Button, Pill, SpeakButton, T } from '@/components/ui';
+import { CopyType } from '@/components/CopyType';
 import { MemoryTip } from '@/components/MemoryTip';
 import { haptic, speak } from '@/lib/feedback';
 import { flashIds, lookupWord, type FlashSource } from '@/lib/session';
@@ -100,6 +101,7 @@ export default function Flashcards() {
   };
 
   return (
+    <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
     <LearnShell
       progress={stats.done / ids.length}
       right={<T kind="sub">{queue.length}</T>}
@@ -179,9 +181,11 @@ export default function Flashcards() {
               </View>
             ) : null}
             <MemoryTip word={word} />
+            <CopyType key={word.id} word={word.word} />
           </ScrollView>
         </Animated.View>
       </Pressable>
     </LearnShell>
+    </KeyboardAvoidingView>
   );
 }

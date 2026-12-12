@@ -2,6 +2,7 @@ import { useLocalSearchParams } from 'expo-router';
 import { useEffect, useRef, useState } from 'react';
 import { KeyboardAvoidingView, Platform, Pressable, ScrollView, TextInput, View } from 'react-native';
 import { Choice, FeedbackBar, LearnShell, SessionDone } from '@/components/learn';
+import { CopyType } from '@/components/CopyType';
 import { MemoryTip } from '@/components/MemoryTip';
 import { ReorderTiles } from '@/components/ReorderTiles';
 import { Button, Card, IconButton, Pill, T } from '@/components/ui';
@@ -188,6 +189,7 @@ function Intro({ word }: { word: Word }) {
         </Card>
       ) : null}
       <MemoryTip word={word} />
+      <CopyType key={word.id} word={word.word} />
       <T kind="sub" center>
         Đọc to từ và câu ví dụ vài lần trước khi tiếp tục
       </T>
