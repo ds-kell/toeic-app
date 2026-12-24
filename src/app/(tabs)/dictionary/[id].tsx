@@ -3,6 +3,7 @@ import { useSQLiteContext } from 'expo-sqlite';
 import { useEffect, useState } from 'react';
 import { View } from 'react-native';
 import { Button, Card, Loading, Screen, SpeakButton, T } from '@/components/ui';
+import { WordPicture } from '@/components/WordPicture';
 import { cleanDef, getEntry, POS_VI, TOEIC_BY_WORD, TOPIC_VI, type Entry, type Sense } from '@/lib/dictionary';
 import { haptic } from '@/lib/feedback';
 import { useStore } from '@/lib/store';
@@ -73,6 +74,7 @@ export default function EntryScreen() {
             <T kind="h2" color={c.good}>
               Từ vựng TOEIC · {TOPIC_VI[toeic.topic]}
             </T>
+            <WordPicture word={toeic} size={120} />
             <T>{toeic.vi}</T>
             {toeic.ex ? <T kind="sub" style={{ fontStyle: 'italic' }}>{toeic.ex}</T> : null}
           </Card>

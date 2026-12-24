@@ -6,6 +6,7 @@ import { Icon, type IconName } from '@/components/Icon';
 import { LetterFill } from '@/components/LetterFill';
 import { ReorderTiles } from '@/components/ReorderTiles';
 import { Button, Card, IconButton, Pill, T } from '@/components/ui';
+import { WordPicture } from '@/components/WordPicture';
 import { haptic, speak } from '@/lib/feedback';
 import { buildLesson, EXERCISE_TITLE, meaningMatches, retry, shortVi, type Exercise } from '@/lib/lesson';
 import { lettersCorrect, normalizeAnswer, shuffle } from '@/lib/session';
@@ -188,7 +189,7 @@ function Intro({ word }: { word: Word }) {
   return (
     <View style={{ gap: space.lg }}>
       <Card style={{ alignItems: 'center', gap: space.sm, paddingVertical: space.xl }}>
-        {word.emoji ? <T style={{ fontSize: 56, lineHeight: 66 }}>{word.emoji}</T> : null}
+        <WordPicture word={word} size={word.emoji ? 112 : 140} />
         <T kind="hero" center>
           {word.word}
         </T>
@@ -330,7 +331,7 @@ function WriteWord({ ex, result, onAnswer }: { ex: Extract<Exercise, { kind: 'wr
   return (
     <View style={{ gap: space.lg }}>
       <Card style={{ alignItems: 'center', gap: space.sm }}>
-        {w.emoji ? <T style={{ fontSize: 40, lineHeight: 50 }}>{w.emoji}</T> : null}
+        <WordPicture word={w} size={w.emoji ? 80 : 108} />
         <View style={{ flexDirection: 'row', gap: space.lg, alignItems: 'center' }}>
           <IconButton icon="speaker" label="Nghe lại" size={28} onPress={() => speak(w.word)} />
           <IconButton icon="headphones" label="Nghe chậm" size={20} onPress={() => speak(w.word, 0.55)} />
@@ -455,7 +456,7 @@ function WordChoice({ ex, result, onAnswer }: { ex: Extract<Exercise, { kind: 'm
         </Card>
       ) : ex.kind === 'reverse' ? (
         <Card style={{ alignItems: 'center', gap: space.sm, paddingVertical: space.xl }}>
-          {w.emoji ? <T style={{ fontSize: 40, lineHeight: 50 }}>{w.emoji}</T> : null}
+          <WordPicture word={w} size={w.emoji ? 80 : 108} />
           <T kind="title" center color={c.primary}>
             {w.vi}
           </T>
@@ -571,7 +572,7 @@ function Build({
           <T style={{ fontSize: 18, lineHeight: 28 }}>{w.exVi}</T>
         ) : (
           <>
-            {w.emoji ? <T style={{ fontSize: 40, lineHeight: 50 }}>{w.emoji}</T> : null}
+            <WordPicture word={w} size={w.emoji ? 80 : 108} />
             <T kind="title" center color={c.primary}>
               {w.vi}
             </T>

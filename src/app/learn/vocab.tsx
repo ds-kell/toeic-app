@@ -4,6 +4,7 @@ import { KeyboardAvoidingView, Platform, ScrollView, TextInput, View } from 'rea
 import { Choice, FeedbackBar, LearnShell, SessionDone } from '@/components/learn';
 import { LetterFill } from '@/components/LetterFill';
 import { Button, Card, IconButton, Pill, T } from '@/components/ui';
+import { WordPicture } from '@/components/WordPicture';
 import { haptic, speak } from '@/lib/feedback';
 import { buildVocabQuiz, lettersCorrect, normalizeAnswer, requeue, VOCAB_MODES, type VocabMode, type VocabQuestion } from '@/lib/session';
 import { useStore, XP } from '@/lib/store';
@@ -195,10 +196,12 @@ export default function VocabQuiz() {
               <T kind="title" center color={c.primary}>
                 {q.word.vi}
               </T>
-              {q.word.emoji ? <T style={{ fontSize: 40, lineHeight: 50 }}>{q.word.emoji}</T> : q.word.pos ? <Pill label={q.word.pos} /> : null}
+              <WordPicture word={q.word} size={q.word.emoji ? 80 : 108} />
+              {!q.word.emoji && q.word.pos ? <Pill label={q.word.pos} style={{ alignSelf: 'center' }} /> : null}
             </Card>
           ) : q.mode === 'letters' ? (
             <Card style={{ alignItems: 'center', gap: space.sm }}>
+              <WordPicture word={q.word} size={q.word.emoji ? 80 : 108} />
               <T kind="h2" color={c.primary} center>
                 {q.word.vi}
               </T>
@@ -218,6 +221,7 @@ export default function VocabQuiz() {
               <T kind="sub">Chạm loa để nghe lại · tai nghe = đọc chậm</T>
               {q.mode === 'spell' ? (
                 <Card style={{ alignSelf: 'stretch', alignItems: 'center', gap: 4 }}>
+                  <WordPicture word={q.word} size={q.word.emoji ? 80 : 108} />
                   <T kind="h2" color={c.primary} center>
                     {q.word.vi}
                   </T>

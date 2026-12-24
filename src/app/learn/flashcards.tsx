@@ -6,6 +6,7 @@ import { LearnShell, SessionDone } from '@/components/learn';
 import { Button, Pill, SpeakButton, T } from '@/components/ui';
 import { CopyType } from '@/components/CopyType';
 import { MemoryTip } from '@/components/MemoryTip';
+import { WordPicture } from '@/components/WordPicture';
 import { haptic, speak } from '@/lib/feedback';
 import { flashIds, lookupWord, type FlashSource } from '@/lib/session';
 import { type Grade, intervalLabel, newCard } from '@/lib/srs';
@@ -152,7 +153,7 @@ export default function Flashcards() {
         {/* Mặt sau */}
         <Animated.View style={[faceStyle, back]} pointerEvents={flipped ? 'auto' : 'none'}>
           <ScrollView contentContainerStyle={{ gap: space.md, flexGrow: 1, justifyContent: 'center' }}>
-            {word.emoji ? <T center style={{ fontSize: 44, lineHeight: 54 }}>{word.emoji}</T> : null}
+            <WordPicture word={word} size={word.emoji ? 88 : 132} />
             <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: space.sm }}>
               <T kind="title" style={{ flexShrink: 1 }}>{word.word}</T>
               <SpeakButton text={word.word} />

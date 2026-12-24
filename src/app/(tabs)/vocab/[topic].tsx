@@ -3,6 +3,7 @@ import { useState } from 'react';
 import { Pressable, View } from 'react-native';
 import { Button, Card, Divider, Pill, Screen, SectionTitle, SpeakButton, T } from '@/components/ui';
 import { MemoryTip } from '@/components/MemoryTip';
+import { WordPicture } from '@/components/WordPicture';
 import { findTopic, isStructureTopic } from '@/data/vocab';
 import { haptic } from '@/lib/feedback';
 import { isMature } from '@/lib/srs';
@@ -74,7 +75,7 @@ export default function TopicScreen() {
                   style={{ paddingVertical: space.md, gap: 6 }}
                 >
                   <View style={{ flexDirection: 'row', alignItems: 'center', gap: space.sm }}>
-                    {w.emoji ? <T style={{ fontSize: 24 }}>{w.emoji}</T> : null}
+                    <WordPicture word={w} size={expanded ? 96 : 48} />
                     <View style={{ flex: 1 }}>
                       <T kind="h2">
                         {w.word}

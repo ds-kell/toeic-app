@@ -1,4 +1,5 @@
 import exam from './exam-vocab.json';
+import { ILLUSTRATIONS } from './illustrations';
 import { MEMORY_TIPS } from './memory-tips';
 import phrases from './phrases.json';
 import data from './toeic600.json';
@@ -36,6 +37,11 @@ for (const w of [...WORDS, ...PHRASES]) (WORDS_BY_TOPIC[w.topic] ??= []).push(w)
 /** Mẹo nhớ của cụm từ / cấu trúc (nếu có). Tra theo chữ nên từ người dùng tự thêm cũng có tip. */
 export function tipOf(w: Pick<Word, 'word'>): string | undefined {
   return MEMORY_TIPS[w.word.trim().toLowerCase()];
+}
+
+/** Hình minh hoạ của từ (nếu có). Tra theo id trước (từ cùng mặt chữ khác nghĩa), rồi theo chữ nên từ tự thêm cũng có hình. */
+export function illustrationOf(w: Pick<Word, 'id' | 'word'>): number | undefined {
+  return ILLUSTRATIONS[w.id] ?? ILLUSTRATIONS[w.word.trim().toLowerCase()];
 }
 
 const TOPIC_BY_ID: Record<string, Topic> = Object.fromEntries([...TOPICS, ...phrases.topics].map((t) => [t.id, t]));

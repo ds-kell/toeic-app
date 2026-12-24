@@ -6,6 +6,7 @@ import { haptic } from '@/lib/feedback';
 import { useStore } from '@/lib/store';
 import { radius, space, useColors } from '@/theme';
 import { Button, Card, SpeakButton, T } from './ui';
+import { WordPicture } from './WordPicture';
 
 /** Chuỗi chữ, mỗi từ chạm được. Đặt bên trong một <T> để thừa hưởng cỡ chữ. */
 export function TappableText({ text, onWord }: { text: string; onWord: (w: string) => void }) {
@@ -93,6 +94,7 @@ function SheetBody({ word, onClose }: { word: string; onClose: () => void }) {
           <T kind="caption" color={c.good}>
             {`TỪ TOEIC · ${TOPIC_VI[toeic.topic] ?? ''}`}
           </T>
+          <WordPicture word={toeic} size={96} />
           <T>{toeic.vi}</T>
         </Card>
       ) : null}
