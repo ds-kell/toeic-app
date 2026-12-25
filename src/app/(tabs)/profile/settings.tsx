@@ -4,6 +4,7 @@ import { Alert, Platform, Switch, View } from 'react-native';
 import { Button, Card, Divider, Row, Screen, Segmented, SectionTitle, T } from '@/components/ui';
 import { exportBackup, pickBackup } from '@/lib/backup';
 import { SpeechCheck } from '@/components/SpeechCheck';
+import { ThemePicker } from '@/components/ThemePicker';
 import { WidgetSettings } from '@/components/WidgetSettings';
 import { haptic, speak } from '@/lib/feedback';
 import { setSpeechPrefs } from '@/lib/speech';
@@ -64,6 +65,9 @@ export default function Settings() {
           </T>
           <Segmented value={s.dailyGoal} onChange={(v) => setSettings({ dailyGoal: v })} options={[30, 50, 100, 150].map((v) => ({ value: v, label: String(v) }))} />
         </Card>
+
+        <SectionTitle>Giao diện</SectionTitle>
+        <ThemePicker />
 
         <SectionTitle>Nhắc học hằng ngày</SectionTitle>
         <Card style={{ gap: space.md }}>

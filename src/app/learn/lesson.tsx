@@ -108,7 +108,7 @@ export default function LessonScreen() {
       >
         <ScrollView scrollEnabled={!dragging} contentContainerStyle={{ padding: space.lg, gap: space.lg }} keyboardShouldPersistTaps="handled">
           <View style={{ gap: 6 }}>
-            {ex.kind === 'intro' ? <Pill label="TỪ MỚI" color={c.gold} bg={c.gold + '22'} /> : null}
+            {ex.kind === 'intro' ? <Pill label="TỪ MỚI" color={c.warn} bg={c.warnSoft} /> : null}
             <T kind="title">{EXERCISE_TITLE[ex.kind]}</T>
           </View>
           <Body key={ex.uid} ex={ex} result={result} onAnswer={answer} onDragChange={setDragging} />
@@ -185,7 +185,7 @@ function Intro({ word }: { word: Word }) {
   const gram = grammarOf(word.word, word.pos);
   return (
     <View style={{ gap: space.lg }}>
-      <Card style={{ alignItems: 'center', gap: space.sm, paddingVertical: space.xl }}>
+      <Card ring style={{ alignItems: 'center', gap: space.sm, paddingVertical: space.xl }}>
         <WordPicture word={word} size={word.emoji ? 112 : 140} />
         <T kind="hero" center>
           {word.word}
@@ -327,7 +327,7 @@ function WriteWord({ ex, result, onAnswer }: { ex: Extract<Exercise, { kind: 'wr
 
   return (
     <View style={{ gap: space.lg }}>
-      <Card style={{ alignItems: 'center', gap: space.sm }}>
+      <Card ring style={{ alignItems: 'center', gap: space.sm }}>
         <WordPicture word={w} size={w.emoji ? 80 : 108} />
         <View style={{ flexDirection: 'row', gap: space.lg, alignItems: 'center' }}>
           <IconButton icon="speaker" label="Nghe lại" size={28} onPress={() => speak(w.word)} />
@@ -442,7 +442,7 @@ function WordChoice({ ex, result, onAnswer }: { ex: Extract<Exercise, { kind: 'm
   return (
     <View style={{ gap: space.lg }}>
       {ex.kind === 'meaning' ? (
-        <Card style={{ alignItems: 'center', gap: space.sm, paddingVertical: space.xl }}>
+        <Card ring style={{ alignItems: 'center', gap: space.sm, paddingVertical: space.xl }}>
           <T kind="hero" center>
             {w.word}
           </T>
@@ -452,7 +452,7 @@ function WordChoice({ ex, result, onAnswer }: { ex: Extract<Exercise, { kind: 'm
           </View>
         </Card>
       ) : ex.kind === 'reverse' ? (
-        <Card style={{ alignItems: 'center', gap: space.sm, paddingVertical: space.xl }}>
+        <Card ring style={{ alignItems: 'center', gap: space.sm, paddingVertical: space.xl }}>
           <WordPicture word={w} size={w.emoji ? 80 : 108} />
           <T kind="title" center color={c.primary}>
             {w.vi}
@@ -467,7 +467,7 @@ function WordChoice({ ex, result, onAnswer }: { ex: Extract<Exercise, { kind: 'm
           <T kind="sub">Chạm loa để nghe lại · tai nghe = đọc chậm</T>
         </View>
       ) : ex.kind === 'blank' ? (
-        <Card style={{ gap: space.sm }}>
+        <Card ring style={{ gap: space.sm }}>
           <SentenceWithBlank before={ex.blank.before} after={ex.blank.after} fill={result ? ex.blank.answer : undefined} ok={result?.ok} />
           {w.exVi ? <T kind="sub">{w.exVi}</T> : null}
         </Card>
@@ -532,12 +532,12 @@ function Typing({ ex, result, onAnswer }: { ex: Extract<Exercise, { kind: 'typeB
   return (
     <View style={{ gap: space.lg }}>
       {ex.kind === 'typeBlank' ? (
-        <Card style={{ gap: space.sm }}>
+        <Card ring style={{ gap: space.sm }}>
           <SentenceWithBlank before={ex.blank.before} after={ex.blank.after} fill={result ? ex.blank.answer : undefined} ok={result?.ok} />
           {w.exVi ? <T kind="sub">{w.exVi}</T> : null}
         </Card>
       ) : (
-        <Card style={{ alignItems: 'center', gap: space.sm }}>
+        <Card ring style={{ alignItems: 'center', gap: space.sm }}>
           <View style={{ flexDirection: 'row', gap: space.lg, alignItems: 'center' }}>
             <IconButton icon="speaker" label="Nghe lại" size={32} onPress={() => speak(w.word)} />
             <IconButton icon="headphones" label="Nghe chậm" size={22} onPress={() => speak(w.word, 0.55)} />

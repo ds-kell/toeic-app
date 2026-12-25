@@ -1,58 +1,25 @@
+import { createContext, useContext } from 'react';
 import { useColorScheme } from 'react-native';
+import { DEFAULT_THEME, palettes, type Colors, type ThemeName } from './palettes';
 
-const palette = {
-  light: {
-    bg: '#F2F4F8',
-    card: '#FFFFFF',
-    cardAlt: '#F7F8FB',
-    text: '#111827',
-    sub: '#6B7280',
-    line: '#E5E7EB',
-    primary: '#2563EB',
-    primarySoft: '#DBEAFE',
-    onPrimary: '#FFFFFF',
-    good: '#16A34A',
-    goodSoft: '#DCFCE7',
-    bad: '#DC2626',
-    badSoft: '#FEE2E2',
-    warn: '#D97706',
-    warnSoft: '#FEF3C7',
-    fire: '#F97316',
-    gold: '#EAB308',
-    purple: '#7C3AED',
-    purpleSoft: '#EDE9FE',
-  },
-  dark: {
-    bg: '#0B0F17',
-    card: '#161B26',
-    cardAlt: '#1E2431',
-    text: '#F3F4F6',
-    sub: '#9CA3AF',
-    line: '#2A3141',
-    primary: '#60A5FA',
-    primarySoft: '#1E3A5F',
-    onPrimary: '#0B0F17',
-    good: '#4ADE80',
-    goodSoft: '#14361F',
-    bad: '#F87171',
-    badSoft: '#3F1D1D',
-    warn: '#FBBF24',
-    warnSoft: '#3A2E10',
-    fire: '#FB923C',
-    gold: '#FACC15',
-    purple: '#A78BFA',
-    purpleSoft: '#2E2550',
-  },
-};
+export type { Colors, Gradients, ThemeName, Tile } from './palettes';
 
-export type Colors = typeof palette.light;
+/** Theme người dùng chọn trong Cài đặt; sáng/tối vẫn theo máy. */
+export const ThemeNameContext = createContext<ThemeName>(DEFAULT_THEME);
 
 export function useColors(): Colors {
-  return useColorScheme() === 'dark' ? palette.dark : palette.light;
+  const p = palettes[useContext(ThemeNameContext)] ?? palettes[DEFAULT_THEME];
+  return useColorScheme() === 'dark' ? p.dark : p.light;
 }
 
 export function useIsDark() {
   return useColorScheme() === 'dark';
+}
+
+/** Trộn 13% `color` lên nền đặc `base` (#RRGGBB): nền nhạt cùng tông mà không để lộ quầng sáng phía sau làm giảm tương phản. */
+export function tint(color: string, base: string) {
+  const at = (h: string, i: number) => parseInt(h.slice(i, i + 2), 16);
+  return '#' + [1, 3, 5].map((i) => Math.round(at(base, i) + (at(color, i) - at(base, i)) * 0.13).toString(16).padStart(2, '0')).join('');
 }
 
 export const space = { xs: 4, sm: 8, md: 12, lg: 16, xl: 24, xxl: 32 } as const;

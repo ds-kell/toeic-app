@@ -3,6 +3,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Alert, Platform, Pressable, ScrollView, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Choice } from '@/components/learn';
+import { Glow, HoloRing } from '@/components/Holo';
 import { Icon } from '@/components/Icon';
 import { Button, Card, Pill, Progress, SectionTitle, T } from '@/components/ui';
 import { GRAMMAR, LETTERS, QMAP, TOPIC_NAME } from '@/data/grammar';
@@ -105,9 +106,12 @@ export default function MockTest() {
     });
     return (
       <SafeAreaView style={{ flex: 1, backgroundColor: c.bg }}>
+        <Glow />
         <ScrollView contentContainerStyle={{ padding: space.lg, gap: space.md }}>
-          <Card style={{ alignItems: 'center', gap: space.sm }}>
-            <Icon name="trophy" size={44} color={pct >= 80 ? c.gold : pct >= 60 ? c.primary : c.fire} />
+          <Card ring style={{ alignItems: 'center', gap: space.sm }}>
+            <HoloRing size={84} fill={c.g ? c.cardAlt : 'transparent'}>
+              <Icon name="trophy" size={44} color={pct >= 80 ? c.gold : pct >= 60 ? c.primary : c.fire} />
+            </HoloRing>
             <T kind="hero">
               {result.correct}/{keys.length}
             </T>
@@ -183,6 +187,7 @@ export default function MockTest() {
 
   return (
     <SafeAreaView style={{ flex: 1, backgroundColor: c.bg }}>
+      <Glow />
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: space.md, paddingHorizontal: space.lg, paddingVertical: space.sm }}>
         <Pressable onPress={() => ask('Thoát bài thi?', 'Bài làm sẽ không được lưu.', 'Thoát', () => router.back())} hitSlop={12} accessibilityLabel="Thoát">
           <Icon name="close" size={22} color={c.sub} />
@@ -239,7 +244,7 @@ export default function MockTest() {
           <Pill label={`CÂU ${i + 1}`} />
           <T kind="sub">{TOPIC_NAME[q.topicId]}</T>
         </View>
-        <Card>
+        <Card ring>
           <T style={{ fontSize: 18, lineHeight: 28 }}>
             {parts[0]}
             <T style={{ fontSize: 18, fontWeight: '800' }} color={c.primary}>

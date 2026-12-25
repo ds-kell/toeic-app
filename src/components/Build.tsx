@@ -59,7 +59,7 @@ export function Build({
   const check = () => onAnswer(normalizeAnswer(joined) === normalizeAnswer(target), sentence ? `${w.ex}\n${w.exVi ?? ''}` : undefined);
   return (
     <View style={{ gap: space.lg }}>
-      <Card style={{ gap: space.sm, alignItems: sentence ? 'stretch' : 'center' }}>
+      <Card ring style={{ gap: space.sm, alignItems: sentence ? 'stretch' : 'center' }}>
         {sentence ? (
           <T style={{ fontSize: 18, lineHeight: 28 }}>{w.exVi}</T>
         ) : (

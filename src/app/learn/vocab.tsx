@@ -181,7 +181,7 @@ export default function VocabQuiz() {
 
           {/* Đề bài */}
           {q.mode === 'meaning' ? (
-            <Card style={{ alignItems: 'center', gap: space.sm, paddingVertical: space.xl }}>
+            <Card ring style={{ alignItems: 'center', gap: space.sm, paddingVertical: space.xl }}>
               <T kind="hero">{q.word.word}</T>
               <View style={{ flexDirection: 'row', alignItems: 'center', gap: space.sm }}>
                 {q.word.ipa ? <T kind="sub">{q.word.ipa}</T> : null}
@@ -189,7 +189,7 @@ export default function VocabQuiz() {
               </View>
             </Card>
           ) : q.mode === 'reverse' ? (
-            <Card style={{ alignItems: 'center', gap: space.sm, paddingVertical: space.xl }}>
+            <Card ring style={{ alignItems: 'center', gap: space.sm, paddingVertical: space.xl }}>
               <T kind="title" center color={c.primary}>
                 {q.word.vi}
               </T>
@@ -197,7 +197,7 @@ export default function VocabQuiz() {
               {!q.word.emoji && q.word.pos ? <Pill label={q.word.pos} style={{ alignSelf: 'center' }} /> : null}
             </Card>
           ) : q.mode === 'letters' ? (
-            <Card style={{ alignItems: 'center', gap: space.sm }}>
+            <Card ring style={{ alignItems: 'center', gap: space.sm }}>
               <WordPicture word={q.word} size={q.word.emoji ? 80 : 108} />
               <T kind="h2" color={c.primary} center>
                 {q.word.vi}

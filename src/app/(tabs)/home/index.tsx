@@ -1,12 +1,13 @@
 import { router, Stack } from 'expo-router';
 import { View } from 'react-native';
+import { HeroCard, HoloRing } from '@/components/Holo';
 import { Icon, type IconName } from '@/components/Icon';
 import { LESSON_NEW, LESSON_REVIEW } from '@/lib/lesson';
-import { Button, Card, Progress, Screen, SectionTitle, T } from '@/components/ui';
+import { Button, Card, IconTile, Progress, Screen, SectionTitle, T } from '@/components/ui';
 import { dayKey } from '@/lib/srs';
 import { dueIds, newIds } from '@/lib/session';
 import { levelOf, streakOf, today, totalXpOf, useStore } from '@/lib/store';
-import { radius, space, useColors } from '@/theme';
+import { space, useColors } from '@/theme';
 
 const WEEKDAY = ['CN', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7'];
 
@@ -53,7 +54,7 @@ export default function Home() {
 
   const counters: { value: number; label: string; icon: IconName; color: string; href: Parameters<typeof router.push>[0] }[] = [
     { value: due, label: 'thẻ cần ôn', icon: 'refresh', color: c.warn, href: '/learn/flashcards?src=due' },
-    { value: fresh, label: 'từ mới còn lại', icon: 'sparkles', color: c.good, href: '/learn/flashcards?src=new' },
+    { value: fresh, label: 'từ mới còn lại', icon: 'sparkles', color: c.purple, href: '/learn/flashcards?src=new' },
   ];
 
   return (
@@ -73,13 +74,13 @@ export default function Home() {
       />
       <Screen>
         {/* Level + mục tiêu ngày */}
-        <Card style={{ gap: space.md }}>
+        <Card ring style={{ gap: space.md }}>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: space.md }}>
-            <View style={{ width: 52, height: 52, borderRadius: 26, backgroundColor: c.primarySoft, alignItems: 'center', justifyContent: 'center' }}>
+            <HoloRing size={52} fill={c.primarySoft}>
               <T kind="title" color={c.primary}>
                 {lv.level}
               </T>
-            </View>
+            </HoloRing>
             <View style={{ flex: 1, gap: 6 }}>
               <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
                 <T kind="h2">Level {lv.level}</T>
@@ -107,12 +108,13 @@ export default function Home() {
                     borderRadius: 15,
                     alignItems: 'center',
                     justifyContent: 'center',
-                    backgroundColor: d.xp > 0 ? c.fire : c.cardAlt,
+                    backgroundColor: d.xp > 0 && !c.g ? c.fire : c.cardAlt,
+                    backgroundImage: d.xp > 0 ? c.g?.week[i] : undefined,
                     borderWidth: d.isToday ? 2 : 0,
-                    borderColor: c.fire,
+                    borderColor: c.g ? c.text : c.fire,
                   }}
                 >
-                  {d.xp > 0 ? <Icon name="flame" size={16} color={c.onPrimary} /> : null}
+                  {d.xp > 0 ? <Icon name="flame" size={16} color={c.g?.onWeek ?? c.onPrimary} /> : null}
                 </View>
                 <T kind="caption" color={d.isToday ? c.text : c.sub}>
                   {d.label}
@@ -123,19 +125,7 @@ export default function Home() {
         </Card>
 
         {/* Học tiếp */}
-        <Card tone="primary" onPress={next.go} style={{ flexDirection: 'row', alignItems: 'center', gap: space.md }}>
-          <View style={{ width: 48, height: 48, borderRadius: radius.md, backgroundColor: c.primary, alignItems: 'center', justifyContent: 'center' }}>
-            <Icon name={next.icon} size={24} color={c.onPrimary} />
-          </View>
-          <View style={{ flex: 1 }}>
-            <T kind="caption" color={c.primary}>
-              HỌC TIẾP
-            </T>
-            <T kind="h2">{next.title}</T>
-            <T kind="sub">{next.sub}</T>
-          </View>
-          <Icon name="play" size={20} color={c.primary} />
-        </Card>
+        <HeroCard icon={next.icon} eyebrow="HỌC TIẾP" title={next.title} sub={next.sub} onPress={next.go} />
 
         <View style={{ flexDirection: 'row', gap: space.md }}>
           {counters.map((x) => (
@@ -152,11 +142,9 @@ export default function Home() {
 
         <SectionTitle>Luyện tập</SectionTitle>
         <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: space.md }}>
-          {activities.map((a) => (
+          {activities.map((a, i) => (
             <Card key={a.title} onPress={() => router.push(a.href)} style={{ width: '47.5%', flexGrow: 1, gap: 6 }}>
-              <View style={{ width: 38, height: 38, borderRadius: radius.sm, backgroundColor: a.color + '22', alignItems: 'center', justifyContent: 'center' }}>
-                <Icon name={a.icon} size={20} color={a.color} />
-              </View>
+              <IconTile icon={a.icon} hue={i} color={a.color} />
               <T kind="h2" style={{ fontSize: 15 }}>
                 {a.title}
               </T>

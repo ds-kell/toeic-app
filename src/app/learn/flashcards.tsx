@@ -2,6 +2,7 @@ import { useLocalSearchParams } from 'expo-router';
 import { useEffect, useState } from 'react';
 import { KeyboardAvoidingView, Platform, Pressable, ScrollView, View } from 'react-native';
 import Animated, { interpolate, useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated';
+import { HoloFill } from '@/components/Holo';
 import { LearnShell, SessionDone } from '@/components/learn';
 import { Button, Pill, SpeakButton, T } from '@/components/ui';
 import { CopyType } from '@/components/CopyType';
@@ -95,11 +96,13 @@ export default function Flashcards() {
     backfaceVisibility: 'hidden' as const,
     backgroundColor: c.card,
     borderRadius: radius.xl,
-    borderWidth: 1,
+    borderWidth: c.g ? 0 : 1,
     borderColor: c.line,
-    borderBottomWidth: 4,
+    borderBottomWidth: c.g ? 0 : 4,
     padding: space.xl,
   };
+
+  const edge = c.g ? <HoloFill color={c.card} ring={c.g.ring} radius={radius.xl} /> : null;
 
   return (
     <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
@@ -135,6 +138,7 @@ export default function Flashcards() {
       <Pressable onPress={() => !flipped && setFlipped(true)} style={{ flex: 1, margin: space.lg }} accessibilityHint="Chạm để lật thẻ">
         {/* Mặt trước */}
         <Animated.View style={[faceStyle, { alignItems: 'center', justifyContent: 'center', gap: space.md }, front]}>
+          {edge}
           {isNew ? <Pill label={word.pos === 'phr' ? 'CỤM MỚI' : 'TỪ MỚI'} color={c.warn} bg={c.warnSoft} style={{ alignSelf: 'center' }} /> : null}
           {word.emoji ? <T style={{ fontSize: 64, lineHeight: 76 }}>{word.emoji}</T> : null}
           <T kind="hero" center style={{ fontSize: word.word.length > 18 ? 28 : 38 }}>
@@ -152,6 +156,7 @@ export default function Flashcards() {
 
         {/* Mặt sau */}
         <Animated.View style={[faceStyle, back]} pointerEvents={flipped ? 'auto' : 'none'}>
+          {edge}
           <ScrollView contentContainerStyle={{ gap: space.md, flexGrow: 1, justifyContent: 'center' }}>
             <WordPicture word={word} size={word.emoji ? 88 : 132} />
             <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: space.sm }}>

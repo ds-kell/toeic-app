@@ -118,7 +118,7 @@ function Read({ step }: { step: SentenceStep }) {
   useEffect(() => speakNext(sentence.en), [sentence]);
   return (
     <>
-      <Card style={{ gap: space.md }}>
+      <Card ring style={{ gap: space.md }}>
         <MarkedSentence sentence={sentence} size={20} />
         <T kind="sub">{sentence.vi}</T>
       </Card>
@@ -148,7 +148,7 @@ function Fill({ step, result, onAnswer }: { step: Extract<SentenceStep, { kind: 
 
   return (
     <View style={{ gap: space.lg }}>
-      <Card style={{ gap: space.sm }}>
+      <Card ring style={{ gap: space.sm }}>
         <T style={{ fontSize: 19, lineHeight: 32 }}>
           {sentence.words.map((m, i) => {
             const prev = sentence.words[i - 1];

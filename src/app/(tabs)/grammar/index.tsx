@@ -2,12 +2,12 @@ import { router, Stack } from 'expo-router';
 import { View } from 'react-native';
 import { Icon } from '@/components/Icon';
 import { PhraseTopics } from '@/components/PhraseTopics';
-import { Button, Card, Progress, Screen, SectionTitle, T } from '@/components/ui';
+import { Button, Card, IconTile, Progress, Screen, SectionTitle, T } from '@/components/ui';
 import { ALL_QUESTIONS, EXAM_COUNT, GRAMMAR } from '@/data/grammar';
 import { questionCount, setsOfPart } from '@/data/reading';
 import { STRUCTURE_TOPICS } from '@/data/vocab';
 import { useStore } from '@/lib/store';
-import { radius, space, useColors } from '@/theme';
+import { space, useColors } from '@/theme';
 
 export default function GrammarHome() {
   const c = useColors();
@@ -21,11 +21,9 @@ export default function GrammarHome() {
     <>
       <Stack.Screen options={{ title: 'Reading Part 5–7' }} />
       <Screen>
-        <Card tone="warn" style={{ gap: space.md }}>
+        <Card ring tone={c.g ? undefined : 'warn'} style={{ gap: space.md }}>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: space.md }}>
-            <View style={{ width: 48, height: 48, borderRadius: radius.md, backgroundColor: c.fire, alignItems: 'center', justifyContent: 'center' }}>
-              <Icon name="timer" size={24} color={c.onPrimary} />
-            </View>
+            <IconTile icon="timer" hue={4} color={c.fire} size={48} solid />
             <View style={{ flex: 1 }}>
               <T kind="h2">Thi thử Part 5</T>
               <T kind="sub">30 câu · 15 phút · giống format đề thật</T>
@@ -40,9 +38,7 @@ export default function GrammarHome() {
         </Card>
 
         <Card onPress={() => router.push('/learn/quiz?src=exam')} style={{ flexDirection: 'row', alignItems: 'center', gap: space.md }}>
-          <View style={{ width: 44, height: 44, borderRadius: radius.md, backgroundColor: c.primarySoft, alignItems: 'center', justifyContent: 'center' }}>
-            <Icon name="star" size={22} color={c.primary} />
-          </View>
+          <IconTile icon="star" hue={0} color={c.primary} size={44} />
           <View style={{ flex: 1 }}>
             <T kind="h2">Câu từ đề thật</T>
             <T kind="sub">{`10 câu ngẫu nhiên trong ${EXAM_COUNT} câu ETS 2026 & đề luyện, có dịch nghĩa`}</T>
@@ -73,9 +69,7 @@ export default function GrammarHome() {
           const done = sets.filter((s) => state.reading[s.id]).length;
           return (
             <Card key={part} onPress={() => router.push(`/grammar/reading?part=${part}`)} style={{ flexDirection: 'row', alignItems: 'center', gap: space.md }}>
-              <View style={{ width: 44, height: 44, borderRadius: radius.md, backgroundColor: c.primarySoft, alignItems: 'center', justifyContent: 'center' }}>
-                <Icon name={part === 6 ? 'pencil' : 'book'} size={22} color={c.primary} />
-              </View>
+              <IconTile icon={part === 6 ? 'pencil' : 'book'} hue={part === 6 ? 2 : 1} color={c.primary} size={44} />
               <View style={{ flex: 1 }}>
                 <T kind="h2">{part === 6 ? 'Part 6 · Điền đoạn văn' : 'Part 7 · Đọc hiểu'}</T>
                 <T kind="sub">{`${sets.length} bài · ${questionCount(sets)} câu${done ? ` · đã làm ${done}` : ''}`}</T>

@@ -3,7 +3,7 @@ import { useState } from 'react';
 import { ScrollView, TextInput, View } from 'react-native';
 import { Icon, type IconName } from '@/components/Icon';
 import { PhraseTopics } from '@/components/PhraseTopics';
-import { Card, Pill, Progress, Screen, SectionTitle, T } from '@/components/ui';
+import { Card, IconTile, Pill, Progress, Screen, SectionTitle, T } from '@/components/ui';
 import { SENTENCE_COUNT, SENTENCE_SETS } from '@/data/sentences';
 import { CUSTOM_TOPIC, PHRASE_TOPICS, TOPICS, WORDS, type Topic } from '@/data/vocab';
 import { isMature } from '@/lib/srs';
@@ -32,7 +32,7 @@ export default function VocabHome() {
     <>
       <Stack.Screen options={{ title: 'Từ vựng' }} />
       <Screen>
-        <Card style={{ gap: space.sm }}>
+        <Card ring style={{ gap: space.sm }}>
           <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-end' }}>
             <View>
               <T kind="sub">Từ vựng TOEIC</T>
@@ -46,17 +46,15 @@ export default function VocabHome() {
             </View>
             <Pill label={`${mature} đã thuộc`} color={c.good} bg={c.goodSoft} />
           </View>
-          <Progress value={seenWords / WORDS.length} color={c.good} />
+          <Progress value={seenWords / WORDS.length} color={c.session} />
         </Card>
 
         <SectionTitle>Chế độ luyện</SectionTitle>
         <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: space.md }} style={{ marginHorizontal: -space.lg }}>
           <View style={{ width: space.lg - space.md }} />
-          {VOCAB_MODES.map((m) => (
+          {VOCAB_MODES.map((m, i) => (
             <Card key={m.id} onPress={() => router.push(`/learn/vocab?mode=${m.id}`)} style={{ width: 150, gap: 6 }}>
-              <View style={{ width: 38, height: 38, borderRadius: radius.sm, backgroundColor: modeColor[m.id] + '22', alignItems: 'center', justifyContent: 'center' }}>
-                <Icon name={MODE_ICON[m.id]} size={20} color={modeColor[m.id]} />
-              </View>
+              <IconTile icon={MODE_ICON[m.id]} hue={i} color={modeColor[m.id]} />
               <T kind="h2" style={{ fontSize: 15 }}>
                 {m.title}
               </T>

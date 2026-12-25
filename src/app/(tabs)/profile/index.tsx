@@ -1,5 +1,6 @@
 import { router, Stack } from 'expo-router';
 import { Pressable, View } from 'react-native';
+import { HoloRing } from '@/components/Holo';
 import { Icon } from '@/components/Icon';
 import { Card, Progress, Screen, SectionTitle, StatTile, T } from '@/components/ui';
 import { GRAMMAR } from '@/data/grammar';
@@ -31,11 +32,13 @@ export default function Profile() {
       return { xp: state.daily[dayKey(day.getTime())]?.xp ?? 0, future };
     }),
   );
-  const heat = (v: number, future: boolean) => {
+  // Theme đa sắc: mỗi tuần một sắc, đậm nhạt theo lượng XP
+  const hueOf = (week: number) => (c.g ? c.g.spectrum[Math.round((week / (WEEKS - 1)) * (c.g.spectrum.length - 1))] : c.good);
+  const heat = (v: number, future: boolean, hue: string) => {
     if (future) return 'transparent';
     if (!v) return c.cardAlt;
     const r = v / goal;
-    return r >= 1 ? c.good : r >= 0.5 ? c.good + 'AA' : c.good + '55';
+    return r >= 1 ? hue : r >= 0.5 ? hue + 'AA' : hue + '55';
   };
 
   const grammarRows = GRAMMAR.map((t) => {
@@ -61,12 +64,12 @@ export default function Profile() {
         }}
       />
       <Screen>
-        <Card style={{ flexDirection: 'row', alignItems: 'center', gap: space.lg }}>
-          <View style={{ width: 64, height: 64, borderRadius: 32, backgroundColor: c.purple, alignItems: 'center', justifyContent: 'center' }}>
-            <T kind="title" color={c.onPrimary}>
+        <Card ring style={{ flexDirection: 'row', alignItems: 'center', gap: space.lg }}>
+          <HoloRing size={64} fill={c.g ? c.primarySoft : c.purple}>
+            <T kind="title" color={c.g ? c.primary : c.onPrimary}>
               {lv.level}
             </T>
-          </View>
+          </HoloRing>
           <View style={{ flex: 1, gap: 6 }}>
             <T kind="h2">Level {lv.level}</T>
             <Progress value={lv.progress} color={c.purple} />
@@ -89,7 +92,7 @@ export default function Profile() {
             {weeks.map((col, i) => (
               <View key={i} style={{ gap: 4, flex: 1 }}>
                 {col.map((d, j) => (
-                  <View key={j} style={{ aspectRatio: 1, borderRadius: 4, backgroundColor: heat(d.xp, d.future) }} />
+                  <View key={j} style={{ aspectRatio: 1, borderRadius: 4, backgroundColor: heat(d.xp, d.future, hueOf(i)) }} />
                 ))}
               </View>
             ))}
@@ -98,7 +101,7 @@ export default function Profile() {
             <T kind="sub" style={{ fontSize: 11 }}>
               Ít
             </T>
-            {[c.cardAlt, c.good + '55', c.good + 'AA', c.good].map((bg) => (
+            {[c.cardAlt, hueOf(6) + '55', hueOf(6) + 'AA', hueOf(6)].map((bg) => (
               <View key={bg} style={{ width: 12, height: 12, borderRadius: 3, backgroundColor: bg }} />
             ))}
             <T kind="sub" style={{ fontSize: 11 }}>
@@ -133,18 +136,15 @@ export default function Profile() {
             const done = v >= a.goal;
             return (
               <Card key={a.id} style={{ width: '31.5%', flexGrow: 1, alignItems: 'center', gap: 4, padding: space.md, opacity: done ? 1 : 0.55 }}>
-                <View
-                  style={{
-                    width: 42,
-                    height: 42,
-                    borderRadius: radius.pill,
-                    alignItems: 'center',
-                    justifyContent: 'center',
-                    backgroundColor: done ? c.gold + '33' : c.cardAlt,
-                  }}
-                >
-                  <Icon name={done ? a.icon : 'lock'} size={20} color={done ? c.gold : c.sub} />
-                </View>
+                {done ? (
+                  <HoloRing size={42} fill={c.g ? c.warnSoft : c.gold + '33'}>
+                    <Icon name={a.icon} size={20} color={c.gold} />
+                  </HoloRing>
+                ) : (
+                  <View style={{ width: 42, height: 42, borderRadius: radius.pill, alignItems: 'center', justifyContent: 'center', backgroundColor: c.cardAlt }}>
+                    <Icon name="lock" size={20} color={c.sub} />
+                  </View>
+                )}
                 <T kind="h2" center style={{ fontSize: 13 }} numberOfLines={1}>
                   {a.title}
                 </T>

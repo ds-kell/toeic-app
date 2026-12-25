@@ -85,7 +85,7 @@ export default function Quiz() {
           <Pill label={TOPIC_NAME[q.topicId]} />
           {q.source ? <Pill label={q.source} color={c.fire} bg={c.warnSoft} /> : null}
         </View>
-        <Card>
+        <Card ring>
           <T style={{ fontSize: 18, lineHeight: 28 }}>
             <TappableText text={parts[0]} onWord={setLookup} />
             <T style={{ fontSize: 18, fontWeight: '800' }} color={answered ? (ok ? c.good : c.bad) : c.primary}>

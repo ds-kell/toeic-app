@@ -13,14 +13,14 @@ export function PhraseTopics({ topics, href }: { topics: Topic[]; href: (id: str
   const { state } = useStore();
   return (
     <View style={{ gap: space.md }}>
-      {topics.map((t) => {
+      {topics.map((t, i) => {
         const p = topicProgress(state, t.id);
         const due = dueIds(state, t.id).length;
         const done = p.total > 0 && p.seen === p.total;
         return (
           <Card key={t.id} onPress={() => router.push(href(t.id))} style={{ gap: space.sm, paddingVertical: space.md }}>
             <View style={{ flexDirection: 'row', alignItems: 'center', gap: space.md }}>
-              <View style={{ width: 44, height: 44, borderRadius: radius.md, backgroundColor: c.cardAlt, alignItems: 'center', justifyContent: 'center' }}>
+              <View style={{ width: 44, height: 44, borderRadius: radius.md, backgroundColor: c.cardAlt, backgroundImage: c.g?.tiles[i % c.g.tiles.length].bg, alignItems: 'center', justifyContent: 'center' }}>
                 <T style={{ fontSize: 24, lineHeight: 30 }}>{t.emoji}</T>
               </View>
               <View style={{ flex: 1 }}>

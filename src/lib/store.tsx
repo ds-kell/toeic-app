@@ -1,6 +1,7 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { type Word } from '@/data/vocab';
+import { DEFAULT_THEME, type ThemeName } from '@/theme/palettes';
 import { type Card, type Grade, dayKey, newCard, review } from './srs';
 
 export type DayLog = { xp: number; reviews: number; learned: number; answered: number; correct: number };
@@ -19,6 +20,8 @@ export type Settings = {
   lockWords: boolean;
   /** Bài viết lại: nghĩa tiếng Việt tự gõ hay ghép chữ */
   meaningInput: 'type' | 'tiles';
+  /** Bộ màu của app (sáng/tối theo máy) */
+  theme: ThemeName;
 };
 
 export type State = {
@@ -65,6 +68,7 @@ export const initialState: State = {
     haptics: true,
     lockWords: false,
     meaningInput: 'type',
+    theme: DEFAULT_THEME,
   },
 };
 

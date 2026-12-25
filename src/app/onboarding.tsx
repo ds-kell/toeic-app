@@ -2,13 +2,14 @@ import { useState } from 'react';
 import { Platform, ScrollView, View } from 'react-native';
 import Animated, { FadeInRight } from 'react-native-reanimated';
 import { SafeAreaView } from 'react-native-safe-area-context';
+import { Glow, HoloFill } from '@/components/Holo';
 import { Icon, type IconName } from '@/components/Icon';
-import { Button, Card, T } from '@/components/ui';
+import { Button, Card, IconTile, T } from '@/components/ui';
 import { WORDS } from '@/data/vocab';
 import { haptic } from '@/lib/feedback';
 import { applyReminder } from '@/lib/reminders';
 import { useStore } from '@/lib/store';
-import { radius, space, useColors } from '@/theme';
+import { space, useColors } from '@/theme';
 
 const TARGETS = [
   { score: 450, title: '450+', desc: 'Ra trường, chuẩn đầu ra', newPerDay: 10, goal: 30 },
@@ -49,16 +50,18 @@ export default function Onboarding() {
 
   return (
     <SafeAreaView style={{ flex: 1, backgroundColor: c.bg }}>
+      <Glow />
       <View style={{ flexDirection: 'row', gap: 6, justifyContent: 'center', paddingTop: space.md }}>
         {[0, 1, 2].map((s) => (
-          <View key={s} style={{ width: s === step ? 24 : 8, height: 8, borderRadius: 4, backgroundColor: s <= step ? c.primary : c.line }} />
+          <View key={s} style={{ width: s === step ? 24 : 8, height: 8, borderRadius: 4, backgroundColor: s <= step ? c.primary : c.line, backgroundImage: s === step ? c.g?.bar : undefined }} />
         ))}
       </View>
       <ScrollView contentContainerStyle={{ padding: space.xl, gap: space.lg, flexGrow: 1 }}>
         {step === 0 ? (
           <Animated.View key="s0" entering={FadeInRight} style={{ gap: space.lg }}>
             <View style={{ width: 84, height: 84, borderRadius: 24, backgroundColor: c.primary, alignItems: 'center', justifyContent: 'center', alignSelf: 'center', marginTop: space.xl }}>
-              <Icon name="school" size={44} color={c.onPrimary} />
+              {c.g ? <HoloFill image={c.g.hero} ring={c.g.heroRing} radius={24} /> : null}
+              <Icon name="school" size={44} color={c.g?.onHero ?? c.onPrimary} />
             </View>
             <T kind="hero" center>
               TOEIC Mỗi Ngày
@@ -67,11 +70,9 @@ export default function Onboarding() {
               Mỗi ngày 15 phút: từ vựng, ngữ pháp và từ điển trong một app, dùng được cả khi không có mạng.
             </T>
             <View style={{ gap: space.sm, marginTop: space.md }}>
-              {features.map((f) => (
+              {features.map((f, i) => (
                 <Card key={f.title} style={{ flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: space.md }}>
-                  <View style={{ width: 40, height: 40, borderRadius: radius.sm, backgroundColor: f.color + '22', alignItems: 'center', justifyContent: 'center' }}>
-                    <Icon name={f.icon} size={20} color={f.color} />
-                  </View>
+                  <IconTile icon={f.icon} hue={i + 1} color={f.color} size={40} />
                   <View style={{ flex: 1 }}>
                     <T kind="h2">{f.title}</T>
                     <T kind="sub">{f.desc}</T>

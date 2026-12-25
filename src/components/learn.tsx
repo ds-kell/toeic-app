@@ -5,6 +5,7 @@ import Animated, { FadeInDown, ZoomIn } from 'react-native-reanimated';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { haptic } from '@/lib/feedback';
 import { radius, space, useColors } from '@/theme';
+import { Glow, HoloRing } from './Holo';
 import { Icon, type IconName } from './Icon';
 import { Button, Card, Progress, T } from './ui';
 
@@ -17,6 +18,7 @@ export function LearnShell({ children, progress, right, footer }: { children: Re
   const c = useColors();
   return (
     <SafeAreaView style={{ flex: 1, backgroundColor: c.bg }} edges={['top', 'bottom', 'left', 'right']}>
+      <Glow />
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: space.md, paddingHorizontal: space.lg, paddingVertical: space.sm }}>
         <Pressable
           onPress={() => {
@@ -29,7 +31,7 @@ export function LearnShell({ children, progress, right, footer }: { children: Re
         >
           <Icon name="close" size={22} color={c.sub} />
         </Pressable>
-        <View style={{ flex: 1 }}>{progress !== undefined ? <Progress value={progress} color={c.good} height={10} /> : null}</View>
+        <View style={{ flex: 1 }}>{progress !== undefined ? <Progress value={progress} color={c.session} height={10} /> : null}</View>
         {right}
       </View>
       <View style={{ flex: 1 }}>{children}</View>
@@ -57,8 +59,10 @@ export function SessionDone({
   return (
     <LearnShell footer={<View style={{ gap: space.sm }}>{actions ?? <Button title="Hoàn thành" onPress={close} />}</View>}>
       <View style={{ flex: 1, justifyContent: 'center', padding: space.lg, gap: space.lg }}>
-        <Animated.View entering={ZoomIn.springify()} style={{ alignSelf: 'center', width: 110, height: 110, borderRadius: 55, backgroundColor: color + '22', alignItems: 'center', justifyContent: 'center' }}>
-          <Icon name={icon} size={56} color={color} />
+        <Animated.View entering={ZoomIn.springify()} style={{ alignSelf: 'center' }}>
+          <HoloRing size={110} fill={color + '22'}>
+            <Icon name={icon} size={56} color={color} />
+          </HoloRing>
         </Animated.View>
         <Animated.View entering={FadeInDown.delay(150)} style={{ gap: space.md }}>
           <T kind="title" center>

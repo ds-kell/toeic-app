@@ -1,12 +1,12 @@
 import { DarkTheme, DefaultTheme, Stack, ThemeProvider } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
-import { useEffect } from 'react';
+import { useEffect, type ReactNode } from 'react';
 import { syncFeedbackSettings } from '@/lib/feedback';
 import { initSpeech } from '@/lib/speech';
 import { StoreProvider, useStore } from '@/lib/store';
 import { syncWidgets } from '@/lib/widgetSync';
-import { useColors, useIsDark } from '@/theme';
+import { ThemeNameContext, useColors, useIsDark } from '@/theme';
 
 SplashScreen.preventAutoHideAsync().catch(() => {});
 
@@ -54,7 +54,7 @@ function RootStack() {
   );
 }
 
-export default function RootLayout() {
+function ThemedApp() {
   const dark = useIsDark();
   const c = useColors();
   const base = dark ? DarkTheme : DefaultTheme;
@@ -63,11 +63,23 @@ export default function RootLayout() {
     colors: { ...base.colors, background: c.bg, card: c.bg, text: c.text, border: c.line, primary: c.primary },
   };
   return (
+    <ThemeProvider value={theme}>
+      <RootStack />
+      <StatusBar style={dark ? 'light' : 'dark'} />
+    </ThemeProvider>
+  );
+}
+
+function WithThemeName({ children }: { children: ReactNode }) {
+  return <ThemeNameContext value={useStore().state.settings.theme}>{children}</ThemeNameContext>;
+}
+
+export default function RootLayout() {
+  return (
     <StoreProvider>
-      <ThemeProvider value={theme}>
-        <RootStack />
-        <StatusBar style={dark ? 'light' : 'dark'} />
-      </ThemeProvider>
+      <WithThemeName>
+        <ThemedApp />
+      </WithThemeName>
     </StoreProvider>
   );
 }

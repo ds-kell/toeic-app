@@ -2,6 +2,7 @@ import { router, Stack } from 'expo-router';
 import { useSQLiteContext } from 'expo-sqlite';
 import { useEffect, useState } from 'react';
 import { FlatList, Pressable, TextInput, View } from 'react-native';
+import { Glow } from '@/components/Holo';
 import { Icon } from '@/components/Icon';
 import { Pill, Segmented, T } from '@/components/ui';
 import { cleanDef, searchDict, TOEIC_BY_WORD, type Entry } from '@/lib/dictionary';
@@ -41,6 +42,7 @@ export default function DictionarySearch() {
         contentContainerStyle={{ padding: space.lg, gap: space.sm }}
         ListHeaderComponent={
           <View style={{ gap: space.sm, marginBottom: space.sm }}>
+            <Glow bleed={space.lg} />
             <View style={{ flexDirection: 'row', alignItems: 'center', gap: space.sm, backgroundColor: c.card, borderRadius: radius.md, paddingHorizontal: space.md }}>
               <Icon name="search" size={18} color={c.sub} />
               <TextInput
