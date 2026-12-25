@@ -11,7 +11,7 @@ export function syncFeedbackSettings(s: Settings) {
   setSpeechPrefs({ accent: s.accent, rate: s.speechRate });
 }
 
-export { speak } from './speech';
+export { speak, speakNext } from './speech';
 
 const enabled = () => hapticsOn && Platform.OS !== 'web';
 

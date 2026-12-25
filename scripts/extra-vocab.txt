@@ -1,0 +1,35 @@
+# Từ TOEIC bổ sung (chưa có trong toeic600.json / exam-vocab.json). Sinh dữ liệu: node scripts/build-sentences.mjs
+# Mỗi dòng: từ | từ loại | phiên âm | nghĩa | định nghĩa tiếng Anh | câu ví dụ | bản dịch
+# Chọn theo số lần xuất hiện trong reading.json + exam-part5.json, đối chiếu TOEIC Service List 1.2
+# (Browne & Culligan, CC BY-SA 4.0, newgeneralservicelist.com). Phiên âm + nghĩa đối chiếu dict.db và Wiktionary.
+# Định nghĩa, câu ví dụ, bản dịch tự soạn.
+purchase|n, v|/ˈpɜːtʃəs/|việc mua, món hàng đã mua; mua|to buy something; something that you buy|Keep your receipt in case you need to return your purchase.|Hãy giữ biên lai phòng khi bạn cần trả lại món hàng đã mua.
+feature|n, v|/ˈfiːtʃə(r)/|tính năng, đặc điểm; có (điểm nổi bật)|an important part or quality of something|The most popular feature of this phone is its long battery life.|Tính năng được ưa chuộng nhất của chiếc điện thoại này là pin dùng lâu.
+equipment|n|/ɪˈkwɪpmənt/|thiết bị, dụng cụ|the tools or machines needed for an activity|All kitchen equipment must be cleaned every evening.|Mọi thiết bị nhà bếp phải được lau rửa mỗi tối.
+upcoming|adj|/ˈʌpkʌmɪŋ/|sắp tới, sắp diễn ra|happening soon|Tickets for the upcoming concert go on sale tomorrow.|Vé cho buổi hòa nhạc sắp tới sẽ được mở bán vào ngày mai.
+colleague|n|/ˈkɒliːɡ/|đồng nghiệp|a person you work with|I asked a colleague to check the figures for me.|Tôi đã nhờ một đồng nghiệp kiểm tra số liệu giúp.
+participate|v|/pɑːˈtɪsɪpeɪt/|tham gia (+ in)|to join in an activity|More than fifty employees participated in the charity walk.|Hơn năm mươi nhân viên đã tham gia cuộc đi bộ từ thiện.
+facility|n|/fəˈsɪləti/|cơ sở, tiện nghi|a place or building used for a particular purpose|The company is building a new storage facility near the port.|Công ty đang xây một cơ sở lưu trữ mới gần cảng.
+renovation|n|/ˌrenəˈveɪʃn/|sự cải tạo, sửa sang (tòa nhà)|work done to repair and improve a building|The library will stay open during the renovation.|Thư viện vẫn mở cửa trong thời gian cải tạo.
+maintenance|n|/ˈmeɪntənəns/|sự bảo trì, bảo dưỡng|regular work that keeps something in good condition|The elevator is out of service for routine maintenance.|Thang máy ngừng hoạt động để bảo trì định kỳ.
+applicant|n|/ˈæplɪkənt/|người nộp đơn, người xin việc|a person who formally asks for a job or a place|Each applicant will receive a reply within two weeks.|Mỗi người nộp đơn sẽ nhận được phản hồi trong vòng hai tuần.
+survey|n, v|/ˈsɜːveɪ/|cuộc khảo sát; khảo sát|a set of questions used to learn people's opinions|The survey shows that most guests like the new menu.|Cuộc khảo sát cho thấy phần lớn khách thích thực đơn mới.
+approve|v|/əˈpruːv/|phê duyệt, chấp thuận|to officially agree to something|The director approved our request for more staff.|Giám đốc đã phê duyệt đề nghị bổ sung nhân sự của chúng tôi.
+transportation|n|/ˌtrænspɔːˈteɪʃn/|phương tiện đi lại, sự vận chuyển|a way of moving people or goods|The hotel provides free transportation to the airport.|Khách sạn cung cấp phương tiện đưa đón miễn phí ra sân bay.
+executive|n, adj|/ɪɡˈzekjətɪv/|giám đốc, lãnh đạo cấp cao; thuộc điều hành|a senior manager in a company|Several executives flew to Singapore for the meeting.|Một số lãnh đạo cấp cao đã bay sang Singapore để họp.
+competitor|n|/kəmˈpetɪtə(r)/|đối thủ cạnh tranh|a company or person that competes with another|Our prices are lower than those of our main competitor.|Giá của chúng tôi thấp hơn giá của đối thủ cạnh tranh chính.
+venue|n|/ˈvenjuː/|địa điểm tổ chức (sự kiện)|the place where an event happens|The venue is only five minutes from the train station.|Địa điểm tổ chức chỉ cách ga tàu năm phút.
+launch|v, n|/lɔːntʃ/|ra mắt, tung ra; sự ra mắt|to start selling or offering something new|The bank will launch a new mobile app in March.|Ngân hàng sẽ ra mắt một ứng dụng di động mới vào tháng Ba.
+headquarters|n|/ˌhedˈkwɔːtəz/|trụ sở chính|the main office of an organization|The firm moved its headquarters to a quieter part of the city.|Công ty đã chuyển trụ sở chính đến một khu yên tĩnh hơn trong thành phố.
+warehouse|n|/ˈweəhaʊs/|nhà kho, kho hàng|a large building for storing goods|The warehouse is large enough to store 5,000 boxes.|Nhà kho đủ lớn để chứa 5.000 thùng hàng.
+finalize|v|/ˈfaɪnəlaɪz/|hoàn tất, chốt lại|to complete the last details of a plan or agreement|We hope to finalize the budget by the end of the week.|Chúng tôi hy vọng chốt được ngân sách trước cuối tuần.
+relocate|v|/ˌriːləʊˈkeɪt/|chuyển địa điểm, chuyển chỗ ở|to move to a different place|The shop will relocate to Main Street next spring.|Cửa hàng sẽ chuyển đến phố Main vào mùa xuân tới.
+temporary|adj|/ˈtemprəri/|tạm thời|lasting for only a short time|The store hires temporary workers during the holiday season.|Cửa hàng thuê lao động thời vụ trong mùa lễ.
+warranty|n|/ˈwɒrənti/|giấy bảo hành, sự bảo hành|a written promise to repair or replace a product|This washing machine comes with a two-year warranty.|Chiếc máy giặt này được bảo hành hai năm.
+receipt|n|/rɪˈsiːt/|biên lai, hóa đơn; sự nhận được|a paper showing that you have paid|You need the original receipt to exchange the shoes.|Bạn cần có biên lai gốc để đổi giày.
+distribute|v|/dɪˈstrɪbjuːt/|phân phát, phân phối|to give or send things to many people or places|Volunteers distributed maps to the visitors at the gate.|Tình nguyện viên đã phát bản đồ cho khách ở cổng.
+brochure|n|/ˈbrəʊʃə(r)/|tờ giới thiệu, sách quảng cáo mỏng|a thin book with pictures that advertises something|The brochure lists all of our summer tours.|Tờ giới thiệu liệt kê mọi tour mùa hè của chúng tôi.
+complimentary|adj|/ˌkɒmplɪˈmentri/|miễn phí, tặng kèm; khen ngợi|given for free|Guests can enjoy a complimentary breakfast from 7 to 10 A.M.|Khách được dùng bữa sáng miễn phí từ 7 đến 10 giờ sáng.
+reimburse|v|/ˌriːɪmˈbɜːs/|hoàn tiền, thanh toán lại (chi phí đã bỏ ra)|to pay back money that someone has spent|The company will reimburse you for your taxi fare.|Công ty sẽ hoàn lại tiền taxi cho bạn.
+invoice|n, v|/ˈɪnvɔɪs/|hóa đơn (yêu cầu thanh toán); gửi hóa đơn|a list of goods or services showing the money owed|The invoice must be paid within thirty days.|Hóa đơn phải được thanh toán trong vòng ba mươi ngày.
+shipment|n|/ˈʃɪpmənt/|lô hàng, chuyến hàng|goods that are sent together|The first shipment of winter coats arrived early.|Lô áo khoác mùa đông đầu tiên đã đến sớm.

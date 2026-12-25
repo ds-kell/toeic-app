@@ -33,6 +33,8 @@ export type State = {
   /** Kết quả lần làm gần nhất của mỗi bài đọc Part 6/7 (id bài → số câu đúng/tổng) */
   reading: Record<string, { correct: number; total: number; at: number }>;
   vocabQuiz: { answered: number; correct: number };
+  /** Bộ câu: lần ôn gần nhất của mỗi câu (id câu → có sai lần nào không) */
+  sentences: Record<string, { ok: boolean; at: number }>;
   /** Số lần trả lời sai của từng từ (bài học, trắc nghiệm, nghe, gõ) → chọn "từ khó" cho widget */
   misses: Record<string, number>;
   settings: Settings;
@@ -51,6 +53,7 @@ export const initialState: State = {
   tests: [],
   reading: {},
   vocabQuiz: { answered: 0, correct: 0 },
+  sentences: {},
   misses: {},
   settings: {
     newPerDay: 10,
@@ -143,6 +146,7 @@ type Store = {
   gradeCard: (id: string, grade: Grade) => void;
   answerQuestion: (topicId: string, key: string, correct: boolean) => void;
   answerVocab: (wordId: string, correct: boolean) => void;
+  finishSentence: (sentenceId: string, ok: boolean) => void;
   saveTest: (r: TestResult) => void;
   answerReading: (correct: boolean) => void;
   finishReading: (setId: string, correct: number, total: number) => void;
@@ -220,6 +224,14 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     });
   }, []);
 
+  const finishSentence = useCallback((sentenceId: string, ok: boolean) => {
+    setState((s) => ({
+      ...s,
+      sentences: { ...s.sentences, [sentenceId]: { ok, at: Date.now() } },
+      daily: bumpDay(s, { xp: ok ? XP.vocabCorrect : XP.wrong }),
+    }));
+  }, []);
+
   const saveTest = useCallback((r: TestResult) => {
     setState((s) => ({ ...s, tests: [...s.tests, r], daily: bumpDay(s, { xp: XP.testBonus }) }));
   }, []);
@@ -267,6 +279,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       gradeCard,
       answerQuestion,
       answerVocab,
+      finishSentence,
       saveTest,
       answerReading,
       finishReading,
@@ -277,7 +290,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       replaceAll,
       resetAll,
     }),
-    [state, ready, gradeCard, answerQuestion, answerVocab, saveTest, answerReading, finishReading, addCustomWord, removeCustomWord, setSettings, completeOnboarding, replaceAll, resetAll],
+    [state, ready, gradeCard, answerQuestion, answerVocab, finishSentence, saveTest, answerReading, finishReading, addCustomWord, removeCustomWord, setSettings, completeOnboarding, replaceAll, resetAll],
   );
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }

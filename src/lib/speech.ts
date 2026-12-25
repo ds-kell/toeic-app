@@ -132,6 +132,17 @@ function warnOnce(s: SpeechStatus) {
 
 let player: AudioPlayer | null = null;
 
+// Theo dõi giọng đang đọc để chèn khoảng lặng giữa hai câu hỏi (speakNext)
+let turn = 0; // tăng mỗi lần có yêu cầu đọc hoặc dừng → yêu cầu cũ còn đang chờ thì tự bỏ
+let speaking = false;
+let lastEndedAt = 0;
+
+function voiceEnded() {
+  if (!speaking) return;
+  speaking = false;
+  lastEndedAt = Date.now();
+}
+
 /** File âm thanh làm sẵn cho văn bản này (ưu tiên đúng accent, thiếu thì lấy accent kia). */
 export function findClip(text: string, want: Accent = accent): number | undefined {
   const k = audioKey(text);
@@ -143,12 +154,18 @@ export const hasClip = (text: string) => findClip(text) !== undefined;
 
 function playClip(clip: number, r: number): boolean {
   try {
-    player ??= createAudioPlayer(null);
+    if (!player) {
+      player = createAudioPlayer(null);
+      player.addListener('playbackStatusUpdate', (s) => {
+        if (s.didJustFinish) voiceEnded();
+      });
+    }
     player.pause();
     player.replace(clip);
     // File đọc ở tốc độ tự nhiên; tốc độ "Vừa" (0.9) = 1×
     player.setPlaybackRate(Math.min(2, Math.max(0.5, r / 0.9)), 'high');
     player.play();
+    speaking = true;
     return true;
   } catch {
     return false;
@@ -160,10 +177,12 @@ export async function speak(text: string, rateOverride?: number) {
   const t = spokenText(text);
   if (!t) return;
   const r = rateOverride ?? rate;
+  const mine = ++turn;
 
   const clip = findClip(t);
   if (clip !== undefined) {
     if (await Speech.isSpeakingAsync().catch(() => false)) Speech.stop().catch(() => {});
+    if (mine !== turn) return;
     if (playClip(clip, r)) return;
   }
   player?.pause();
@@ -175,16 +194,47 @@ export async function speak(text: string, rateOverride?: number) {
   }
   // Chỉ dừng khi đang đọc dở: gọi stop() rồi speak() liền nhau có thể nuốt mất câu mới (iOS)
   if (await Speech.isSpeakingAsync().catch(() => false)) await Speech.stop().catch(() => {});
+  if (mine !== turn) return;
+  const done = () => {
+    if (mine === turn) voiceEnded();
+  };
+  speaking = true;
   Speech.speak(t, {
     language: Platform.OS === 'android' ? 'en' : accent,
     voice: status.voice?.identifier,
     rate: r,
+    onDone: done,
+    onStopped: done,
     onError: () => {
+      done();
       // Giọng có thể bị gỡ sau khi đã nạp → nạp lại danh sách cho lần sau và báo người dùng
       voices = null;
       getSpeechStatus(true).then(warnOnce);
     },
   });
+}
+
+const NEXT_DELAY = 300; // ms: chờ màn hình mới hiện ra rồi mới đọc
+const VOICE_GAP = 1000; // ms: khoảng lặng tối thiểu sau giọng của câu trước
+
+function stopSpeaking() {
+  turn++;
+  player?.pause();
+  Speech.isSpeakingAsync()
+    .then((on) => (on ? Speech.stop() : undefined))
+    .catch(() => {});
+  voiceEnded();
+}
+
+/**
+ * Tự đọc khi sang câu hỏi / thẻ mới: tắt giọng của câu trước nếu còn đang đọc, chờ một khoảng lặng rồi mới đọc,
+ * để hai giọng không dính vào nhau. Trả về hàm huỷ, dùng thẳng làm cleanup của useEffect.
+ */
+export function speakNext(text: string): () => void {
+  stopSpeaking();
+  const wait = Math.max(NEXT_DELAY, lastEndedAt + VOICE_GAP - Date.now());
+  const t = setTimeout(() => speak(text), wait);
+  return () => clearTimeout(t);
 }
 
 /** Cho phép hiện lại cảnh báo (vd sau khi người dùng bấm "Kiểm tra lại" trong Cài đặt). */

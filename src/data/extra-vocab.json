@@ -1,0 +1,341 @@
+{
+ "topics": [
+  {
+   "id": "extra",
+   "en": "Frequent test words",
+   "vi": "Từ hay gặp trong đề"
+  }
+ ],
+ "words": [
+  {
+   "id": "extra:purchase",
+   "word": "purchase",
+   "pos": "n, v",
+   "ipa": "/ˈpɜːtʃəs/",
+   "vi": "việc mua, món hàng đã mua; mua",
+   "def": "to buy something; something that you buy",
+   "ex": "Keep your receipt in case you need to return your purchase.",
+   "exVi": "Hãy giữ biên lai phòng khi bạn cần trả lại món hàng đã mua.",
+   "topic": "extra"
+  },
+  {
+   "id": "extra:feature",
+   "word": "feature",
+   "pos": "n, v",
+   "ipa": "/ˈfiːtʃə(r)/",
+   "vi": "tính năng, đặc điểm; có (điểm nổi bật)",
+   "def": "an important part or quality of something",
+   "ex": "The most popular feature of this phone is its long battery life.",
+   "exVi": "Tính năng được ưa chuộng nhất của chiếc điện thoại này là pin dùng lâu.",
+   "topic": "extra"
+  },
+  {
+   "id": "extra:equipment",
+   "word": "equipment",
+   "pos": "n",
+   "ipa": "/ɪˈkwɪpmənt/",
+   "vi": "thiết bị, dụng cụ",
+   "def": "the tools or machines needed for an activity",
+   "ex": "All kitchen equipment must be cleaned every evening.",
+   "exVi": "Mọi thiết bị nhà bếp phải được lau rửa mỗi tối.",
+   "topic": "extra"
+  },
+  {
+   "id": "extra:upcoming",
+   "word": "upcoming",
+   "pos": "adj",
+   "ipa": "/ˈʌpkʌmɪŋ/",
+   "vi": "sắp tới, sắp diễn ra",
+   "def": "happening soon",
+   "ex": "Tickets for the upcoming concert go on sale tomorrow.",
+   "exVi": "Vé cho buổi hòa nhạc sắp tới sẽ được mở bán vào ngày mai.",
+   "topic": "extra"
+  },
+  {
+   "id": "extra:colleague",
+   "word": "colleague",
+   "pos": "n",
+   "ipa": "/ˈkɒliːɡ/",
+   "vi": "đồng nghiệp",
+   "def": "a person you work with",
+   "ex": "I asked a colleague to check the figures for me.",
+   "exVi": "Tôi đã nhờ một đồng nghiệp kiểm tra số liệu giúp.",
+   "topic": "extra"
+  },
+  {
+   "id": "extra:participate",
+   "word": "participate",
+   "pos": "v",
+   "ipa": "/pɑːˈtɪsɪpeɪt/",
+   "vi": "tham gia (+ in)",
+   "def": "to join in an activity",
+   "ex": "More than fifty employees participated in the charity walk.",
+   "exVi": "Hơn năm mươi nhân viên đã tham gia cuộc đi bộ từ thiện.",
+   "topic": "extra"
+  },
+  {
+   "id": "extra:facility",
+   "word": "facility",
+   "pos": "n",
+   "ipa": "/fəˈsɪləti/",
+   "vi": "cơ sở, tiện nghi",
+   "def": "a place or building used for a particular purpose",
+   "ex": "The company is building a new storage facility near the port.",
+   "exVi": "Công ty đang xây một cơ sở lưu trữ mới gần cảng.",
+   "topic": "extra"
+  },
+  {
+   "id": "extra:renovation",
+   "word": "renovation",
+   "pos": "n",
+   "ipa": "/ˌrenəˈveɪʃn/",
+   "vi": "sự cải tạo, sửa sang (tòa nhà)",
+   "def": "work done to repair and improve a building",
+   "ex": "The library will stay open during the renovation.",
+   "exVi": "Thư viện vẫn mở cửa trong thời gian cải tạo.",
+   "topic": "extra"
+  },
+  {
+   "id": "extra:maintenance",
+   "word": "maintenance",
+   "pos": "n",
+   "ipa": "/ˈmeɪntənəns/",
+   "vi": "sự bảo trì, bảo dưỡng",
+   "def": "regular work that keeps something in good condition",
+   "ex": "The elevator is out of service for routine maintenance.",
+   "exVi": "Thang máy ngừng hoạt động để bảo trì định kỳ.",
+   "topic": "extra"
+  },
+  {
+   "id": "extra:applicant",
+   "word": "applicant",
+   "pos": "n",
+   "ipa": "/ˈæplɪkənt/",
+   "vi": "người nộp đơn, người xin việc",
+   "def": "a person who formally asks for a job or a place",
+   "ex": "Each applicant will receive a reply within two weeks.",
+   "exVi": "Mỗi người nộp đơn sẽ nhận được phản hồi trong vòng hai tuần.",
+   "topic": "extra"
+  },
+  {
+   "id": "extra:survey",
+   "word": "survey",
+   "pos": "n, v",
+   "ipa": "/ˈsɜːveɪ/",
+   "vi": "cuộc khảo sát; khảo sát",
+   "def": "a set of questions used to learn people's opinions",
+   "ex": "The survey shows that most guests like the new menu.",
+   "exVi": "Cuộc khảo sát cho thấy phần lớn khách thích thực đơn mới.",
+   "topic": "extra"
+  },
+  {
+   "id": "extra:approve",
+   "word": "approve",
+   "pos": "v",
+   "ipa": "/əˈpruːv/",
+   "vi": "phê duyệt, chấp thuận",
+   "def": "to officially agree to something",
+   "ex": "The director approved our request for more staff.",
+   "exVi": "Giám đốc đã phê duyệt đề nghị bổ sung nhân sự của chúng tôi.",
+   "topic": "extra"
+  },
+  {
+   "id": "extra:transportation",
+   "word": "transportation",
+   "pos": "n",
+   "ipa": "/ˌtrænspɔːˈteɪʃn/",
+   "vi": "phương tiện đi lại, sự vận chuyển",
+   "def": "a way of moving people or goods",
+   "ex": "The hotel provides free transportation to the airport.",
+   "exVi": "Khách sạn cung cấp phương tiện đưa đón miễn phí ra sân bay.",
+   "topic": "extra"
+  },
+  {
+   "id": "extra:executive",
+   "word": "executive",
+   "pos": "n, adj",
+   "ipa": "/ɪɡˈzekjətɪv/",
+   "vi": "giám đốc, lãnh đạo cấp cao; thuộc điều hành",
+   "def": "a senior manager in a company",
+   "ex": "Several executives flew to Singapore for the meeting.",
+   "exVi": "Một số lãnh đạo cấp cao đã bay sang Singapore để họp.",
+   "topic": "extra"
+  },
+  {
+   "id": "extra:competitor",
+   "word": "competitor",
+   "pos": "n",
+   "ipa": "/kəmˈpetɪtə(r)/",
+   "vi": "đối thủ cạnh tranh",
+   "def": "a company or person that competes with another",
+   "ex": "Our prices are lower than those of our main competitor.",
+   "exVi": "Giá của chúng tôi thấp hơn giá của đối thủ cạnh tranh chính.",
+   "topic": "extra"
+  },
+  {
+   "id": "extra:venue",
+   "word": "venue",
+   "pos": "n",
+   "ipa": "/ˈvenjuː/",
+   "vi": "địa điểm tổ chức (sự kiện)",
+   "def": "the place where an event happens",
+   "ex": "The venue is only five minutes from the train station.",
+   "exVi": "Địa điểm tổ chức chỉ cách ga tàu năm phút.",
+   "topic": "extra"
+  },
+  {
+   "id": "extra:launch",
+   "word": "launch",
+   "pos": "v, n",
+   "ipa": "/lɔːntʃ/",
+   "vi": "ra mắt, tung ra; sự ra mắt",
+   "def": "to start selling or offering something new",
+   "ex": "The bank will launch a new mobile app in March.",
+   "exVi": "Ngân hàng sẽ ra mắt một ứng dụng di động mới vào tháng Ba.",
+   "topic": "extra"
+  },
+  {
+   "id": "extra:headquarters",
+   "word": "headquarters",
+   "pos": "n",
+   "ipa": "/ˌhedˈkwɔːtəz/",
+   "vi": "trụ sở chính",
+   "def": "the main office of an organization",
+   "ex": "The firm moved its headquarters to a quieter part of the city.",
+   "exVi": "Công ty đã chuyển trụ sở chính đến một khu yên tĩnh hơn trong thành phố.",
+   "topic": "extra"
+  },
+  {
+   "id": "extra:warehouse",
+   "word": "warehouse",
+   "pos": "n",
+   "ipa": "/ˈweəhaʊs/",
+   "vi": "nhà kho, kho hàng",
+   "def": "a large building for storing goods",
+   "ex": "The warehouse is large enough to store 5,000 boxes.",
+   "exVi": "Nhà kho đủ lớn để chứa 5.000 thùng hàng.",
+   "topic": "extra"
+  },
+  {
+   "id": "extra:finalize",
+   "word": "finalize",
+   "pos": "v",
+   "ipa": "/ˈfaɪnəlaɪz/",
+   "vi": "hoàn tất, chốt lại",
+   "def": "to complete the last details of a plan or agreement",
+   "ex": "We hope to finalize the budget by the end of the week.",
+   "exVi": "Chúng tôi hy vọng chốt được ngân sách trước cuối tuần.",
+   "topic": "extra"
+  },
+  {
+   "id": "extra:relocate",
+   "word": "relocate",
+   "pos": "v",
+   "ipa": "/ˌriːləʊˈkeɪt/",
+   "vi": "chuyển địa điểm, chuyển chỗ ở",
+   "def": "to move to a different place",
+   "ex": "The shop will relocate to Main Street next spring.",
+   "exVi": "Cửa hàng sẽ chuyển đến phố Main vào mùa xuân tới.",
+   "topic": "extra"
+  },
+  {
+   "id": "extra:temporary",
+   "word": "temporary",
+   "pos": "adj",
+   "ipa": "/ˈtemprəri/",
+   "vi": "tạm thời",
+   "def": "lasting for only a short time",
+   "ex": "The store hires temporary workers during the holiday season.",
+   "exVi": "Cửa hàng thuê lao động thời vụ trong mùa lễ.",
+   "topic": "extra"
+  },
+  {
+   "id": "extra:warranty",
+   "word": "warranty",
+   "pos": "n",
+   "ipa": "/ˈwɒrənti/",
+   "vi": "giấy bảo hành, sự bảo hành",
+   "def": "a written promise to repair or replace a product",
+   "ex": "This washing machine comes with a two-year warranty.",
+   "exVi": "Chiếc máy giặt này được bảo hành hai năm.",
+   "topic": "extra"
+  },
+  {
+   "id": "extra:receipt",
+   "word": "receipt",
+   "pos": "n",
+   "ipa": "/rɪˈsiːt/",
+   "vi": "biên lai, hóa đơn; sự nhận được",
+   "def": "a paper showing that you have paid",
+   "ex": "You need the original receipt to exchange the shoes.",
+   "exVi": "Bạn cần có biên lai gốc để đổi giày.",
+   "topic": "extra"
+  },
+  {
+   "id": "extra:distribute",
+   "word": "distribute",
+   "pos": "v",
+   "ipa": "/dɪˈstrɪbjuːt/",
+   "vi": "phân phát, phân phối",
+   "def": "to give or send things to many people or places",
+   "ex": "Volunteers distributed maps to the visitors at the gate.",
+   "exVi": "Tình nguyện viên đã phát bản đồ cho khách ở cổng.",
+   "topic": "extra"
+  },
+  {
+   "id": "extra:brochure",
+   "word": "brochure",
+   "pos": "n",
+   "ipa": "/ˈbrəʊʃə(r)/",
+   "vi": "tờ giới thiệu, sách quảng cáo mỏng",
+   "def": "a thin book with pictures that advertises something",
+   "ex": "The brochure lists all of our summer tours.",
+   "exVi": "Tờ giới thiệu liệt kê mọi tour mùa hè của chúng tôi.",
+   "topic": "extra"
+  },
+  {
+   "id": "extra:complimentary",
+   "word": "complimentary",
+   "pos": "adj",
+   "ipa": "/ˌkɒmplɪˈmentri/",
+   "vi": "miễn phí, tặng kèm; khen ngợi",
+   "def": "given for free",
+   "ex": "Guests can enjoy a complimentary breakfast from 7 to 10 A.M.",
+   "exVi": "Khách được dùng bữa sáng miễn phí từ 7 đến 10 giờ sáng.",
+   "topic": "extra"
+  },
+  {
+   "id": "extra:reimburse",
+   "word": "reimburse",
+   "pos": "v",
+   "ipa": "/ˌriːɪmˈbɜːs/",
+   "vi": "hoàn tiền, thanh toán lại (chi phí đã bỏ ra)",
+   "def": "to pay back money that someone has spent",
+   "ex": "The company will reimburse you for your taxi fare.",
+   "exVi": "Công ty sẽ hoàn lại tiền taxi cho bạn.",
+   "topic": "extra"
+  },
+  {
+   "id": "extra:invoice",
+   "word": "invoice",
+   "pos": "n, v",
+   "ipa": "/ˈɪnvɔɪs/",
+   "vi": "hóa đơn (yêu cầu thanh toán); gửi hóa đơn",
+   "def": "a list of goods or services showing the money owed",
+   "ex": "The invoice must be paid within thirty days.",
+   "exVi": "Hóa đơn phải được thanh toán trong vòng ba mươi ngày.",
+   "topic": "extra"
+  },
+  {
+   "id": "extra:shipment",
+   "word": "shipment",
+   "pos": "n",
+   "ipa": "/ˈʃɪpmənt/",
+   "vi": "lô hàng, chuyến hàng",
+   "def": "goods that are sent together",
+   "ex": "The first shipment of winter coats arrived early.",
+   "exVi": "Lô áo khoác mùa đông đầu tiên đã đến sớm.",
+   "topic": "extra"
+  }
+ ]
+}

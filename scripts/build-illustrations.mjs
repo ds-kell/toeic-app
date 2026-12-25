@@ -29,7 +29,7 @@ for (const f of readdirSync(dir).filter((x) => x.endsWith('.mjs') && x !== 'kit.
 }
 
 const read = (f) => JSON.parse(readFileSync(join(ROOT, 'src/data', f), 'utf8')).words;
-const words = [...read('toeic600.json'), ...read('exam-vocab.json')];
+const words = [...read('toeic600.json'), ...read('exam-vocab.json'), ...read('extra-vocab.json')];
 // Khoá hình: từ viết thường, hoặc id của từ ("chủ-đề:từ") khi cùng mặt chữ mà khác nghĩa
 const known = new Set(words.flatMap((w) => [w.word.toLowerCase(), w.id]));
 const has = (w) => !!(ART[w.id] ?? ART[w.word.toLowerCase()]);

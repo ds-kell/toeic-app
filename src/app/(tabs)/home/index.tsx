@@ -51,6 +51,11 @@ export default function Home() {
     { title: 'Thi thử Part 5', sub: '30 câu · 15 phút', icon: 'timer', color: c.fire, href: '/learn/test' },
   ];
 
+  const counters: { value: number; label: string; icon: IconName; color: string; href: Parameters<typeof router.push>[0] }[] = [
+    { value: due, label: 'thẻ cần ôn', icon: 'refresh', color: c.warn, href: '/learn/flashcards?src=due' },
+    { value: fresh, label: 'từ mới còn lại', icon: 'sparkles', color: c.good, href: '/learn/flashcards?src=new' },
+  ];
+
   return (
     <>
       <Stack.Screen
@@ -133,16 +138,16 @@ export default function Home() {
         </Card>
 
         <View style={{ flexDirection: 'row', gap: space.md }}>
-          <Card style={{ flex: 1, gap: 4 }}>
-            <Icon name="refresh" color={c.warn} />
-            <T kind="title">{due}</T>
-            <T kind="sub">thẻ cần ôn</T>
-          </Card>
-          <Card style={{ flex: 1, gap: 4 }}>
-            <Icon name="sparkles" color={c.good} />
-            <T kind="title">{fresh}</T>
-            <T kind="sub">từ mới còn lại</T>
-          </Card>
+          {counters.map((x) => (
+            <Card key={x.label} onPress={() => router.push(x.href)} style={{ flex: 1, gap: 4 }}>
+              <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+                <Icon name={x.icon} color={x.color} />
+                <Icon name="chevron" size={16} color={c.sub} />
+              </View>
+              <T kind="title">{x.value}</T>
+              <T kind="sub">{x.label}</T>
+            </Card>
+          ))}
         </View>
 
         <SectionTitle>Luyện tập</SectionTitle>

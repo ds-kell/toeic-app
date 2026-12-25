@@ -6,7 +6,7 @@ const require = createRequire(import.meta.url);
 const db = new DatabaseSync(new URL('../assets/dict.db', import.meta.url).pathname.replace(/^\/(\w:)/, '$1'));
 const has = db.prepare('select 1 from entries where word = ? collate nocase limit 1');
 const exists = (w) => !!has.get(w);
-const all = [...require('../src/data/toeic600.json').words, ...require('../src/data/exam-vocab.json').words];
+const all = [...require('../src/data/toeic600.json').words, ...require('../src/data/exam-vocab.json').words, ...require('../src/data/extra-vocab.json').words];
 const seen = new Set();
 const out = { v: [], n: [], adj: [], adv: [] };
 for (const w of all) {

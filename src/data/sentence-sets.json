@@ -1,0 +1,7678 @@
+{
+ "sets": [
+  {
+   "id": "set-hiring",
+   "en": "Getting hired",
+   "vi": "Tuyển dụng: từ tin đăng đến ngày đầu đi làm",
+   "emoji": "👔",
+   "sentences": [
+    {
+     "id": "set-hiring:7fe98042",
+     "en": "All candidates must submit two references before the interview.",
+     "vi": "Tất cả ứng viên phải nộp hai thư giới thiệu trước buổi phỏng vấn.",
+     "words": [
+      {
+       "id": "job-ads-recruitment:candidate",
+       "at": 4,
+       "len": 10
+      },
+      {
+       "id": "job-ads-recruitment:submit",
+       "at": 20,
+       "len": 6,
+       "vi": "nộp"
+      }
+     ]
+    },
+    {
+     "id": "set-hiring:1705b96e",
+     "en": "Before you apply, make sure your background matches the qualifications in the job ad.",
+     "vi": "Trước khi nộp đơn, hãy chắc chắn rằng nền tảng của bạn phù hợp với các yêu cầu về trình độ trong tin tuyển dụng.",
+     "words": [
+      {
+       "id": "apply-and-interviewing:apply",
+       "at": 11,
+       "len": 5
+      },
+      {
+       "id": "apply-and-interviewing:background",
+       "at": 33,
+       "len": 10
+      },
+      {
+       "id": "job-ads-recruitment:qualification",
+       "at": 56,
+       "len": 14
+      }
+     ]
+    },
+    {
+     "id": "set-hiring:d894500d",
+     "en": "We offer a salary commensurate with experience.",
+     "vi": "Chúng tôi trả mức lương tương xứng với kinh nghiệm.",
+     "words": [
+      {
+       "id": "health:salary",
+       "at": 11,
+       "len": 6
+      },
+      {
+       "id": "job-ads-recruitment:commensurate",
+       "at": 18,
+       "len": 12
+      },
+      {
+       "id": "theater:experience",
+       "at": 36,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-hiring:f0bd5d28",
+     "en": "The company plans to hire three technicians with good computer skills.",
+     "vi": "Công ty dự định tuyển ba kỹ thuật viên có kỹ năng máy tính tốt.",
+     "words": [
+      {
+       "id": "hiring-and-training:hire",
+       "at": 21,
+       "len": 4,
+       "vi": "tuyển, thuê"
+      },
+      {
+       "id": "exam-n:technician",
+       "at": 32,
+       "len": 11
+      },
+      {
+       "id": "electronics:skill",
+       "at": 63,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-hiring:aa6577b3",
+     "en": "She presented her accomplishments with confidence during the interview.",
+     "vi": "Cô ấy tự tin trình bày các thành tích của mình trong buổi phỏng vấn.",
+     "words": [
+      {
+       "id": "apply-and-interviewing:present",
+       "at": 4,
+       "len": 9,
+       "vi": "trình bày"
+      },
+      {
+       "id": "job-ads-recruitment:accomplishment",
+       "at": 18,
+       "len": 15
+      },
+      {
+       "id": "apply-and-interviewing:confidence",
+       "at": 39,
+       "len": 10,
+       "vi": "sự tự tin"
+      }
+     ]
+    },
+    {
+     "id": "set-hiring:b27ed7ab",
+     "en": "New employees become eligible for health benefits after three months.",
+     "vi": "Nhân viên mới đủ điều kiện hưởng phúc lợi y tế sau ba tháng.",
+     "words": [
+      {
+       "id": "salaries-benefits:eligible",
+       "at": 21,
+       "len": 8,
+       "vi": "đủ điều kiện"
+      },
+      {
+       "id": "salaries-benefits:benefit",
+       "at": 41,
+       "len": 8,
+       "vi": "phúc lợi"
+      }
+     ]
+    },
+    {
+     "id": "set-hiring:18dc133b",
+     "en": "Each new recruit works with a mentor during the first month of training.",
+     "vi": "Mỗi nhân viên mới tuyển làm việc cùng một người hướng dẫn trong tháng đào tạo đầu tiên.",
+     "words": [
+      {
+       "id": "job-ads-recruitment:recruit",
+       "at": 9,
+       "len": 7
+      },
+      {
+       "id": "hiring-and-training:mentor",
+       "at": 30,
+       "len": 6
+      },
+      {
+       "id": "hiring-and-training:training",
+       "at": 63,
+       "len": 8,
+       "vi": "đào tạo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-job-ad",
+   "en": "Reading job ads",
+   "vi": "Tin tuyển dụng: yêu cầu công việc",
+   "emoji": "📋",
+   "sentences": [
+    {
+     "id": "set-job-ad:9cb519df",
+     "en": "The job profile calls for advanced computer knowledge.",
+     "vi": "Bản mô tả công việc yêu cầu kiến thức máy tính nâng cao.",
+     "words": [
+      {
+       "id": "job-ads-recruitment:profile",
+       "at": 8,
+       "len": 7,
+       "vi": "bản mô tả"
+      },
+      {
+       "id": "hotels:advanced",
+       "at": 26,
+       "len": 8,
+       "vi": "nâng cao"
+      },
+      {
+       "id": "exam-n:knowledge",
+       "at": 44,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-job-ad:730dc201",
+     "en": "Reading every application is time-consuming but necessary.",
+     "vi": "Đọc từng đơn ứng tuyển thì tốn thời gian nhưng cần thiết.",
+     "words": [
+      {
+       "id": "job-ads-recruitment:time-consuming",
+       "at": 29,
+       "len": 14
+      },
+      {
+       "id": "exam-adj:necessary",
+       "at": 48,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-job-ad:653b2522",
+     "en": "There is an abundant supply of graduates seeking employment.",
+     "vi": "Có nguồn cung dồi dào các sinh viên tốt nghiệp đang tìm việc làm.",
+     "words": [
+      {
+       "id": "job-ads-recruitment:abundant",
+       "at": 12,
+       "len": 8,
+       "vi": "dồi dào"
+      },
+      {
+       "id": "shipping:supply",
+       "at": 21,
+       "len": 6,
+       "vi": "nguồn cung"
+      },
+      {
+       "id": "exam-v:seek",
+       "at": 41,
+       "len": 7
+      },
+      {
+       "id": "exam-n:employment",
+       "at": 49,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-job-ad:211ef428",
+     "en": "She is a perfect match for this position.",
+     "vi": "Cô ấy là người hoàn toàn phù hợp với vị trí này.",
+     "words": [
+      {
+       "id": "job-ads-recruitment:match",
+       "at": 17,
+       "len": 5,
+       "vi": "người phù hợp"
+      },
+      {
+       "id": "dentist-s-office:position",
+       "at": 32,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-job-ad:a663e7f7",
+     "en": "The job is permanent and entitles you to four weeks of paid leave.",
+     "vi": "Đây là công việc lâu dài và cho bạn quyền nghỉ phép có lương bốn tuần.",
+     "words": [
+      {
+       "id": "exam-adj:permanent",
+       "at": 11,
+       "len": 9
+      },
+      {
+       "id": "trains:entitle",
+       "at": 25,
+       "len": 8,
+       "vi": "cho quyền hưởng"
+      }
+     ]
+    },
+    {
+     "id": "set-job-ad:92d66ca9",
+     "en": "Drivers must be certified and carry a valid license.",
+     "vi": "Tài xế phải có chứng chỉ và mang theo giấy phép còn hiệu lực.",
+     "words": [
+      {
+       "id": "exam-v:certify",
+       "at": 16,
+       "len": 9
+      },
+      {
+       "id": "general-travel:valid",
+       "at": 38,
+       "len": 5
+      },
+      {
+       "id": "car-rentals:license",
+       "at": 44,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-job-ad:158bf35e",
+     "en": "We brought together a small team to come up with a better job ad.",
+     "vi": "Chúng tôi tập hợp một nhóm nhỏ để nghĩ ra một tin tuyển dụng hay hơn.",
+     "words": [
+      {
+       "id": "job-ads-recruitment:bring together",
+       "at": 3,
+       "len": 16
+      },
+      {
+       "id": "job-ads-recruitment:come up with",
+       "at": 36,
+       "len": 12,
+       "vi": "nghĩ ra"
+      }
+     ]
+    },
+    {
+     "id": "set-job-ad:12a0ea46",
+     "en": "The former teacher is open to working in another profession.",
+     "vi": "Người giáo viên cũ này sẵn lòng làm việc trong một nghề khác.",
+     "words": [
+      {
+       "id": "exam-adj:former",
+       "at": 4,
+       "len": 6
+      },
+      {
+       "id": "property-departments:open to",
+       "at": 22,
+       "len": 7,
+       "vi": "sẵn lòng, cởi mở với"
+      },
+      {
+       "id": "cooking-as-a-career:profession",
+       "at": 49,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-job-ad:b5cd5c83",
+     "en": "A college degree is a prerequisite for this job, but applicants can obtain a license later.",
+     "vi": "Bằng đại học là điều kiện tiên quyết cho công việc này, nhưng người nộp đơn có thể lấy giấy phép sau.",
+     "words": [
+      {
+       "id": "ordering-supplies:prerequisite",
+       "at": 22,
+       "len": 12
+      },
+      {
+       "id": "extra:applicant",
+       "at": 53,
+       "len": 10
+      },
+      {
+       "id": "ordering-supplies:obtain",
+       "at": 68,
+       "len": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-interview",
+   "en": "At the interview",
+   "vi": "Phỏng vấn: hỏi, đáp và đánh giá",
+   "emoji": "💬",
+   "sentences": [
+    {
+     "id": "set-interview:1c70578c",
+     "en": "Always be ready for questions about your weaknesses.",
+     "vi": "Hãy luôn sẵn sàng cho các câu hỏi về điểm yếu của bạn.",
+     "words": [
+      {
+       "id": "apply-and-interviewing:be ready for",
+       "at": 7,
+       "len": 12
+      },
+      {
+       "id": "exam-n:weakness",
+       "at": 41,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-interview:3faa288a",
+     "en": "The manager called in two qualified applicants with impressive skills.",
+     "vi": "Quản lý đã mời hai người nộp đơn đủ năng lực có kỹ năng ấn tượng đến phỏng vấn.",
+     "words": [
+      {
+       "id": "apply-and-interviewing:call in",
+       "at": 12,
+       "len": 9
+      },
+      {
+       "id": "exam-adj:qualified",
+       "at": 26,
+       "len": 9
+      },
+      {
+       "id": "extra:applicant",
+       "at": 36,
+       "len": 10
+      },
+      {
+       "id": "electronics:skill",
+       "at": 63,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-interview:0a02d057",
+     "en": "He sounded hesitant and answered weakly, so the panel was not impressed.",
+     "vi": "Anh ấy có vẻ do dự và trả lời yếu ớt nên hội đồng không có ấn tượng tốt.",
+     "words": [
+      {
+       "id": "apply-and-interviewing:hesitant",
+       "at": 11,
+       "len": 8
+      },
+      {
+       "id": "apply-and-interviewing:weakly",
+       "at": 33,
+       "len": 6
+      },
+      {
+       "id": "ordering-lunch:impress",
+       "at": 62,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-interview:9f4e0bcf",
+     "en": "Her answers were convincing, and she seemed confident and personable.",
+     "vi": "Các câu trả lời của cô ấy rất thuyết phục, và cô ấy có vẻ tự tin, dễ mến.",
+     "words": [
+      {
+       "id": "exam-adj:convincing",
+       "at": 17,
+       "len": 10
+      },
+      {
+       "id": "exam-adj:confident",
+       "at": 44,
+       "len": 9
+      },
+      {
+       "id": "exam-adj:personable",
+       "at": 58,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-interview:8ad68762",
+     "en": "We will follow up with each applicant shortly after the interview.",
+     "vi": "Chúng tôi sẽ liên lạc lại với từng người nộp đơn ngay sau buổi phỏng vấn.",
+     "words": [
+      {
+       "id": "apply-and-interviewing:follow up",
+       "at": 8,
+       "len": 9,
+       "vi": "liên lạc lại"
+      },
+      {
+       "id": "extra:applicant",
+       "at": 28,
+       "len": 9
+      },
+      {
+       "id": "exam-adv:shortly",
+       "at": 38,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-interview:7a6795e9",
+     "en": "The panel must stay impartial and judge every answer objectively.",
+     "vi": "Hội đồng phải công tâm và đánh giá mọi câu trả lời một cách khách quan.",
+     "words": [
+      {
+       "id": "exam-adj:impartial",
+       "at": 20,
+       "len": 9
+      },
+      {
+       "id": "eating-out:judge",
+       "at": 34,
+       "len": 5
+      },
+      {
+       "id": "exam-adv:objectively",
+       "at": 53,
+       "len": 11
+      }
+     ]
+    },
+    {
+     "id": "set-interview:cff145e7",
+     "en": "An expert will test your ability to solve problems.",
+     "vi": "Một chuyên gia sẽ kiểm tra khả năng giải quyết vấn đề của bạn.",
+     "words": [
+      {
+       "id": "apply-and-interviewing:expert",
+       "at": 3,
+       "len": 6
+      },
+      {
+       "id": "apply-and-interviewing:ability",
+       "at": 25,
+       "len": 7
+      },
+      {
+       "id": "product-development:solve",
+       "at": 36,
+       "len": 5
+      }
+     ]
+    },
+    {
+     "id": "set-interview:7fb21cd9",
+     "en": "Describe one specific achievement instead of giving a general answer.",
+     "vi": "Hãy mô tả một thành tích cụ thể thay vì đưa ra câu trả lời chung chung.",
+     "words": [
+      {
+       "id": "contracts:specific",
+       "at": 13,
+       "len": 8
+      },
+      {
+       "id": "promotions-pensions-award:achievement",
+       "at": 22,
+       "len": 11
+      },
+      {
+       "id": "events:general",
+       "at": 54,
+       "len": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-new-staff",
+   "en": "Training new staff",
+   "vi": "Đào tạo nhân viên mới",
+   "emoji": "🎓",
+   "sentences": [
+    {
+     "id": "set-new-staff:5d5c5934",
+     "en": "New staff should familiarize themselves with the safety procedures.",
+     "vi": "Nhân viên mới nên làm quen với các quy trình an toàn.",
+     "words": [
+      {
+       "id": "exam-v:familiarize",
+       "at": 17,
+       "len": 11
+      },
+      {
+       "id": "hospitals:procedure",
+       "at": 56,
+       "len": 10,
+       "vi": "quy trình"
+      }
+     ]
+    },
+    {
+     "id": "set-new-staff:6ecc2d38",
+     "en": "The trainer instructed us to practice the steps every day.",
+     "vi": "Người huấn luyện bảo chúng tôi luyện tập các bước mỗi ngày.",
+     "words": [
+      {
+       "id": "exam-v:instruct",
+       "at": 12,
+       "len": 10
+      },
+      {
+       "id": "office-procedures:practice",
+       "at": 29,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-new-staff:ea8992ea",
+     "en": "If you miss a class, your supervisor will help you catch up.",
+     "vi": "Nếu bạn lỡ một buổi học, người giám sát sẽ giúp bạn theo kịp.",
+     "words": [
+      {
+       "id": "product-development:supervisor",
+       "at": 26,
+       "len": 10
+      },
+      {
+       "id": "dentist-s-office:catch up",
+       "at": 51,
+       "len": 8,
+       "vi": "theo kịp"
+      }
+     ]
+    },
+    {
+     "id": "set-new-staff:e26cf6ef",
+     "en": "The apprentice looks up to the head chef and works diligently.",
+     "vi": "Người học việc kính trọng bếp trưởng và làm việc chăm chỉ.",
+     "words": [
+      {
+       "id": "cooking-as-a-career:apprentice",
+       "at": 4,
+       "len": 10
+      },
+      {
+       "id": "hiring-and-training:look up to",
+       "at": 15,
+       "len": 11
+      },
+      {
+       "id": "exam-adv:diligently",
+       "at": 51,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-new-staff:90a39302",
+     "en": "This course helps staff update their skills and keep up with new tools.",
+     "vi": "Khóa học này giúp nhân viên cập nhật kỹ năng và theo kịp các công cụ mới.",
+     "words": [
+      {
+       "id": "hiring-and-training:update",
+       "at": 24,
+       "len": 6
+      },
+      {
+       "id": "electronics:skill",
+       "at": 37,
+       "len": 6
+      },
+      {
+       "id": "hiring-and-training:keep up with",
+       "at": 48,
+       "len": 12
+      }
+     ]
+    },
+    {
+     "id": "set-new-staff:864778f0",
+     "en": "He spoke nervously at first, but his team gave him encouragement.",
+     "vi": "Lúc đầu anh ấy nói năng lo lắng, nhưng cả nhóm đã động viên anh.",
+     "words": [
+      {
+       "id": "car-rentals:nervously",
+       "at": 9,
+       "len": 9
+      },
+      {
+       "id": "dentist-s-office:encouragement",
+       "at": 51,
+       "len": 13
+      }
+     ]
+    },
+    {
+     "id": "set-new-staff:9bc35ff8",
+     "en": "The first session gives an overview of the company's mission.",
+     "vi": "Buổi đầu tiên giới thiệu tổng quan về sứ mệnh của công ty.",
+     "words": [
+      {
+       "id": "conference:session",
+       "at": 10,
+       "len": 7
+      },
+      {
+       "id": "dentist-s-office:overview",
+       "at": 27,
+       "len": 8,
+       "vi": "cái nhìn tổng quan"
+      },
+      {
+       "id": "hospitals:mission",
+       "at": 53,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-new-staff:55063645",
+     "en": "It took me a month to become accustomed to the new system.",
+     "vi": "Tôi mất một tháng để quen với hệ thống mới.",
+     "words": [
+      {
+       "id": "cooking-as-a-career:accustom to",
+       "at": 29,
+       "len": 13,
+       "vi": "quen với"
+      },
+      {
+       "id": "airlines:system",
+       "at": 51,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-new-staff:05cbb260",
+     "en": "A good trainer shows initiative and has a friendly approach to teaching.",
+     "vi": "Một người huấn luyện giỏi thể hiện sự chủ động và có cách tiếp cận thân thiện khi dạy.",
+     "words": [
+      {
+       "id": "office-technology:initiative",
+       "at": 21,
+       "len": 10,
+       "vi": "sự chủ động"
+      },
+      {
+       "id": "theater:approach",
+       "at": 51,
+       "len": 8,
+       "vi": "cách tiếp cận"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-pay",
+   "en": "Pay and benefits",
+   "vi": "Lương, phúc lợi và nghỉ hưu",
+   "emoji": "💵",
+   "sentences": [
+    {
+     "id": "set-pay:4264ff8f",
+     "en": "The union will negotiate higher wages for factory workers.",
+     "vi": "Công đoàn sẽ đàm phán mức lương cao hơn cho công nhân nhà máy.",
+     "words": [
+      {
+       "id": "salaries-benefits:negotiate",
+       "at": 15,
+       "len": 9
+      },
+      {
+       "id": "salaries-benefits:wage",
+       "at": 32,
+       "len": 5
+      }
+     ]
+    },
+    {
+     "id": "set-pay:fde85d86",
+     "en": "The company raises pay every year on the basis of merit.",
+     "vi": "Công ty tăng lương hằng năm dựa trên thành tích.",
+     "words": [
+      {
+       "id": "salaries-benefits:raise",
+       "at": 12,
+       "len": 6
+      },
+      {
+       "id": "salaries-benefits:basis",
+       "at": 41,
+       "len": 5
+      },
+      {
+       "id": "promotions-pensions-award:merit",
+       "at": 50,
+       "len": 5,
+       "vi": "công trạng, thành tích"
+      }
+     ]
+    },
+    {
+     "id": "set-pay:775c1c17",
+     "en": "Employees can work flexibly and are compensated for extra hours.",
+     "vi": "Nhân viên có thể làm việc linh hoạt và được trả bù cho giờ làm thêm.",
+     "words": [
+      {
+       "id": "salaries-benefits:flexibly",
+       "at": 19,
+       "len": 8
+      },
+      {
+       "id": "salaries-benefits:compensate",
+       "at": 36,
+       "len": 11,
+       "vi": "trả bù, đền bù"
+      }
+     ]
+    },
+    {
+     "id": "set-pay:c4e1c678",
+     "en": "Staff are fully vested in the pension fund after five years.",
+     "vi": "Nhân viên được hưởng trọn quyền lợi trong quỹ hưu trí sau năm năm.",
+     "words": [
+      {
+       "id": "salaries-benefits:vested",
+       "at": 16,
+       "len": 6,
+       "vi": "được hưởng trọn quyền lợi"
+      },
+      {
+       "id": "investment:fund",
+       "at": 38,
+       "len": 4
+      }
+     ]
+    },
+    {
+     "id": "set-pay:169017b4",
+     "en": "All staff should be aware of the new leave policy.",
+     "vi": "Mọi nhân viên cần nắm được chính sách nghỉ phép mới.",
+     "words": [
+      {
+       "id": "salaries-benefits:be aware of",
+       "at": 17,
+       "len": 11
+      },
+      {
+       "id": "health:policy",
+       "at": 43,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-pay:795fe19d",
+     "en": "Before he retired, he worked here for three decades.",
+     "vi": "Trước khi nghỉ hưu, ông ấy đã làm việc ở đây ba thập kỷ.",
+     "words": [
+      {
+       "id": "salaries-benefits:retire",
+       "at": 10,
+       "len": 7
+      },
+      {
+       "id": "product-development:decade",
+       "at": 44,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-pay:1c1487c5",
+     "en": "The manager delicately explained why the bonus was withheld.",
+     "vi": "Người quản lý tế nhị giải thích lý do khoản thưởng bị giữ lại.",
+     "words": [
+      {
+       "id": "salaries-benefits:delicately",
+       "at": 12,
+       "len": 10
+      },
+      {
+       "id": "taxes:withhold",
+       "at": 51,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-pay:e7bb3f3f",
+     "en": "The health plan also covers your spouse.",
+     "vi": "Chương trình bảo hiểm sức khỏe cũng chi trả cho vợ hoặc chồng của bạn.",
+     "words": [
+      {
+       "id": "health:health",
+       "at": 4,
+       "len": 6
+      },
+      {
+       "id": "warranties:cover",
+       "at": 21,
+       "len": 6,
+       "vi": "chi trả, bảo hiểm cho"
+      },
+      {
+       "id": "taxes:spouse",
+       "at": 33,
+       "len": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-awards",
+   "en": "Promotion and recognition",
+   "vi": "Thăng chức và khen thưởng",
+   "emoji": "🏅",
+   "sentences": [
+    {
+     "id": "set-awards:a145afef",
+     "en": "She received public recognition for her years of dedication.",
+     "vi": "Cô ấy được ghi nhận công khai vì nhiều năm tận tụy.",
+     "words": [
+      {
+       "id": "promotions-pensions-award:recognition",
+       "at": 20,
+       "len": 11
+      },
+      {
+       "id": "promotions-pensions-award:dedication",
+       "at": 49,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-awards:8e0cbe54",
+     "en": "The award honors loyal employees who provide exceptional service.",
+     "vi": "Giải thưởng vinh danh những nhân viên trung thành có chất lượng phục vụ xuất sắc.",
+     "words": [
+      {
+       "id": "exam-v:honor",
+       "at": 10,
+       "len": 6
+      },
+      {
+       "id": "promotions-pensions-award:loyal",
+       "at": 17,
+       "len": 5
+      },
+      {
+       "id": "exam-adj:exceptional",
+       "at": 45,
+       "len": 11
+      }
+     ]
+    },
+    {
+     "id": "set-awards:692960f5",
+     "en": "He was promoted after the most productive year of his career.",
+     "vi": "Anh ấy được thăng chức sau năm làm việc hiệu quả nhất trong sự nghiệp.",
+     "words": [
+      {
+       "id": "promotions-pensions-award:promote",
+       "at": 7,
+       "len": 8,
+       "vi": "thăng chức"
+      },
+      {
+       "id": "promotions-pensions-award:productive",
+       "at": 31,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-awards:e5efe1a9",
+     "en": "We value your work and look forward to your continued success.",
+     "vi": "Chúng tôi trân trọng công việc của bạn và mong bạn tiếp tục thành công.",
+     "words": [
+      {
+       "id": "promotions-pensions-award:value",
+       "at": 3,
+       "len": 5,
+       "vi": "trân trọng, coi trọng"
+      },
+      {
+       "id": "promotions-pensions-award:look forward to",
+       "at": 23,
+       "len": 15
+      },
+      {
+       "id": "hiring-and-training:success",
+       "at": 54,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-awards:ed674796",
+     "en": "Obviously, the younger staff look to her for advice.",
+     "vi": "Rõ ràng là các nhân viên trẻ trông cậy vào lời khuyên của cô ấy.",
+     "words": [
+      {
+       "id": "promotions-pensions-award:obviously",
+       "at": 0,
+       "len": 9
+      },
+      {
+       "id": "promotions-pensions-award:look to",
+       "at": 29,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-awards:e141ab7c",
+     "en": "With hard work, you can move up to a higher level in the company.",
+     "vi": "Nếu chăm chỉ, bạn có thể thăng tiến lên cấp cao hơn trong công ty.",
+     "words": [
+      {
+       "id": "property-departments:move up",
+       "at": 24,
+       "len": 7
+      },
+      {
+       "id": "financial-statements:level",
+       "at": 44,
+       "len": 5
+      }
+     ]
+    },
+    {
+     "id": "set-awards:715f1738",
+     "en": "In his speech, the president expressed his appreciation for the team's attainments.",
+     "vi": "Trong bài phát biểu, chủ tịch bày tỏ sự cảm kích với những thành tựu của nhóm.",
+     "words": [
+      {
+       "id": "museums:express",
+       "at": 29,
+       "len": 9,
+       "vi": "bày tỏ"
+      },
+      {
+       "id": "office-procedures:appreciation",
+       "at": 43,
+       "len": 12
+      },
+      {
+       "id": "movies:attainment",
+       "at": 71,
+       "len": 11
+      }
+     ]
+    },
+    {
+     "id": "set-awards:be3f9706",
+     "en": "Everyone who contributed to the project will receive a merit award.",
+     "vi": "Mọi người đóng góp cho dự án sẽ được nhận giải thưởng thành tích.",
+     "words": [
+      {
+       "id": "promotions-pensions-award:contribute",
+       "at": 13,
+       "len": 11
+      },
+      {
+       "id": "promotions-pensions-award:merit",
+       "at": 55,
+       "len": 5,
+       "vi": "thành tích"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-lease",
+   "en": "Renting an office",
+   "vi": "Thuê văn phòng, nhà ở",
+   "emoji": "🔑",
+   "sentences": [
+    {
+     "id": "set-lease:51a1edf4",
+     "en": "The lease ends in May, but we have the option to extend it.",
+     "vi": "Hợp đồng thuê kết thúc vào tháng Năm, nhưng chúng tôi có quyền chọn gia hạn.",
+     "words": [
+      {
+       "id": "renting-and-leasing:lease",
+       "at": 4,
+       "len": 5
+      },
+      {
+       "id": "renting-and-leasing:option",
+       "at": 39,
+       "len": 6
+      },
+      {
+       "id": "airlines:extend",
+       "at": 49,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-lease:1ce77db3",
+     "en": "Do not get locked into a contract that you cannot get out of.",
+     "vi": "Đừng để bị ràng buộc vào một hợp đồng mà bạn không thể rút ra.",
+     "words": [
+      {
+       "id": "renting-and-leasing:lock into",
+       "at": 11,
+       "len": 11
+      },
+      {
+       "id": "contracts:contract",
+       "at": 25,
+       "len": 8
+      },
+      {
+       "id": "renting-and-leasing:get out of",
+       "at": 50,
+       "len": 10,
+       "vi": "thoát khỏi, rút ra"
+      }
+     ]
+    },
+    {
+     "id": "set-lease:a1d9978a",
+     "en": "The rent fluctuates and is subject to change every year.",
+     "vi": "Tiền thuê biến động và có thể thay đổi hằng năm.",
+     "words": [
+      {
+       "id": "renting-and-leasing:fluctuate",
+       "at": 9,
+       "len": 10
+      },
+      {
+       "id": "renting-and-leasing:subject to",
+       "at": 27,
+       "len": 10,
+       "vi": "có thể bị"
+      }
+     ]
+    },
+    {
+     "id": "set-lease:a826e5e3",
+     "en": "The people who occupy the second floor are apprehensive about the noise.",
+     "vi": "Những người ở tầng hai lo ngại về tiếng ồn.",
+     "words": [
+      {
+       "id": "renting-and-leasing:occupy",
+       "at": 15,
+       "len": 6
+      },
+      {
+       "id": "renting-and-leasing:apprehensive",
+       "at": 43,
+       "len": 12,
+       "vi": "lo ngại"
+      }
+     ]
+    },
+    {
+     "id": "set-lease:34656438",
+     "en": "The office is in good condition and is adjacent to the station.",
+     "vi": "Văn phòng ở trong tình trạng tốt và nằm sát nhà ga.",
+     "words": [
+      {
+       "id": "renting-and-leasing:condition",
+       "at": 22,
+       "len": 9
+      },
+      {
+       "id": "property-departments:adjacent",
+       "at": 39,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-lease:3f8ea045",
+     "en": "Due to special circumstances, the owner lowered the rent.",
+     "vi": "Do hoàn cảnh đặc biệt, chủ nhà đã giảm tiền thuê.",
+     "words": [
+      {
+       "id": "renting-and-leasing:due to",
+       "at": 0,
+       "len": 6
+      },
+      {
+       "id": "renting-and-leasing:circumstance",
+       "at": 15,
+       "len": 13
+      }
+     ]
+    },
+    {
+     "id": "set-lease:fe256236",
+     "en": "Rising rents are an indicator of strong demand for office space.",
+     "vi": "Giá thuê tăng là dấu hiệu cho thấy nhu cầu văn phòng cao.",
+     "words": [
+      {
+       "id": "renting-and-leasing:indicator",
+       "at": 20,
+       "len": 9,
+       "vi": "dấu hiệu, chỉ báo"
+      },
+      {
+       "id": "cooking-as-a-career:demand",
+       "at": 40,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-lease:9b8bb842",
+     "en": "The building is centrally located, in close proximity to shops and banks.",
+     "vi": "Tòa nhà nằm ở trung tâm, gần các cửa hàng và ngân hàng.",
+     "words": [
+      {
+       "id": "exam-adv:centrally",
+       "at": 16,
+       "len": 9
+      },
+      {
+       "id": "events:proximity",
+       "at": 44,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-lease:180cf61b",
+     "en": "The owner restored the old lobby during the renovation.",
+     "vi": "Chủ nhà đã phục hồi sảnh cũ trong đợt cải tạo.",
+     "words": [
+      {
+       "id": "dentist-s-office:restore",
+       "at": 10,
+       "len": 8
+      },
+      {
+       "id": "property-departments:lobby",
+       "at": 27,
+       "len": 5
+      },
+      {
+       "id": "extra:renovation",
+       "at": 44,
+       "len": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-office",
+   "en": "A day at the office",
+   "vi": "Một ngày ở văn phòng",
+   "emoji": "🏢",
+   "sentences": [
+    {
+     "id": "set-office:e1939d87",
+     "en": "A quiet room is conducive to work because there are few distractions.",
+     "vi": "Một căn phòng yên tĩnh thuận lợi cho công việc vì có ít thứ gây xao nhãng.",
+     "words": [
+      {
+       "id": "property-departments:conducive",
+       "at": 16,
+       "len": 9,
+       "vi": "thuận lợi cho"
+      },
+      {
+       "id": "dentist-s-office:distraction",
+       "at": 56,
+       "len": 12
+      }
+     ]
+    },
+    {
+     "id": "set-office:37bd859a",
+     "en": "Some people talk inconsiderately on the phone, so it is hard to concentrate.",
+     "vi": "Một số người nói chuyện điện thoại thiếu ý tứ nên rất khó tập trung.",
+     "words": [
+      {
+       "id": "property-departments:inconsiderately",
+       "at": 17,
+       "len": 15,
+       "vi": "thiếu ý tứ"
+      },
+      {
+       "id": "property-departments:concentrate",
+       "at": 64,
+       "len": 11
+      }
+     ]
+    },
+    {
+     "id": "set-office:c512bda5",
+     "en": "The repairs may cause some disruption and hamper our work.",
+     "vi": "Việc sửa chữa có thể gây gián đoạn và cản trở công việc của chúng ta.",
+     "words": [
+      {
+       "id": "property-departments:disruption",
+       "at": 27,
+       "len": 10
+      },
+      {
+       "id": "property-departments:hamper",
+       "at": 42,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-office:c0e686ec",
+     "en": "Staff may dress casually on Fridays but must still follow the dress code.",
+     "vi": "Nhân viên có thể mặc thoải mái vào thứ Sáu nhưng vẫn phải theo quy định trang phục.",
+     "words": [
+      {
+       "id": "office-procedures:casually",
+       "at": 16,
+       "len": 8,
+       "vi": "thoải mái"
+      },
+      {
+       "id": "office-procedures:code",
+       "at": 68,
+       "len": 4
+      }
+     ]
+    },
+    {
+     "id": "set-office:4442776d",
+     "en": "Please do not disturb Mr. Kim, who is busy with a client.",
+     "vi": "Xin đừng làm phiền ông Kim, ông ấy đang bận tiếp khách hàng.",
+     "words": [
+      {
+       "id": "inventory:disturb",
+       "at": 14,
+       "len": 7
+      },
+      {
+       "id": "car-rentals:busy",
+       "at": 38,
+       "len": 4
+      },
+      {
+       "id": "accounting:client",
+       "at": 50,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-office:50643099",
+     "en": "She has a habit of checking her e-mail constantly.",
+     "vi": "Cô ấy có thói quen kiểm tra e-mail liên tục.",
+     "words": [
+      {
+       "id": "dentist-s-office:habit",
+       "at": 10,
+       "len": 5
+      },
+      {
+       "id": "media:constantly",
+       "at": 39,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-office:9599b36c",
+     "en": "We are out of stationery, but you can order more as needed.",
+     "vi": "Chúng ta đã hết văn phòng phẩm, nhưng bạn có thể đặt thêm khi cần.",
+     "words": [
+      {
+       "id": "office-procedures:out of",
+       "at": 7,
+       "len": 6
+      },
+      {
+       "id": "ordering-supplies:stationery",
+       "at": 14,
+       "len": 10
+      },
+      {
+       "id": "office-technology:as needed",
+       "at": 49,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-office:8011cdec",
+     "en": "My colleagues opted to start work later, and the change caused no disruption.",
+     "vi": "Các đồng nghiệp của tôi chọn bắt đầu làm việc muộn hơn, và thay đổi đó không gây gián đoạn gì.",
+     "words": [
+      {
+       "id": "extra:colleague",
+       "at": 3,
+       "len": 10
+      },
+      {
+       "id": "property-departments:opt",
+       "at": 14,
+       "len": 5
+      },
+      {
+       "id": "property-departments:disruption",
+       "at": 66,
+       "len": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-office-machines",
+   "en": "Office equipment",
+   "vi": "Thiết bị văn phòng",
+   "emoji": "🖨️",
+   "sentences": [
+    {
+     "id": "set-office-machines:fbe1ea7f",
+     "en": "This affordable printer is small but durable.",
+     "vi": "Chiếc máy in giá phải chăng này nhỏ nhưng bền.",
+     "words": [
+      {
+       "id": "office-technology:affordable",
+       "at": 5,
+       "len": 10,
+       "vi": "giá phải chăng"
+      },
+      {
+       "id": "office-technology:durable",
+       "at": 37,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-office-machines:641fdb24",
+     "en": "The new server has twice the capacity and is easy to maintain.",
+     "vi": "Máy chủ mới có dung lượng gấp đôi và dễ bảo trì.",
+     "words": [
+      {
+       "id": "office-technology:capacity",
+       "at": 29,
+       "len": 8,
+       "vi": "dung lượng"
+      },
+      {
+       "id": "ordering-supplies:maintain",
+       "at": 53,
+       "len": 8,
+       "vi": "bảo trì"
+      }
+     ]
+    },
+    {
+     "id": "set-office-machines:d65c78e1",
+     "en": "Tim is in charge of setting up the new computers.",
+     "vi": "Tim chịu trách nhiệm lắp đặt các máy tính mới.",
+     "words": [
+      {
+       "id": "office-technology:be in charge of",
+       "at": 4,
+       "len": 15
+      },
+      {
+       "id": "hiring-and-training:set up",
+       "at": 20,
+       "len": 10,
+       "vi": "lắp đặt"
+      }
+     ]
+    },
+    {
+     "id": "set-office-machines:b421d753",
+     "en": "The outdated machine was replaced with a more efficient model.",
+     "vi": "Chiếc máy lỗi thời đã được thay bằng một mẫu hiệu quả hơn.",
+     "words": [
+      {
+       "id": "office-procedures:outdated",
+       "at": 4,
+       "len": 8,
+       "vi": "lỗi thời"
+      },
+      {
+       "id": "electronics:replace",
+       "at": 25,
+       "len": 8
+      },
+      {
+       "id": "invoice:efficient",
+       "at": 46,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-office-machines:8c7d659d",
+     "en": "If the problem recurs, call the service provider.",
+     "vi": "Nếu sự cố lặp lại, hãy gọi cho nhà cung cấp dịch vụ.",
+     "words": [
+      {
+       "id": "office-technology:recur",
+       "at": 15,
+       "len": 6
+      },
+      {
+       "id": "office-technology:provider",
+       "at": 40,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-office-machines:21a316e9",
+     "en": "A technician checks the equipment periodically to prevent problems.",
+     "vi": "Kỹ thuật viên kiểm tra thiết bị định kỳ để ngăn ngừa sự cố.",
+     "words": [
+      {
+       "id": "exam-n:technician",
+       "at": 2,
+       "len": 10
+      },
+      {
+       "id": "extra:equipment",
+       "at": 24,
+       "len": 9
+      },
+      {
+       "id": "board-meeting-committees:periodically",
+       "at": 34,
+       "len": 12
+      },
+      {
+       "id": "doctor-s-office:prevent",
+       "at": 50,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-office-machines:5d6133b3",
+     "en": "The machine is physically small but performs many functions.",
+     "vi": "Chiếc máy này nhỏ về kích thước nhưng làm được nhiều chức năng.",
+     "words": [
+      {
+       "id": "office-technology:physically",
+       "at": 15,
+       "len": 10
+      },
+      {
+       "id": "ordering-supplies:function",
+       "at": 50,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-office-machines:a391fdc0",
+     "en": "A good manager stays on top of repairs and keeps daily work smooth.",
+     "vi": "Người quản lý giỏi luôn nắm việc sửa chữa và giữ cho công việc hằng ngày trôi chảy.",
+     "words": [
+      {
+       "id": "office-technology:stay on top of",
+       "at": 15,
+       "len": 15
+      },
+      {
+       "id": "ordering-supplies:smooth",
+       "at": 60,
+       "len": 6,
+       "vi": "trôi chảy"
+      }
+     ]
+    },
+    {
+     "id": "set-office-machines:23d1dacc",
+     "en": "Regular maintenance is crucial because it generates real savings.",
+     "vi": "Bảo trì thường xuyên rất quan trọng vì nó tạo ra khoản tiết kiệm thực sự.",
+     "words": [
+      {
+       "id": "extra:maintenance",
+       "at": 8,
+       "len": 11
+      },
+      {
+       "id": "inventory:crucial",
+       "at": 23,
+       "len": 7
+      },
+      {
+       "id": "hiring-and-training:generate",
+       "at": 42,
+       "len": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-computers",
+   "en": "Computers and data",
+   "vi": "Máy tính và dữ liệu",
+   "emoji": "💻",
+   "sentences": [
+    {
+     "id": "set-computers:4adc45a8",
+     "en": "We networked the computers to give everyone access to the files.",
+     "vi": "Chúng tôi đã kết nối các máy tính để mọi người đều truy cập được tệp.",
+     "words": [
+      {
+       "id": "electronics:network",
+       "at": 3,
+       "len": 9
+      },
+      {
+       "id": "computers-and-the-internet:access",
+       "at": 44,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-computers:f2fb98b6",
+     "en": "This software is not compatible with my laptop.",
+     "vi": "Phần mềm này không tương thích với máy tính xách tay của tôi.",
+     "words": [
+      {
+       "id": "electronics:software",
+       "at": 5,
+       "len": 8
+      },
+      {
+       "id": "computers-and-the-internet:compatible",
+       "at": 21,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-computers:3a72cdc5",
+     "en": "Do not ignore the warning displayed on the screen.",
+     "vi": "Đừng bỏ qua cảnh báo hiển thị trên màn hình.",
+     "words": [
+      {
+       "id": "computers-and-the-internet:ignore",
+       "at": 7,
+       "len": 6
+      },
+      {
+       "id": "computers-and-the-internet:warning",
+       "at": 18,
+       "len": 7
+      },
+      {
+       "id": "computers-and-the-internet:display",
+       "at": 26,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-computers:63e8eb80",
+     "en": "If you cannot figure out the problem, shut down the computer.",
+     "vi": "Nếu không tìm ra vấn đề, hãy tắt máy tính.",
+     "words": [
+      {
+       "id": "computers-and-the-internet:figure out",
+       "at": 14,
+       "len": 10,
+       "vi": "tìm ra"
+      },
+      {
+       "id": "computers-and-the-internet:shut down",
+       "at": 38,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-computers:a97057ac",
+     "en": "The system automatically duplicates each file in case of a failure.",
+     "vi": "Hệ thống tự động sao chép từng tệp phòng khi có sự cố.",
+     "words": [
+      {
+       "id": "inventory:automatically",
+       "at": 11,
+       "len": 13
+      },
+      {
+       "id": "computers-and-the-internet:duplicate",
+       "at": 25,
+       "len": 10
+      },
+      {
+       "id": "computers-and-the-internet:failure",
+       "at": 59,
+       "len": 7,
+       "vi": "sự cố, hỏng hóc"
+      }
+     ]
+    },
+    {
+     "id": "set-computers:85f8bd19",
+     "en": "A quick search helped me identify the cause.",
+     "vi": "Một lượt tìm kiếm nhanh đã giúp tôi xác định nguyên nhân.",
+     "words": [
+      {
+       "id": "computers-and-the-internet:search",
+       "at": 8,
+       "len": 6
+      },
+      {
+       "id": "hospitals:identify",
+       "at": 25,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-computers:c106a3d5",
+     "en": "One small disk can store thousands of photos.",
+     "vi": "Một chiếc đĩa nhỏ có thể lưu hàng nghìn bức ảnh.",
+     "words": [
+      {
+       "id": "electronics:disk",
+       "at": 10,
+       "len": 4
+      },
+      {
+       "id": "electronics:store",
+       "at": 19,
+       "len": 5
+      }
+     ]
+    },
+    {
+     "id": "set-computers:9f3b3cb7",
+     "en": "The company allocated more resources to data safety.",
+     "vi": "Công ty đã phân bổ thêm nguồn lực cho an toàn dữ liệu.",
+     "words": [
+      {
+       "id": "computers-and-the-internet:allocate",
+       "at": 12,
+       "len": 9
+      },
+      {
+       "id": "investment:resource",
+       "at": 27,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-computers:dc798dce",
+     "en": "The team acted instantly to stop the spread of the virus.",
+     "vi": "Nhóm đã hành động ngay lập tức để ngăn vi-rút lây lan.",
+     "words": [
+      {
+       "id": "exam-adv:instantly",
+       "at": 15,
+       "len": 9
+      },
+      {
+       "id": "exam-n:spread",
+       "at": 37,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-computers:87fe0389",
+     "en": "I deleted the file by accident, and there was no trace of it on the disk.",
+     "vi": "Tôi lỡ tay xóa tệp và không còn dấu vết nào của nó trên đĩa.",
+     "words": [
+      {
+       "id": "computers-and-the-internet:delete",
+       "at": 2,
+       "len": 7
+      },
+      {
+       "id": "exam-n:trace",
+       "at": 49,
+       "len": 5
+      },
+      {
+       "id": "electronics:disk",
+       "at": 68,
+       "len": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-technology",
+   "en": "New technology",
+   "vi": "Công nghệ và thiết bị mới",
+   "emoji": "📱",
+   "sentences": [
+    {
+     "id": "set-technology:4aefca23",
+     "en": "The phone started a revolution and quickly gained popularity.",
+     "vi": "Chiếc điện thoại này mở đầu một cuộc cách mạng và nhanh chóng trở nên phổ biến.",
+     "words": [
+      {
+       "id": "electronics:revolution",
+       "at": 20,
+       "len": 10
+      },
+      {
+       "id": "electronics:popularity",
+       "at": 50,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-technology:08405cc0",
+     "en": "The process is technically difficult but worth the effort.",
+     "vi": "Quy trình này khó về mặt kỹ thuật nhưng xứng đáng với công sức.",
+     "words": [
+      {
+       "id": "electronics:process",
+       "at": 4,
+       "len": 7
+      },
+      {
+       "id": "electronics:technically",
+       "at": 15,
+       "len": 11
+      }
+     ]
+    },
+    {
+     "id": "set-technology:b535e6e6",
+     "en": "The screen is sharp and shows no reflection.",
+     "vi": "Màn hình sắc nét và không bị phản chiếu.",
+     "words": [
+      {
+       "id": "electronics:sharp",
+       "at": 14,
+       "len": 5,
+       "vi": "sắc nét"
+      },
+      {
+       "id": "inventory:reflection",
+       "at": 33,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-technology:f4419778",
+     "en": "Advances in design led to a significant reduction in weight.",
+     "vi": "Những tiến bộ trong thiết kế đã giúp giảm đáng kể trọng lượng.",
+     "words": [
+      {
+       "id": "exam-n:advance",
+       "at": 0,
+       "len": 8
+      },
+      {
+       "id": "museums:significant",
+       "at": 28,
+       "len": 11
+      },
+      {
+       "id": "office-technology:reduction",
+       "at": 40,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-technology:260b4a81",
+     "en": "The magnetic cover protects the screen.",
+     "vi": "Nắp nam châm bảo vệ màn hình.",
+     "words": [
+      {
+       "id": "exam-adj:magnetic",
+       "at": 4,
+       "len": 8
+      },
+      {
+       "id": "warranties:protect",
+       "at": 19,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-technology:dbeac335",
+     "en": "This material absorbs heat and repels water.",
+     "vi": "Vật liệu này hấp thụ nhiệt và chống thấm nước.",
+     "words": [
+      {
+       "id": "exam-v:absorb",
+       "at": 14,
+       "len": 7
+      },
+      {
+       "id": "quality-control:repel",
+       "at": 31,
+       "len": 6,
+       "vi": "đẩy, chống thấm"
+      }
+     ]
+    },
+    {
+     "id": "set-technology:dadc9e3f",
+     "en": "Engineers examined the phone and found only a minor fault.",
+     "vi": "Các kỹ sư đã kiểm tra chiếc điện thoại và chỉ thấy một lỗi nhỏ.",
+     "words": [
+      {
+       "id": "product-development:examine",
+       "at": 10,
+       "len": 8,
+       "vi": "kiểm tra"
+      },
+      {
+       "id": "exam-adj:minor",
+       "at": 46,
+       "len": 5
+      }
+     ]
+    },
+    {
+     "id": "set-technology:b943f0ef",
+     "en": "Activation is easy: just scan the code on the box.",
+     "vi": "Kích hoạt rất dễ: chỉ cần quét mã trên hộp.",
+     "words": [
+      {
+       "id": "exam-n:activation",
+       "at": 0,
+       "len": 10
+      },
+      {
+       "id": "inventory:scan",
+       "at": 25,
+       "len": 4,
+       "vi": "quét"
+      }
+     ]
+    },
+    {
+     "id": "set-technology:06db8d61",
+     "en": "The latest feature will facilitate online purchases and is available to every user.",
+     "vi": "Tính năng mới nhất sẽ giúp việc mua hàng trực tuyến dễ dàng hơn và có sẵn cho mọi người dùng.",
+     "words": [
+      {
+       "id": "extra:feature",
+       "at": 11,
+       "len": 7
+      },
+      {
+       "id": "electronics:facilitate",
+       "at": 24,
+       "len": 10
+      },
+      {
+       "id": "extra:purchase",
+       "at": 42,
+       "len": 9
+      },
+      {
+       "id": "music:available",
+       "at": 59,
+       "len": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-orders",
+   "en": "Orders and delivery",
+   "vi": "Đơn hàng: đặt, kiểm kho, giao, xử lý lỗi",
+   "emoji": "📦",
+   "sentences": [
+    {
+     "id": "set-orders:c78ade58",
+     "en": "Our supplier offers free delivery on every order over $200.",
+     "vi": "Nhà cung cấp của chúng tôi giao hàng miễn phí cho mọi đơn hàng trên 200 đô la.",
+     "words": [
+      {
+       "id": "exam-n:supplier",
+       "at": 4,
+       "len": 8
+      },
+      {
+       "id": "ordering-lunch:delivery",
+       "at": 25,
+       "len": 8
+      },
+      {
+       "id": "invoice:order",
+       "at": 43,
+       "len": 5
+      }
+     ]
+    },
+    {
+     "id": "set-orders:a37f2bc1",
+     "en": "We do not have enough paper on hand to fulfill this order.",
+     "vi": "Chúng tôi không có sẵn đủ giấy để đáp ứng đơn hàng này.",
+     "words": [
+      {
+       "id": "shipping:on hand",
+       "at": 28,
+       "len": 7
+      },
+      {
+       "id": "shipping:fulfill",
+       "at": 39,
+       "len": 7,
+       "vi": "đáp ứng"
+      },
+      {
+       "id": "invoice:order",
+       "at": 52,
+       "len": 5
+      }
+     ]
+    },
+    {
+     "id": "set-orders:b4237911",
+     "en": "The clerk scanned every box to verify the inventory.",
+     "vi": "Nhân viên đã quét từng thùng hàng để xác minh lượng hàng tồn kho.",
+     "words": [
+      {
+       "id": "inventory:scan",
+       "at": 10,
+       "len": 7,
+       "vi": "quét"
+      },
+      {
+       "id": "inventory:verify",
+       "at": 31,
+       "len": 6
+      },
+      {
+       "id": "shipping:inventory",
+       "at": 42,
+       "len": 9,
+       "vi": "hàng tồn kho"
+      }
+     ]
+    },
+    {
+     "id": "set-orders:3daf0cca",
+     "en": "Please inspect each item for defects before we ship it.",
+     "vi": "Vui lòng kiểm tra lỗi của từng món hàng trước khi chúng ta gửi đi.",
+     "words": [
+      {
+       "id": "quality-control:inspect",
+       "at": 7,
+       "len": 7
+      },
+      {
+       "id": "shopping:item",
+       "at": 20,
+       "len": 4
+      },
+      {
+       "id": "quality-control:defect",
+       "at": 29,
+       "len": 7,
+       "vi": "lỗi (sản phẩm)"
+      },
+      {
+       "id": "shipping:ship",
+       "at": 47,
+       "len": 4
+      }
+     ]
+    },
+    {
+     "id": "set-orders:3759eb9f",
+     "en": "If the merchandise arrives damaged, we will replace it or give you a full refund.",
+     "vi": "Nếu hàng đến nơi bị hư hỏng, chúng tôi sẽ đổi hàng hoặc hoàn lại toàn bộ tiền cho bạn.",
+     "words": [
+      {
+       "id": "shopping:merchandise",
+       "at": 7,
+       "len": 11
+      },
+      {
+       "id": "electronics:replace",
+       "at": 44,
+       "len": 7
+      },
+      {
+       "id": "taxes:refund",
+       "at": 74,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-orders:40f9b36e",
+     "en": "The carrier apologized for the mix-up and promptly delivered the right package.",
+     "vi": "Hãng vận chuyển đã xin lỗi vì sự nhầm lẫn và nhanh chóng giao đúng gói hàng.",
+     "words": [
+      {
+       "id": "shipping:carrier",
+       "at": 4,
+       "len": 7
+      },
+      {
+       "id": "eating-out:mix-up",
+       "at": 31,
+       "len": 6,
+       "vi": "sự nhầm lẫn"
+      },
+      {
+       "id": "invoice:promptly",
+       "at": 42,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-orders:4dfda062",
+     "en": "The shipment left our warehouse this morning, so the customer should receive the order by Friday.",
+     "vi": "Lô hàng đã rời kho của chúng tôi sáng nay, nên khách hàng sẽ nhận được đơn hàng trước thứ Sáu.",
+     "words": [
+      {
+       "id": "extra:shipment",
+       "at": 4,
+       "len": 8
+      },
+      {
+       "id": "extra:warehouse",
+       "at": 22,
+       "len": 9
+      },
+      {
+       "id": "invoice:customer",
+       "at": 53,
+       "len": 8
+      },
+      {
+       "id": "invoice:order",
+       "at": 81,
+       "len": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-logistics",
+   "en": "Warehouse and transport",
+   "vi": "Kho bãi và vận chuyển",
+   "emoji": "🚚",
+   "sentences": [
+    {
+     "id": "set-logistics:ee0b2962",
+     "en": "A boat brings fresh supplies to the harbor each week.",
+     "vi": "Mỗi tuần một chiếc thuyền chở đồ tiếp tế mới đến bến cảng.",
+     "words": [
+      {
+       "id": "shipping:supply",
+       "at": 20,
+       "len": 8
+      },
+      {
+       "id": "exam-n:harbor",
+       "at": 36,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-logistics:f5c2914a",
+     "en": "Workers cataloged the goods and stocked the shelves.",
+     "vi": "Công nhân đã phân loại hàng hóa và xếp đầy các kệ.",
+     "words": [
+      {
+       "id": "shipping:catalog",
+       "at": 8,
+       "len": 9
+      },
+      {
+       "id": "office-technology:stock",
+       "at": 32,
+       "len": 7,
+       "vi": "xếp hàng lên kệ"
+      }
+     ]
+    },
+    {
+     "id": "set-logistics:68bc73b8",
+     "en": "Careful packing is an integral part of the delivery process.",
+     "vi": "Đóng gói cẩn thận là một phần không thể thiếu của quá trình giao hàng.",
+     "words": [
+      {
+       "id": "shipping:integral",
+       "at": 22,
+       "len": 8
+      },
+      {
+       "id": "ordering-lunch:delivery",
+       "at": 43,
+       "len": 8
+      },
+      {
+       "id": "electronics:process",
+       "at": 52,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-logistics:ca4ab7f5",
+     "en": "We need a lead time of ten days to ship large orders.",
+     "vi": "Chúng tôi cần thời gian chuẩn bị mười ngày để gửi các đơn hàng lớn.",
+     "words": [
+      {
+       "id": "events:lead time",
+       "at": 10,
+       "len": 9,
+       "vi": "thời gian chuẩn bị trước khi giao"
+      },
+      {
+       "id": "shipping:ship",
+       "at": 35,
+       "len": 4
+      }
+     ]
+    },
+    {
+     "id": "set-logistics:0f5470d3",
+     "en": "Remember to keep the shelves sufficiently full.",
+     "vi": "Hãy nhớ giữ cho các kệ đủ hàng.",
+     "words": [
+      {
+       "id": "shipping:remember",
+       "at": 0,
+       "len": 8
+      },
+      {
+       "id": "shipping:sufficiently",
+       "at": 29,
+       "len": 12
+      }
+     ]
+    },
+    {
+     "id": "set-logistics:b1f03a25",
+     "en": "The clerk hastily wrote the wrong destination on the box.",
+     "vi": "Nhân viên vội vàng ghi sai nơi đến trên thùng hàng.",
+     "words": [
+      {
+       "id": "exam-adv:hastily",
+       "at": 10,
+       "len": 7
+      },
+      {
+       "id": "airlines:destination",
+       "at": 34,
+       "len": 11
+      }
+     ]
+    },
+    {
+     "id": "set-logistics:8c819489",
+     "en": "Fuel prices rose substantially, so we must economize.",
+     "vi": "Giá nhiên liệu tăng đáng kể nên chúng ta phải tiết kiệm.",
+     "words": [
+      {
+       "id": "airlines:substantially",
+       "at": 17,
+       "len": 13,
+       "vi": "đáng kể"
+      },
+      {
+       "id": "airlines:economize",
+       "at": 43,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-logistics:219392d3",
+     "en": "This truck can hold a maximum of 200 boxes.",
+     "vi": "Chiếc xe tải này chứa được tối đa 200 thùng.",
+     "words": [
+      {
+       "id": "conference:hold",
+       "at": 15,
+       "len": 4
+      },
+      {
+       "id": "exam-n:maximum",
+       "at": 22,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-logistics:4a25ef35",
+     "en": "The headquarters distributes goods to each store through a reliable carrier.",
+     "vi": "Trụ sở chính phân phối hàng đến từng cửa hàng qua một hãng vận chuyển đáng tin cậy.",
+     "words": [
+      {
+       "id": "extra:headquarters",
+       "at": 4,
+       "len": 12
+      },
+      {
+       "id": "extra:distribute",
+       "at": 17,
+       "len": 11
+      },
+      {
+       "id": "exam-adj:reliable",
+       "at": 59,
+       "len": 8
+      },
+      {
+       "id": "shipping:carrier",
+       "at": 68,
+       "len": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-quality",
+   "en": "Quality control",
+   "vi": "Kiểm soát chất lượng",
+   "emoji": "🔍",
+   "sentences": [
+    {
+     "id": "set-quality:eb602d72",
+     "en": "All goods must conform to our quality standards.",
+     "vi": "Mọi hàng hóa phải đạt tiêu chuẩn chất lượng của chúng tôi.",
+     "words": [
+      {
+       "id": "quality-control:conform",
+       "at": 15,
+       "len": 7,
+       "vi": "tuân theo, đạt"
+      },
+      {
+       "id": "ordering-supplies:quality",
+       "at": 30,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-quality:b7f48270",
+     "en": "The garments are checked for wrinkles and loose threads.",
+     "vi": "Quần áo được kiểm tra xem có nếp nhăn và chỉ thừa không.",
+     "words": [
+      {
+       "id": "quality-control:garment",
+       "at": 4,
+       "len": 8
+      },
+      {
+       "id": "quality-control:wrinkle",
+       "at": 29,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-quality:1e8f26aa",
+     "en": "The parts are cut uniformly to the exact dimensions.",
+     "vi": "Các bộ phận được cắt đồng đều theo đúng kích thước.",
+     "words": [
+      {
+       "id": "quality-control:uniformly",
+       "at": 18,
+       "len": 9
+      },
+      {
+       "id": "events:exact",
+       "at": 35,
+       "len": 5
+      },
+      {
+       "id": "events:dimension",
+       "at": 41,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-quality:ce0da24e",
+     "en": "Factory rejects are thrown out or recycled.",
+     "vi": "Hàng lỗi của nhà máy bị vứt bỏ hoặc tái chế.",
+     "words": [
+      {
+       "id": "hiring-and-training:reject",
+       "at": 8,
+       "len": 7,
+       "vi": "hàng lỗi"
+      },
+      {
+       "id": "quality-control:throw out",
+       "at": 20,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-quality:59f1123d",
+     "en": "The store took back the shirts because the color was not acceptable.",
+     "vi": "Cửa hàng đã nhận lại những chiếc áo vì màu sắc không chấp nhận được.",
+     "words": [
+      {
+       "id": "quality-control:take back",
+       "at": 10,
+       "len": 9,
+       "vi": "nhận lại"
+      },
+      {
+       "id": "exam-adj:acceptable",
+       "at": 57,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-quality:764854d6",
+     "en": "Every new product must pass a rigorous quality check.",
+     "vi": "Mỗi sản phẩm mới phải qua một đợt kiểm tra chất lượng nghiêm ngặt.",
+     "words": [
+      {
+       "id": "exam-adj:rigorous",
+       "at": 30,
+       "len": 8
+      },
+      {
+       "id": "ordering-supplies:quality",
+       "at": 39,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-quality:a25820cb",
+     "en": "A perceptive worker noticed a trace of oil on the cloth.",
+     "vi": "Một công nhân tinh ý đã nhận ra vết dầu trên tấm vải.",
+     "words": [
+      {
+       "id": "quality-control:perceptive",
+       "at": 2,
+       "len": 10,
+       "vi": "tinh ý"
+      },
+      {
+       "id": "exam-n:trace",
+       "at": 30,
+       "len": 5
+      }
+     ]
+    },
+    {
+     "id": "set-quality:ba8deb2f",
+     "en": "New machines enhance our productivity and minimize errors.",
+     "vi": "Máy móc mới nâng cao năng suất và giảm thiểu lỗi.",
+     "words": [
+      {
+       "id": "quality-control:enhance",
+       "at": 13,
+       "len": 7
+      },
+      {
+       "id": "exam-n:productivity",
+       "at": 25,
+       "len": 12
+      },
+      {
+       "id": "shipping:minimize",
+       "at": 42,
+       "len": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-warranty",
+   "en": "Warranties and claims",
+   "vi": "Bảo hành và khiếu nại",
+   "emoji": "🛡️",
+   "sentences": [
+    {
+     "id": "set-warranty:cc8d7c59",
+     "en": "The guarantee is valid until the expiration date.",
+     "vi": "Cam kết bảo hành có hiệu lực đến ngày hết hạn.",
+     "words": [
+      {
+       "id": "exam-n:guarantee",
+       "at": 4,
+       "len": 9
+      },
+      {
+       "id": "general-travel:valid",
+       "at": 17,
+       "len": 5
+      },
+      {
+       "id": "warranties:expiration",
+       "at": 33,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-warranty:5f23bda0",
+     "en": "The ad implies that repairs are free, but the company requires a fee.",
+     "vi": "Quảng cáo ngụ ý rằng sửa chữa miễn phí, nhưng công ty lại yêu cầu một khoản phí.",
+     "words": [
+      {
+       "id": "warranties:imply",
+       "at": 7,
+       "len": 7
+      },
+      {
+       "id": "warranties:require",
+       "at": 54,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-warranty:1ea8ea66",
+     "en": "The shop promises fast repairs and has an excellent reputation.",
+     "vi": "Cửa hàng hứa sửa chữa nhanh và có uy tín rất tốt.",
+     "words": [
+      {
+       "id": "warranties:promise",
+       "at": 9,
+       "len": 8
+      },
+      {
+       "id": "warranties:reputation",
+       "at": 52,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-warranty:7e69cd7e",
+     "en": "Consider the consequences before you buy a cheap imitation.",
+     "vi": "Hãy cân nhắc hậu quả trước khi mua một món hàng nhái giá rẻ.",
+     "words": [
+      {
+       "id": "warranties:consider",
+       "at": 0,
+       "len": 8,
+       "vi": "cân nhắc"
+      },
+      {
+       "id": "warranties:consequence",
+       "at": 13,
+       "len": 12
+      },
+      {
+       "id": "exam-n:imitation",
+       "at": 49,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-warranty:e44d925a",
+     "en": "Strong stitching is a characteristic of this brand.",
+     "vi": "Đường may chắc chắn là đặc điểm của thương hiệu này.",
+     "words": [
+      {
+       "id": "warranties:characteristic",
+       "at": 22,
+       "len": 14
+      },
+      {
+       "id": "quality-control:brand",
+       "at": 45,
+       "len": 5
+      }
+     ]
+    },
+    {
+     "id": "set-warranty:8a9c92fa",
+     "en": "Phone screens break frequently, so buy a case to protect yours.",
+     "vi": "Màn hình điện thoại hay vỡ, nên hãy mua ốp để bảo vệ máy của bạn.",
+     "words": [
+      {
+       "id": "warranties:frequently",
+       "at": 20,
+       "len": 10
+      },
+      {
+       "id": "warranties:protect",
+       "at": 49,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-warranty:12b753f4",
+     "en": "We sell a variety of plans to suit every budget.",
+     "vi": "Chúng tôi bán nhiều gói khác nhau để hợp với mọi ngân sách.",
+     "words": [
+      {
+       "id": "warranties:variety",
+       "at": 10,
+       "len": 7
+      },
+      {
+       "id": "health:suit",
+       "at": 30,
+       "len": 4
+      },
+      {
+       "id": "accounting:budget",
+       "at": 41,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-warranty:a9023bd2",
+     "en": "The two-year warranty is comprehensive, but you must keep the receipt as proof.",
+     "vi": "Gói bảo hành hai năm rất toàn diện, nhưng bạn phải giữ biên lai làm bằng chứng.",
+     "words": [
+      {
+       "id": "extra:warranty",
+       "at": 13,
+       "len": 8
+      },
+      {
+       "id": "trains:comprehensive",
+       "at": 25,
+       "len": 13
+      },
+      {
+       "id": "extra:receipt",
+       "at": 62,
+       "len": 7
+      },
+      {
+       "id": "correspondence:proof",
+       "at": 73,
+       "len": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-shopping",
+   "en": "Going shopping",
+   "vi": "Mua sắm",
+   "emoji": "🛍️",
+   "sentences": [
+    {
+     "id": "set-shopping:29aece6b",
+     "en": "I found a real bargain at the new shopping center.",
+     "vi": "Tôi tìm được một món hời ở trung tâm mua sắm mới.",
+     "words": [
+      {
+       "id": "shopping:bargain",
+       "at": 15,
+       "len": 7
+      },
+      {
+       "id": "shopping:shopping",
+       "at": 34,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-shopping:82127348",
+     "en": "Each item is scanned at the checkout.",
+     "vi": "Từng món hàng được quét ở quầy thanh toán.",
+     "words": [
+      {
+       "id": "shopping:item",
+       "at": 5,
+       "len": 4
+      },
+      {
+       "id": "shopping:checkout",
+       "at": 28,
+       "len": 8,
+       "vi": "quầy thanh toán"
+      }
+     ]
+    },
+    {
+     "id": "set-shopping:4639cd30",
+     "en": "The store plans to expand and sell more fashionable clothes.",
+     "vi": "Cửa hàng dự định mở rộng và bán nhiều quần áo thời trang hơn.",
+     "words": [
+      {
+       "id": "shopping:expand",
+       "at": 19,
+       "len": 6
+      },
+      {
+       "id": "exam-adj:fashionable",
+       "at": 40,
+       "len": 11
+      }
+     ]
+    },
+    {
+     "id": "set-shopping:aa87d4b0",
+     "en": "Visitors can explore the store in comfort.",
+     "vi": "Khách có thể thoải mái khám phá cửa hàng.",
+     "words": [
+      {
+       "id": "shopping:explore",
+       "at": 13,
+       "len": 7
+      },
+      {
+       "id": "shopping:comfort",
+       "at": 34,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-shopping:71cbd757",
+     "en": "Smoking is strictly prohibited inside the mall.",
+     "vi": "Nghiêm cấm hút thuốc bên trong trung tâm thương mại.",
+     "words": [
+      {
+       "id": "shopping:strictly",
+       "at": 11,
+       "len": 8
+      },
+      {
+       "id": "general-travel:prohibit",
+       "at": 20,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-shopping:b5839c48",
+     "en": "Buying online is a growing trend that is changing shoppers' behaviour.",
+     "vi": "Mua hàng trực tuyến là xu hướng đang tăng và làm thay đổi hành vi của người mua sắm.",
+     "words": [
+      {
+       "id": "shopping:trend",
+       "at": 27,
+       "len": 5
+      },
+      {
+       "id": "shopping:behaviour",
+       "at": 60,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-shopping:3f20a1ff",
+     "en": "If you cannot bear crowds, buying online is more convenient.",
+     "vi": "Nếu bạn không chịu nổi đám đông thì mua trực tuyến tiện hơn.",
+     "words": [
+      {
+       "id": "shopping:bear",
+       "at": 14,
+       "len": 4
+      },
+      {
+       "id": "pharmacy:convenient",
+       "at": 49,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-shopping:e0a4e84f",
+     "en": "It is mandatory to show your card to get the preferred customer price.",
+     "vi": "Bạn bắt buộc phải xuất trình thẻ để được giá dành cho khách hàng ưu tiên.",
+     "words": [
+      {
+       "id": "shopping:mandatory",
+       "at": 6,
+       "len": 9
+      },
+      {
+       "id": "exam-adj:preferred",
+       "at": 45,
+       "len": 9
+      },
+      {
+       "id": "invoice:customer",
+       "at": 55,
+       "len": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-marketing",
+   "en": "Marketing",
+   "vi": "Tiếp thị và quảng cáo",
+   "emoji": "📣",
+   "sentences": [
+    {
+     "id": "set-marketing:c4e7cc88",
+     "en": "The marketing team wants to attract young buyers.",
+     "vi": "Đội tiếp thị muốn thu hút người mua trẻ.",
+     "words": [
+      {
+       "id": "marketing:marketing",
+       "at": 4,
+       "len": 9
+      },
+      {
+       "id": "marketing:attract",
+       "at": 28,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-marketing:d5c180f9",
+     "en": "We compared our prices with those of the competition.",
+     "vi": "Chúng tôi đã so sánh giá của mình với giá của các đối thủ.",
+     "words": [
+      {
+       "id": "marketing:compare",
+       "at": 3,
+       "len": 8
+      },
+      {
+       "id": "marketing:competition",
+       "at": 41,
+       "len": 11,
+       "vi": "(các) đối thủ cạnh tranh"
+      }
+     ]
+    },
+    {
+     "id": "set-marketing:26827291",
+     "en": "The toy was only a fad, but it sold well in every market.",
+     "vi": "Món đồ chơi này chỉ là mốt nhất thời, nhưng nó bán chạy ở mọi thị trường.",
+     "words": [
+      {
+       "id": "marketing:fad",
+       "at": 19,
+       "len": 3
+      },
+      {
+       "id": "marketing:market",
+       "at": 50,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-marketing:18cdc9b9",
+     "en": "An honest review is the best form of persuasion and can convince many buyers.",
+     "vi": "Một bài đánh giá trung thực là cách thuyết phục tốt nhất và có thể khiến nhiều người mua tin tưởng.",
+     "words": [
+      {
+       "id": "theater:review",
+       "at": 10,
+       "len": 6
+      },
+      {
+       "id": "marketing:persuasion",
+       "at": 37,
+       "len": 10
+      },
+      {
+       "id": "marketing:convince",
+       "at": 56,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-marketing:8c84e459",
+     "en": "The creative team found inspiration in old posters.",
+     "vi": "Đội sáng tạo tìm thấy cảm hứng từ những tấm áp phích cũ.",
+     "words": [
+      {
+       "id": "theater:creative",
+       "at": 4,
+       "len": 8
+      },
+      {
+       "id": "marketing:inspiration",
+       "at": 24,
+       "len": 11
+      }
+     ]
+    },
+    {
+     "id": "set-marketing:0a7ed7f6",
+     "en": "People consume less sugar now, so we currently sell a lighter drink.",
+     "vi": "Mọi người hiện tiêu thụ ít đường hơn, nên chúng tôi đang bán một loại đồ uống nhẹ hơn.",
+     "words": [
+      {
+       "id": "marketing:consume",
+       "at": 7,
+       "len": 7
+      },
+      {
+       "id": "marketing:currently",
+       "at": 37,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-marketing:29693b4f",
+     "en": "Customer satisfaction is our primary goal.",
+     "vi": "Sự hài lòng của khách hàng là mục tiêu chính của chúng tôi.",
+     "words": [
+      {
+       "id": "marketing:satisfaction",
+       "at": 9,
+       "len": 12
+      },
+      {
+       "id": "exam-adj:primary",
+       "at": 29,
+       "len": 7
+      },
+      {
+       "id": "board-meeting-committees:goal",
+       "at": 37,
+       "len": 4
+      }
+     ]
+    },
+    {
+     "id": "set-marketing:79cd9906",
+     "en": "A lively ad can stimulate sales.",
+     "vi": "Một quảng cáo sinh động có thể thúc đẩy doanh số.",
+     "words": [
+      {
+       "id": "exam-adj:lively",
+       "at": 2,
+       "len": 6
+      },
+      {
+       "id": "exam-v:stimulate",
+       "at": 16,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-marketing:9a864fec",
+     "en": "The new logo has a distinctive look and wide appeal.",
+     "vi": "Logo mới có vẻ ngoài đặc trưng và sức hút rộng rãi.",
+     "words": [
+      {
+       "id": "exam-adj:distinctive",
+       "at": 19,
+       "len": 11
+      },
+      {
+       "id": "selecting-a-restaurant:appeal",
+       "at": 45,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-marketing:19f2028a",
+     "en": "Our competitor mailed a brochure with an offer that will attract many buyers.",
+     "vi": "Đối thủ của chúng tôi đã gửi tờ giới thiệu kèm một ưu đãi sẽ thu hút nhiều người mua.",
+     "words": [
+      {
+       "id": "extra:competitor",
+       "at": 4,
+       "len": 10
+      },
+      {
+       "id": "extra:brochure",
+       "at": 24,
+       "len": 8
+      },
+      {
+       "id": "business-planning:offer",
+       "at": 41,
+       "len": 5,
+       "vi": "ưu đãi"
+      },
+      {
+       "id": "marketing:attract",
+       "at": 57,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-marketing:f0e7dc58",
+     "en": "The ad got a favorable response from prospective buyers.",
+     "vi": "Quảng cáo nhận được phản hồi tích cực từ những người mua tiềm năng.",
+     "words": [
+      {
+       "id": "exam-adj:favorable",
+       "at": 13,
+       "len": 9
+      },
+      {
+       "id": "exam-n:response",
+       "at": 23,
+       "len": 8
+      },
+      {
+       "id": "airlines:prospective",
+       "at": 37,
+       "len": 11,
+       "vi": "tiềm năng, tương lai"
+      }
+     ]
+    },
+    {
+     "id": "set-marketing:e8d74551",
+     "en": "It was a productive year, and sales grew significantly.",
+     "vi": "Đó là một năm hiệu quả và doanh số tăng đáng kể.",
+     "words": [
+      {
+       "id": "marketing:productive",
+       "at": 9,
+       "len": 10
+      },
+      {
+       "id": "exam-adv:significantly",
+       "at": 41,
+       "len": 13
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-research",
+   "en": "Product research",
+   "vi": "Nghiên cứu và phát triển sản phẩm",
+   "emoji": "🔬",
+   "sentences": [
+    {
+     "id": "set-research:7011791e",
+     "en": "The lab conducted an experiment on the new drink.",
+     "vi": "Phòng thí nghiệm đã tiến hành một thí nghiệm về loại đồ uống mới.",
+     "words": [
+      {
+       "id": "hiring-and-training:conduct",
+       "at": 8,
+       "len": 9
+      },
+      {
+       "id": "product-development:experiment",
+       "at": 21,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-research:24bbb381",
+     "en": "We researched the market systematically before the launch.",
+     "vi": "Chúng tôi đã nghiên cứu thị trường một cách có hệ thống trước khi ra mắt.",
+     "words": [
+      {
+       "id": "product-development:research",
+       "at": 3,
+       "len": 10
+      },
+      {
+       "id": "product-development:systematically",
+       "at": 25,
+       "len": 14
+      },
+      {
+       "id": "extra:launch",
+       "at": 51,
+       "len": 6,
+       "vi": "sự ra mắt"
+      }
+     ]
+    },
+    {
+     "id": "set-research:d3d4762a",
+     "en": "The report demonstrates a logical way to solve the problem.",
+     "vi": "Báo cáo cho thấy một cách hợp lý để giải quyết vấn đề.",
+     "words": [
+      {
+       "id": "business-planning:demonstrate",
+       "at": 11,
+       "len": 12
+      },
+      {
+       "id": "product-development:logical",
+       "at": 26,
+       "len": 7
+      },
+      {
+       "id": "product-development:solve",
+       "at": 41,
+       "len": 5
+      }
+     ]
+    },
+    {
+     "id": "set-research:76907907",
+     "en": "Buyers received a free sample and gave us useful feedback.",
+     "vi": "Người mua nhận mẫu thử miễn phí và cho chúng tôi ý kiến phản hồi hữu ích.",
+     "words": [
+      {
+       "id": "pharmacy:sample",
+       "at": 23,
+       "len": 6
+      },
+      {
+       "id": "exam-n:feedback",
+       "at": 49,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-research:af622025",
+     "en": "A careful analysis detected a problem in the design.",
+     "vi": "Một phân tích kỹ lưỡng đã phát hiện vấn đề trong thiết kế.",
+     "words": [
+      {
+       "id": "exam-n:analysis",
+       "at": 10,
+       "len": 8
+      },
+      {
+       "id": "pharmacy:detect",
+       "at": 19,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-research:3236f7bd",
+     "en": "The team was anxious about the results of the test.",
+     "vi": "Cả nhóm lo lắng về kết quả thử nghiệm.",
+     "words": [
+      {
+       "id": "product-development:anxious",
+       "at": 13,
+       "len": 7
+      },
+      {
+       "id": "hospitals:result",
+       "at": 31,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-research:54556d60",
+     "en": "Engineers ascertained the source of the noise.",
+     "vi": "Các kỹ sư đã xác định được nguồn gây ra tiếng ồn.",
+     "words": [
+      {
+       "id": "product-development:ascertain",
+       "at": 10,
+       "len": 11
+      },
+      {
+       "id": "ordering-supplies:source",
+       "at": 26,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-research:aa13330f",
+     "en": "The company developed the drug collaboratively with a university.",
+     "vi": "Công ty đã phối hợp với một trường đại học để phát triển loại thuốc này.",
+     "words": [
+      {
+       "id": "business-planning:develop",
+       "at": 12,
+       "len": 9
+      },
+      {
+       "id": "exam-adv:collaboratively",
+       "at": 31,
+       "len": 15
+      }
+     ]
+    },
+    {
+     "id": "set-research:281382dc",
+     "en": "She assumed responsibility for the whole project.",
+     "vi": "Cô ấy đảm nhận trách nhiệm cho toàn bộ dự án.",
+     "words": [
+      {
+       "id": "product-development:assume",
+       "at": 4,
+       "len": 7
+      },
+      {
+       "id": "product-development:responsibility",
+       "at": 12,
+       "len": 14
+      }
+     ]
+    },
+    {
+     "id": "set-research:5d92df6e",
+     "en": "Cost is a crucial factor in any design.",
+     "vi": "Chi phí là yếu tố then chốt trong mọi thiết kế.",
+     "words": [
+      {
+       "id": "inventory:crucial",
+       "at": 10,
+       "len": 7
+      },
+      {
+       "id": "pharmacy:factor",
+       "at": 18,
+       "len": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-planning",
+   "en": "Business planning",
+   "vi": "Lập kế hoạch kinh doanh",
+   "emoji": "📈",
+   "sentences": [
+    {
+     "id": "set-planning:a0da4efc",
+     "en": "A good strategy helps a company avoid risks.",
+     "vi": "Một chiến lược tốt giúp công ty tránh được rủi ro.",
+     "words": [
+      {
+       "id": "business-planning:strategy",
+       "at": 7,
+       "len": 8
+      },
+      {
+       "id": "business-planning:avoid",
+       "at": 32,
+       "len": 5
+      },
+      {
+       "id": "business-planning:risk",
+       "at": 38,
+       "len": 5
+      }
+     ]
+    },
+    {
+     "id": "set-planning:fc40fe16",
+     "en": "We gathered data to evaluate the plan.",
+     "vi": "Chúng tôi đã thu thập dữ liệu để đánh giá kế hoạch.",
+     "words": [
+      {
+       "id": "business-planning:gather",
+       "at": 3,
+       "len": 8
+      },
+      {
+       "id": "business-planning:evaluate",
+       "at": 20,
+       "len": 8
+      },
+      {
+       "id": "events:plan",
+       "at": 33,
+       "len": 4
+      }
+     ]
+    },
+    {
+     "id": "set-planning:3dcc194f",
+     "en": "The report addresses the lack of skilled workers.",
+     "vi": "Báo cáo đề cập đến sự thiếu hụt lao động lành nghề.",
+     "words": [
+      {
+       "id": "business-planning:address",
+       "at": 11,
+       "len": 9,
+       "vi": "đề cập, giải quyết"
+      },
+      {
+       "id": "exam-n:lack",
+       "at": 25,
+       "len": 4
+      }
+     ]
+    },
+    {
+     "id": "set-planning:f74c782f",
+     "en": "The business is primarily online, with strong sales in Asia.",
+     "vi": "Doanh nghiệp này hoạt động chủ yếu trên mạng, với doanh số mạnh ở châu Á.",
+     "words": [
+      {
+       "id": "business-planning:primarily",
+       "at": 16,
+       "len": 9,
+       "vi": "chủ yếu"
+      },
+      {
+       "id": "business-planning:strong",
+       "at": 39,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-planning:f3be43c0",
+     "en": "Set a realistic target for the first year.",
+     "vi": "Hãy đặt một mục tiêu thực tế cho năm đầu tiên.",
+     "words": [
+      {
+       "id": "financial-statements:realistic",
+       "at": 6,
+       "len": 9
+      },
+      {
+       "id": "financial-statements:target",
+       "at": 16,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-planning:eaa9e2e5",
+     "en": "The proposal lists three potential partners.",
+     "vi": "Bản đề xuất liệt kê ba đối tác tiềm năng.",
+     "words": [
+      {
+       "id": "exam-n:proposal",
+       "at": 4,
+       "len": 8
+      },
+      {
+       "id": "pharmacy:potential",
+       "at": 25,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-planning:f2b21d8c",
+     "en": "The owner wants to diversify and establish a second enterprise.",
+     "vi": "Người chủ muốn đa dạng hóa và thành lập doanh nghiệp thứ hai.",
+     "words": [
+      {
+       "id": "ordering-supplies:diversify",
+       "at": 19,
+       "len": 9
+      },
+      {
+       "id": "contracts:establish",
+       "at": 33,
+       "len": 9
+      },
+      {
+       "id": "ordering-supplies:enterprise",
+       "at": 52,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-planning:1a244d1d",
+     "en": "The substitution of cheaper parts could hurt our long-term growth.",
+     "vi": "Việc thay bằng linh kiện rẻ hơn có thể ảnh hưởng xấu đến tăng trưởng dài hạn của chúng ta.",
+     "words": [
+      {
+       "id": "business-planning:substitution",
+       "at": 4,
+       "len": 12
+      },
+      {
+       "id": "investment:long-term",
+       "at": 49,
+       "len": 9
+      },
+      {
+       "id": "exam-n:growth",
+       "at": 59,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-planning:ff30ea95",
+     "en": "The executives will finalize the budget once the board approves the strategy.",
+     "vi": "Các lãnh đạo cấp cao sẽ chốt ngân sách khi hội đồng quản trị phê duyệt chiến lược.",
+     "words": [
+      {
+       "id": "extra:executive",
+       "at": 4,
+       "len": 10
+      },
+      {
+       "id": "extra:finalize",
+       "at": 20,
+       "len": 8
+      },
+      {
+       "id": "accounting:budget",
+       "at": 33,
+       "len": 6
+      },
+      {
+       "id": "extra:approve",
+       "at": 55,
+       "len": 8
+      },
+      {
+       "id": "business-planning:strategy",
+       "at": 68,
+       "len": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-meeting",
+   "en": "In a meeting",
+   "vi": "Trong cuộc họp",
+   "emoji": "🗓️",
+   "sentences": [
+    {
+     "id": "set-meeting:bcf8976b",
+     "en": "Let's conclude this meeting before it becomes too lengthy.",
+     "vi": "Hãy kết thúc cuộc họp này trước khi nó trở nên quá dài.",
+     "words": [
+      {
+       "id": "board-meeting-committees:conclude",
+       "at": 6,
+       "len": 8,
+       "vi": "kết thúc"
+      },
+      {
+       "id": "board-meeting-committees:lengthy",
+       "at": 50,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-meeting:47eb00b7",
+     "en": "She brought up an important matter during lunch.",
+     "vi": "Cô ấy đã nêu ra một vấn đề quan trọng trong bữa trưa.",
+     "words": [
+      {
+       "id": "board-meeting-committees:bring up",
+       "at": 4,
+       "len": 10
+      },
+      {
+       "id": "board-meeting-committees:matter",
+       "at": 28,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-meeting:fdfc1b9e",
+     "en": "Do not waste time on minor points.",
+     "vi": "Đừng lãng phí thời gian vào những điểm nhỏ nhặt.",
+     "words": [
+      {
+       "id": "board-meeting-committees:waste",
+       "at": 7,
+       "len": 5
+      },
+      {
+       "id": "exam-adj:minor",
+       "at": 21,
+       "len": 5
+      }
+     ]
+    },
+    {
+     "id": "set-meeting:ac0f80c8",
+     "en": "Our top priority is to keep the project on track.",
+     "vi": "Ưu tiên hàng đầu của chúng ta là giữ dự án đúng tiến độ.",
+     "words": [
+      {
+       "id": "board-meeting-committees:priority",
+       "at": 8,
+       "len": 8,
+       "vi": "ưu tiên"
+      },
+      {
+       "id": "hiring-and-training:on track",
+       "at": 40,
+       "len": 8,
+       "vi": "đúng tiến độ"
+      }
+     ]
+    },
+    {
+     "id": "set-meeting:aaeb9256",
+     "en": "The board gave us the go ahead to begin production.",
+     "vi": "Hội đồng quản trị đã cho phép chúng tôi bắt đầu sản xuất.",
+     "words": [
+      {
+       "id": "board-meeting-committees:go ahead",
+       "at": 22,
+       "len": 8
+      },
+      {
+       "id": "exam-n:production",
+       "at": 40,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-meeting:3ea5aaf5",
+     "en": "Every speaker must adhere to the time limit.",
+     "vi": "Mọi người phát biểu phải tuân thủ giới hạn thời gian.",
+     "words": [
+      {
+       "id": "board-meeting-committees:adhere to",
+       "at": 19,
+       "len": 9
+      },
+      {
+       "id": "pharmacy:limit",
+       "at": 38,
+       "len": 5
+      }
+     ]
+    },
+    {
+     "id": "set-meeting:c8af5663",
+     "en": "The chair asked for a progress report and constructive ideas.",
+     "vi": "Chủ tọa đề nghị một báo cáo tiến độ và các ý kiến mang tính xây dựng.",
+     "words": [
+      {
+       "id": "board-meeting-committees:progress",
+       "at": 22,
+       "len": 8,
+       "vi": "tiến độ"
+      },
+      {
+       "id": "exam-adj:constructive",
+       "at": 42,
+       "len": 12
+      }
+     ]
+    },
+    {
+     "id": "set-meeting:64c70726",
+     "en": "The two sides reached a compromise after a long dialogue.",
+     "vi": "Hai bên đã đạt được thỏa hiệp sau một cuộc đối thoại dài.",
+     "words": [
+      {
+       "id": "selecting-a-restaurant:compromise",
+       "at": 24,
+       "len": 10
+      },
+      {
+       "id": "theater:dialogue",
+       "at": 48,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-meeting:93a4cb57",
+     "en": "The audience was engaged because the speaker offered a fresh perspective.",
+     "vi": "Khán giả rất chú tâm vì diễn giả đưa ra một góc nhìn mới.",
+     "words": [
+      {
+       "id": "theater:audience",
+       "at": 4,
+       "len": 8
+      },
+      {
+       "id": "exam-adj:engaged",
+       "at": 17,
+       "len": 7
+      },
+      {
+       "id": "financial-statements:perspective",
+       "at": 61,
+       "len": 11
+      }
+     ]
+    },
+    {
+     "id": "set-meeting:8ebaecb0",
+     "en": "The majority of the group liked the second suggestion.",
+     "vi": "Phần lớn nhóm thích gợi ý thứ hai.",
+     "words": [
+      {
+       "id": "selecting-a-restaurant:majority",
+       "at": 4,
+       "len": 8
+      },
+      {
+       "id": "selecting-a-restaurant:suggestion",
+       "at": 43,
+       "len": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-financial-report",
+   "en": "Financial reports",
+   "vi": "Báo cáo tài chính",
+   "emoji": "📊",
+   "sentences": [
+    {
+     "id": "set-financial-report:eed67490",
+     "en": "The bank forecasts that the project will yield a profit.",
+     "vi": "Ngân hàng dự báo rằng dự án sẽ sinh lời.",
+     "words": [
+      {
+       "id": "financial-statements:forecast",
+       "at": 9,
+       "len": 9
+      },
+      {
+       "id": "financial-statements:yield",
+       "at": 41,
+       "len": 5
+      }
+     ]
+    },
+    {
+     "id": "set-financial-report:78e11ee9",
+     "en": "The overall result was satisfactory, although costs rose.",
+     "vi": "Kết quả chung là đạt yêu cầu, mặc dù chi phí tăng.",
+     "words": [
+      {
+       "id": "financial-statements:overall",
+       "at": 4,
+       "len": 7
+      },
+      {
+       "id": "exam-adj:satisfactory",
+       "at": 23,
+       "len": 12
+      }
+     ]
+    },
+    {
+     "id": "set-financial-report:d671ffe6",
+     "en": "Sales are projected to soar next year.",
+     "vi": "Doanh số được dự kiến sẽ tăng vọt vào năm tới.",
+     "words": [
+      {
+       "id": "financial-statements:project",
+       "at": 10,
+       "len": 9,
+       "vi": "dự kiến"
+      },
+      {
+       "id": "exam-v:soar",
+       "at": 23,
+       "len": 4
+      }
+     ]
+    },
+    {
+     "id": "set-financial-report:86247875",
+     "en": "This report typically details every cost.",
+     "vi": "Báo cáo này thường trình bày chi tiết mọi chi phí.",
+     "words": [
+      {
+       "id": "financial-statements:typically",
+       "at": 12,
+       "len": 9,
+       "vi": "thường, điển hình"
+      },
+      {
+       "id": "financial-statements:detail",
+       "at": 22,
+       "len": 7,
+       "vi": "trình bày chi tiết"
+      }
+     ]
+    },
+    {
+     "id": "set-financial-report:c6d0084e",
+     "en": "The shop reported a considerable rise in turnover.",
+     "vi": "Cửa hàng báo cáo doanh thu tăng đáng kể.",
+     "words": [
+      {
+       "id": "exam-adj:considerable",
+       "at": 20,
+       "len": 12
+      },
+      {
+       "id": "accounting:turnover",
+       "at": 41,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-financial-report:b6e59c51",
+     "en": "The company is financially healthy and highly profitable.",
+     "vi": "Công ty lành mạnh về tài chính và rất có lãi.",
+     "words": [
+      {
+       "id": "exam-adv:financially",
+       "at": 15,
+       "len": 11
+      },
+      {
+       "id": "exam-adj:profitable",
+       "at": 46,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-financial-report:55009233",
+     "en": "We need a translation of the bank statement.",
+     "vi": "Chúng tôi cần bản dịch của sao kê ngân hàng.",
+     "words": [
+      {
+       "id": "financial-statements:translation",
+       "at": 10,
+       "len": 11
+      },
+      {
+       "id": "hospitals:statement",
+       "at": 34,
+       "len": 9,
+       "vi": "bản sao kê"
+      }
+     ]
+    },
+    {
+     "id": "set-financial-report:9369a53e",
+     "en": "The owners desire faster growth than the market allows.",
+     "vi": "Các chủ sở hữu mong muốn tăng trưởng nhanh hơn mức thị trường cho phép.",
+     "words": [
+      {
+       "id": "financial-statements:desire",
+       "at": 11,
+       "len": 6
+      },
+      {
+       "id": "exam-n:growth",
+       "at": 25,
+       "len": 6
+      },
+      {
+       "id": "health:allow",
+       "at": 48,
+       "len": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-accounting",
+   "en": "Accounting",
+   "vi": "Kế toán và sổ sách",
+   "emoji": "🧮",
+   "sentences": [
+    {
+     "id": "set-accounting:ef95efcf",
+     "en": "An outside accountant will audit our books.",
+     "vi": "Một kế toán viên bên ngoài sẽ kiểm toán sổ sách của chúng tôi.",
+     "words": [
+      {
+       "id": "accounting:accountant",
+       "at": 11,
+       "len": 10
+      },
+      {
+       "id": "accounting:audit",
+       "at": 27,
+       "len": 5
+      }
+     ]
+    },
+    {
+     "id": "set-accounting:a1224398",
+     "en": "Please reconcile the bank records with the outstanding bills.",
+     "vi": "Vui lòng đối chiếu hồ sơ ngân hàng với các hóa đơn chưa thanh toán.",
+     "words": [
+      {
+       "id": "accounting:reconcile",
+       "at": 7,
+       "len": 9,
+       "vi": "đối chiếu"
+      },
+      {
+       "id": "doctor-s-office:record",
+       "at": 26,
+       "len": 7
+      },
+      {
+       "id": "accounting:outstanding",
+       "at": 43,
+       "len": 11,
+       "vi": "chưa thanh toán"
+      }
+     ]
+    },
+    {
+     "id": "set-accounting:2aad236a",
+     "en": "The firm accumulated large debts in its first year.",
+     "vi": "Công ty đã tích lũy những khoản nợ lớn trong năm đầu tiên.",
+     "words": [
+      {
+       "id": "accounting:accumulate",
+       "at": 9,
+       "len": 11
+      },
+      {
+       "id": "accounting:debt",
+       "at": 27,
+       "len": 5
+      }
+     ]
+    },
+    {
+     "id": "set-accounting:24034ab0",
+     "en": "The family slowly built up its assets.",
+     "vi": "Gia đình đã dần dần gây dựng tài sản.",
+     "words": [
+      {
+       "id": "accounting:build up",
+       "at": 18,
+       "len": 8
+      },
+      {
+       "id": "accounting:asset",
+       "at": 31,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-accounting:a5fc9619",
+     "en": "The accounting team calculates the total each month.",
+     "vi": "Đội kế toán tính tổng số mỗi tháng.",
+     "words": [
+      {
+       "id": "accounting:accounting",
+       "at": 4,
+       "len": 10
+      },
+      {
+       "id": "exam-v:calculate",
+       "at": 20,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-accounting:d7b1ff9e",
+     "en": "She ran the store profitably on a small budget.",
+     "vi": "Cô ấy điều hành cửa hàng có lãi với một ngân sách nhỏ.",
+     "words": [
+      {
+       "id": "inventory:run",
+       "at": 4,
+       "len": 3,
+       "vi": "điều hành"
+      },
+      {
+       "id": "accounting:profitably",
+       "at": 18,
+       "len": 10
+      },
+      {
+       "id": "accounting:budget",
+       "at": 40,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-accounting:3d76c160",
+     "en": "Subtract the discount and record the total accurately.",
+     "vi": "Hãy trừ khoản giảm giá và ghi lại tổng số một cách chính xác.",
+     "words": [
+      {
+       "id": "inventory:subtract",
+       "at": 0,
+       "len": 8
+      },
+      {
+       "id": "invoice:discount",
+       "at": 13,
+       "len": 8
+      },
+      {
+       "id": "shipping:accurately",
+       "at": 43,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-accounting:d6c5600f",
+     "en": "The clerk found a discrepancy and made an adjustment.",
+     "vi": "Nhân viên phát hiện một điểm chênh lệch và đã điều chỉnh.",
+     "words": [
+      {
+       "id": "inventory:discrepancy",
+       "at": 18,
+       "len": 11,
+       "vi": "sự chênh lệch"
+      },
+      {
+       "id": "inventory:adjustment",
+       "at": 42,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-accounting:9be86b0e",
+     "en": "The unpaid debt became a serious liability.",
+     "vi": "Khoản nợ chưa trả đã trở thành một gánh nặng nghiêm trọng.",
+     "words": [
+      {
+       "id": "accounting:debt",
+       "at": 11,
+       "len": 4
+      },
+      {
+       "id": "doctor-s-office:serious",
+       "at": 25,
+       "len": 7,
+       "vi": "nghiêm trọng"
+      },
+      {
+       "id": "inventory:liability",
+       "at": 33,
+       "len": 9,
+       "vi": "gánh nặng, khoản nợ phải trả"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-tax",
+   "en": "Paying taxes",
+   "vi": "Nộp thuế",
+   "emoji": "🧾",
+   "sentences": [
+    {
+     "id": "set-tax:04f7180a",
+     "en": "Fill out the form and file it before the deadline.",
+     "vi": "Hãy điền vào mẫu đơn và nộp trước hạn chót.",
+     "words": [
+      {
+       "id": "taxes:fill out",
+       "at": 0,
+       "len": 8,
+       "vi": "điền (mẫu đơn)"
+      },
+      {
+       "id": "taxes:file",
+       "at": 22,
+       "len": 4,
+       "vi": "nộp (hồ sơ)"
+      },
+      {
+       "id": "taxes:deadline",
+       "at": 41,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-tax:d28486d1",
+     "en": "You may owe a penalty if you pay late.",
+     "vi": "Bạn có thể phải nộp phạt nếu trả muộn.",
+     "words": [
+      {
+       "id": "taxes:owe",
+       "at": 8,
+       "len": 3
+      },
+      {
+       "id": "taxes:penalty",
+       "at": 14,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-tax:3f488b86",
+     "en": "You and your spouse may file a joint tax return.",
+     "vi": "Bạn và vợ hoặc chồng có thể nộp chung một tờ khai thuế.",
+     "words": [
+      {
+       "id": "taxes:spouse",
+       "at": 13,
+       "len": 6
+      },
+      {
+       "id": "taxes:file",
+       "at": 24,
+       "len": 4,
+       "vi": "nộp (hồ sơ)"
+      },
+      {
+       "id": "taxes:joint",
+       "at": 31,
+       "len": 5
+      }
+     ]
+    },
+    {
+     "id": "set-tax:e30471a2",
+     "en": "Tax preparation is tedious, so many people pay an expert.",
+     "vi": "Chuẩn bị hồ sơ thuế rất chán nên nhiều người trả tiền thuê chuyên gia.",
+     "words": [
+      {
+       "id": "taxes:preparation",
+       "at": 4,
+       "len": 11
+      },
+      {
+       "id": "inventory:tedious",
+       "at": 19,
+       "len": 7
+      },
+      {
+       "id": "apply-and-interviewing:expert",
+       "at": 50,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-tax:34f37155",
+     "en": "I checked the calculation twice and still found a mistake.",
+     "vi": "Tôi đã kiểm tra phép tính hai lần mà vẫn thấy một lỗi sai.",
+     "words": [
+      {
+       "id": "taxes:calculation",
+       "at": 14,
+       "len": 11
+      },
+      {
+       "id": "invoice:mistake",
+       "at": 50,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-tax:36f309d2",
+     "en": "Do not give up if the form looks complicated.",
+     "vi": "Đừng bỏ cuộc nếu mẫu đơn trông phức tạp.",
+     "words": [
+      {
+       "id": "taxes:give up",
+       "at": 7,
+       "len": 7
+      },
+      {
+       "id": "exam-adj:complicated",
+       "at": 33,
+       "len": 11
+      }
+     ]
+    },
+    {
+     "id": "set-tax:e098a21a",
+     "en": "The office will rectify the error and send your refund.",
+     "vi": "Văn phòng sẽ sửa lỗi và gửi tiền hoàn lại cho bạn.",
+     "words": [
+      {
+       "id": "invoice:rectify",
+       "at": 16,
+       "len": 7
+      },
+      {
+       "id": "taxes:refund",
+       "at": 48,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-tax:2af9c836",
+     "en": "The city imposed a new tax on commercial buildings.",
+     "vi": "Thành phố đã áp một loại thuế mới lên các tòa nhà thương mại.",
+     "words": [
+      {
+       "id": "invoice:impose",
+       "at": 9,
+       "len": 7,
+       "vi": "áp đặt, đánh (thuế)"
+      },
+      {
+       "id": "exam-adj:commercial",
+       "at": 30,
+       "len": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-billing",
+   "en": "Bills and invoices",
+   "vi": "Hóa đơn và thanh toán",
+   "emoji": "💳",
+   "sentences": [
+    {
+     "id": "set-billing:9bab789b",
+     "en": "The hotel charged me for a beverage I did not order.",
+     "vi": "Khách sạn tính tiền tôi một đồ uống mà tôi không gọi.",
+     "words": [
+      {
+       "id": "invoice:charge",
+       "at": 10,
+       "len": 7
+      },
+      {
+       "id": "general-travel:beverage",
+       "at": 27,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-billing:595bf641",
+     "en": "The terms state precisely when payment is due.",
+     "vi": "Các điều khoản nêu chính xác khi nào phải thanh toán.",
+     "words": [
+      {
+       "id": "invoice:terms",
+       "at": 4,
+       "len": 5
+      },
+      {
+       "id": "exam-adv:precisely",
+       "at": 16,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-billing:227cc306",
+     "en": "We compile all monthly costs into one list.",
+     "vi": "Chúng tôi tổng hợp mọi chi phí hằng tháng vào một danh sách.",
+     "words": [
+      {
+       "id": "invoice:compile",
+       "at": 3,
+       "len": 7,
+       "vi": "tổng hợp"
+      },
+      {
+       "id": "ordering-lunch:list",
+       "at": 38,
+       "len": 4
+      }
+     ]
+    },
+    {
+     "id": "set-billing:ad2491da",
+     "en": "Please estimate the cost and send us a written offer.",
+     "vi": "Vui lòng ước tính chi phí và gửi cho chúng tôi một bản chào giá.",
+     "words": [
+      {
+       "id": "invoice:estimate",
+       "at": 7,
+       "len": 8
+      },
+      {
+       "id": "business-planning:offer",
+       "at": 47,
+       "len": 5,
+       "vi": "bản chào giá"
+      }
+     ]
+    },
+    {
+     "id": "set-billing:87ae7f39",
+     "en": "The shop quoted a price of roughly $500.",
+     "vi": "Cửa hàng báo giá khoảng 500 đô la.",
+     "words": [
+      {
+       "id": "hotels:quote",
+       "at": 9,
+       "len": 6,
+       "vi": "báo giá"
+      },
+      {
+       "id": "exam-adv:roughly",
+       "at": 27,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-billing:e52eeb1c",
+     "en": "The bill gives a description of each service.",
+     "vi": "Hóa đơn có mô tả của từng dịch vụ.",
+     "words": [
+      {
+       "id": "movies:description",
+       "at": 17,
+       "len": 11
+      },
+      {
+       "id": "hotels:service",
+       "at": 37,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-billing:9d78540f",
+     "en": "There was some confusion about the bill, but an efficient clerk explained it.",
+     "vi": "Có chút nhầm lẫn về hóa đơn, nhưng một nhân viên làm việc hiệu quả đã giải thích.",
+     "words": [
+      {
+       "id": "car-rentals:confusion",
+       "at": 15,
+       "len": 9
+      },
+      {
+       "id": "invoice:efficient",
+       "at": 48,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-billing:b643eab2",
+     "en": "Send the invoice with your travel expenses, and we will reimburse you promptly.",
+     "vi": "Hãy gửi hóa đơn kèm chi phí đi lại, chúng tôi sẽ nhanh chóng hoàn tiền cho bạn.",
+     "words": [
+      {
+       "id": "extra:invoice",
+       "at": 9,
+       "len": 7
+      },
+      {
+       "id": "airlines:expense",
+       "at": 34,
+       "len": 8
+      },
+      {
+       "id": "extra:reimburse",
+       "at": 56,
+       "len": 9
+      },
+      {
+       "id": "invoice:promptly",
+       "at": 70,
+       "len": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-banking",
+   "en": "At the bank",
+   "vi": "Ngân hàng: vay, gửi, giao dịch",
+   "emoji": "🏦",
+   "sentences": [
+    {
+     "id": "set-banking:a72a3852",
+     "en": "He took out a loan and made a down payment on a house.",
+     "vi": "Anh ấy đã vay tiền và trả trước một phần để mua nhà.",
+     "words": [
+      {
+       "id": "banking:take out",
+       "at": 3,
+       "len": 8,
+       "vi": "vay (khoản vay)"
+      },
+      {
+       "id": "banking:down payment",
+       "at": 30,
+       "len": 12
+      }
+     ]
+    },
+    {
+     "id": "set-banking:646459d8",
+     "en": "Many people mortgage their homes to borrow money.",
+     "vi": "Nhiều người thế chấp nhà để vay tiền.",
+     "words": [
+      {
+       "id": "banking:mortgage",
+       "at": 12,
+       "len": 8
+      },
+      {
+       "id": "banking:borrow",
+       "at": 36,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-banking:8256662f",
+     "en": "The bank cannot accept the form without your signature.",
+     "vi": "Ngân hàng không thể nhận mẫu đơn nếu không có chữ ký của bạn.",
+     "words": [
+      {
+       "id": "banking:accept",
+       "at": 16,
+       "len": 6
+      },
+      {
+       "id": "banking:signature",
+       "at": 45,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-banking:f3922324",
+     "en": "A small fee is deducted from each transaction.",
+     "vi": "Một khoản phí nhỏ được trừ vào mỗi giao dịch.",
+     "words": [
+      {
+       "id": "banking:deduct",
+       "at": 15,
+       "len": 8
+      },
+      {
+       "id": "banking:transaction",
+       "at": 34,
+       "len": 11
+      }
+     ]
+    },
+    {
+     "id": "set-banking:788e7fb3",
+     "en": "Access to this account is restricted and closely monitored.",
+     "vi": "Quyền truy cập tài khoản này bị hạn chế và được theo dõi chặt chẽ.",
+     "words": [
+      {
+       "id": "computers-and-the-internet:access",
+       "at": 0,
+       "len": 6
+      },
+      {
+       "id": "banking:restricted",
+       "at": 26,
+       "len": 10
+      },
+      {
+       "id": "pharmacy:monitor",
+       "at": 49,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-banking:9a5eb6a0",
+     "en": "Banks lend money cautiously in times of uncertainty.",
+     "vi": "Ngân hàng cho vay thận trọng trong những lúc bất ổn.",
+     "words": [
+      {
+       "id": "banking:cautiously",
+       "at": 17,
+       "len": 10
+      },
+      {
+       "id": "exam-n:uncertainty",
+       "at": 40,
+       "len": 11,
+       "vi": "sự bất ổn"
+      }
+     ]
+    },
+    {
+     "id": "set-banking:a0c9b5d6",
+     "en": "The company has consistently paid a good dividend.",
+     "vi": "Công ty luôn trả cổ tức tốt.",
+     "words": [
+      {
+       "id": "exam-adv:consistently",
+       "at": 16,
+       "len": 12
+      },
+      {
+       "id": "banking:dividend",
+       "at": 41,
+       "len": 8,
+       "vi": "cổ tức"
+      }
+     ]
+    },
+    {
+     "id": "set-banking:4591ea54",
+     "en": "I balance my account every month and pay the remainder of the loan.",
+     "vi": "Mỗi tháng tôi cân đối tài khoản và trả phần còn lại của khoản vay.",
+     "words": [
+      {
+       "id": "banking:balance",
+       "at": 2,
+       "len": 7,
+       "vi": "cân đối"
+      },
+      {
+       "id": "trains:remainder",
+       "at": 45,
+       "len": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-investing",
+   "en": "Investing",
+   "vi": "Đầu tư",
+   "emoji": "💹",
+   "sentences": [
+    {
+     "id": "set-investing:71046e67",
+     "en": "She invests wisely and checks her portfolio often.",
+     "vi": "Cô ấy đầu tư khôn ngoan và thường xuyên xem danh mục đầu tư của mình.",
+     "words": [
+      {
+       "id": "investment:invest",
+       "at": 4,
+       "len": 7
+      },
+      {
+       "id": "investment:wisely",
+       "at": 12,
+       "len": 6
+      },
+      {
+       "id": "investment:portfolio",
+       "at": 34,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-investing:21d83150",
+     "en": "He prefers conservative funds with a steady return.",
+     "vi": "Anh ấy thích các quỹ thận trọng có lợi nhuận ổn định hơn.",
+     "words": [
+      {
+       "id": "music:prefer",
+       "at": 3,
+       "len": 7
+      },
+      {
+       "id": "investment:conservative",
+       "at": 11,
+       "len": 12,
+       "vi": "thận trọng, ít rủi ro"
+      },
+      {
+       "id": "investment:fund",
+       "at": 24,
+       "len": 5
+      },
+      {
+       "id": "investment:return",
+       "at": 44,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-investing:f2655266",
+     "en": "The fund buys shares aggressively, so every investment carries risk.",
+     "vi": "Quỹ này mua cổ phiếu rất mạnh tay, nên mọi khoản đầu tư đều có rủi ro.",
+     "words": [
+      {
+       "id": "investment:aggressively",
+       "at": 21,
+       "len": 12,
+       "vi": "mạnh tay, quyết liệt"
+      },
+      {
+       "id": "investment:investment",
+       "at": 44,
+       "len": 10
+      },
+      {
+       "id": "business-planning:risk",
+       "at": 63,
+       "len": 4
+      }
+     ]
+    },
+    {
+     "id": "set-investing:84eb4695",
+     "en": "The deal ended abruptly after the investor's pull-out.",
+     "vi": "Thương vụ kết thúc đột ngột sau khi nhà đầu tư rút lui.",
+     "words": [
+      {
+       "id": "exam-adv:abruptly",
+       "at": 15,
+       "len": 8
+      },
+      {
+       "id": "investment:pull-out",
+       "at": 45,
+       "len": 8,
+       "vi": "sự rút lui"
+      }
+     ]
+    },
+    {
+     "id": "set-investing:153f510b",
+     "en": "Do not commit your money without absolute certainty.",
+     "vi": "Đừng bỏ tiền vào nếu chưa hoàn toàn chắc chắn.",
+     "words": [
+      {
+       "id": "investment:commit",
+       "at": 7,
+       "len": 6,
+       "vi": "bỏ (tiền) vào, cam kết"
+      },
+      {
+       "id": "exam-adj:absolute",
+       "at": 33,
+       "len": 8
+      },
+      {
+       "id": "exam-n:certainty",
+       "at": 42,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-investing:b0de2f1d",
+     "en": "A good year can offset earlier losses and change investors' attitude.",
+     "vi": "Một năm tốt có thể bù lại các khoản lỗ trước đó và thay đổi thái độ của nhà đầu tư.",
+     "words": [
+      {
+       "id": "trains:offset",
+       "at": 16,
+       "len": 6
+      },
+      {
+       "id": "investment:attitude",
+       "at": 60,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-investing:be71c06a",
+     "en": "Experts anticipate unfavorable market conditions.",
+     "vi": "Các chuyên gia dự đoán điều kiện thị trường không thuận lợi.",
+     "words": [
+      {
+       "id": "exam-v:anticipate",
+       "at": 8,
+       "len": 10
+      },
+      {
+       "id": "exam-adj:unfavorable",
+       "at": 19,
+       "len": 11
+      },
+      {
+       "id": "renting-and-leasing:condition",
+       "at": 38,
+       "len": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-contract",
+   "en": "Contracts",
+   "vi": "Hợp đồng và điều khoản",
+   "emoji": "✍️",
+   "sentences": [
+    {
+     "id": "set-contract:9a0f8ae2",
+     "en": "Both parties must abide by the agreement.",
+     "vi": "Cả hai bên phải tuân theo thỏa thuận.",
+     "words": [
+      {
+       "id": "contracts:party",
+       "at": 5,
+       "len": 7,
+       "vi": "bên (trong hợp đồng)"
+      },
+      {
+       "id": "contracts:abide by",
+       "at": 18,
+       "len": 8
+      },
+      {
+       "id": "contracts:agreement",
+       "at": 31,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-contract:49e0c1ce",
+     "en": "The contract obligates us to give notice of any cancellation.",
+     "vi": "Hợp đồng buộc chúng tôi phải thông báo khi hủy.",
+     "words": [
+      {
+       "id": "contracts:obligate",
+       "at": 13,
+       "len": 9
+      },
+      {
+       "id": "contracts:cancellation",
+       "at": 48,
+       "len": 12
+      }
+     ]
+    },
+    {
+     "id": "set-contract:053267eb",
+     "en": "One provision explains how to resolve a dispute.",
+     "vi": "Một điều khoản giải thích cách giải quyết tranh chấp.",
+     "words": [
+      {
+       "id": "contracts:provision",
+       "at": 4,
+       "len": 9,
+       "vi": "điều khoản"
+      },
+      {
+       "id": "contracts:resolve",
+       "at": 30,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-contract:9b7b0052",
+     "en": "A company that breaches a contract may face a penalty.",
+     "vi": "Công ty vi phạm hợp đồng có thể bị phạt.",
+     "words": [
+      {
+       "id": "exam-v:breach",
+       "at": 15,
+       "len": 8
+      },
+      {
+       "id": "contracts:contract",
+       "at": 26,
+       "len": 8
+      },
+      {
+       "id": "taxes:penalty",
+       "at": 46,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-contract:832a57e8",
+     "en": "The lawyer determined that the license is not transferable.",
+     "vi": "Luật sư xác định rằng giấy phép không thể chuyển nhượng.",
+     "words": [
+      {
+       "id": "contracts:determine",
+       "at": 11,
+       "len": 10
+      },
+      {
+       "id": "exam-adj:transferable",
+       "at": 46,
+       "len": 12
+      }
+     ]
+    },
+    {
+     "id": "set-contract:a69fef15",
+     "en": "You have our assurance that we will comply with every rule.",
+     "vi": "Chúng tôi cam đoan sẽ tuân thủ mọi quy định.",
+     "words": [
+      {
+       "id": "contracts:assurance",
+       "at": 13,
+       "len": 9
+      },
+      {
+       "id": "exam-v:comply",
+       "at": 36,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-contract:5fd54c45",
+     "en": "The firm engaged a lawyer to revise the contract.",
+     "vi": "Công ty đã thuê một luật sư để sửa lại hợp đồng.",
+     "words": [
+      {
+       "id": "contracts:engage",
+       "at": 9,
+       "len": 7,
+       "vi": "thuê"
+      },
+      {
+       "id": "correspondence:revise",
+       "at": 29,
+       "len": 6
+      },
+      {
+       "id": "contracts:contract",
+       "at": 40,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-contract:fe9e1377",
+     "en": "These rules pertain only to contracts that were previously signed.",
+     "vi": "Các quy định này chỉ liên quan đến những hợp đồng đã ký trước đây.",
+     "words": [
+      {
+       "id": "exam-v:pertain",
+       "at": 12,
+       "len": 7
+      },
+      {
+       "id": "exam-adv:previously",
+       "at": 48,
+       "len": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-partners",
+   "en": "Partners and growth",
+   "vi": "Hợp tác, sáp nhập, mở rộng",
+   "emoji": "🤝",
+   "sentences": [
+    {
+     "id": "set-partners:4ecf96c2",
+     "en": "The acquisition of a second factory will double our production.",
+     "vi": "Việc mua lại nhà máy thứ hai sẽ tăng gấp đôi sản lượng của chúng tôi.",
+     "words": [
+      {
+       "id": "exam-n:acquisition",
+       "at": 4,
+       "len": 11
+      },
+      {
+       "id": "exam-n:production",
+       "at": 52,
+       "len": 10,
+       "vi": "sản lượng"
+      }
+     ]
+    },
+    {
+     "id": "set-partners:9b0a90f4",
+     "en": "The two firms formed a partnership after months of collaboration.",
+     "vi": "Hai công ty đã lập quan hệ đối tác sau nhiều tháng cộng tác.",
+     "words": [
+      {
+       "id": "exam-n:partnership",
+       "at": 23,
+       "len": 11
+      },
+      {
+       "id": "property-departments:collaboration",
+       "at": 51,
+       "len": 13
+      }
+     ]
+    },
+    {
+     "id": "set-partners:2386c8a5",
+     "en": "The school ended its affiliation with the sports association.",
+     "vi": "Trường đã chấm dứt liên kết với hiệp hội thể thao.",
+     "words": [
+      {
+       "id": "exam-n:affiliation",
+       "at": 21,
+       "len": 11
+      },
+      {
+       "id": "conference:association",
+       "at": 49,
+       "len": 11
+      }
+     ]
+    },
+    {
+     "id": "set-partners:b2b7b95c",
+     "en": "The group acquired a chain of 20 hotels.",
+     "vi": "Tập đoàn đã mua lại một chuỗi 20 khách sạn.",
+     "words": [
+      {
+       "id": "museums:acquire",
+       "at": 10,
+       "len": 8,
+       "vi": "mua lại"
+      },
+      {
+       "id": "hotels:chain",
+       "at": 21,
+       "len": 5,
+       "vi": "chuỗi"
+      },
+      {
+       "id": "hotels:hotel",
+       "at": 33,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-partners:746a5c36",
+     "en": "Expansion into Asia is expected next year.",
+     "vi": "Việc mở rộng sang châu Á được dự kiến diễn ra vào năm tới.",
+     "words": [
+      {
+       "id": "exam-n:expansion",
+       "at": 0,
+       "len": 9
+      },
+      {
+       "id": "hotels:expect",
+       "at": 23,
+       "len": 8,
+       "vi": "dự kiến"
+      }
+     ]
+    },
+    {
+     "id": "set-partners:765705d6",
+     "en": "A cooperative partner is someone you can count on.",
+     "vi": "Một đối tác có tinh thần hợp tác là người bạn có thể trông cậy.",
+     "words": [
+      {
+       "id": "exam-adj:cooperative",
+       "at": 2,
+       "len": 11
+      },
+      {
+       "id": "exam-v:count on",
+       "at": 41,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-partners:35764252",
+     "en": "The organization formerly had offices in Rome and elsewhere in Italy.",
+     "vi": "Tổ chức này trước đây có văn phòng ở Rome và những nơi khác tại Ý.",
+     "words": [
+      {
+       "id": "exam-n:organization",
+       "at": 4,
+       "len": 12
+      },
+      {
+       "id": "exam-adv:formerly",
+       "at": 17,
+       "len": 8
+      },
+      {
+       "id": "exam-adv:elsewhere",
+       "at": 50,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-partners:2d1f21fe",
+     "en": "The family relinquished its share but will continue to influence key decisions.",
+     "vi": "Gia đình đã từ bỏ cổ phần nhưng sẽ tiếp tục ảnh hưởng đến các quyết định quan trọng.",
+     "words": [
+      {
+       "id": "cooking-as-a-career:relinquish",
+       "at": 11,
+       "len": 12
+      },
+      {
+       "id": "movies:continue",
+       "at": 43,
+       "len": 8
+      },
+      {
+       "id": "movies:influence",
+       "at": 55,
+       "len": 9
+      },
+      {
+       "id": "media:decision",
+       "at": 69,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-partners:4a951d64",
+     "en": "The firm expects to relocate to a larger facility and bring in new partners.",
+     "vi": "Công ty dự kiến chuyển đến một cơ sở lớn hơn và mời thêm đối tác mới.",
+     "words": [
+      {
+       "id": "hotels:expect",
+       "at": 9,
+       "len": 7,
+       "vi": "dự kiến"
+      },
+      {
+       "id": "extra:relocate",
+       "at": 20,
+       "len": 8
+      },
+      {
+       "id": "extra:facility",
+       "at": 41,
+       "len": 8
+      },
+      {
+       "id": "office-procedures:bring in",
+       "at": 54,
+       "len": 8,
+       "vi": "mời vào, đưa vào"
+      }
+     ]
+    },
+    {
+     "id": "set-partners:3117c984",
+     "en": "The new shop is a welcome addition to our chain of stores.",
+     "vi": "Cửa hàng mới là một sự bổ sung đáng mừng cho chuỗi cửa hàng của chúng tôi.",
+     "words": [
+      {
+       "id": "exam-n:addition",
+       "at": 26,
+       "len": 8
+      },
+      {
+       "id": "hotels:chain",
+       "at": 42,
+       "len": 5,
+       "vi": "chuỗi"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-mail",
+   "en": "Letters and mail",
+   "vi": "Thư từ và chuyển phát",
+   "emoji": "✉️",
+   "sentences": [
+    {
+     "id": "set-mail:f90b6691",
+     "en": "Fold the letter and give it to the courier.",
+     "vi": "Hãy gấp lá thư và đưa cho người chuyển phát.",
+     "words": [
+      {
+       "id": "correspondence:fold",
+       "at": 0,
+       "len": 4
+      },
+      {
+       "id": "correspondence:courier",
+       "at": 35,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-mail:df48bba8",
+     "en": "Send it by express mail and keep the proof of delivery.",
+     "vi": "Hãy gửi chuyển phát nhanh và giữ bằng chứng giao hàng.",
+     "words": [
+      {
+       "id": "correspondence:express",
+       "at": 11,
+       "len": 7
+      },
+      {
+       "id": "correspondence:proof",
+       "at": 37,
+       "len": 5
+      },
+      {
+       "id": "ordering-lunch:delivery",
+       "at": 46,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-mail:06e45813",
+     "en": "The layout of the card is simple but shows elegance.",
+     "vi": "Bố cục của tấm thiệp đơn giản nhưng thể hiện sự thanh lịch.",
+     "words": [
+      {
+       "id": "correspondence:layout",
+       "at": 4,
+       "len": 6
+      },
+      {
+       "id": "ordering-lunch:elegance",
+       "at": 43,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-mail:d4b63a29",
+     "en": "Call us beforehand and mention your order number.",
+     "vi": "Hãy gọi trước cho chúng tôi và nêu số đơn hàng của bạn.",
+     "words": [
+      {
+       "id": "correspondence:beforehand",
+       "at": 8,
+       "len": 10
+      },
+      {
+       "id": "correspondence:mention",
+       "at": 23,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-mail:6c3c77d3",
+     "en": "Volunteers assembled hundreds of names for the petition.",
+     "vi": "Các tình nguyện viên đã thu thập hàng trăm tên cho đơn kiến nghị.",
+     "words": [
+      {
+       "id": "correspondence:assemble",
+       "at": 11,
+       "len": 9
+      },
+      {
+       "id": "correspondence:petition",
+       "at": 47,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-mail:a50a08ff",
+     "en": "Register the package so that you can verify its arrival.",
+     "vi": "Hãy gửi bảo đảm gói hàng để bạn có thể xác minh khi nó đến.",
+     "words": [
+      {
+       "id": "correspondence:register",
+       "at": 0,
+       "len": 8,
+       "vi": "gửi bảo đảm"
+      },
+      {
+       "id": "inventory:verify",
+       "at": 37,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-mail:2ec91645",
+     "en": "Our reply to your inquiry was delayed by a complication with the address.",
+     "vi": "Thư trả lời câu hỏi của bạn bị chậm do một rắc rối về địa chỉ.",
+     "words": [
+      {
+       "id": "exam-n:inquiry",
+       "at": 18,
+       "len": 7
+      },
+      {
+       "id": "general-travel:delay",
+       "at": 30,
+       "len": 7
+      },
+      {
+       "id": "correspondence:complication",
+       "at": 43,
+       "len": 12
+      }
+     ]
+    },
+    {
+     "id": "set-mail:b7e0e772",
+     "en": "Regrettably, we cannot respond to every letter.",
+     "vi": "Rất tiếc, chúng tôi không thể trả lời mọi lá thư.",
+     "words": [
+      {
+       "id": "exam-adv:regrettably",
+       "at": 0,
+       "len": 11
+      },
+      {
+       "id": "museums:respond",
+       "at": 23,
+       "len": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-conference",
+   "en": "Going to a conference",
+   "vi": "Hội nghị: đăng ký, đặt phòng, tham dự",
+   "emoji": "🎤",
+   "sentences": [
+    {
+     "id": "set-conference:72871b61",
+     "en": "Register for the conference by Friday to get a discount.",
+     "vi": "Hãy đăng ký hội nghị trước thứ Sáu để được giảm giá.",
+     "words": [
+      {
+       "id": "conference:register",
+       "at": 0,
+       "len": 8
+      },
+      {
+       "id": "conference:conference",
+       "at": 17,
+       "len": 10
+      },
+      {
+       "id": "invoice:discount",
+       "at": 47,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-conference:f65d9f0a",
+     "en": "The main hall can accommodate 300 people, so the opening session should not be overcrowded.",
+     "vi": "Hội trường chính chứa được 300 người, nên phiên khai mạc sẽ không bị quá đông.",
+     "words": [
+      {
+       "id": "conference:accommodate",
+       "at": 18,
+       "len": 11,
+       "vi": "chứa được, có đủ chỗ cho"
+      },
+      {
+       "id": "conference:session",
+       "at": 57,
+       "len": 7
+      },
+      {
+       "id": "conference:overcrowded",
+       "at": 79,
+       "len": 11
+      }
+     ]
+    },
+    {
+     "id": "set-conference:b299107f",
+     "en": "The hotel confirmed our reservation by e-mail this morning.",
+     "vi": "Khách sạn đã xác nhận việc đặt phòng của chúng tôi qua e-mail sáng nay.",
+     "words": [
+      {
+       "id": "hotels:hotel",
+       "at": 4,
+       "len": 5
+      },
+      {
+       "id": "hotels:confirm",
+       "at": 10,
+       "len": 9
+      },
+      {
+       "id": "hotels:reservation",
+       "at": 24,
+       "len": 11
+      }
+     ]
+    },
+    {
+     "id": "set-conference:90bfaf1e",
+     "en": "The agenda shows the time and location of each session.",
+     "vi": "Chương trình ghi rõ thời gian và địa điểm của từng phiên.",
+     "words": [
+      {
+       "id": "board-meeting-committees:agenda",
+       "at": 4,
+       "len": 6
+      },
+      {
+       "id": "conference:location",
+       "at": 30,
+       "len": 8,
+       "vi": "địa điểm"
+      },
+      {
+       "id": "conference:session",
+       "at": 47,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-conference:e26d13a3",
+     "en": "All managers will attend the event and take part in a group discussion.",
+     "vi": "Tất cả quản lý sẽ dự sự kiện và tham gia một buổi thảo luận nhóm.",
+     "words": [
+      {
+       "id": "conference:attend",
+       "at": 18,
+       "len": 6
+      },
+      {
+       "id": "events:event",
+       "at": 29,
+       "len": 5
+      },
+      {
+       "id": "conference:take part in",
+       "at": 39,
+       "len": 12
+      }
+     ]
+    },
+    {
+     "id": "set-conference:c33b3261",
+     "en": "Ms. Lee will coordinate our travel arrangements once the schedule is final.",
+     "vi": "Cô Lee sẽ điều phối việc sắp xếp chuyến đi của chúng tôi khi lịch trình đã chốt.",
+     "words": [
+      {
+       "id": "events:coordinate",
+       "at": 13,
+       "len": 10,
+       "vi": "điều phối"
+      },
+      {
+       "id": "conference:arrangement",
+       "at": 35,
+       "len": 12
+      },
+      {
+       "id": "museums:schedule",
+       "at": 57,
+       "len": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-events",
+   "en": "Organizing an event",
+   "vi": "Tổ chức sự kiện",
+   "emoji": "🎉",
+   "sentences": [
+    {
+     "id": "set-events:11d9453f",
+     "en": "Our company will host the party, and ten people will assist.",
+     "vi": "Công ty chúng tôi sẽ tổ chức bữa tiệc và mười người sẽ hỗ trợ.",
+     "words": [
+      {
+       "id": "exam-v:host",
+       "at": 17,
+       "len": 4
+      },
+      {
+       "id": "events:assist",
+       "at": 53,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-events:99539070",
+     "en": "The ceremony will commence promptly at nine.",
+     "vi": "Buổi lễ sẽ bắt đầu đúng chín giờ.",
+     "words": [
+      {
+       "id": "exam-v:commence",
+       "at": 18,
+       "len": 8
+      },
+      {
+       "id": "invoice:promptly",
+       "at": 27,
+       "len": 8,
+       "vi": "đúng (giờ)"
+      }
+     ]
+    },
+    {
+     "id": "set-events:47ebe551",
+     "en": "The coordinated effort of all teams made the evening a success.",
+     "vi": "Sự phối hợp nhịp nhàng của các đội đã làm nên thành công của buổi tối.",
+     "words": [
+      {
+       "id": "exam-adj:coordinated",
+       "at": 4,
+       "len": 11
+      },
+      {
+       "id": "hiring-and-training:success",
+       "at": 55,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-events:00b28344",
+     "en": "Send guests a reminder one week beforehand.",
+     "vi": "Hãy gửi lời nhắc cho khách trước một tuần.",
+     "words": [
+      {
+       "id": "exam-n:reminder",
+       "at": 14,
+       "len": 8
+      },
+      {
+       "id": "correspondence:beforehand",
+       "at": 32,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-events:893a294c",
+     "en": "Please refrain from using phones during the session.",
+     "vi": "Vui lòng không dùng điện thoại trong phiên họp.",
+     "words": [
+      {
+       "id": "exam-v:refrain",
+       "at": 7,
+       "len": 7
+      },
+      {
+       "id": "conference:session",
+       "at": 44,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-events:c8491331",
+     "en": "Groups of ten qualify for a discount.",
+     "vi": "Nhóm mười người đủ điều kiện được giảm giá.",
+     "words": [
+      {
+       "id": "exam-v:qualify",
+       "at": 14,
+       "len": 7
+      },
+      {
+       "id": "invoice:discount",
+       "at": 28,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-events:eb8b8b94",
+     "en": "The speaker is a representative of a youth organization.",
+     "vi": "Diễn giả là đại diện của một tổ chức thanh niên.",
+     "words": [
+      {
+       "id": "exam-n:representative",
+       "at": 17,
+       "len": 14
+      },
+      {
+       "id": "exam-n:organization",
+       "at": 43,
+       "len": 12
+      }
+     ]
+    },
+    {
+     "id": "set-events:07fe086c",
+     "en": "The park was notably cleaner after the volunteers left.",
+     "vi": "Công viên sạch hơn hẳn sau khi các tình nguyện viên rời đi.",
+     "words": [
+      {
+       "id": "exam-adv:notably",
+       "at": 13,
+       "len": 7,
+       "vi": "đáng chú ý, hẳn"
+      },
+      {
+       "id": "pharmacy:volunteer",
+       "at": 39,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-events:5f6ad7c2",
+     "en": "Fifty volunteers will participate in the upcoming event at a new venue.",
+     "vi": "Năm mươi tình nguyện viên sẽ tham gia sự kiện sắp tới tại một địa điểm mới.",
+     "words": [
+      {
+       "id": "pharmacy:volunteer",
+       "at": 6,
+       "len": 10
+      },
+      {
+       "id": "extra:participate",
+       "at": 22,
+       "len": 11
+      },
+      {
+       "id": "extra:upcoming",
+       "at": 41,
+       "len": 8
+      },
+      {
+       "id": "events:event",
+       "at": 50,
+       "len": 5
+      },
+      {
+       "id": "extra:venue",
+       "at": 65,
+       "len": 5
+      }
+     ]
+    },
+    {
+     "id": "set-events:6d448b79",
+     "en": "Lunch is included in the registration fee, but parking is charged separately.",
+     "vi": "Bữa trưa đã gồm trong phí đăng ký, nhưng chỗ đậu xe được tính riêng.",
+     "words": [
+      {
+       "id": "exam-n:registration",
+       "at": 25,
+       "len": 12
+      },
+      {
+       "id": "invoice:charge",
+       "at": 58,
+       "len": 7
+      },
+      {
+       "id": "movies:separately",
+       "at": 66,
+       "len": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-airport",
+   "en": "At the airport",
+   "vi": "Sân bay và chuyến bay",
+   "emoji": "✈️",
+   "sentences": [
+    {
+     "id": "set-airport:7275efdf",
+     "en": "Passengers may board after the announcement.",
+     "vi": "Hành khách có thể lên máy bay sau thông báo.",
+     "words": [
+      {
+       "id": "general-travel:board",
+       "at": 15,
+       "len": 5
+      },
+      {
+       "id": "general-travel:announcement",
+       "at": 31,
+       "len": 12
+      }
+     ]
+    },
+    {
+     "id": "set-airport:702eb72b",
+     "en": "Bad weather delayed the flight, which finally departed at noon.",
+     "vi": "Thời tiết xấu làm chuyến bay bị hoãn, cuối cùng nó khởi hành lúc trưa.",
+     "words": [
+      {
+       "id": "general-travel:delay",
+       "at": 12,
+       "len": 7
+      },
+      {
+       "id": "general-travel:depart",
+       "at": 46,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-airport:36c5f3da",
+     "en": "The travel agent sent me the full itinerary.",
+     "vi": "Đại lý du lịch đã gửi cho tôi toàn bộ lịch trình.",
+     "words": [
+      {
+       "id": "general-travel:agent",
+       "at": 11,
+       "len": 5
+      },
+      {
+       "id": "general-travel:itinerary",
+       "at": 34,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-airport:70629ff1",
+     "en": "Fog blanketed the airport, and we waited hours for embarkation.",
+     "vi": "Sương mù bao phủ sân bay và chúng tôi chờ hàng giờ mới được lên máy bay.",
+     "words": [
+      {
+       "id": "general-travel:blanket",
+       "at": 4,
+       "len": 9
+      },
+      {
+       "id": "general-travel:embarkation",
+       "at": 51,
+       "len": 11
+      }
+     ]
+    },
+    {
+     "id": "set-airport:62f42b72",
+     "en": "You can claim the taxi as a business expense.",
+     "vi": "Bạn có thể kê khoản taxi vào chi phí công tác.",
+     "words": [
+      {
+       "id": "general-travel:claim",
+       "at": 8,
+       "len": 5,
+       "vi": "kê khai, yêu cầu thanh toán"
+      },
+      {
+       "id": "airlines:expense",
+       "at": 37,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-airport:941d3927",
+     "en": "The airline must deal with this situation quickly.",
+     "vi": "Hãng hàng không phải xử lý tình huống này nhanh chóng.",
+     "words": [
+      {
+       "id": "airlines:deal with",
+       "at": 17,
+       "len": 9
+      },
+      {
+       "id": "airlines:situation",
+       "at": 32,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-airport:6650ebd1",
+     "en": "Put a tag on your bag so you can distinguish it instantly.",
+     "vi": "Hãy gắn thẻ vào túi để bạn có thể nhận ra nó ngay lập tức.",
+     "words": [
+      {
+       "id": "airlines:distinguish",
+       "at": 33,
+       "len": 11
+      },
+      {
+       "id": "exam-adv:instantly",
+       "at": 48,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-airport:b1354086",
+     "en": "The airline will notify you of any unforeseen change.",
+     "vi": "Hãng hàng không sẽ thông báo cho bạn về mọi thay đổi bất ngờ.",
+     "words": [
+      {
+       "id": "hotels:notify",
+       "at": 17,
+       "len": 6
+      },
+      {
+       "id": "exam-adj:unforeseen",
+       "at": 35,
+       "len": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-transport",
+   "en": "Trains and city transport",
+   "vi": "Tàu xe và đi lại",
+   "emoji": "🚆",
+   "sentences": [
+    {
+     "id": "set-transport:3d80c9c4",
+     "en": "The train left punctually at six.",
+     "vi": "Chuyến tàu rời ga đúng sáu giờ.",
+     "words": [
+      {
+       "id": "trains:train",
+       "at": 4,
+       "len": 5
+      },
+      {
+       "id": "trains:punctually",
+       "at": 15,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-transport:d500c391",
+     "en": "The fare for a deluxe seat is relatively high.",
+     "vi": "Giá vé ghế hạng sang tương đối cao.",
+     "words": [
+      {
+       "id": "trains:fare",
+       "at": 4,
+       "len": 4
+      },
+      {
+       "id": "trains:deluxe",
+       "at": 15,
+       "len": 6
+      },
+      {
+       "id": "trains:relatively",
+       "at": 30,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-transport:e0e2e316",
+     "en": "Buses operate all day, even in remote villages.",
+     "vi": "Xe buýt chạy cả ngày, kể cả ở những ngôi làng hẻo lánh.",
+     "words": [
+      {
+       "id": "trains:operate",
+       "at": 6,
+       "len": 7,
+       "vi": "hoạt động"
+      },
+      {
+       "id": "trains:remote",
+       "at": 31,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-transport:788ad9fa",
+     "en": "The directory lists every station and the duration of each trip.",
+     "vi": "Cuốn danh bạ liệt kê mọi nhà ga và thời gian của từng chuyến.",
+     "words": [
+      {
+       "id": "trains:directory",
+       "at": 4,
+       "len": 9
+      },
+      {
+       "id": "trains:duration",
+       "at": 42,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-transport:ab3d3690",
+     "en": "This comprehensive pass covers all city lines.",
+     "vi": "Loại vé trọn gói này dùng được cho mọi tuyến trong thành phố.",
+     "words": [
+      {
+       "id": "trains:comprehensive",
+       "at": 5,
+       "len": 13,
+       "vi": "trọn gói, toàn diện"
+      },
+      {
+       "id": "warranties:cover",
+       "at": 24,
+       "len": 6,
+       "vi": "bao gồm"
+      }
+     ]
+    },
+    {
+     "id": "set-transport:a44048d4",
+     "en": "A new restriction keeps bicycles away from the station entrance.",
+     "vi": "Một quy định hạn chế mới không cho xe đạp đến gần lối vào nhà ga.",
+     "words": [
+      {
+       "id": "exam-n:restriction",
+       "at": 6,
+       "len": 11
+      },
+      {
+       "id": "exam-n:entrance",
+       "at": 55,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-transport:696eeed4",
+     "en": "Someone will pick up the visitors when they arrive.",
+     "vi": "Sẽ có người đón khách khi họ đến.",
+     "words": [
+      {
+       "id": "ordering-lunch:pick up",
+       "at": 13,
+       "len": 7
+      },
+      {
+       "id": "selecting-a-restaurant:arrive",
+       "at": 44,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-transport:d17d2041",
+     "en": "The city regulates the number of trucks near the building site.",
+     "vi": "Thành phố kiểm soát số lượng xe tải gần công trường.",
+     "words": [
+      {
+       "id": "events:regulate",
+       "at": 9,
+       "len": 9,
+       "vi": "kiểm soát, quy định"
+      },
+      {
+       "id": "events:site",
+       "at": 58,
+       "len": 4,
+       "vi": "công trường"
+      }
+     ]
+    },
+    {
+     "id": "set-transport:383eaab8",
+     "en": "Public transportation offers an alternative route during the temporary closure, with minor delays.",
+     "vi": "Giao thông công cộng có tuyến thay thế trong thời gian đóng tạm thời, chỉ chậm đôi chút.",
+     "words": [
+      {
+       "id": "extra:transportation",
+       "at": 7,
+       "len": 14
+      },
+      {
+       "id": "health:alternative",
+       "at": 32,
+       "len": 11,
+       "vi": "thay thế"
+      },
+      {
+       "id": "extra:temporary",
+       "at": 61,
+       "len": 9
+      },
+      {
+       "id": "exam-adj:minor",
+       "at": 85,
+       "len": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-trips",
+   "en": "Trips and car rental",
+   "vi": "Du lịch và thuê xe",
+   "emoji": "🚗",
+   "sentences": [
+    {
+     "id": "set-trips:27e5cd0d",
+     "en": "We intend to rent a car from the same location.",
+     "vi": "Chúng tôi định thuê xe ở cùng địa điểm đó.",
+     "words": [
+      {
+       "id": "car-rentals:intend",
+       "at": 3,
+       "len": 6
+      },
+      {
+       "id": "conference:location",
+       "at": 38,
+       "len": 8,
+       "vi": "địa điểm"
+      }
+     ]
+    },
+    {
+     "id": "set-trips:f14b2f1e",
+     "en": "Insurance is optional, but the agent will urge you to buy it.",
+     "vi": "Bảo hiểm là tùy chọn, nhưng nhân viên sẽ thúc giục bạn mua.",
+     "words": [
+      {
+       "id": "car-rentals:optional",
+       "at": 13,
+       "len": 8
+      },
+      {
+       "id": "music:urge",
+       "at": 42,
+       "len": 4
+      }
+     ]
+    },
+    {
+     "id": "set-trips:e7b3b170",
+     "en": "The price may tempt you, but the lowest tier has no insurance.",
+     "vi": "Giá có thể hấp dẫn bạn, nhưng hạng thấp nhất không có bảo hiểm.",
+     "words": [
+      {
+       "id": "car-rentals:tempt",
+       "at": 14,
+       "len": 5
+      },
+      {
+       "id": "car-rentals:tier",
+       "at": 40,
+       "len": 4
+      }
+     ]
+    },
+    {
+     "id": "set-trips:7dfef42d",
+     "en": "I was disappointed that our trip coincided with a week of rain.",
+     "vi": "Tôi thất vọng vì chuyến đi của chúng tôi trùng với một tuần mưa.",
+     "words": [
+      {
+       "id": "car-rentals:disappoint",
+       "at": 6,
+       "len": 12
+      },
+      {
+       "id": "car-rentals:coincide",
+       "at": 33,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-trips:f64ab6c6",
+     "en": "Please contact us if you need to reschedule.",
+     "vi": "Vui lòng liên hệ với chúng tôi nếu bạn cần dời lịch.",
+     "words": [
+      {
+       "id": "car-rentals:contact",
+       "at": 7,
+       "len": 7
+      },
+      {
+       "id": "exam-v:reschedule",
+       "at": 33,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-trips:f81441fd",
+     "en": "The boat excursion was a real thrill for the children.",
+     "vi": "Chuyến tham quan bằng thuyền thật sự làm bọn trẻ phấn khích.",
+     "words": [
+      {
+       "id": "airlines:excursion",
+       "at": 9,
+       "len": 9
+      },
+      {
+       "id": "car-rentals:thrill",
+       "at": 30,
+       "len": 6,
+       "vi": "niềm phấn khích"
+      }
+     ]
+    },
+    {
+     "id": "set-trips:2d5c8982",
+     "en": "A local guide showed us a path that was not familiar to tourists.",
+     "vi": "Một hướng dẫn viên địa phương chỉ cho chúng tôi con đường không quen thuộc với du khách.",
+     "words": [
+      {
+       "id": "selecting-a-restaurant:guide",
+       "at": 8,
+       "len": 5
+      },
+      {
+       "id": "selecting-a-restaurant:familiar",
+       "at": 44,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-trips:d496de77",
+     "en": "It was unseasonably cold, and we were relieved to find a café.",
+     "vi": "Trời lạnh bất thường và chúng tôi nhẹ nhõm khi tìm được một quán cà phê.",
+     "words": [
+      {
+       "id": "exam-adv:unseasonably",
+       "at": 7,
+       "len": 12
+      },
+      {
+       "id": "exam-adj:relieved",
+       "at": 38,
+       "len": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-hotel",
+   "en": "Staying at a hotel",
+   "vi": "Ở khách sạn",
+   "emoji": "🛎️",
+   "sentences": [
+    {
+     "id": "set-hotel:811b190f",
+     "en": "The housekeeper cleans every room before check-in.",
+     "vi": "Nhân viên buồng phòng dọn mọi phòng trước giờ nhận phòng.",
+     "words": [
+      {
+       "id": "hotels:housekeeper",
+       "at": 4,
+       "len": 11,
+       "vi": "nhân viên buồng phòng"
+      },
+      {
+       "id": "hotels:check-in",
+       "at": 41,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-hotel:8f344d54",
+     "en": "The hotel offers an array of leisure activities.",
+     "vi": "Khách sạn có nhiều hoạt động giải trí.",
+     "words": [
+      {
+       "id": "exam-n:array",
+       "at": 20,
+       "len": 5
+      },
+      {
+       "id": "museums:leisure",
+       "at": 29,
+       "len": 7,
+       "vi": "giải trí, thư nhàn"
+      }
+     ]
+    },
+    {
+     "id": "set-hotel:c3f1ba9f",
+     "en": "Many guests come here for relaxation and entertainment.",
+     "vi": "Nhiều khách đến đây để thư giãn và giải trí.",
+     "words": [
+      {
+       "id": "music:relaxation",
+       "at": 26,
+       "len": 10
+      },
+      {
+       "id": "movies:entertainment",
+       "at": 41,
+       "len": 13
+      }
+     ]
+    },
+    {
+     "id": "set-hotel:2e34d41e",
+     "en": "A sea view is not necessarily available in every room.",
+     "vi": "Không nhất thiết phòng nào cũng có hướng nhìn ra biển.",
+     "words": [
+      {
+       "id": "exam-adv:necessarily",
+       "at": 18,
+       "len": 11
+      },
+      {
+       "id": "music:available",
+       "at": 30,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-hotel:36b720e3",
+     "en": "Our policy precludes changes to a paid reservation.",
+     "vi": "Chính sách của chúng tôi không cho phép thay đổi đặt phòng đã thanh toán.",
+     "words": [
+      {
+       "id": "health:policy",
+       "at": 4,
+       "len": 6
+      },
+      {
+       "id": "hotels:preclude",
+       "at": 11,
+       "len": 9,
+       "vi": "không cho phép"
+      },
+      {
+       "id": "hotels:reservation",
+       "at": 39,
+       "len": 11,
+       "vi": "việc đặt phòng"
+      }
+     ]
+    },
+    {
+     "id": "set-hotel:ade31803",
+     "en": "The dining room is elaborately decorated, so please dress suitably.",
+     "vi": "Phòng ăn được trang trí công phu, vì vậy xin hãy ăn mặc phù hợp.",
+     "words": [
+      {
+       "id": "exam-adv:elaborately",
+       "at": 19,
+       "len": 11
+      },
+      {
+       "id": "exam-adv:suitably",
+       "at": 58,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-hotel:b0246ca1",
+     "en": "Two rooms can be combined at a price equivalent to one suite.",
+     "vi": "Có thể ghép hai phòng với mức giá tương đương một phòng hạng sang.",
+     "words": [
+      {
+       "id": "movies:combine",
+       "at": 17,
+       "len": 8
+      },
+      {
+       "id": "airlines:equivalent",
+       "at": 37,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-hotel:cc8acc67",
+     "en": "Individual travelers can select a smaller room at a lower rate.",
+     "vi": "Khách đi một mình có thể chọn phòng nhỏ hơn với giá thấp hơn.",
+     "words": [
+      {
+       "id": "ordering-lunch:individual",
+       "at": 0,
+       "len": 10
+      },
+      {
+       "id": "conference:select",
+       "at": 25,
+       "len": 6
+      },
+      {
+       "id": "hotels:rate",
+       "at": 58,
+       "len": 4
+      }
+     ]
+    },
+    {
+     "id": "set-hotel:005fadc6",
+     "en": "Guests at the deluxe rate receive a complimentary breakfast.",
+     "vi": "Khách ở mức giá hạng sang được ăn sáng miễn phí.",
+     "words": [
+      {
+       "id": "trains:deluxe",
+       "at": 14,
+       "len": 6
+      },
+      {
+       "id": "hotels:rate",
+       "at": 21,
+       "len": 4
+      },
+      {
+       "id": "extra:complimentary",
+       "at": 36,
+       "len": 13
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-restaurant",
+   "en": "Eating out",
+   "vi": "Ăn ở nhà hàng",
+   "emoji": "🍽️",
+   "sentences": [
+    {
+     "id": "set-restaurant:58c1d740",
+     "en": "The flavor of the soup depends on fresh ingredients.",
+     "vi": "Hương vị của món súp phụ thuộc vào nguyên liệu tươi.",
+     "words": [
+      {
+       "id": "eating-out:flavor",
+       "at": 4,
+       "len": 6
+      },
+      {
+       "id": "eating-out:ingredient",
+       "at": 40,
+       "len": 11
+      }
+     ]
+    },
+    {
+     "id": "set-restaurant:20346788",
+     "en": "Regular patrons prefer the tables outside.",
+     "vi": "Khách quen thích các bàn ngoài trời hơn.",
+     "words": [
+      {
+       "id": "eating-out:patron",
+       "at": 8,
+       "len": 7
+      },
+      {
+       "id": "music:prefer",
+       "at": 16,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-restaurant:2032683c",
+     "en": "The chef daringly mixed sweet and salty elements.",
+     "vi": "Đầu bếp táo bạo pha trộn các yếu tố ngọt và mặn.",
+     "words": [
+      {
+       "id": "selecting-a-restaurant:daringly",
+       "at": 9,
+       "len": 8
+      },
+      {
+       "id": "selecting-a-restaurant:mix",
+       "at": 18,
+       "len": 5,
+       "vi": "pha trộn"
+      },
+      {
+       "id": "theater:element",
+       "at": 40,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-restaurant:7ac9133d",
+     "en": "I rely on reviews, although they are subjective.",
+     "vi": "Tôi dựa vào các bài đánh giá, mặc dù chúng mang tính chủ quan.",
+     "words": [
+      {
+       "id": "selecting-a-restaurant:rely",
+       "at": 2,
+       "len": 4
+      },
+      {
+       "id": "theater:review",
+       "at": 10,
+       "len": 7
+      },
+      {
+       "id": "selecting-a-restaurant:subjective",
+       "at": 37,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-restaurant:3ab11545",
+     "en": "The waiter forgot our drinks, so I had to remind him.",
+     "vi": "Người phục vụ quên đồ uống của chúng tôi nên tôi phải nhắc anh ấy.",
+     "words": [
+      {
+       "id": "eating-out:forget",
+       "at": 11,
+       "len": 6
+      },
+      {
+       "id": "eating-out:remind",
+       "at": 42,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-restaurant:e45df609",
+     "en": "The dessert menu will excite children and suit every taste.",
+     "vi": "Thực đơn tráng miệng sẽ làm trẻ em thích thú và hợp mọi khẩu vị.",
+     "words": [
+      {
+       "id": "eating-out:excite",
+       "at": 22,
+       "len": 6,
+       "vi": "làm thích thú"
+      },
+      {
+       "id": "music:taste",
+       "at": 53,
+       "len": 5
+      }
+     ]
+    },
+    {
+     "id": "set-restaurant:da0b052a",
+     "en": "The manager randomly asks diners to complete a survey.",
+     "vi": "Quản lý ngẫu nhiên mời thực khách làm một bản khảo sát.",
+     "words": [
+      {
+       "id": "eating-out:randomly",
+       "at": 12,
+       "len": 8
+      },
+      {
+       "id": "eating-out:complete",
+       "at": 36,
+       "len": 8
+      },
+      {
+       "id": "extra:survey",
+       "at": 47,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-restaurant:bf907d3b",
+     "en": "We cannot predict how many guests will come without a reservation.",
+     "vi": "Chúng tôi không thể dự đoán bao nhiêu khách sẽ đến mà không đặt chỗ.",
+     "words": [
+      {
+       "id": "eating-out:predict",
+       "at": 10,
+       "len": 7
+      },
+      {
+       "id": "hotels:reservation",
+       "at": 54,
+       "len": 11,
+       "vi": "việc đặt chỗ"
+      }
+     ]
+    },
+    {
+     "id": "set-restaurant:ae962791",
+     "en": "There is a secure place for coats near the entrance.",
+     "vi": "Có một chỗ an toàn để áo khoác gần lối vào.",
+     "words": [
+      {
+       "id": "selecting-a-restaurant:secure",
+       "at": 11,
+       "len": 6
+      },
+      {
+       "id": "exam-n:entrance",
+       "at": 43,
+       "len": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-lunch",
+   "en": "Ordering lunch",
+   "vi": "Đặt bữa trưa cho cả nhóm",
+   "emoji": "🥪",
+   "sentences": [
+    {
+     "id": "set-lunch:e0db8854",
+     "en": "It fell to me to make the lunch list.",
+     "vi": "Việc lập danh sách bữa trưa thuộc về tôi.",
+     "words": [
+      {
+       "id": "ordering-lunch:fall to",
+       "at": 3,
+       "len": 7
+      },
+      {
+       "id": "ordering-lunch:list",
+       "at": 32,
+       "len": 4
+      }
+     ]
+    },
+    {
+     "id": "set-lunch:8486acad",
+     "en": "We narrowed the choice to two cafés and settled on the closer one.",
+     "vi": "Chúng tôi thu hẹp lựa chọn còn hai quán và quyết định chọn quán gần hơn.",
+     "words": [
+      {
+       "id": "ordering-lunch:narrow",
+       "at": 3,
+       "len": 8
+      },
+      {
+       "id": "ordering-lunch:settle",
+       "at": 40,
+       "len": 7,
+       "vi": "quyết định chọn (+ on)"
+      }
+     ]
+    },
+    {
+     "id": "set-lunch:6c8573f6",
+     "en": "Free lunches are commonly offered, but they can be a burden on the budget.",
+     "vi": "Bữa trưa miễn phí thường được cung cấp, nhưng có thể là gánh nặng cho ngân sách.",
+     "words": [
+      {
+       "id": "ordering-lunch:commonly",
+       "at": 17,
+       "len": 8
+      },
+      {
+       "id": "ordering-lunch:burden",
+       "at": 53,
+       "len": 6
+      },
+      {
+       "id": "accounting:budget",
+       "at": 67,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-lunch:1841f8f5",
+     "en": "The menu has large portions and an alternative dish without meat.",
+     "vi": "Thực đơn có các suất ăn lớn và một món thay thế không có thịt.",
+     "words": [
+      {
+       "id": "health:portion",
+       "at": 19,
+       "len": 8,
+       "vi": "suất ăn"
+      },
+      {
+       "id": "health:alternative",
+       "at": 35,
+       "len": 11,
+       "vi": "thay thế"
+      }
+     ]
+    },
+    {
+     "id": "set-lunch:60f92f82",
+     "en": "Ideally, lunch should arrive shortly before noon.",
+     "vi": "Tốt nhất là bữa trưa đến ngay trước buổi trưa.",
+     "words": [
+      {
+       "id": "events:ideally",
+       "at": 0,
+       "len": 7
+      },
+      {
+       "id": "exam-adv:shortly",
+       "at": 29,
+       "len": 7,
+       "vi": "không lâu, ngay"
+      }
+     ]
+    },
+    {
+     "id": "set-lunch:64e402a3",
+     "en": "We usually let the visitors choose first.",
+     "vi": "Chúng tôi thường để khách chọn trước.",
+     "words": [
+      {
+       "id": "hospitals:usually",
+       "at": 3,
+       "len": 7
+      },
+      {
+       "id": "media:choose",
+       "at": 28,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-lunch:95a0913e",
+     "en": "This lunch box is made of strong paper for everyday use.",
+     "vi": "Hộp cơm này làm bằng giấy bền để dùng hằng ngày.",
+     "words": [
+      {
+       "id": "office-procedures:be made of",
+       "at": 15,
+       "len": 10
+      },
+      {
+       "id": "ordering-supplies:everyday",
+       "at": 43,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-lunch:e5b4b0cb",
+     "en": "She takes orders on a daily basis and has multiple lists.",
+     "vi": "Cô ấy nhận đặt món hằng ngày và có nhiều danh sách.",
+     "words": [
+      {
+       "id": "eating-out:basis",
+       "at": 28,
+       "len": 5,
+       "vi": "cơ sở; on a daily basis: hằng ngày"
+      },
+      {
+       "id": "ordering-lunch:multiple",
+       "at": 42,
+       "len": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-cooking",
+   "en": "Working in a kitchen",
+   "vi": "Nghề bếp",
+   "emoji": "👨‍🍳",
+   "sentences": [
+    {
+     "id": "set-cooking:6a1ac104",
+     "en": "She learned culinary methods in France.",
+     "vi": "Cô ấy học các phương pháp nấu ăn ở Pháp.",
+     "words": [
+      {
+       "id": "cooking-as-a-career:culinary",
+       "at": 12,
+       "len": 8
+      },
+      {
+       "id": "cooking-as-a-career:method",
+       "at": 21,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-cooking:15c2b6b4",
+     "en": "The theme of the book is how to incorporate herbs into simple meals.",
+     "vi": "Chủ đề của cuốn sách là cách đưa rau thơm vào các bữa ăn đơn giản.",
+     "words": [
+      {
+       "id": "cooking-as-a-career:theme",
+       "at": 4,
+       "len": 5
+      },
+      {
+       "id": "cooking-as-a-career:incorporate",
+       "at": 32,
+       "len": 11,
+       "vi": "đưa vào, kết hợp"
+      }
+     ]
+    },
+    {
+     "id": "set-cooking:9e72083b",
+     "en": "The food festival draws an influx of tourists.",
+     "vi": "Lễ hội ẩm thực thu hút một lượng lớn du khách đổ về.",
+     "words": [
+      {
+       "id": "cooking-as-a-career:draw",
+       "at": 18,
+       "len": 5
+      },
+      {
+       "id": "cooking-as-a-career:influx",
+       "at": 27,
+       "len": 6,
+       "vi": "dòng người đổ về"
+      }
+     ]
+    },
+    {
+     "id": "set-cooking:9998e712",
+     "en": "The bakery opened an outlet to meet the growing demand.",
+     "vi": "Tiệm bánh mở một cửa hàng để đáp ứng nhu cầu ngày càng tăng.",
+     "words": [
+      {
+       "id": "cooking-as-a-career:outlet",
+       "at": 21,
+       "len": 6,
+       "vi": "cửa hàng bán lẻ"
+      },
+      {
+       "id": "cooking-as-a-career:demand",
+       "at": 48,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-cooking:ffaa6f76",
+     "en": "A devoted chef actively looks for new ideas.",
+     "vi": "Một đầu bếp tận tâm chủ động tìm ý tưởng mới.",
+     "words": [
+      {
+       "id": "exam-adj:devoted",
+       "at": 2,
+       "len": 7
+      },
+      {
+       "id": "exam-adv:actively",
+       "at": 15,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-cooking:1024573d",
+     "en": "He cuts fish expertly after years of experience.",
+     "vi": "Anh ấy cắt cá điêu luyện sau nhiều năm kinh nghiệm.",
+     "words": [
+      {
+       "id": "exam-adv:expertly",
+       "at": 13,
+       "len": 8
+      },
+      {
+       "id": "theater:experience",
+       "at": 37,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-cooking:4604f04b",
+     "en": "The restaurant supports sustainable farming and diverse local foods.",
+     "vi": "Nhà hàng ủng hộ nông nghiệp bền vững và thực phẩm địa phương đa dạng.",
+     "words": [
+      {
+       "id": "exam-adj:sustainable",
+       "at": 24,
+       "len": 11
+      },
+      {
+       "id": "exam-adj:diverse",
+       "at": 48,
+       "len": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-doctor",
+   "en": "Doctors and hospitals",
+   "vi": "Khám bệnh và bệnh viện",
+   "emoji": "🏥",
+   "sentences": [
+    {
+     "id": "set-doctor:ec2ddf46",
+     "en": "The hospital admitted ten patients last night.",
+     "vi": "Bệnh viện đã nhận mười bệnh nhân nhập viện tối qua.",
+     "words": [
+      {
+       "id": "hospitals:hospital",
+       "at": 4,
+       "len": 8
+      },
+      {
+       "id": "hospitals:admit",
+       "at": 13,
+       "len": 8,
+       "vi": "nhận vào (nhập viện)"
+      }
+     ]
+    },
+    {
+     "id": "set-doctor:d5f01b9a",
+     "en": "The doctor will assess your health and diagnose the problem.",
+     "vi": "Bác sĩ sẽ đánh giá sức khỏe của bạn và chẩn đoán vấn đề.",
+     "words": [
+      {
+       "id": "doctor-s-office:assess",
+       "at": 16,
+       "len": 6
+      },
+      {
+       "id": "health:health",
+       "at": 28,
+       "len": 6
+      },
+      {
+       "id": "doctor-s-office:diagnose",
+       "at": 39,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-doctor:df3b75dd",
+     "en": "Please make an appointment for a diagnostic test.",
+     "vi": "Vui lòng đặt lịch hẹn để làm xét nghiệm chẩn đoán.",
+     "words": [
+      {
+       "id": "doctor-s-office:appointment",
+       "at": 15,
+       "len": 11
+      },
+      {
+       "id": "exam-adj:diagnostic",
+       "at": 33,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-doctor:3375bf22",
+     "en": "Only authorized staff are permitted to enter.",
+     "vi": "Chỉ nhân viên được ủy quyền mới được phép vào.",
+     "words": [
+      {
+       "id": "hospitals:authorize",
+       "at": 5,
+       "len": 10
+      },
+      {
+       "id": "hospitals:permit",
+       "at": 26,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-doctor:f882f14b",
+     "en": "My doctor referred me to an expert in heart disease.",
+     "vi": "Bác sĩ của tôi giới thiệu tôi đến một chuyên gia về bệnh tim.",
+     "words": [
+      {
+       "id": "doctor-s-office:refer",
+       "at": 10,
+       "len": 8,
+       "vi": "giới thiệu, chuyển đến"
+      },
+      {
+       "id": "apply-and-interviewing:expert",
+       "at": 28,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-doctor:a1f718b8",
+     "en": "A nurse will escort you to the designated room.",
+     "vi": "Một y tá sẽ đưa bạn đến phòng được chỉ định.",
+     "words": [
+      {
+       "id": "hospitals:escort",
+       "at": 13,
+       "len": 6,
+       "vi": "đưa đi, hộ tống"
+      },
+      {
+       "id": "hospitals:designate",
+       "at": 31,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-doctor:3526cf45",
+     "en": "This instrument is used in a common heart procedure.",
+     "vi": "Dụng cụ này được dùng trong một thủ thuật tim phổ biến.",
+     "words": [
+      {
+       "id": "doctor-s-office:instrument",
+       "at": 5,
+       "len": 10
+      },
+      {
+       "id": "hospitals:procedure",
+       "at": 42,
+       "len": 9,
+       "vi": "thủ thuật"
+      }
+     ]
+    },
+    {
+     "id": "set-doctor:78d26e91",
+     "en": "Bring your medical records and any pertinent test results.",
+     "vi": "Hãy mang theo hồ sơ y tế và mọi kết quả xét nghiệm liên quan.",
+     "words": [
+      {
+       "id": "doctor-s-office:record",
+       "at": 19,
+       "len": 7
+      },
+      {
+       "id": "hospitals:pertinent",
+       "at": 35,
+       "len": 9
+      },
+      {
+       "id": "hospitals:result",
+       "at": 50,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-doctor:defe0590",
+     "en": "Her recommendation was an effective way to manage pain.",
+     "vi": "Lời khuyên của cô ấy là một cách hiệu quả để kiểm soát cơn đau.",
+     "words": [
+      {
+       "id": "doctor-s-office:recommendation",
+       "at": 4,
+       "len": 14
+      },
+      {
+       "id": "doctor-s-office:effective",
+       "at": 26,
+       "len": 9
+      },
+      {
+       "id": "doctor-s-office:manage",
+       "at": 43,
+       "len": 6,
+       "vi": "kiểm soát"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-medicine",
+   "en": "Medicine and healthy habits",
+   "vi": "Thuốc và giữ gìn sức khỏe",
+   "emoji": "💊",
+   "sentences": [
+    {
+     "id": "set-medicine:af9eba2b",
+     "en": "Consult a doctor about any interaction between these drugs.",
+     "vi": "Hãy hỏi ý kiến bác sĩ về tương tác giữa các loại thuốc này.",
+     "words": [
+      {
+       "id": "pharmacy:consult",
+       "at": 0,
+       "len": 7
+      },
+      {
+       "id": "pharmacy:interaction",
+       "at": 27,
+       "len": 11
+      }
+     ]
+    },
+    {
+     "id": "set-medicine:9c9ee012",
+     "en": "The drug controls pain but may irritate the stomach.",
+     "vi": "Thuốc kiểm soát cơn đau nhưng có thể gây kích ứng dạ dày.",
+     "words": [
+      {
+       "id": "pharmacy:control",
+       "at": 9,
+       "len": 8
+      },
+      {
+       "id": "dentist-s-office:irritate",
+       "at": 31,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-medicine:44aee21e",
+     "en": "Brush regularly and do not neglect your teeth.",
+     "vi": "Hãy đánh răng thường xuyên và đừng bỏ bê răng của bạn.",
+     "words": [
+      {
+       "id": "dentist-s-office:regularly",
+       "at": 6,
+       "len": 9
+      },
+      {
+       "id": "exam-v:neglect",
+       "at": 27,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-medicine:377d020f",
+     "en": "A bright lamp illuminates the mouth and makes any problem evident.",
+     "vi": "Đèn sáng chiếu rõ khoang miệng và làm lộ rõ mọi vấn đề.",
+     "words": [
+      {
+       "id": "dentist-s-office:illuminate",
+       "at": 14,
+       "len": 11
+      },
+      {
+       "id": "dentist-s-office:evident",
+       "at": 58,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-medicine:9108c85d",
+     "en": "Are you aware of the daily limit for this medicine?",
+     "vi": "Bạn có biết giới hạn hằng ngày của thuốc này không?",
+     "words": [
+      {
+       "id": "dentist-s-office:aware",
+       "at": 8,
+       "len": 5
+      },
+      {
+       "id": "pharmacy:limit",
+       "at": 27,
+       "len": 5
+      }
+     ]
+    },
+    {
+     "id": "set-medicine:432a39aa",
+     "en": "A cold can weaken your sense of taste.",
+     "vi": "Cảm lạnh có thể làm giảm vị giác của bạn.",
+     "words": [
+      {
+       "id": "pharmacy:sense",
+       "at": 23,
+       "len": 5
+      },
+      {
+       "id": "music:taste",
+       "at": 32,
+       "len": 5
+      }
+     ]
+    },
+    {
+     "id": "set-medicine:a445b59f",
+     "en": "Patients reported a noticeable change in every aspect of their health.",
+     "vi": "Bệnh nhân cho biết có thay đổi rõ rệt ở mọi khía cạnh sức khỏe của họ.",
+     "words": [
+      {
+       "id": "exam-adj:noticeable",
+       "at": 20,
+       "len": 10
+      },
+      {
+       "id": "health:aspect",
+       "at": 47,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-medicine:f860950b",
+     "en": "Many volunteers donate blood twice a year.",
+     "vi": "Nhiều tình nguyện viên hiến máu hai lần một năm.",
+     "words": [
+      {
+       "id": "pharmacy:volunteer",
+       "at": 5,
+       "len": 10
+      },
+      {
+       "id": "exam-v:donate",
+       "at": 16,
+       "len": 6,
+       "vi": "hiến tặng"
+      }
+     ]
+    },
+    {
+     "id": "set-medicine:6403d580",
+     "en": "Safety is our main concern, regardless of the cost.",
+     "vi": "An toàn là mối quan tâm chính của chúng tôi, bất kể chi phí.",
+     "words": [
+      {
+       "id": "health:concern",
+       "at": 19,
+       "len": 7
+      },
+      {
+       "id": "health:regardless",
+       "at": 28,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-medicine:6b106bd2",
+     "en": "Patients must follow a strict diet and see the doctor annually.",
+     "vi": "Bệnh nhân phải theo chế độ ăn nghiêm ngặt và gặp bác sĩ hằng năm.",
+     "words": [
+      {
+       "id": "exam-adj:strict",
+       "at": 23,
+       "len": 6
+      },
+      {
+       "id": "doctor-s-office:annually",
+       "at": 54,
+       "len": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-museum",
+   "en": "Museums and art",
+   "vi": "Bảo tàng và nghệ thuật",
+   "emoji": "🖼️",
+   "sentences": [
+    {
+     "id": "set-museum:17ccd50c",
+     "en": "The museum acquired a rare collection of maps.",
+     "vi": "Bảo tàng đã có được một bộ sưu tập bản đồ hiếm.",
+     "words": [
+      {
+       "id": "museums:museum",
+       "at": 4,
+       "len": 6
+      },
+      {
+       "id": "museums:acquire",
+       "at": 11,
+       "len": 8
+      },
+      {
+       "id": "museums:collection",
+       "at": 27,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-museum:ce9cb07c",
+     "en": "Visitors admire a wide spectrum of modern art.",
+     "vi": "Khách tham quan ngưỡng mộ nhiều loại hình nghệ thuật hiện đại.",
+     "words": [
+      {
+       "id": "museums:admire",
+       "at": 9,
+       "len": 6
+      },
+      {
+       "id": "museums:spectrum",
+       "at": 23,
+       "len": 8,
+       "vi": "phạm vi đa dạng"
+      }
+     ]
+    },
+    {
+     "id": "set-museum:817cfaea",
+     "en": "The critic wrote favorably about the show.",
+     "vi": "Nhà phê bình đã viết bài khen ngợi buổi triển lãm.",
+     "words": [
+      {
+       "id": "exam-n:critic",
+       "at": 4,
+       "len": 6
+      },
+      {
+       "id": "exam-adv:favorably",
+       "at": 17,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-museum:58ab9026",
+     "en": "The gallery specializes in fashion from the 1920s.",
+     "vi": "Phòng trưng bày này chuyên về thời trang những năm 1920.",
+     "words": [
+      {
+       "id": "museums:specialize",
+       "at": 12,
+       "len": 11
+      },
+      {
+       "id": "museums:fashion",
+       "at": 27,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-museum:7cbe2b07",
+     "en": "The artist listened to the criticism and responded politely.",
+     "vi": "Nghệ sĩ lắng nghe lời phê bình và trả lời lịch sự.",
+     "words": [
+      {
+       "id": "museums:criticism",
+       "at": 27,
+       "len": 9
+      },
+      {
+       "id": "museums:respond",
+       "at": 41,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-museum:1ee0ed17",
+     "en": "We only caught a glimpse of the painting because the room was overcrowded.",
+     "vi": "Chúng tôi chỉ kịp nhìn thoáng qua bức tranh vì phòng quá đông.",
+     "words": [
+      {
+       "id": "office-procedures:glimpse",
+       "at": 17,
+       "len": 7
+      },
+      {
+       "id": "conference:overcrowded",
+       "at": 62,
+       "len": 11
+      }
+     ]
+    },
+    {
+     "id": "set-museum:9a0634c7",
+     "en": "The painting is a representation of the old harbor.",
+     "vi": "Bức tranh thể hiện bến cảng cũ.",
+     "words": [
+      {
+       "id": "movies:representation",
+       "at": 18,
+       "len": 14,
+       "vi": "sự thể hiện"
+      },
+      {
+       "id": "exam-n:harbor",
+       "at": 44,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-museum:ac893b81",
+     "en": "A local association generously paid for the new building.",
+     "vi": "Một hiệp hội địa phương đã hào phóng chi tiền cho tòa nhà mới.",
+     "words": [
+      {
+       "id": "conference:association",
+       "at": 8,
+       "len": 11
+      },
+      {
+       "id": "exam-adv:generously",
+       "at": 20,
+       "len": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-theater",
+   "en": "Movies and theater",
+   "vi": "Phim ảnh và sân khấu",
+   "emoji": "🎬",
+   "sentences": [
+    {
+     "id": "set-theater:19601c6c",
+     "en": "The movie will be released in July.",
+     "vi": "Bộ phim sẽ được phát hành vào tháng Bảy.",
+     "words": [
+      {
+       "id": "movies:movie",
+       "at": 4,
+       "len": 5
+      },
+      {
+       "id": "movies:release",
+       "at": 18,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-theater:54c8ce55",
+     "en": "Actors rehearse for weeks before they perform.",
+     "vi": "Diễn viên tập luyện nhiều tuần trước khi biểu diễn.",
+     "words": [
+      {
+       "id": "theater:rehearse",
+       "at": 7,
+       "len": 8
+      },
+      {
+       "id": "theater:perform",
+       "at": 38,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-theater:59e72b49",
+     "en": "The show sold out after a series of good reviews.",
+     "vi": "Buổi diễn bán hết vé sau một loạt bài đánh giá tốt.",
+     "words": [
+      {
+       "id": "theater:sell out",
+       "at": 9,
+       "len": 8
+      },
+      {
+       "id": "theater:review",
+       "at": 41,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-theater:8816c85d",
+     "en": "Twenty actors stood on stage during the audition.",
+     "vi": "Hai mươi diễn viên đứng trên sân khấu trong buổi thử vai.",
+     "words": [
+      {
+       "id": "events:stage",
+       "at": 23,
+       "len": 5,
+       "vi": "sân khấu"
+      },
+      {
+       "id": "exam-n:audition",
+       "at": 40,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-theater:b23b2e5f",
+     "en": "The film won awards in a wide range of categories.",
+     "vi": "Bộ phim giành giải ở nhiều hạng mục.",
+     "words": [
+      {
+       "id": "movies:range",
+       "at": 30,
+       "len": 5
+      },
+      {
+       "id": "music:category",
+       "at": 39,
+       "len": 10,
+       "vi": "hạng mục"
+      }
+     ]
+    },
+    {
+     "id": "set-theater:fa927557",
+     "en": "The play ran for ten successive weeks, and attendance stayed high.",
+     "vi": "Vở kịch diễn mười tuần liên tiếp và lượng khán giả luôn cao.",
+     "words": [
+      {
+       "id": "movies:successive",
+       "at": 21,
+       "len": 10
+      },
+      {
+       "id": "exam-n:attendance",
+       "at": 43,
+       "len": 10,
+       "vi": "số người đến dự"
+      }
+     ]
+    },
+    {
+     "id": "set-theater:4f92d827",
+     "en": "The crowd dispersed when the show concluded.",
+     "vi": "Đám đông giải tán khi buổi diễn kết thúc.",
+     "words": [
+      {
+       "id": "movies:disperse",
+       "at": 10,
+       "len": 9
+      },
+      {
+       "id": "board-meeting-committees:conclude",
+       "at": 34,
+       "len": 9,
+       "vi": "kết thúc"
+      }
+     ]
+    },
+    {
+     "id": "set-theater:f2fb1245",
+     "en": "The big fight occurs near the end and is full of action.",
+     "vi": "Trận đánh lớn xảy ra gần cuối phim và đầy hành động.",
+     "words": [
+      {
+       "id": "theater:occur",
+       "at": 14,
+       "len": 6
+      },
+      {
+       "id": "theater:action",
+       "at": 49,
+       "len": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-music",
+   "en": "Music",
+   "vi": "Âm nhạc",
+   "emoji": "🎵",
+   "sentences": [
+    {
+     "id": "set-music:8c7b51c6",
+     "en": "Children who study music broaden their interests.",
+     "vi": "Trẻ em học nhạc mở rộng sở thích của mình.",
+     "words": [
+      {
+       "id": "music:music",
+       "at": 19,
+       "len": 5
+      },
+      {
+       "id": "music:broaden",
+       "at": 25,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-music:bc64635a",
+     "en": "The album mixes disparate styles, and that is the reason people like it.",
+     "vi": "Album pha trộn các phong cách hoàn toàn khác nhau, và đó là lý do mọi người thích nó.",
+     "words": [
+      {
+       "id": "music:disparate",
+       "at": 16,
+       "len": 9
+      },
+      {
+       "id": "music:reason",
+       "at": 50,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-music:1ccf3059",
+     "en": "She has a natural instinct for music.",
+     "vi": "Cô ấy có năng khiếu âm nhạc bẩm sinh.",
+     "words": [
+      {
+       "id": "music:instinct",
+       "at": 18,
+       "len": 8
+      },
+      {
+       "id": "music:music",
+       "at": 31,
+       "len": 5
+      }
+     ]
+    },
+    {
+     "id": "set-music:dfb179ba",
+     "en": "Most of the audience favored the first song.",
+     "vi": "Phần lớn khán giả thích bài hát đầu tiên.",
+     "words": [
+      {
+       "id": "theater:audience",
+       "at": 12,
+       "len": 8
+      },
+      {
+       "id": "music:favor",
+       "at": 21,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-music:0c5ed161",
+     "en": "The crowd sang enthusiastically and clapped continuously.",
+     "vi": "Đám đông hát nhiệt tình và vỗ tay liên tục.",
+     "words": [
+      {
+       "id": "exam-adv:enthusiastically",
+       "at": 15,
+       "len": 16
+      },
+      {
+       "id": "exam-adv:continuously",
+       "at": 44,
+       "len": 12
+      }
+     ]
+    },
+    {
+     "id": "set-music:6e13ea7f",
+     "en": "The songs are divided into four categories.",
+     "vi": "Các bài hát được chia thành bốn loại.",
+     "words": [
+      {
+       "id": "music:divide",
+       "at": 14,
+       "len": 7
+      },
+      {
+       "id": "music:category",
+       "at": 32,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-music:ba6cd701",
+     "en": "The band is ranked first and is widely known in Asia.",
+     "vi": "Ban nhạc được xếp hạng nhất và nổi tiếng rộng rãi ở châu Á.",
+     "words": [
+      {
+       "id": "exam-v:rank",
+       "at": 12,
+       "len": 6
+      },
+      {
+       "id": "exam-adv:widely",
+       "at": 32,
+       "len": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-media",
+   "en": "News and media",
+   "vi": "Báo chí và truyền thông",
+   "emoji": "📰",
+   "sentences": [
+    {
+     "id": "set-media:6ca1b13c",
+     "en": "The media reported the mayor's decision.",
+     "vi": "Truyền thông đã đưa tin về quyết định của thị trưởng.",
+     "words": [
+      {
+       "id": "media:media",
+       "at": 4,
+       "len": 5
+      },
+      {
+       "id": "media:decision",
+       "at": 31,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-media:63319b84",
+     "en": "Reporters investigated the case and wrote an in-depth article.",
+     "vi": "Phóng viên đã điều tra vụ việc và viết một bài chuyên sâu.",
+     "words": [
+      {
+       "id": "media:investigate",
+       "at": 10,
+       "len": 12
+      },
+      {
+       "id": "media:in-depth",
+       "at": 45,
+       "len": 8,
+       "vi": "chuyên sâu"
+      }
+     ]
+    },
+    {
+     "id": "set-media:98f4abd5",
+     "en": "Click the link to subscribe to our newsletter.",
+     "vi": "Nhấp vào đường dẫn để đăng ký nhận bản tin của chúng tôi.",
+     "words": [
+      {
+       "id": "media:link",
+       "at": 10,
+       "len": 4,
+       "vi": "đường dẫn"
+      },
+      {
+       "id": "media:subscribe",
+       "at": 18,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-media:05138978",
+     "en": "Social networks disseminate news and have a huge impact.",
+     "vi": "Mạng xã hội lan truyền tin tức và có tác động rất lớn.",
+     "words": [
+      {
+       "id": "media:disseminate",
+       "at": 16,
+       "len": 11
+      },
+      {
+       "id": "media:impact",
+       "at": 49,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-media:cfc538e1",
+     "en": "Her first assignment was a thorough report on schools.",
+     "vi": "Nhiệm vụ đầu tiên của cô ấy là một phóng sự kỹ lưỡng về trường học.",
+     "words": [
+      {
+       "id": "media:assignment",
+       "at": 10,
+       "len": 10,
+       "vi": "nhiệm vụ được giao"
+      },
+      {
+       "id": "media:thorough",
+       "at": 27,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-media:90ac32e9",
+     "en": "Women constitute the majority of our readers.",
+     "vi": "Phụ nữ chiếm phần lớn độc giả của chúng tôi.",
+     "words": [
+      {
+       "id": "media:constitute",
+       "at": 6,
+       "len": 10,
+       "vi": "chiếm, tạo thành"
+      },
+      {
+       "id": "selecting-a-restaurant:majority",
+       "at": 21,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-media:c3609d2b",
+     "en": "The news changes constantly, so reporters work persistently to check facts.",
+     "vi": "Tin tức thay đổi liên tục, nên phóng viên phải kiên trì kiểm chứng thông tin.",
+     "words": [
+      {
+       "id": "apply-and-interviewing:constantly",
+       "at": 17,
+       "len": 10
+      },
+      {
+       "id": "exam-adv:persistently",
+       "at": 47,
+       "len": 12
+      }
+     ]
+    },
+    {
+     "id": "set-media:43c6d541",
+     "en": "The newly elected mayor thanked the media.",
+     "vi": "Thị trưởng mới đắc cử cảm ơn giới truyền thông.",
+     "words": [
+      {
+       "id": "exam-v:elect",
+       "at": 10,
+       "len": 7
+      },
+      {
+       "id": "media:media",
+       "at": 36,
+       "len": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-communication",
+   "en": "Explaining and problem solving",
+   "vi": "Trao đổi và xử lý vấn đề",
+   "emoji": "🗣️",
+   "sentences": [
+    {
+     "id": "set-communication:30a2b658",
+     "en": "Get in touch with me if you want to discuss the matter.",
+     "vi": "Hãy liên lạc với tôi nếu bạn muốn bàn về vấn đề này.",
+     "words": [
+      {
+       "id": "conference:get in touch",
+       "at": 0,
+       "len": 12
+      },
+      {
+       "id": "board-meeting-committees:matter",
+       "at": 48,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-communication:f6c24dcf",
+     "en": "He explained the rule verbally and reinforced it by e-mail.",
+     "vi": "Anh ấy giải thích quy định bằng lời và nhấn mạnh lại qua e-mail.",
+     "words": [
+      {
+       "id": "office-procedures:verbally",
+       "at": 22,
+       "len": 8
+      },
+      {
+       "id": "office-procedures:reinforce",
+       "at": 35,
+       "len": 10,
+       "vi": "củng cố, nhấn mạnh lại"
+      }
+     ]
+    },
+    {
+     "id": "set-communication:5d7a16e5",
+     "en": "My only intention was to emphasize safety.",
+     "vi": "Ý định duy nhất của tôi là nhấn mạnh sự an toàn.",
+     "words": [
+      {
+       "id": "exam-n:intention",
+       "at": 8,
+       "len": 9
+      },
+      {
+       "id": "health:emphasize",
+       "at": 25,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-communication:61af48b5",
+     "en": "The mistake was apparent, and it exposed a larger problem.",
+     "vi": "Lỗi sai rất rõ ràng và nó làm lộ ra một vấn đề lớn hơn.",
+     "words": [
+      {
+       "id": "invoice:mistake",
+       "at": 4,
+       "len": 7
+      },
+      {
+       "id": "exam-adj:apparent",
+       "at": 16,
+       "len": 8
+      },
+      {
+       "id": "office-procedures:expose",
+       "at": 33,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-communication:5c6d8aba",
+     "en": "We cut costs and consequently incurred no new debt.",
+     "vi": "Chúng tôi cắt giảm chi phí và do đó không phải gánh thêm khoản nợ mới.",
+     "words": [
+      {
+       "id": "exam-adv:consequently",
+       "at": 17,
+       "len": 12
+      },
+      {
+       "id": "health:incur",
+       "at": 30,
+       "len": 8
+      },
+      {
+       "id": "accounting:debt",
+       "at": 46,
+       "len": 4
+      }
+     ]
+    },
+    {
+     "id": "set-communication:c829bc82",
+     "en": "We changed the rule specifically to protect our personnel.",
+     "vi": "Chúng tôi thay đổi quy định cụ thể là để bảo vệ nhân viên.",
+     "words": [
+      {
+       "id": "exam-adv:specifically",
+       "at": 20,
+       "len": 12
+      },
+      {
+       "id": "warranties:protect",
+       "at": 36,
+       "len": 7
+      },
+      {
+       "id": "health:personnel",
+       "at": 48,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-communication:12934fff",
+     "en": "Under close scrutiny, the report proved reliable.",
+     "vi": "Khi được xem xét kỹ lưỡng, báo cáo tỏ ra đáng tin cậy.",
+     "words": [
+      {
+       "id": "property-departments:scrutiny",
+       "at": 12,
+       "len": 8
+      },
+      {
+       "id": "exam-adj:reliable",
+       "at": 40,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-communication:964044ca",
+     "en": "This note is essentially for internal use.",
+     "vi": "Ghi chú này về cơ bản chỉ dùng nội bộ.",
+     "words": [
+      {
+       "id": "ordering-supplies:essentially",
+       "at": 13,
+       "len": 11
+      },
+      {
+       "id": "exam-adj:internal",
+       "at": 29,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-communication:478e5b78",
+     "en": "The storm effectively shut down the city.",
+     "vi": "Cơn bão gần như làm cả thành phố ngừng hoạt động.",
+     "words": [
+      {
+       "id": "exam-adv:effectively",
+       "at": 10,
+       "len": 11
+      },
+      {
+       "id": "computers-and-the-internet:shut down",
+       "at": 22,
+       "len": 9
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

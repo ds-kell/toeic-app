@@ -5,7 +5,7 @@ import { Choice, FeedbackBar, LearnShell, SessionDone } from '@/components/learn
 import { LetterFill } from '@/components/LetterFill';
 import { Button, Card, IconButton, Pill, T } from '@/components/ui';
 import { WordPicture } from '@/components/WordPicture';
-import { haptic, speak } from '@/lib/feedback';
+import { haptic, speak, speakNext } from '@/lib/feedback';
 import { buildVocabQuiz, lettersCorrect, normalizeAnswer, requeue, VOCAB_MODES, type VocabMode, type VocabQuestion } from '@/lib/session';
 import { useStore, XP } from '@/lib/store';
 import { tipOf } from '@/data/vocab';
@@ -45,10 +45,7 @@ export default function VocabQuiz() {
 
   useEffect(() => {
     if (!q) return;
-    if (AUTO_SPEAK.includes(q.mode)) {
-      const t = setTimeout(() => speak(q.word.word), 300);
-      return () => clearTimeout(t);
-    }
+    if (AUTO_SPEAK.includes(q.mode)) return speakNext(q.word.word);
   }, [q]);
 
   if (initial.length < 4) {

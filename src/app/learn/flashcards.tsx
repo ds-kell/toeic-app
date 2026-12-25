@@ -7,7 +7,7 @@ import { Button, Pill, SpeakButton, T } from '@/components/ui';
 import { CopyType } from '@/components/CopyType';
 import { MemoryTip } from '@/components/MemoryTip';
 import { WordPicture } from '@/components/WordPicture';
-import { haptic, speak } from '@/lib/feedback';
+import { haptic, speakNext } from '@/lib/feedback';
 import { flashIds, lookupWord, type FlashSource } from '@/lib/session';
 import { type Grade, intervalLabel, newCard } from '@/lib/srs';
 import { useStore, XP } from '@/lib/store';
@@ -33,7 +33,7 @@ export default function Flashcards() {
   }, [flipped, flip]);
 
   useEffect(() => {
-    if (word) speak(word.word);
+    if (word) return speakNext(word.word);
   }, [word]);
 
   const front = useAnimatedStyle(() => ({
@@ -47,7 +47,7 @@ export default function Flashcards() {
 
   if (!ids.length) {
     return (
-      <SessionDone icon="check" color={c.good} title="Không có thẻ nào" lines={['Hôm nay không còn thẻ cần ôn hay từ mới.', 'Thử luyện trắc nghiệm hoặc ngữ pháp nhé!']} />
+      <SessionDone icon="check" color={c.good} title="Không có thẻ nào" lines={[params.src === 'new' ? 'Bạn đã học đủ số từ mới của hôm nay.' : 'Hiện không có thẻ nào đến hạn ôn.', 'Thử luyện trắc nghiệm hoặc ngữ pháp nhé!']} />
     );
   }
 

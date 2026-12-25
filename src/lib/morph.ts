@@ -147,6 +147,7 @@ const IRREGULAR_PLURAL: Record<string, string> = {
   medium: 'media / mediums',
   terms: '',
   media: '',
+  headquarters: '',
 };
 
 export function plural(noun: string): string {
@@ -221,6 +222,9 @@ const ADV_OF: Record<string, string | null> = {
   overall: 'overall',
   primary: 'primarily',
   integral: 'integrally',
+  upcoming: null,
+  complimentary: null,
+  executive: null,
 };
 
 export function adverbOf(adj: string): string | null {

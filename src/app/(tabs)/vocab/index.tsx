@@ -4,9 +4,11 @@ import { ScrollView, TextInput, View } from 'react-native';
 import { Icon, type IconName } from '@/components/Icon';
 import { PhraseTopics } from '@/components/PhraseTopics';
 import { Card, Pill, Progress, Screen, SectionTitle, T } from '@/components/ui';
+import { SENTENCE_COUNT, SENTENCE_SETS } from '@/data/sentences';
 import { CUSTOM_TOPIC, PHRASE_TOPICS, TOPICS, WORDS, type Topic } from '@/data/vocab';
 import { isMature } from '@/lib/srs';
 import { dueIds, topicProgress, VOCAB_MODES, type VocabMode } from '@/lib/session';
+import { sentenceProgress } from '@/lib/sentences';
 import { useStore } from '@/lib/store';
 import { radius, space, useColors } from '@/theme';
 
@@ -22,6 +24,7 @@ export default function VocabHome() {
   );
   const cards = Object.values(state.cards);
   const seenWords = WORDS.filter((w) => state.cards[w.id]).length;
+  const sentencesSeen = SENTENCE_SETS.reduce((n, s) => n + sentenceProgress(state, s).seen, 0);
   const mature = cards.filter(isMature).length;
   const modeColor: Record<VocabMode, string> = { meaning: c.primary, reverse: c.purple, listen: c.good, letters: c.warn, spell: c.fire };
 
@@ -64,6 +67,19 @@ export default function VocabHome() {
           ))}
           <View style={{ width: space.lg - space.md }} />
         </ScrollView>
+
+        <SectionTitle>Bộ câu</SectionTitle>
+        <Card onPress={() => router.push('/vocab/sentences')} style={{ gap: space.sm }}>
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: space.md }}>
+            <View style={{ flex: 1 }}>
+              <T kind="h2">Học từ theo câu</T>
+              <T kind="sub">{`${SENTENCE_SETS.length} bộ · ${SENTENCE_COUNT} câu ghép từ các từ hay đi cùng nhau`}</T>
+            </View>
+            <T kind="sub">{`${sentencesSeen}/${SENTENCE_COUNT}`}</T>
+            <Icon name="chevron" size={16} color={c.sub} />
+          </View>
+          <Progress value={sentencesSeen / SENTENCE_COUNT} height={5} />
+        </Card>
 
         <SectionTitle>Cụm từ TOEIC</SectionTitle>
         <PhraseTopics topics={PHRASE_TOPICS} href={(id) => `/vocab/${id}`} />

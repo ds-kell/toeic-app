@@ -1,4 +1,5 @@
 import exam from './exam-vocab.json';
+import extra from './extra-vocab.json';
 import { ILLUSTRATIONS } from './illustrations';
 import { MEMORY_TIPS } from './memory-tips';
 import phrases from './phrases.json';
@@ -20,8 +21,9 @@ export type Word = {
 export type Topic = { id: string; en: string; vi: string; emoji?: string };
 
 // Từ lấy từ đề thi thật (sinh bằng scripts/build-exam.mjs), xếp sau 600 từ gốc
-export const TOPICS: Topic[] = [...exam.topics, ...data.topics]; // chủ đề đề thật hiện lên đầu danh sách
-export const WORDS: Word[] = [...data.words, ...exam.words];
+export const TOPICS: Topic[] = [...exam.topics, ...extra.topics, ...data.topics]; // chủ đề đề thật hiện lên đầu danh sách
+// extra: từ hay gặp trong đề mà hai bộ trên chưa có (scripts/extra-vocab.txt), xếp cuối để không đổi thứ tự học cũ
+export const WORDS: Word[] = [...data.words, ...exam.words, ...extra.words];
 export const BASE_WORD_COUNT = data.words.length;
 // Cụm từ + cấu trúc ngữ pháp (scripts/phrases.txt → phrases.json). Học bằng flashcard/trắc nghiệm như từ,
 // nhưng KHÔNG nằm trong WORDS: không chiếm quota từ mới mỗi ngày, không trộn vào bài luyện từ tổng hợp.

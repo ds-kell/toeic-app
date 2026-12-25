@@ -12,6 +12,7 @@ import {
   verbForms,
 } from '@/lib/morph';
 import { G_ADJ_ADV } from './adj-adv';
+import { G_EXTRA } from './extra';
 import { G_NOUNS } from './nouns';
 import { G_VERBS } from './verbs';
 
@@ -19,7 +20,7 @@ export type WordGrammar = { c?: 'u' | 'cu' | 'pl'; g?: string; s?: string; a?: s
 
 // Từ có nhiều từ loại (lease, refund…) có thể nằm ở nhiều file → gộp lại
 const ALL: Record<string, WordGrammar> = {};
-for (const part of [G_VERBS, G_NOUNS, G_ADJ_ADV]) {
+for (const part of [G_VERBS, G_NOUNS, G_ADJ_ADV, G_EXTRA]) {
   for (const [k, v] of Object.entries(part)) {
     const prev = ALL[k];
     if (!prev) {

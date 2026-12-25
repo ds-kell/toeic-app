@@ -12,7 +12,8 @@ App học TOEIC miễn phí cho **iPhone/iPad và Android**. Chạy offline hoà
 ## Tính năng
 
 - **Bài học kiểu Duolingo:** mỗi bài gồm 3 từ mới và 3 từ đến hạn ôn. Mỗi từ mới được gặp khoảng 8 lần, khó dần: thẻ giới thiệu, chọn nghĩa (Anh→Việt), chọn từ (Việt→Anh) hoặc nghe, điền từ vào câu ví dụ, dịch câu Anh→Việt, ráp âm tiết thành từ, ráp câu Việt→Anh, tự gõ từ. Giữa bài có một lượt nối từ với nghĩa. Làm sai thì câu đó quay lại cuối bài; hết bài, mỗi từ được xếp lịch ôn theo số lần sai.
-- **Từ vựng:** 753 từ TOEIC, 54 chủ đề (138 từ lấy từ đề thật 2026, kèm câu ví dụ trong đề). Flashcard lật 3D, ôn lặp lại ngắt quãng (SM-2 như Anki), 4 kiểu luyện: chọn nghĩa, chọn từ, nghe chọn từ, gõ chính tả.
+- **Từ vựng:** 783 từ TOEIC, 55 chủ đề (138 từ lấy từ đề thật 2026, kèm câu ví dụ trong đề; 30 từ hay gặp trong đề được bổ sung thêm). Flashcard lật 3D, ôn lặp lại ngắt quãng (SM-2 như Anki), 4 kiểu luyện: chọn nghĩa, chọn từ, nghe chọn từ, gõ chính tả.
+- **Bộ câu:** 45 bộ, 382 câu tự soạn, gom các từ hay đi cùng nhau trong một tình huống TOEIC và phủ hết 783 từ. Mỗi phiên 5 câu: đọc và nghe, điền từ vào chỗ trống, ráp lại câu từ bản dịch. Câu sai quay lại cuối bài.
 - **Ngữ pháp Part 5:** 18 chủ điểm, mỗi chủ điểm có bài học lý thuyết (công thức, dấu hiệu, bẫy hay gặp, ví dụ song ngữ), 901 câu (430 câu trích từ đề thật ETS 2026, Bộ đề TOEIC 2026 và Ms Hoa; 299 câu từ bộ "300 câu ngữ pháp TOEIC" của Nguyễn Đức), giải thích và bản dịch tiếng Việt, chạm vào từ bất kỳ để tra nghĩa. Ôn lại câu sai, **thi thử 30 câu / 15 phút**, phân tích kết quả theo chủ điểm.
 - **Đọc hiểu Part 6 / Part 7:** 264 bài đọc, 970 câu từ đề thật (ETS 2026 Test 1–10, Bộ đề TOEIC 2026 Test 1–3, Ms Hoa): Part 6 có 56 bài / 220 câu, Part 7 có 208 bài / 750 câu, gồm bài đơn, bài kép và bài ba văn bản. Mỗi câu có giải thích và bản dịch tiếng Việt, chạm vào từ trong bài để tra nghĩa.
 - **Cụm từ & cấu trúc ngữ pháp:** 162 cụm từ TOEIC theo 10 chủ đề (tab Từ vựng) và 40 cấu trúc ngữ pháp hay thi (tab Ngữ pháp), mỗi thẻ có emoji minh hoạ, câu ví dụ và giọng đọc. Học bằng flashcard ôn ngắt quãng và trắc nghiệm.
@@ -63,7 +64,7 @@ Mọi thư viện trong app đều có sẵn trong Expo Go, không cần develop
 Kiểm tra trước khi commit:
 
 ```bash
-npx tsc --noEmit && npx expo lint && npx expo-doctor
+node scripts/build-sentences.mjs --check && npx tsc --noEmit && npx expo lint && npx expo-doctor
 ```
 
 ## Phát hành (GitHub Actions)
@@ -188,6 +189,8 @@ scripts/                 Build Android/iOS, đặt version, sinh dữ liệu + i
 | `src/data/grammar-lessons.ts` | Bài học lý thuyết tự soạn (bám dàn ý sách ngữ pháp TOEIC Thầy Tuấn, Grammar in Use) | Thêm mục vào `LESSONS[idChủĐiểm]` |
 | `src/data/exam-part5.json`, `exam-vocab.json` | Trích từ đề ETS 2026, Bộ đề TOEIC 2026, Ms Hoa TOEIC và "300 câu ngữ pháp TOEIC" – Nguyễn Đức (tài liệu gốc để ở `docs/`, không commit): **chỉ dùng cá nhân** | Sửa `scripts/exam/*.txt`, rồi `node scripts/build-exam.mjs` |
 | `src/data/reading.json` | Bài đọc Part 6/7 trích từ cùng các đề trên: **chỉ dùng cá nhân** | Sửa `scripts/reading/*.txt` (định dạng ghi ở đầu `scripts/build-reading.mjs`), rồi `node scripts/build-reading.mjs` |
+| `src/data/sentence-sets.json` | Bộ câu ôn tập tự soạn | Sửa `scripts/sentences.txt` rồi `node scripts/build-sentences.mjs` (tự kiểm tra; thêm `--check` để chỉ kiểm tra, `--list` để xem từ chưa có câu), sau đó chạy lại `scripts/gen-audio.mjs` để có giọng đọc |
+| `src/data/extra-vocab.json` | Từ hay gặp trong đề mà hai bộ trên chưa có. Chọn theo tần suất trong dữ liệu đề của app, đối chiếu [TOEIC Service List 1.2](https://newgeneralservicelist.com/toeic-service-list) (Browne & Culligan, CC BY-SA 4.0); định nghĩa và ví dụ tự soạn | Sửa `scripts/extra-vocab.txt` rồi `node scripts/build-sentences.mjs` |
 | `src/data/phrases.json` | Cụm từ + cấu trúc ngữ pháp tự soạn | Sửa `scripts/phrases.txt` rồi `node scripts/build-phrases.mjs`, sau đó chạy lại `scripts/gen-audio.mjs` để có giọng đọc |
 | `assets/audio/{us,gb}/*.m4a`, `src/data/audio-index.ts` | Giọng đọc từ vựng + câu ví dụ, và giọng Mỹ cho mọi từ chạm-để-tra trong bài Part 5 / bài đọc / bài học (~6.200 từ), sinh sẵn bằng [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache-2.0), giọng `af_heart` (Mỹ) / `bf_emma` (Anh) | Thêm/sửa từ xong chạy `node scripts/gen-audio.mjs <thư-mục-có-kokoro-js>` (cài trước: `npm i kokoro-js` ở thư mục riêng; cần macOS vì dùng `afconvert`). Chỉ sinh file còn thiếu, tự xoá file thừa. **Quên chạy thì từ mới sẽ đọc bằng giọng của máy** |
 | `assets/illustrations/*.webp`, `src/data/illustrations.ts` | Hình minh hoạ từ vựng TOEIC, tự vẽ (SVG) | Sửa/thêm hình trong `scripts/illustrations/*.mjs`, rồi `node scripts/build-illustrations.mjs <thư-mục-có-@resvg/resvg-js>` (cần `cwebp`; thêm `--only từ1,từ2` để chỉ vẽ lại vài từ). Từ chưa có hình vẫn hiện bình thường |

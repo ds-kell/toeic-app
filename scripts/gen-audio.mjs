@@ -33,15 +33,14 @@ const fileOf = (key) => createHash('sha1').update(key).digest('hex').slice(0, 12
 
 function collectTexts() {
   const read = (f) => JSON.parse(readFileSync(join(ROOT, 'src/data', f), 'utf8'));
-  const words = [...read('toeic600.json').words, ...read('exam-vocab.json').words, ...read('phrases.json').words];
+  const words = [...read('toeic600.json').words, ...read('exam-vocab.json').words, ...read('extra-vocab.json').words, ...read('phrases.json').words];
+  const sentences = read('sentence-sets.json').sets.flatMap((s) => s.sentences.map((x) => x.en));
   const texts = new Map(); // key → văn bản gốc để đọc
-  for (const w of words) {
-    for (const t of [w.word, w.ex]) {
-      const s = t ? spokenText(t) : '';
-      if (!s) continue;
-      const k = audioKey(s);
-      if (!texts.has(k)) texts.set(k, s);
-    }
+  for (const t of [...words.flatMap((w) => [w.word, w.ex]), ...sentences]) {
+    const s = t ? spokenText(t) : '';
+    if (!s) continue;
+    const k = audioKey(s);
+    if (!texts.has(k)) texts.set(k, s);
   }
   return texts;
 }
