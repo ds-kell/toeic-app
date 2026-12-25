@@ -78,6 +78,11 @@ function collectLookupWords() {
   };
   for (const f of ['exam-part5.json', 'reading.json', 'toeic600.json', 'exam-vocab.json', 'phrases.json']) walk(JSON.parse(readFileSync(join(ROOT, 'src/data', f), 'utf8')));
   for (const f of ['grammar.ts', 'grammar-lessons.ts']) for (const m of readFileSync(join(ROOT, 'src/data', f), 'utf8').matchAll(/'((?:[^'\\\n]|\\.)*)'/g)) strings.push(m[1]);
+  const lis = JSON.parse(readFileSync(join(ROOT, 'src/data/listening.json'), 'utf8'));
+  for (const x of lis.part2) walk([x.q, x.options]);
+  for (const x of [...lis.part3, ...lis.part4]) walk([x.lines.map((l) => l.en), x.questions.map((q) => [q.q, q.options])]);
+  const p5 = JSON.parse(readFileSync(join(ROOT, 'src/data/part5-extra.json'), 'utf8'));
+  walk([p5.pairs.map((p) => p.ex.map((e) => e[0])), Object.values(p5.questions).flat().map((x) => [x.q, x.options])]);
   const tokens = new Set();
   for (const s of strings) if (!VI.test(s)) for (const m of s.matchAll(/[A-Za-z][A-Za-z'’-]*/g)) tokens.add(m[0]);
   const db = new DatabaseSync(join(ROOT, 'assets/dict.db'), { readOnly: true });

@@ -98,4 +98,5 @@ const GRADABLE = new Set([
   'strict', 'strong', 'sustainable', 'tedious', 'thorough', 'complicated', 'constructive',
   'satisfactory', 'considerable', 'advanced', 'aware', 'abundant', 'impartial', 'apparent',
   'acceptable', 'unfavorable', 'magnetic', 'overcrowded', 'outdated', 'time-consuming',
+  'popular', 'recent', 'similar', 'appropriate', 'valuable', 'extensive', 'innovative', 'brief',
 ]);

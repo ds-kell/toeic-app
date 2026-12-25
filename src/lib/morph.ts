@@ -64,6 +64,7 @@ const IRREGULAR: Record<string, [string, string]> = {
   hold: ['held', 'held'],
   keep: ['kept', 'kept'],
   offset: ['offset', 'offset'],
+  oversee: ['oversaw', 'overseen'],
   run: ['ran', 'run'],
   seek: ['sought', 'sought'],
   sell: ['sold', 'sold'],
@@ -169,6 +170,7 @@ export const isIrregularPlural = (noun: string) => noun.trim().toLowerCase() in 
 
 /** Tính từ ngắn so sánh bằng -er / -est. */
 const SHORT_ADJ: Record<string, [string, string]> = {
+  brief: ['briefer', 'briefest'],
   busy: ['busier', 'busiest'],
   lengthy: ['lengthier', 'lengthiest'],
   lively: ['livelier', 'liveliest'],
@@ -224,6 +226,20 @@ const ADV_OF: Record<string, string | null> = {
   integral: 'integrally',
   upcoming: null,
   complimentary: null,
+  unique: 'uniquely',
+  assistant: null,
+  'full-time': null,
+  retail: null,
+  promotional: null,
+  downtown: null,
+  interior: null,
+  exterior: null,
+  nearby: null,
+  numerous: null,
+  ongoing: null,
+  prior: null,
+  various: null,
+  valuable: null,
   executive: null,
 };
 

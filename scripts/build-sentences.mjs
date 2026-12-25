@@ -26,12 +26,21 @@ const linesOf = (f) =>
     .filter(({ line }) => line && (line.startsWith('##') || !line.startsWith('#')));
 
 // ---------- Từ bổ sung ----------
-const EXTRA_TOPIC = { id: 'extra', en: 'Frequent test words', vi: 'Từ hay gặp trong đề' };
+// Dòng "## id | tên Anh | tên Việt" mở một chủ đề mới; các từ trước dòng ## đầu tiên thuộc chủ đề 'extra'.
+// Id của từ luôn là extra:<từ>, chuyển chủ đề không làm mất tiến độ.
+const extraTopics = [{ id: 'extra', en: 'Frequent test words', vi: 'Từ hay gặp trong đề' }];
 const base = [...data('toeic600.json').words, ...data('exam-vocab.json').words];
 const taken = new Set(base.map((w) => key(w.word)));
 const db = new DatabaseSync(`${ROOT}assets/dict.db`, { readOnly: true });
 const inDict = db.prepare('SELECT 1 FROM entries WHERE word = ? COLLATE NOCASE LIMIT 1');
-const extra = linesOf('scripts/extra-vocab.txt').map(({ at, line }) => {
+const extra = linesOf('scripts/extra-vocab.txt').flatMap(({ at, line }) => {
+  if (line.startsWith('##')) {
+    const [id, en, vi] = line.slice(2).split('|').map((s) => s.trim());
+    if (!id?.startsWith('extra-') || !en || !vi) errors.push(`${at}: chủ đề cần "extra-… | tên Anh | tên Việt"`);
+    if (extraTopics.some((t) => t.id === id)) errors.push(`${at}: trùng chủ đề "${id}"`);
+    extraTopics.push({ id, en, vi });
+    return [];
+  }
   const cols = line.split('|').map((s) => s.trim());
   const [word, pos, ipa, vi, def, ex, exVi] = cols;
   if (cols.length !== 7 || cols.some((x) => !x)) errors.push(`${at}: cần đủ 7 cột`);
@@ -39,7 +48,7 @@ const extra = linesOf('scripts/extra-vocab.txt').map(({ at, line }) => {
   taken.add(key(word));
   if (!inDict.get(word)) errors.push(`${at}: "${word}" không có trong dict.db`);
   if (!/^\/.+\/$/.test(ipa ?? '')) errors.push(`${at}: phiên âm phải nằm giữa hai dấu /`);
-  return { id: `extra:${key(word)}`, word, pos, ipa, vi, def, ex, exVi, topic: EXTRA_TOPIC.id };
+  return { id: `extra:${key(word)}`, word, pos, ipa, vi, def, ex, exVi, topic: extraTopics.at(-1).id };
 });
 db.close();
 const words = [...base, ...extra];
@@ -122,7 +131,7 @@ for (const { at, line } of linesOf('scripts/sentences.txt')) {
   en += raw.slice(last);
   if (/[[\]]/.test(en)) errors.push(`${at}: dấu ngoặc vuông chưa đóng`);
   if (senses.size) errors.push(`${at}: cột nghĩa có từ không được đánh dấu: ${[...senses.keys()].join(', ')}`);
-  if (marks.filter((x) => !x.id.startsWith('extra:')).length < 2) errors.push(`${at}: cần ít nhất 2 từ có sẵn trong bộ học`);
+  if (marks.length < 2) errors.push(`${at}: cần ít nhất 2 từ của bộ học`);
   if (seenText.has(key(en))) errors.push(`${at}: trùng câu`);
   seenText.add(key(en));
   checkCopied(at, en);
@@ -136,7 +145,7 @@ for (const s of sets) if (s.sentences.length < 4) errors.push(`${s.id}: cần í
 
 // ---------- Ghi / so file ----------
 const outputs = {
-  'extra-vocab.json': JSON.stringify({ topics: [EXTRA_TOPIC], words: extra }, null, 1) + '\n',
+  'extra-vocab.json': JSON.stringify({ topics: extraTopics, words: extra }, null, 1) + '\n',
   'sentence-sets.json': JSON.stringify({ sets }, null, 1) + '\n',
 };
 for (const [f, content] of Object.entries(outputs)) {

@@ -33,3 +33,135 @@ complimentary|adj|/ˌkɒmplɪˈmentri/|miễn phí, tặng kèm; khen ngợi|giv
 reimburse|v|/ˌriːɪmˈbɜːs/|hoàn tiền, thanh toán lại (chi phí đã bỏ ra)|to pay back money that someone has spent|The company will reimburse you for your taxi fare.|Công ty sẽ hoàn lại tiền taxi cho bạn.
 invoice|n, v|/ˈɪnvɔɪs/|hóa đơn (yêu cầu thanh toán); gửi hóa đơn|a list of goods or services showing the money owed|The invoice must be paid within thirty days.|Hóa đơn phải được thanh toán trong vòng ba mươi ngày.
 shipment|n|/ˈʃɪpmənt/|lô hàng, chuyến hàng|goods that are sent together|The first shipment of winter coats arrived early.|Lô áo khoác mùa đông đầu tiên đã đến sớm.
+
+## extra-work | Jobs and careers | Việc làm và sự nghiệp
+employer|n|/ɪmˈplɔɪə(r)/|người sử dụng lao động, chủ|a person or company that pays people to work|My employer pays for our language classes.|Chủ của tôi trả tiền cho các lớp học ngoại ngữ của chúng tôi.
+coworker|n|/ˈkəʊwɜːkə(r)/|đồng nghiệp, người làm cùng|a person who works with you|A coworker covered my desk while I was at lunch.|Một đồng nghiệp trực bàn giúp tôi trong lúc tôi đi ăn trưa.
+career|n|/kəˈrɪə(r)/|sự nghiệp, nghề nghiệp|the jobs a person does during their working life|She began her career as a hotel receptionist.|Cô ấy bắt đầu sự nghiệp với công việc lễ tân khách sạn.
+shift|n, v|/ʃɪft/|ca làm việc; chuyển, dịch chuyển|a period of work in a day; to move or change|The night shift starts at ten o'clock.|Ca đêm bắt đầu lúc mười giờ.
+retirement|n|/rɪˈtaɪəmənt/|sự nghỉ hưu|the time when a person stops working because of age|Mr. Owens plans to travel after his retirement.|Ông Owens dự định đi du lịch sau khi nghỉ hưu.
+leadership|n|/ˈliːdəʃɪp/|khả năng lãnh đạo, ban lãnh đạo|the ability to guide a group of people|The team grew quickly under her leadership.|Đội ngũ phát triển nhanh dưới sự lãnh đạo của cô ấy.
+workplace|n|/ˈwɜːkpleɪs/|nơi làm việc|the place where people work|A clean workplace helps everyone stay healthy.|Nơi làm việc sạch sẽ giúp mọi người khỏe mạnh.
+assistant|n, adj|/əˈsɪstənt/|trợ lý; phó, phụ tá|a person who helps someone do their job|Please leave the package with my assistant.|Vui lòng để kiện hàng lại cho trợ lý của tôi.
+expertise|n|/ˌekspɜːˈtiːz/|chuyên môn, kiến thức chuyên sâu|special skill or knowledge|We need someone with expertise in tax law.|Chúng tôi cần người có chuyên môn về luật thuế.
+certification|n|/ˌsɜːtɪfɪˈkeɪʃn/|sự chứng nhận, chứng chỉ|official proof that someone has a skill|Nurses must renew their certification every three years.|Y tá phải gia hạn chứng chỉ ba năm một lần.
+opportunity|n|/ˌɒpəˈtjuːnəti/|cơ hội|a chance to do something|The fair is a good opportunity to meet new clients.|Hội chợ là cơ hội tốt để gặp khách hàng mới.
+task|n|/tɑːsk/|nhiệm vụ, việc cần làm|a piece of work that must be done|Sorting the mail is my first task each morning.|Phân loại thư là việc đầu tiên của tôi mỗi sáng.
+full-time|adj, adv|/ˌfʊl ˈtaɪm/|toàn thời gian|working all the usual hours of a week|The bakery has two full-time drivers.|Tiệm bánh có hai tài xế toàn thời gian.
+appoint|v|/əˈpɔɪnt/|bổ nhiệm, chỉ định|to choose someone for a job|The board appointed Ms. Reyes as the new director.|Hội đồng quản trị bổ nhiệm bà Reyes làm giám đốc mới.
+oversee|v|/ˌəʊvəˈsiː/|giám sát, trông coi|to watch and manage work|An engineer will oversee the bridge repairs.|Một kỹ sư sẽ giám sát việc sửa cầu.
+collaborate|v|/kəˈlæbəreɪt/|hợp tác, cộng tác (+ with, on)|to work together with someone|Two chefs collaborated on the holiday menu.|Hai đầu bếp đã hợp tác làm thực đơn ngày lễ.
+assign|v|/əˈsaɪn/|giao (việc), phân công|to give someone a job or duty|The manager assigned each driver a new area.|Quản lý phân công cho mỗi tài xế một khu vực mới.
+instructor|n|/ɪnˈstrʌktə(r)/|người hướng dẫn, giảng viên|a person who teaches a skill|The swimming instructor speaks three languages.|Người dạy bơi nói được ba thứ tiếng.
+workshop|n|/ˈwɜːkʃɒp/|buổi tập huấn, hội thảo thực hành; xưởng|a class where people learn by doing; a place for making things|The writing workshop is limited to twelve people.|Buổi tập huấn viết chỉ nhận mười hai người.
+overtime|n, adv|/ˈəʊvətaɪm/|giờ làm thêm; ngoài giờ|extra time worked after normal hours|The crew worked overtime to clear the snow.|Cả đội đã làm thêm giờ để dọn tuyết.
+
+## extra-office | Office communication | Giấy tờ và trao đổi công việc
+attach|v|/əˈtætʃ/|đính kèm, gắn vào|to join one thing to another|Please attach a copy of your receipt to the form.|Vui lòng đính kèm bản sao biên lai vào mẫu đơn.
+inform|v|/ɪnˈfɔːm/|thông báo, cho biết (+ người + of/that)|to tell someone about something|We will inform you of any change by phone.|Chúng tôi sẽ báo cho bạn mọi thay đổi qua điện thoại.
+inquire|v|/ɪnˈkwaɪə(r)/|hỏi thông tin (+ about)|to ask for information|A customer called to inquire about our opening hours.|Một khách hàng gọi đến hỏi về giờ mở cửa của chúng tôi.
+reply|v, n|/rɪˈplaɪ/|trả lời, hồi đáp (+ to); câu trả lời|to answer someone|She replied to my message within an hour.|Cô ấy trả lời tin nhắn của tôi trong vòng một giờ.
+summary|n|/ˈsʌməri/|bản tóm tắt|a short statement of the main points|The first page is a summary of the whole report.|Trang đầu là phần tóm tắt của toàn bộ báo cáo.
+draft|n, v|/drɑːft/|bản nháp, bản thảo; soạn thảo|a first version of a piece of writing|I sent the first draft of the speech to Leo.|Tôi đã gửi bản nháp đầu tiên của bài phát biểu cho Leo.
+paperwork|n|/ˈpeɪpəwɜːk/|giấy tờ, công việc giấy tờ|forms and records that must be completed|Buying a house involves a lot of paperwork.|Mua nhà cần rất nhiều giấy tờ.
+document|n, v|/ˈdɒkjumənt/|tài liệu, văn bản; ghi chép lại|a paper or file with information|Keep this document in a safe place.|Hãy giữ tài liệu này ở nơi an toàn.
+presentation|n|/ˌpreznˈteɪʃn/|bài thuyết trình; sự trình bày|a talk that gives information to a group|His presentation lasted only ten minutes.|Bài thuyết trình của anh ấy chỉ kéo dài mười phút.
+newsletter|n|/ˈnjuːzletə(r)/|bản tin (gửi định kỳ)|a short report sent regularly to members or customers|Our monthly newsletter includes a simple recipe.|Bản tin hằng tháng của chúng tôi có kèm một công thức nấu ăn đơn giản.
+questionnaire|n|/ˌkwestʃəˈneə(r)/|bảng câu hỏi khảo sát|a list of questions for people to answer|It takes five minutes to fill in the questionnaire.|Mất năm phút để điền bảng câu hỏi.
+seminar|n|/ˈsemɪnɑː(r)/|hội thảo chuyên đề|a class or meeting for discussing a subject|The seminar on home loans is open to the public.|Hội thảo về vay mua nhà mở cho mọi người.
+guideline|n|/ˈɡaɪdlaɪn/|hướng dẫn, nguyên tắc chỉ dẫn|advice or rules about how to do something|The hospital has clear guidelines for visitors.|Bệnh viện có hướng dẫn rõ ràng cho người đến thăm.
+apologize|v|/əˈpɒlədʒaɪz/|xin lỗi (+ to người, for việc)|to say that you are sorry|The airline apologized for losing our bags.|Hãng hàng không xin lỗi vì làm mất hành lý của chúng tôi.
+appreciate|v|/əˈpriːʃieɪt/|cảm kích, trân trọng; đánh giá cao|to be thankful for something|We appreciate your help with the move.|Chúng tôi rất cảm kích bạn đã giúp chuyển nhà.
+highlight|v, n|/ˈhaɪlaɪt/|làm nổi bật, nhấn mạnh; điểm nổi bật|to make something easy to notice; the best part|The chart highlights our best months.|Biểu đồ làm nổi bật những tháng tốt nhất của chúng tôi.
+reduce|v|/rɪˈdjuːs/|giảm, cắt giảm|to make something smaller or less|Better windows reduced our heating bills.|Cửa sổ tốt hơn đã giảm hóa đơn sưởi của chúng tôi.
+improve|v|/ɪmˈpruːv/|cải thiện, trở nên tốt hơn|to make or become better|Regular practice will improve your typing speed.|Luyện tập đều đặn sẽ cải thiện tốc độ đánh máy của bạn.
+upgrade|v, n|/ˌʌpˈɡreɪd/|nâng cấp; sự nâng cấp|to change to a newer or better version|We upgraded the computers in the front office.|Chúng tôi đã nâng cấp máy tính ở văn phòng phía trước.
+approximately|adv|/əˈprɒksɪmətli/|khoảng, xấp xỉ|close to a number but not exactly|The ferry trip takes approximately forty minutes.|Chuyến phà mất khoảng bốn mươi phút.
+
+## extra-sales | Shops and customers | Bán hàng và khách hàng
+voucher|n|/ˈvaʊtʃə(r)/|phiếu quà tặng, phiếu thanh toán|a ticket used instead of money|The winner received a voucher for two free meals.|Người thắng cuộc nhận phiếu tặng hai bữa ăn miễn phí.
+coupon|n|/ˈkuːpɒn/|phiếu giảm giá|a piece of paper or code that gives a lower price|This coupon saves you two dollars on shampoo.|Phiếu này giúp bạn tiết kiệm hai đô la khi mua dầu gội.
+vendor|n|/ˈvendə(r)/|người bán hàng, nhà cung cấp|a person or company that sells something|A vendor near the gate sells fresh juice.|Một người bán hàng gần cổng bán nước ép tươi.
+retail|n, adj|/ˈriːteɪl/|bán lẻ, sự bán lẻ|the selling of goods to the public|He worked in retail before opening a café.|Anh ấy từng làm trong ngành bán lẻ trước khi mở quán cà phê.
+consumer|n|/kənˈsjuːmə(r)/|người tiêu dùng|a person who buys and uses products|Many consumers read reviews before they buy.|Nhiều người tiêu dùng đọc đánh giá trước khi mua.
+complaint|n|/kəmˈpleɪnt/|lời phàn nàn, khiếu nại|a statement that you are not happy with something|The hotel received only one complaint last month.|Khách sạn chỉ nhận một lời phàn nàn vào tháng trước.
+subscription|n|/səbˈskrɪpʃn/|gói đăng ký dài hạn, sự đặt mua dài hạn|payment to receive something regularly|My subscription to the magazine ends in July.|Gói đặt mua tạp chí của tôi hết vào tháng Bảy.
+membership|n|/ˈmembəʃɪp/|tư cách hội viên, thẻ hội viên|the state of belonging to a club or group|Gym membership is free for our staff.|Nhân viên chúng tôi được làm hội viên phòng tập miễn phí.
+exchange|v, n|/ɪksˈtʃeɪndʒ/|đổi, trao đổi; sự trao đổi|to give something and get something else back|I exchanged the blue shirt for a green one.|Tôi đã đổi chiếc áo xanh dương lấy chiếc xanh lá.
+advertise|v|/ˈædvətaɪz/|quảng cáo, đăng tin|to tell the public about a product or job|The shop advertises on local radio.|Cửa hàng quảng cáo trên đài phát thanh địa phương.
+campaign|n|/kæmˈpeɪn/|chiến dịch|a planned set of activities with one aim|The safety campaign begins in all schools next week.|Chiến dịch an toàn bắt đầu ở mọi trường học vào tuần tới.
+promotional|adj|/prəˈməʊʃənl/|dùng để quảng bá, khuyến mãi|made to help sell something|Each visitor took home a promotional pen.|Mỗi khách mang về một cây bút quảng bá.
+package|n, v|/ˈpækɪdʒ/|kiện hàng, gói; đóng gói|a wrapped box; a set of things sold together|A package for you is waiting downstairs.|Có một kiện hàng của bạn đang chờ ở tầng dưới.
+manufacturer|n|/ˌmænjuˈfæktʃərə(r)/|nhà sản xuất|a company that makes goods in large numbers|The manufacturer offers free spare parts.|Nhà sản xuất cung cấp phụ tùng miễn phí.
+label|n, v|/ˈleɪbl/|nhãn, mác; dán nhãn|a piece of paper with information on a product|Check the label before you wash the sweater.|Hãy xem nhãn trước khi giặt áo len.
+auction|n, v|/ˈɔːkʃn/|cuộc đấu giá; bán đấu giá|a sale where the highest offer wins|The old clock sold for 900 dollars at the auction.|Chiếc đồng hồ cổ bán được 900 đô la tại cuộc đấu giá.
+profit|n, v|/ˈprɒfɪt/|lợi nhuận; thu lợi (+ from)|money left after all costs are paid|The café made a small profit in its first year.|Quán cà phê có lãi nhỏ trong năm đầu.
+expire|v|/ɪkˈspaɪə(r)/|hết hạn, hết hiệu lực|to stop being valid|My passport expires in November.|Hộ chiếu của tôi hết hạn vào tháng Mười Một.
+merger|n|/ˈmɜːdʒə(r)/|sự sáp nhập (công ty)|the joining of two companies into one|The merger created the largest bank in the country.|Vụ sáp nhập tạo ra ngân hàng lớn nhất nước.
+popular|adj|/ˈpɒpjələ(r)/|được ưa chuộng, phổ biến (+ with)|liked by many people|The lake is popular with families in summer.|Hồ được các gia đình ưa thích vào mùa hè.
+
+## extra-property | Homes and buildings | Nhà cửa và công trình
+resident|n|/ˈrezɪdənt/|cư dân, người sống ở (nơi nào đó)|a person who lives in a place|Residents may park behind the building overnight.|Cư dân có thể đỗ xe qua đêm phía sau tòa nhà.
+property|n|/ˈprɒpəti/|bất động sản, tài sản|land or buildings; things that someone owns|Property near the beach is very expensive.|Bất động sản gần bãi biển rất đắt.
+tenant|n|/ˈtenənt/|người thuê nhà|a person who pays rent to live or work in a place|The tenant on the third floor is moving out.|Người thuê ở tầng ba sắp chuyển đi.
+construction|n|/kənˈstrʌkʃn/|sự xây dựng, công trình xây dựng|the work of building something|Construction of the new school will take two years.|Việc xây ngôi trường mới sẽ mất hai năm.
+repair|v, n|/rɪˈpeə(r)/|sửa chữa; việc sửa chữa|to fix something that is broken|A technician repaired the coffee machine this morning.|Một kỹ thuật viên đã sửa máy pha cà phê sáng nay.
+install|v|/ɪnˈstɔːl/|lắp đặt, cài đặt|to put equipment or software in place for use|They installed new lights in the parking garage.|Họ đã lắp đèn mới trong nhà để xe.
+inspection|n|/ɪnˈspekʃn/|sự kiểm tra, thanh tra|a careful look to see if something is correct or safe|The kitchen passed its health inspection.|Nhà bếp đã đạt đợt kiểm tra vệ sinh.
+furniture|n|/ˈfɜːnɪtʃə(r)/|đồ nội thất|chairs, tables, beds and similar things|The apartment comes with basic furniture.|Căn hộ có sẵn đồ nội thất cơ bản.
+landscape|n, v|/ˈlændskeɪp/|phong cảnh; thiết kế cảnh quan|an area of land and how it looks|The train passes through a beautiful landscape.|Tàu đi qua một vùng phong cảnh đẹp.
+elevator|n|/ˈelɪveɪtə(r)/|thang máy|a machine that carries people up and down in a building|Take the elevator to the ninth floor.|Hãy đi thang máy lên tầng chín.
+neighborhood|n|/ˈneɪbəhʊd/|khu phố, vùng lân cận|a part of a town where people live|There are three parks in our neighborhood.|Khu phố của chúng tôi có ba công viên.
+downtown|adv, n, adj|/ˌdaʊnˈtaʊn/|ở trung tâm thành phố; khu trung tâm|in or to the center of a city|We usually go downtown by subway.|Chúng tôi thường vào trung tâm bằng tàu điện ngầm.
+utility|n|/juːˈtɪləti/|dịch vụ tiện ích (điện, nước, ga); tính hữu ích|a service such as water, gas or electricity|Utilities are not included in the rent.|Tiền điện nước không gồm trong tiền thuê.
+storage|n|/ˈstɔːrɪdʒ/|sự lưu trữ, chỗ chứa|space for keeping things|The bed has extra storage under the frame.|Chiếc giường có thêm chỗ chứa đồ dưới khung.
+appliance|n|/əˈplaɪəns/|thiết bị gia dụng|a machine used in the home|Unplug every appliance before you go on vacation.|Hãy rút phích cắm mọi thiết bị gia dụng trước khi đi nghỉ.
+interior|n, adj|/ɪnˈtɪəriə(r)/|bên trong, nội thất|the inside of something|The interior of the car still looks new.|Bên trong chiếc xe trông vẫn còn mới.
+exterior|n, adj|/ɪkˈstɪəriə(r)/|bên ngoài, mặt ngoài|the outside of something|Workers are painting the exterior of the library.|Thợ đang sơn mặt ngoài của thư viện.
+renew|v|/rɪˈnjuː/|gia hạn, làm mới|to make something valid for a longer time|You can renew your library card online.|Bạn có thể gia hạn thẻ thư viện trên mạng.
+replacement|n|/rɪˈpleɪsmənt/|vật thay thế, người thay thế; sự thay thế|a thing or person that takes the place of another|The store sent a replacement for the broken lamp.|Cửa hàng đã gửi một chiếc thay cho cái đèn bị vỡ.
+region|n|/ˈriːdʒən/|vùng, khu vực|a large area of land|This region is famous for its tea.|Vùng này nổi tiếng về trà.
+
+## extra-travel | Travel and events | Đi lại và sự kiện
+vehicle|n|/ˈviːəkl/|xe cộ, phương tiện|a car, bus, truck or similar machine|Company vehicles are inspected twice a year.|Xe của công ty được kiểm tra hai lần mỗi năm.
+passenger|n|/ˈpæsɪndʒə(r)/|hành khách|a person who travels in a vehicle but does not drive it|Every passenger must wear a seat belt.|Mọi hành khách phải thắt dây an toàn.
+commute|v, n|/kəˈmjuːt/|đi lại hằng ngày (đi làm); quãng đường đi làm|to travel regularly between home and work|She commutes to work by bicycle.|Cô ấy đi làm hằng ngày bằng xe đạp.
+route|n|/ruːt/|tuyến đường, lộ trình|a way from one place to another|This route is longer but has less traffic.|Tuyến này dài hơn nhưng ít xe hơn.
+traffic|n|/ˈtræfɪk/|giao thông, xe cộ qua lại|the cars and other vehicles on a road|Traffic was light this morning.|Sáng nay đường vắng xe.
+highway|n|/ˈhaɪweɪ/|đường cao tốc, quốc lộ|a main road between cities|The highway was closed because of ice.|Đường cao tốc bị đóng vì băng.
+detour|n|/ˈdiːtʊə(r)/|đường vòng|a longer way used to avoid something|We took a detour around the flooded street.|Chúng tôi đi đường vòng để tránh con phố bị ngập.
+luggage|n|/ˈlʌɡɪdʒ/|hành lý|bags that you take when you travel|You can leave your luggage at the front desk.|Bạn có thể gửi hành lý ở quầy lễ tân.
+departure|n|/dɪˈpɑːtʃə(r)/|sự khởi hành, giờ khởi hành|the act of leaving a place|Our departure was delayed by fog.|Chuyến khởi hành của chúng tôi bị hoãn vì sương mù.
+terminal|n|/ˈtɜːmɪnl/|nhà ga (sân bay, bến xe)|a building where journeys begin or end|Free buses run between the two terminals.|Xe buýt miễn phí chạy giữa hai nhà ga.
+celebrate|v|/ˈselɪbreɪt/|ăn mừng, kỷ niệm|to do something special for a happy event|The firm celebrated its tenth birthday with a picnic.|Công ty kỷ niệm mười năm thành lập bằng một buổi dã ngoại.
+ceremony|n|/ˈserəməni/|buổi lễ, nghi lễ|a formal public event|The opening ceremony was shown on television.|Lễ khai mạc được chiếu trên truyền hình.
+exhibit|v, n|/ɪɡˈzɪbɪt/|trưng bày; vật trưng bày, triển lãm|to show something in public|Local artists will exhibit their work in the lobby.|Các nghệ sĩ địa phương sẽ trưng bày tác phẩm ở sảnh.
+performance|n|/pəˈfɔːməns/|buổi biểu diễn; hiệu suất, thành tích|a show; how well someone or something works|The evening performance begins at eight.|Buổi diễn tối bắt đầu lúc tám giờ.
+festival|n|/ˈfestɪvl/|lễ hội, liên hoan|a special event with music, food or shows|The food festival attracts people from many countries.|Lễ hội ẩm thực thu hút người từ nhiều nước.
+admission|n|/ədˈmɪʃn/|sự vào cửa, tiền vào cửa; sự nhận vào|permission to enter; the price of entering|Admission is free for children under six.|Trẻ em dưới sáu tuổi được vào cửa miễn phí.
+presenter|n|/prɪˈzentə(r)/|người thuyết trình, người dẫn chương trình|a person who gives a talk or introduces a show|The next presenter is a well-known writer.|Người thuyết trình tiếp theo là một nhà văn nổi tiếng.
+organizer|n|/ˈɔːɡənaɪzə(r)/|người tổ chức, ban tổ chức|a person who plans an event|The organizer thanked all the helpers.|Người tổ chức đã cảm ơn mọi người giúp việc.
+occasion|n|/əˈkeɪʒn/|dịp, sự kiện đặc biệt|a particular time or special event|This restaurant is perfect for a special occasion.|Nhà hàng này rất hợp cho một dịp đặc biệt.
+nearby|adj, adv|/ˌnɪəˈbaɪ/|gần đó, ở gần|not far away|We had lunch at a nearby noodle shop.|Chúng tôi ăn trưa ở một quán mì gần đó.
+
+## extra-describe | Describing words | Từ miêu tả hay thi
+annual|adj|/ˈænjuəl/|hằng năm, mỗi năm một lần|happening once a year|The annual book sale raises money for the library.|Đợt bán sách hằng năm gây quỹ cho thư viện.
+previous|adj|/ˈpriːviəs/|trước, trước đó|happening or existing before|His previous job was in a flower shop.|Công việc trước của anh ấy là ở tiệm hoa.
+current|adj|/ˈkʌrənt/|hiện tại, hiện hành|happening or existing now|The current price includes delivery.|Giá hiện tại đã gồm phí giao hàng.
+additional|adj|/əˈdɪʃənl/|thêm, bổ sung|more than what is already there|An additional bus will run on Saturdays.|Sẽ có thêm một chuyến xe buýt vào thứ Bảy.
+unique|adj|/juˈniːk/|độc đáo, duy nhất|not like anything else|Every bowl in the shop has a unique pattern.|Mỗi chiếc bát trong cửa hàng có một hoa văn độc đáo.
+innovative|adj|/ˈɪnəvətɪv/|đổi mới, sáng tạo|using new ideas or methods|The architect is known for innovative wooden houses.|Kiến trúc sư nổi tiếng với những ngôi nhà gỗ sáng tạo.
+extensive|adj|/ɪkˈstensɪv/|rộng, bao quát, sâu rộng|large in area or amount|The hotel has extensive gardens.|Khách sạn có khu vườn rộng lớn.
+ongoing|adj|/ˈɒnɡəʊɪŋ/|đang diễn ra, đang tiếp tục|still happening|Road work on Pine Street is ongoing.|Việc sửa đường ở phố Pine vẫn đang tiếp tục.
+numerous|adj|/ˈnjuːmərəs/|nhiều, đông đảo|many|We received numerous calls about the lost dog.|Chúng tôi nhận được nhiều cuộc gọi về chú chó đi lạc.
+encourage|v|/ɪnˈkʌrɪdʒ/|khuyến khích, động viên (+ người + to V)|to give someone support or confidence to do something|Teachers encourage students to ask questions.|Giáo viên khuyến khích học sinh đặt câu hỏi.
+recommend|v|/ˌrekəˈmend/|giới thiệu, khuyên dùng, đề xuất|to say that something is good or should be done|Can you recommend a good dentist?|Bạn có thể giới thiệu một nha sĩ giỏi không?
+recent|adj|/ˈriːsnt/|gần đây, mới đây|happening a short time ago|A recent storm damaged the pier.|Một cơn bão gần đây đã làm hỏng cầu tàu.
+various|adj|/ˈveəriəs/|nhiều loại, khác nhau|several different|The scarves come in various colors.|Khăn quàng có nhiều màu khác nhau.
+similar|adj|/ˈsɪmələ(r)/|tương tự, giống (+ to)|almost the same|Your phone is similar to mine.|Điện thoại của bạn giống của tôi.
+prior|adj|/ˈpraɪə(r)/|trước, có trước (prior to = trước khi)|existing or happening before|No prior cooking experience is needed for this class.|Lớp này không cần kinh nghiệm nấu ăn trước đó.
+entire|adj|/ɪnˈtaɪə(r)/|toàn bộ, cả|whole or complete|The entire family helped paint the fence.|Cả gia đình cùng giúp sơn hàng rào.
+appropriate|adj|/əˈprəʊpriət/|thích hợp, phù hợp (+ for)|right for a particular situation|Please wear shoes appropriate for hiking.|Vui lòng mang giày phù hợp để đi bộ đường dài.
+brief|adj, v|/briːf/|ngắn gọn; báo cáo vắn tắt cho|short in time or length|The mayor gave a brief speech.|Thị trưởng có bài phát biểu ngắn.
+valuable|adj|/ˈvæljuəbl/|có giá trị, quý giá|worth a lot of money or very useful|Do not leave valuable items in your car.|Đừng để đồ có giá trị trong xe.
+initial|adj, n|/ɪˈnɪʃl/|ban đầu; chữ cái đầu tên|happening at the beginning|The initial plan was to build only one tower.|Kế hoạch ban đầu là chỉ xây một tòa tháp.

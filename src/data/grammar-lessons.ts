@@ -3,6 +3,8 @@
 // (tham khảo "Các chủ điểm ngữ pháp cần biết trong bài thi TOEIC" – Thầy Tuấn, và Grammar in Use).
 // - h: tiêu đề mục; text: đoạn giải thích; points: gạch đầu dòng; ex: [câu tiếng Anh, nghĩa tiếng Việt].
 
+import PART5 from './part5-extra.json';
+
 export type LessonSection = {
   h: string;
   text?: string;
@@ -495,6 +497,9 @@ export const LESSONS: Record<string, LessonSection[]> = {
       ],
     },
   ],
+
+  // Mỗi cặp từ dễ nhầm là một mục, sửa ở scripts/part5/confusables.txt
+  confusables: PART5.pairs as unknown as LessonSection[],
 
   modals: [
     {

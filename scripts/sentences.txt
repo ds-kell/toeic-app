@@ -479,3 +479,75 @@ We changed the rule [specifically] to [protect] our [personnel]. | Chúng tôi t
 Under close [scrutiny], the report proved [reliable]. | Khi được xem xét kỹ lưỡng, báo cáo tỏ ra đáng tin cậy.
 This note is [essentially] for [internal] use. | Ghi chú này về cơ bản chỉ dùng nội bộ.
 The storm [effectively] [shut down] the city. | Cơn bão gần như làm cả thành phố ngừng hoạt động.
+
+## set-career | Building a career | Sự nghiệp: từ việc đầu tiên đến nghỉ hưu | 🧭
+My first [employer] gave me the [opportunity] to work abroad. | Người chủ đầu tiên đã cho tôi cơ hội làm việc ở nước ngoài.
+A [coworker] took my evening [shift] when I was sick. | Một đồng nghiệp đã nhận ca tối giúp tôi khi tôi ốm.
+She built her [career] on hard work and good [leadership]. | Cô ấy xây dựng sự nghiệp nhờ chăm chỉ và khả năng lãnh đạo tốt.
+The museum will [appoint] a new director after Mr. Lang's [retirement]. | Bảo tàng sẽ bổ nhiệm giám đốc mới sau khi ông Lang nghỉ hưu.
+A senior nurse will [oversee] the [training] of each [assistant]. | Một y tá lâu năm sẽ giám sát việc đào tạo từng trợ lý. | training=đào tạo
+Our [instructor] has [expertise] in food safety. | Người hướng dẫn của chúng tôi có chuyên môn về an toàn thực phẩm.
+The [workshop] teaches ways to make the [workplace] safer. | Buổi tập huấn dạy cách làm cho nơi làm việc an toàn hơn.
+Please [assign] this [task] to someone with more time. | Vui lòng giao việc này cho người có nhiều thời gian hơn.
+[Full-time] staff earn extra pay for [overtime]. | Nhân viên toàn thời gian được trả thêm tiền khi làm ngoài giờ.
+The two schools [collaborate] on a [certification] course for drivers. | Hai trường hợp tác mở khóa học cấp chứng chỉ cho tài xế.
+
+## set-paperwork | Paperwork and messages | Giấy tờ, thư từ và thuyết trình | 📎
+Please [attach] the signed [document] to your e-mail. | Vui lòng đính kèm tài liệu đã ký vào e-mail của bạn.
+A guest called to [inquire] about the [seminar] on Friday. | Một vị khách gọi đến hỏi về hội thảo chuyên đề hôm thứ Sáu.
+We will [inform] you as soon as they [reply]. | Chúng tôi sẽ báo cho bạn ngay khi họ trả lời.
+Start your [presentation] with a short [summary]. | Hãy mở đầu bài thuyết trình bằng một phần tóm tắt ngắn.
+The first [draft] of the [newsletter] had two spelling mistakes. | Bản nháp đầu tiên của bản tin có hai lỗi chính tả.
+The new system will [reduce] our [paperwork] by half. | Hệ thống mới sẽ giảm một nửa giấy tờ của chúng tôi.
+The [questionnaire] takes [approximately] ten minutes. | Bảng câu hỏi mất khoảng mười phút để làm.
+These [guidelines] will help you [improve] your writing. | Các hướng dẫn này sẽ giúp bạn cải thiện kỹ năng viết.
+We [apologize] for the noise and [appreciate] your patience. | Chúng tôi xin lỗi vì tiếng ồn và cảm ơn sự kiên nhẫn của bạn. | appreciate=cảm kích, trân trọng
+The speaker [highlighted] three reasons to [upgrade] the software. | Diễn giả nhấn mạnh ba lý do để nâng cấp phần mềm.
+
+## set-customers | Winning customers | Thu hút và giữ khách hàng | 🏷️
+This [coupon] will [expire] at the end of the month. | Phiếu giảm giá này sẽ hết hạn vào cuối tháng.
+Every new [subscription] comes with a gift [voucher]. | Mỗi gói đăng ký mới được tặng kèm một phiếu quà tặng.
+The store will [exchange] any item if the [label] is still on it. | Cửa hàng sẽ đổi mọi món hàng nếu nhãn vẫn còn nguyên.
+The [manufacturer] answered every [complaint] within a day. | Nhà sản xuất trả lời mọi khiếu nại trong vòng một ngày.
+They [advertise] mostly to young [consumers]. | Họ chủ yếu quảng cáo tới người tiêu dùng trẻ.
+The [campaign] helped the shop double its [profit]. | Chiến dịch đã giúp cửa hàng tăng gấp đôi lợi nhuận.
+Each [package] contains a small [promotional] gift. | Mỗi gói hàng có một món quà quảng bá nhỏ.
+After the [merger], the company closed five [retail] shops. | Sau vụ sáp nhập, công ty đã đóng năm cửa hàng bán lẻ.
+The [auction] is [popular] with art collectors. | Cuộc đấu giá được các nhà sưu tầm nghệ thuật ưa thích.
+A food [vendor] offers lower prices to anyone with a [membership] card. | Một người bán đồ ăn giảm giá cho bất cứ ai có thẻ hội viên. | membership=tư cách hội viên
+
+## set-building | Looking after a building | Nhà ở: xây, thuê và sửa chữa | 🏘️
+The [tenant] decided to [renew] the lease for another year. | Người thuê quyết định gia hạn hợp đồng thuê thêm một năm.
+[Residents] complained about noise from the [construction] site. | Cư dân phàn nàn về tiếng ồn từ công trường xây dựng.
+The [elevator] will be closed for [inspection] this afternoon. | Thang máy sẽ đóng để kiểm tra vào chiều nay.
+We need to [repair] or replace the old kitchen [appliances]. | Chúng tôi cần sửa hoặc thay các thiết bị nhà bếp cũ. | appliance=thiết bị gia dụng
+Workers will [install] shelves in the [storage] room. | Thợ sẽ lắp kệ trong phòng chứa đồ. | storage=chỗ chứa, sự lưu trữ
+The [property] is in a quiet [neighborhood] near a school. | Bất động sản này nằm trong một khu phố yên tĩnh gần trường học.
+The designer chose light [furniture] for the [interior]. | Nhà thiết kế chọn đồ nội thất màu sáng cho phần bên trong.
+The [exterior] was painted green to match the [landscape]. | Mặt ngoài được sơn xanh lá cho hợp với cảnh quan. | landscape=cảnh quan
+Rent is higher [downtown], and [utilities] cost extra. | Tiền thuê ở trung tâm cao hơn, và điện nước tính riêng. | utility=dịch vụ điện nước
+It is hard to find a [replacement] for these tiles in our [region]. | Khó tìm được loại thay thế cho những viên gạch này trong vùng chúng tôi.
+
+## set-on-the-road | On the road and at events | Trên đường và tại lễ hội | 🎪
+Heavy [traffic] made my [commute] an hour longer. | Đường đông xe làm quãng đường đi làm của tôi dài thêm một tiếng.
+Because the [highway] was closed, the bus made a [detour]. | Vì đường cao tốc bị đóng, xe buýt phải đi đường vòng.
+Which [route] is best for a large [vehicle]? | Tuyến đường nào tốt nhất cho xe cỡ lớn?
+[Passengers] can check their [luggage] at Counter 4. | Hành khách có thể ký gửi hành lý ở quầy số 4.
+Please be at the [terminal] an hour before your [departure]. | Vui lòng có mặt ở nhà ga một tiếng trước giờ khởi hành.
+[Admission] to the [festival] is free on the first day. | Vào cửa lễ hội miễn phí trong ngày đầu tiên.
+The [organizer] introduced each [presenter] by name. | Người tổ chức giới thiệu tên từng người thuyết trình.
+The awards [ceremony] ended with a dance [performance]. | Lễ trao giải kết thúc bằng một tiết mục múa. | performance=tiết mục, buổi biểu diễn
+We [celebrated] the [occasion] with cake and music. | Chúng tôi ăn mừng dịp này bằng bánh ngọt và âm nhạc.
+A [nearby] gallery will [exhibit] his photographs in May. | Một phòng tranh gần đó sẽ trưng bày ảnh của ông ấy vào tháng Năm.
+
+## set-describing | Describing plans and products | Miêu tả kế hoạch, sản phẩm | 🔎
+The [annual] report is longer than the [previous] one. | Báo cáo hằng năm dài hơn bản trước.
+The [initial] cost is high, but there are no [additional] fees. | Chi phí ban đầu cao nhưng không có phí nào thêm.
+Our [current] office is [similar] in size to the old one. | Văn phòng hiện tại của chúng tôi có diện tích tương tự văn phòng cũ.
+The lamp won [numerous] prizes for its [innovative] shape. | Chiếc đèn giành được nhiều giải thưởng nhờ hình dáng sáng tạo.
+The [entire] street is closed for [ongoing] repairs. | Cả con phố bị đóng vì việc sửa chữa đang diễn ra.
+The guide gives a [brief] history of [various] temples. | Cuốn cẩm nang giới thiệu ngắn gọn lịch sử của nhiều ngôi đền khác nhau.
+The [recent] change to the menu was made without [prior] notice. | Thay đổi gần đây trong thực đơn được thực hiện mà không báo trước.
+We [recommend] keeping [valuable] items in the hotel safe. | Chúng tôi khuyên bạn nên giữ đồ có giá trị trong két của khách sạn.
+The course offers [extensive] practice and [unique] study trips. | Khóa học có nhiều giờ thực hành và những chuyến đi học tập độc đáo. | extensive=nhiều, bao quát
+Managers should [encourage] staff to choose [appropriate] clothing. | Quản lý nên khuyến khích nhân viên chọn trang phục phù hợp.

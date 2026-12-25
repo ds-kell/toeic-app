@@ -1,0 +1,397 @@
+// Từ dễ nhầm: tự soạn. Dựng bằng scripts/build-part5.mjs
+// # từ 1 / từ 2          mở một cặp
+// - từ: cách dùng        gạch đầu dòng trong bài học
+// ex | câu tiếng Anh | nghĩa
+// q | câu có ------- | ĐÁP ÁN ĐÚNG | sai | sai | sai | giải thích | bản dịch
+
+# raise / rise
+- raise + tân ngữ: nâng, tăng cái gì lên (raise – raised – raised).
+- rise không có tân ngữ: tự tăng lên (rise – rose – risen).
+ex | The landlord raised the rent. | Chủ nhà đã tăng tiền thuê.
+ex | The rent rose in April. | Tiền thuê đã tăng vào tháng Tư.
+q | The hotel ------- its room rates every summer. | raises | rises | arises | rising | Có tân ngữ "its room rates" → raises. | Khách sạn tăng giá phòng vào mỗi mùa hè.
+q | Fuel costs have ------- sharply since March. | risen | raised | rose | raising | Không có tân ngữ, sau "have" cần V3 → risen. | Chi phí nhiên liệu đã tăng mạnh từ tháng Ba.
+q | Attendance at the lunchtime concerts ------- by 20 percent last year. | rose | raised | risen | was raising | Không có tân ngữ, có "last year" → rose. | Lượng người dự các buổi hoà nhạc giờ trưa đã tăng 20 phần trăm vào năm ngoái.
+
+# affect / effect
+- affect (động từ): ảnh hưởng đến. affect + tân ngữ.
+- effect (danh từ): tác động, hiệu lực. have an effect on; take effect; in effect.
+ex | The storm affected deliveries. | Cơn bão đã ảnh hưởng đến việc giao hàng.
+ex | The new rule takes effect on Monday. | Quy định mới có hiệu lực từ thứ Hai.
+q | Road construction did not ------- the bus schedule. | affect | effect | effective | effectively | Sau "did not" cần động từ nguyên mẫu → affect. | Việc thi công đường không ảnh hưởng đến lịch xe buýt.
+q | The redesigned menu had a positive ------- on lunch sales. | effect | affect | affected | effective | Sau tính từ "positive" cần danh từ → effect. | Thực đơn thiết kế lại đã có tác động tích cực đến doanh số bữa trưa.
+q | The revised parking policy will take ------- on June 1. | effect | affect | effective | affecting | Cụm cố định take effect = có hiệu lực. | Chính sách đỗ xe sửa đổi sẽ có hiệu lực từ ngày 1 tháng 6.
+
+# complimentary / complementary
+- complimentary: miễn phí, tặng kèm; hoặc mang ý khen ngợi.
+- complementary: bổ sung cho nhau, hợp nhau.
+ex | Guests enjoy a complimentary breakfast. | Khách được dùng bữa sáng miễn phí.
+ex | The two partners have complementary skills. | Hai đối tác có kỹ năng bổ sung cho nhau.
+q | Each guest receives a ------- bottle of water upon check-in. | complimentary | complementary | complement | compliments | Nước tặng miễn phí cho khách → complimentary. | Mỗi khách nhận một chai nước miễn phí khi nhận phòng.
+q | The designer and the engineer work well together because their skills are -------. | complementary | complimentary | complement | compliments | Kỹ năng bổ sung cho nhau → complementary. | Nhà thiết kế và kỹ sư làm việc ăn ý vì kỹ năng của họ bổ sung cho nhau.
+q | Theater members are entitled to ------- parking on weekends. | complimentary | complementary | compliment | complemented | Đỗ xe miễn phí là quyền lợi hội viên → complimentary. | Hội viên nhà hát được đỗ xe miễn phí vào cuối tuần.
+
+# considerable / considerate
+- considerable: đáng kể, lớn. considerable amount / delay / experience.
+- considerate: chu đáo, biết nghĩ cho người khác. considerate of others.
+ex | The repairs took a considerable amount of time. | Việc sửa chữa mất khá nhiều thời gian.
+ex | Please be considerate of other passengers. | Xin hãy nghĩ đến các hành khách khác.
+q | Ms. Ortega has ------- experience in hotel management. | considerable | considerate | considerably | considering | Kinh nghiệm "đáng kể" → considerable. | Cô Ortega có kinh nghiệm đáng kể trong quản lý khách sạn.
+q | Tenants are asked to be ------- of their neighbors after 10 P.M. | considerate | considerable | consideration | considerably | be considerate of + người = biết nghĩ cho ai. | Người thuê nhà được yêu cầu giữ ý với hàng xóm sau 10 giờ tối.
+q | The renovation caused ------- delays at the main entrance. | considerable | considerate | consider | considerably | Bổ nghĩa cho "delays", nghĩa là đáng kể → considerable. | Việc cải tạo đã gây chậm trễ đáng kể ở lối vào chính.
+
+# economic / economical
+- economic: thuộc về kinh tế. economic growth, economic policy.
+- economical: tiết kiệm, ít tốn kém. an economical car.
+ex | Economic growth slowed this quarter. | Tăng trưởng kinh tế chậm lại trong quý này.
+ex | It is more economical to buy paper in bulk. | Mua giấy số lượng lớn thì tiết kiệm hơn.
+q | The compact van is an ------- choice for small delivery companies. | economical | economic | economy | economically | Lựa chọn "ít tốn kém" → economical. | Chiếc xe tải nhỏ gọn là lựa chọn tiết kiệm cho các công ty giao hàng nhỏ.
+q | The newspaper publishes a weekly report on ------- conditions in the region. | economic | economical | economically | economize | Tình hình "kinh tế" → economic. | Tờ báo đăng báo cáo hằng tuần về tình hình kinh tế trong khu vực.
+q | Heating the warehouse with solar panels has proved more ------- than using gas. | economical | economic | economy | economize | So sánh mức tốn kém giữa hai cách → economical. | Sưởi ấm nhà kho bằng pin mặt trời tỏ ra tiết kiệm hơn dùng khí đốt.
+
+# lend / borrow
+- lend: cho mượn. lend someone something = lend something to someone.
+- borrow: đi mượn. borrow something from someone.
+ex | The library lends laptops to students. | Thư viện cho sinh viên mượn máy tính.
+ex | Students borrow laptops from the library. | Sinh viên mượn máy tính từ thư viện.
+q | Visitors may ------- umbrellas from the front desk on rainy days. | borrow | lend | loan | owe | Khách mượn "from" quầy → borrow. | Khách có thể mượn ô ở quầy lễ tân vào những ngày mưa.
+q | The bank agreed to ------- the bakery enough money for a second oven. | lend | borrow | owe | rent | Ngân hàng là bên cho vay → lend + người + vật. | Ngân hàng đồng ý cho tiệm bánh vay đủ tiền mua lò thứ hai.
+q | Could you ------- me your calculator until the end of the meeting? | lend | borrow | owe | return | Người nghe là bên cho mượn, có tân ngữ "me" → lend. | Bạn có thể cho tôi mượn máy tính bỏ túi đến hết cuộc họp không?
+
+# remind / remember
+- remind + người + to V / of / that: nhắc ai.
+- remember + to V: nhớ phải làm; remember + V-ing: nhớ đã làm.
+ex | Please remind Leo to lock the door. | Hãy nhắc Leo khoá cửa.
+ex | Leo remembered to lock the door. | Leo đã nhớ khoá cửa.
+q | The system will automatically ------- users to change their passwords. | remind | remember | memorize | recall | Có người (users) + to V → remind. | Hệ thống sẽ tự động nhắc người dùng đổi mật khẩu.
+q | Please ------- to turn off the lights when you leave the storage room. | remember | remind | recall | memorize | Không có người đứng sau, theo ngay bởi "to turn" → remember. | Hãy nhớ tắt đèn khi bạn rời phòng kho.
+q | A sign on the gate ------- drivers of the new speed limit. | reminds | remembers | recalls | memorizes | remind + người + of + điều gì. | Tấm biển ở cổng nhắc tài xế về giới hạn tốc độ mới.
+
+# personal / personnel
+- personal (tính từ): cá nhân, riêng tư.
+- personnel (danh từ): nhân sự, toàn bộ nhân viên; phòng nhân sự.
+ex | Keep personal belongings in your locker. | Hãy để đồ dùng cá nhân trong tủ của bạn.
+ex | Only authorized personnel may enter. | Chỉ nhân viên được cho phép mới được vào.
+q | Employees should not use office printers for ------- documents. | personal | personnel | personally | person | Tài liệu "cá nhân", cần tính từ → personal. | Nhân viên không nên dùng máy in văn phòng cho tài liệu cá nhân.
+q | Security ------- will be stationed at every entrance during the fair. | personnel | personal | personally | personality | Sau "Security" cần danh từ chỉ đội ngũ nhân viên → personnel. | Nhân viên an ninh sẽ được bố trí ở mọi lối vào trong suốt hội chợ.
+q | The factory hired additional ------- to handle the holiday orders. | personnel | personal | personality | personalize | Đối tượng được thuê là nhân sự → personnel. | Nhà máy đã thuê thêm nhân sự để xử lý các đơn hàng dịp lễ.
+
+# principal / principle
+- principal: (tính từ) chính, chủ yếu; (danh từ) hiệu trưởng, tiền gốc.
+- principle (danh từ): nguyên tắc, nguyên lý.
+ex | Tourism is the island’s principal industry. | Du lịch là ngành chính của hòn đảo.
+ex | The course covers the principles of design. | Khoá học trình bày các nguyên lý thiết kế.
+q | Coffee is the region’s ------- export. | principal | principle | principles | principally | Trước danh từ "export" cần tính từ "chính" → principal. | Cà phê là mặt hàng xuất khẩu chính của vùng.
+q | The workshop introduces the basic ------- of accounting. | principles | principals | principal | principally | Các "nguyên lý" cơ bản → principles. | Hội thảo giới thiệu các nguyên lý cơ bản của kế toán.
+q | The ------- reason for the relocation is the lack of storage space. | principal | principle | principally | principles | Lý do "chính" → tính từ principal. | Lý do chính của việc chuyển địa điểm là thiếu chỗ chứa hàng.
+
+# adapt / adopt
+- adapt (to): thích nghi; điều chỉnh cho phù hợp.
+- adopt: áp dụng, thông qua (chính sách, phương pháp); nhận nuôi.
+ex | New staff adapt quickly to our system. | Nhân viên mới thích nghi nhanh với hệ thống của chúng tôi.
+ex | The firm adopted a flexible schedule. | Công ty đã áp dụng lịch làm việc linh hoạt.
+q | The company plans to ------- a paperless billing system next year. | adopt | adapt | adept | adoption | Bắt đầu áp dụng một hệ thống mới → adopt. | Công ty dự định áp dụng hệ thống hoá đơn không giấy vào năm sau.
+q | Small shops must ------- to changing customer habits. | adapt | adopt | adept | adoption | adapt to = thích nghi với. | Các cửa hàng nhỏ phải thích nghi với thói quen thay đổi của khách hàng.
+q | The city council voted to ------- the new recycling guidelines. | adopt | adapt | adept | adapt to | Hội đồng bỏ phiếu "thông qua" quy định → adopt. | Hội đồng thành phố đã bỏ phiếu thông qua hướng dẫn tái chế mới.
+
+# advice / advise
+- advice (danh từ không đếm được): lời khuyên. some advice, a piece of advice.
+- advise (động từ): khuyên. advise + người + to V.
+ex | Mr. Cole gave us useful advice. | Ông Cole đã cho chúng tôi lời khuyên hữu ích.
+ex | Mr. Cole advised us to wait. | Ông Cole khuyên chúng tôi nên chờ.
+q | Travelers are ------- to arrive at the station thirty minutes early. | advised | advice | advices | advising | Bị động "được khuyên" → are advised to V. | Hành khách được khuyên đến ga sớm ba mươi phút.
+q | The consultant offered some helpful ------- about pricing. | advice | advise | advices | advised | Sau tính từ cần danh từ; advice không có số nhiều. | Chuyên gia tư vấn đã đưa ra vài lời khuyên hữu ích về việc định giá.
+q | Our lawyers ------- the board on international contracts. | advise | advice | advices | advisable | Cần động từ chính cho chủ ngữ "Our lawyers" → advise. | Các luật sư của chúng tôi tư vấn cho hội đồng quản trị về hợp đồng quốc tế.
+
+# assure / ensure / insure
+- assure + người + that: cam đoan với ai.
+- ensure + that / danh từ: bảo đảm việc gì xảy ra.
+- insure: mua bảo hiểm cho.
+ex | The agent assured us that the seats were reserved. | Nhân viên cam đoan với chúng tôi rằng ghế đã được giữ.
+ex | Check the address to ensure prompt delivery. | Hãy kiểm tra địa chỉ để bảo đảm giao hàng nhanh.
+q | The manager ------- customers that their data would be protected. | assured | ensured | insured | secured | Có người (customers) + that → assured. | Quản lý cam đoan với khách hàng rằng dữ liệu của họ sẽ được bảo vệ.
+q | Please double-check the figures to ------- that the invoice is accurate. | ensure | assure | insure | sure | Theo ngay bởi "that", không có người → ensure. | Hãy kiểm tra lại số liệu để bảo đảm hoá đơn chính xác.
+q | The gallery ------- its paintings against theft and water damage. | insures | assures | ensures | is sure | insure ... against = mua bảo hiểm phòng rủi ro. | Phòng tranh mua bảo hiểm cho các bức tranh phòng trộm cắp và hư hại do nước.
+
+# access / assess
+- access: (danh từ) quyền vào, lối vào – access to; (động từ) truy cập + tân ngữ.
+- assess (động từ): đánh giá.
+ex | All members have access to the pool. | Mọi hội viên đều được dùng hồ bơi.
+ex | An inspector will assess the damage. | Thanh tra viên sẽ đánh giá thiệt hại.
+q | Only senior technicians have ------- to the server room. | access | assess | excess | assets | have access to = có quyền vào. | Chỉ kỹ thuật viên cấp cao mới được vào phòng máy chủ.
+q | An engineer will visit the site to ------- the condition of the roof. | assess | access | excess | assist | Đánh giá tình trạng → assess. | Một kỹ sư sẽ đến công trường để đánh giá tình trạng mái nhà.
+q | Customers can ------- their purchase history through the mobile app. | access | assess | excess | accessible | Truy cập lịch sử mua hàng → access. | Khách hàng có thể truy cập lịch sử mua hàng qua ứng dụng di động.
+
+# confident / confidential
+- confident: tự tin, tin chắc. confident that / about / in.
+- confidential: bảo mật, bí mật.
+ex | We are confident that sales will improve. | Chúng tôi tin chắc doanh số sẽ cải thiện.
+ex | Salary details are confidential. | Thông tin lương là bí mật.
+q | Employee medical records are strictly -------. | confidential | confident | confidence | confidently | Hồ sơ y tế thì "được bảo mật" → confidential. | Hồ sơ y tế của nhân viên được bảo mật nghiêm ngặt.
+q | Ms. Hale is ------- that the project will finish within budget. | confident | confidential | confidence | confidently | Người + be ... that = tin chắc rằng → confident. | Cô Hale tin chắc rằng dự án sẽ hoàn thành trong ngân sách.
+q | Please shred any ------- papers before throwing them away. | confidential | confident | confidentially | confide | Giấy tờ "mật" cần huỷ → confidential. | Hãy huỷ mọi giấy tờ mật trước khi vứt đi.
+
+# successful / successive
+- successful: thành công.
+- successive: liên tiếp. for three successive years.
+ex | The campaign was highly successful. | Chiến dịch rất thành công.
+ex | Profits grew for five successive quarters. | Lợi nhuận tăng trong năm quý liên tiếp.
+q | The restaurant won the award in three ------- years, from 2022 to 2024. | successive | successful | successfully | success | Ba năm "liên tiếp" → successive. | Nhà hàng giành giải thưởng ba năm liên tiếp, từ 2022 đến 2024.
+q | The ------- applicant will begin work on September 1. | successful | successive | succeed | successfully | Ứng viên "trúng tuyển" → successful applicant. | Ứng viên trúng tuyển sẽ bắt đầu làm việc vào ngày 1 tháng 9.
+q | After a ------- trial, the software was installed in all branches. | successful | successive | successfully | succeed | Đợt thử nghiệm "thành công" (a + số ít) → successful. | Sau một đợt thử nghiệm thành công, phần mềm đã được cài ở mọi chi nhánh.
+
+# respectful / respective
+- respectful: lễ phép, tôn trọng. respectful of / toward.
+- respective: tương ứng của từng người. their respective offices.
+ex | Staff should be respectful toward guests. | Nhân viên nên tôn trọng khách.
+ex | They returned to their respective desks. | Họ trở về bàn của từng người.
+q | After the tour, the managers returned to their ------- departments. | respective | respectful | respectfully | respect | Phòng ban riêng của từng người → respective. | Sau chuyến tham quan, các quản lý trở về phòng ban của từng người.
+q | Tour guides must be ------- of local customs. | respectful | respective | respectively | respects | be respectful of = tôn trọng điều gì. | Hướng dẫn viên phải tôn trọng phong tục địa phương.
+q | The two founders spoke about their ------- roles in the company. | respective | respectful | respect | respectively | Vai trò riêng của từng người, đứng trước danh từ → respective. | Hai nhà sáng lập nói về vai trò của từng người trong công ty.
+
+# late / lately
+- late: (tính từ, trạng từ) muộn. arrive late.
+- lately (trạng từ): gần đây, hay đi với hiện tại hoàn thành.
+ex | The train arrived late. | Tàu đến muộn.
+ex | Business has been slow lately. | Gần đây việc kinh doanh chậm.
+q | The guest speaker arrived ------- because of heavy traffic. | late | lately | latter | lateness | Đến "muộn" → arrive late, không dùng lately. | Diễn giả khách mời đến muộn vì tắc đường.
+q | Our support team has received many calls about the update -------. | lately | late | later | latter | Hiện tại hoàn thành + "gần đây" → lately. | Gần đây đội hỗ trợ của chúng tôi đã nhận nhiều cuộc gọi về bản cập nhật.
+q | Applications submitted ------- will not be reviewed. | late | lately | lateness | latest | Nộp "trễ hạn" → late. | Đơn nộp trễ sẽ không được xem xét.
+
+# hard / hardly
+- hard: (trạng từ) chăm chỉ, mạnh; (tính từ) khó, cứng.
+- hardly (trạng từ): hầu như không. Đã mang nghĩa phủ định.
+ex | The crew worked hard all week. | Cả đội làm việc chăm chỉ suốt tuần.
+ex | We hardly ever use the fax machine. | Chúng tôi hầu như không bao giờ dùng máy fax.
+q | The volunteers worked ------- to prepare the hall for the ceremony. | hard | hardly | hardness | harden | Làm việc "chăm chỉ" → work hard. | Các tình nguyện viên làm việc chăm chỉ để chuẩn bị hội trường cho buổi lễ.
+q | The printer is so quiet that you can ------- hear it. | hardly | hard | harder | hardness | "Hầu như không" nghe thấy → can hardly hear. | Máy in êm đến mức bạn hầu như không nghe thấy nó.
+q | There were ------- any empty seats at the product demonstration. | hardly | hard | harder | hardest | hardly any = hầu như không có. | Hầu như không còn ghế trống nào tại buổi giới thiệu sản phẩm.
+
+# near / nearly
+- near: (giới từ, tính từ) gần về khoảng cách. near the station.
+- nearly (trạng từ): gần như, suýt soát. nearly 500 people.
+ex | The office is near the station. | Văn phòng ở gần nhà ga.
+ex | Nearly half of the tickets are sold. | Gần một nửa số vé đã bán.
+q | The museum attracted ------- 3,000 visitors on its opening day. | nearly | near | nearby | nearest | Trước con số, nghĩa "gần" = gần tới → nearly. | Bảo tàng thu hút gần 3.000 khách trong ngày mở cửa.
+q | Our new branch is located ------- the central post office. | near | nearly | nearness | next | Chỉ vị trí, đứng trước danh từ → giới từ near. | Chi nhánh mới của chúng tôi nằm gần bưu điện trung tâm.
+q | The bridge repairs are ------- complete. | nearly | near | nearby | nearest | Bổ nghĩa cho tính từ "complete" → nearly. | Việc sửa cầu gần như đã hoàn tất.
+
+# high / highly
+- high: (tính từ, trạng từ) cao về độ cao, mức độ. aim high.
+- highly (trạng từ): rất, ở mức đánh giá cao. highly recommended, highly skilled.
+ex | The boxes are stacked high. | Các thùng được xếp cao.
+ex | The chef is highly respected. | Đầu bếp được rất nhiều người kính trọng.
+q | Mr. Baker comes ------- recommended by his former employer. | highly | high | height | higher | highly recommended = được giới thiệu nhiệt tình. | Ông Baker được chủ cũ hết lời giới thiệu.
+q | The clinic is looking for ------- qualified nurses. | highly | high | height | highest | Bổ nghĩa cho tính từ "qualified" → highly. | Phòng khám đang tìm y tá có trình độ cao.
+q | The drone can fly ------- enough to photograph the entire farm. | high | highly | height | highness | Bay "cao" về độ cao → trạng từ high. | Máy bay không người lái có thể bay đủ cao để chụp toàn bộ nông trại.
+
+# close / closely
+- close: (tính từ, trạng từ) gần. close to.
+- closely (trạng từ): kỹ lưỡng, chặt chẽ. closely monitor, work closely with.
+ex | The hotel is close to the beach. | Khách sạn gần bãi biển.
+ex | We work closely with local farmers. | Chúng tôi làm việc chặt chẽ với nông dân địa phương.
+q | The laboratory ------- monitors the temperature of each sample. | closely | close | closed | closeness | Theo dõi "sát sao" → closely. | Phòng thí nghiệm theo dõi sát sao nhiệt độ của từng mẫu.
+q | Most employees prefer to live ------- to the office. | close | closely | closed | closeness | close to = gần. | Phần lớn nhân viên thích sống gần văn phòng.
+q | The two agencies have worked ------- on the festival for years. | closely | close | closeness | closed | Hợp tác "chặt chẽ" → work closely. | Hai cơ quan đã phối hợp chặt chẽ tổ chức lễ hội trong nhiều năm.
+
+# by / until
+- by + mốc thời gian: chậm nhất là (việc xong một lần).
+- until + mốc thời gian: kéo dài đến tận lúc đó.
+ex | Send the file by noon. | Hãy gửi tệp chậm nhất là buổi trưa.
+ex | The shop is open until noon. | Cửa hàng mở đến trưa.
+q | The cafeteria stays open ------- 8 P.M. on weekdays. | until | by | within | on | "stays open" là trạng thái kéo dài → until. | Căng tin mở cửa đến 8 giờ tối vào ngày thường.
+q | Expense reports must be turned in ------- the last day of the month. | by | until | within | since | Nộp là việc xong một lần, có hạn chót → by. | Báo cáo chi phí phải được nộp chậm nhất vào ngày cuối tháng.
+q | The replacement parts should reach the workshop ------- Thursday. | by | until | within | since | Hàng đến nơi trước hạn thứ Năm → by. | Phụ tùng thay thế sẽ đến xưởng chậm nhất là thứ Năm.
+
+# between / among
+- between: giữa hai bên, hoặc giữa các bên kể rõ. between A and B.
+- among: trong số nhiều, trong một nhóm.
+ex | The café is between the bank and the bakery. | Quán cà phê nằm giữa ngân hàng và tiệm bánh.
+ex | The bonus was shared among the team members. | Tiền thưởng được chia cho các thành viên trong nhóm.
+q | The shuttle runs ------- the airport and the convention center. | between | among | within | besides | Có hai địa điểm nối bằng "and" → between. | Xe đưa đón chạy giữa sân bay và trung tâm hội nghị.
+q | The app is popular ------- younger customers. | among | between | beside | across from | Trong một nhóm nhiều người → among. | Ứng dụng này được khách hàng trẻ ưa thích.
+q | Ms. Rao’s design was chosen from ------- dozens of entries. | among | between | beside | into | Trong số hàng chục bài dự thi → from among. | Thiết kế của cô Rao được chọn từ hàng chục bài dự thi.
+
+# beside / besides
+- beside (giới từ): bên cạnh = next to.
+- besides: (giới từ) ngoài ra, ngoài … còn = in addition to; (trạng từ) hơn nữa.
+ex | The printer is beside the window. | Máy in ở cạnh cửa sổ.
+ex | Besides English, she speaks Thai. | Ngoài tiếng Anh, cô ấy còn nói tiếng Thái.
+q | ------- offering cooking classes, the center rents out its kitchen. | Besides | Beside | Except | Between | "Ngoài việc..., còn" + V-ing → Besides. | Ngoài việc mở lớp nấu ăn, trung tâm còn cho thuê bếp.
+q | Please leave the signed form in the tray ------- the reception computer. | beside | besides | among | except | Chỉ vị trí "bên cạnh" → beside. | Hãy để mẫu đơn đã ký vào khay bên cạnh máy tính lễ tân.
+q | ------- its low price, the vacuum cleaner is praised for its light weight. | Besides | Beside | Next to | Among | Thêm một ưu điểm nữa → Besides = ngoài. | Ngoài giá thấp, chiếc máy hút bụi còn được khen vì nhẹ.
+
+# say / tell
+- say + nội dung (không có người ngay sau): say that; say something to someone.
+- tell + người + nội dung: tell someone that / to V.
+ex | The clerk said that the item was sold out. | Nhân viên nói rằng món hàng đã hết.
+ex | The clerk told us that the item was sold out. | Nhân viên nói với chúng tôi rằng món hàng đã hết.
+q | The receptionist ------- visitors to wait in the lobby. | told | said | spoke | talked | Có người + to V → told. | Lễ tân bảo khách chờ ở sảnh.
+q | The notice ------- that the elevator is out of service. | says | tells | speaks | talks | Theo ngay bởi "that", không có người → says. | Thông báo ghi rằng thang máy đang ngừng hoạt động.
+q | Did the technician ------- you how long the repair would take? | tell | say | speak | talk | Có tân ngữ "you" → tell. | Kỹ thuật viên có nói với bạn việc sửa mất bao lâu không?
+
+# job / work
+- job (đếm được): một việc làm, vị trí. a job, two jobs.
+- work (không đếm được khi nghĩa là công việc): some work, a lot of work.
+ex | She applied for a job at the airport. | Cô ấy xin một việc ở sân bay.
+ex | There is still a lot of work to do. | Vẫn còn nhiều việc phải làm.
+q | The fair helps recent graduates find a ------- in tourism. | job | work | works | working | Sau "a" cần danh từ đếm được số ít → job. | Hội chợ giúp sinh viên mới tốt nghiệp tìm việc làm trong ngành du lịch.
+q | There is not much ------- left to do on the garden project. | work | job | jobs | worker | Sau "much" cần danh từ không đếm được → work. | Không còn nhiều việc phải làm cho dự án khu vườn.
+q | The new plant is expected to create two hundred ------- in the area. | jobs | works | job | working | Sau số đếm cần danh từ số nhiều, nghĩa "việc làm" → jobs. | Nhà máy mới dự kiến tạo hai trăm việc làm trong khu vực.
+
+# fare / fee / fine
+- fare: tiền vé tàu xe, máy bay.
+- fee: phí dịch vụ, phí tham gia. membership fee.
+- fine: tiền phạt.
+ex | Bus fares will increase in May. | Giá vé xe buýt sẽ tăng vào tháng Năm.
+ex | There is no fee for late registration. | Không có phí đăng ký muộn.
+q | Bus ------- can be paid in cash or by card. | fares | fines | wages | salaries | Tiền vé xe buýt → fares. | Tiền vé xe buýt có thể trả bằng tiền mặt hoặc thẻ.
+q | The gym charges an annual membership -------. | fee | fare | fine | wage | Phí hội viên → membership fee. | Phòng tập thu phí hội viên hằng năm.
+q | Drivers who park in the loading zone may receive a -------. | fine | fare | salary | refund | Đỗ sai chỗ thì bị phạt tiền → fine. | Tài xế đỗ xe ở khu bốc hàng có thể bị phạt tiền.
+
+# expand / extend / expend
+- expand: mở rộng quy mô, diện tích. expand a business.
+- extend: kéo dài thời gian, chiều dài; gửi (lời mời). extend a deadline.
+- expend: tiêu tốn (sức, thời gian, tiền).
+ex | The bakery expanded into two new cities. | Tiệm bánh đã mở rộng sang hai thành phố mới.
+ex | The deadline was extended by a week. | Hạn chót được gia hạn thêm một tuần.
+q | The organizers ------- the registration deadline by three days. | extended | expanded | expended | extensive | Kéo dài hạn chót → extended. | Ban tổ chức đã gia hạn đăng ký thêm ba ngày.
+q | The furniture maker hopes to ------- into overseas markets. | expand | expend | expense | expansion | expand into + thị trường = mở rộng sang. | Hãng nội thất hy vọng mở rộng sang thị trường nước ngoài.
+q | The staff ------- a great deal of effort on the anniversary event. | expended | expanded | extended to | expensive | Bỏ ra nhiều công sức → expend effort. | Nhân viên đã bỏ ra rất nhiều công sức cho sự kiện kỷ niệm.
+
+# lay / lie
+- lay + tân ngữ: đặt, trải (lay – laid – laid).
+- lie không có tân ngữ: nằm (lie – lay – lain – lying).
+ex | Workers laid new carpet in the hall. | Thợ đã trải thảm mới ở hành lang.
+ex | The village lies north of the river. | Ngôi làng nằm ở phía bắc con sông.
+q | The contractor will ------- new tiles in the lobby this weekend. | lay | lie | lain | lying | Có tân ngữ "new tiles" → lay. | Nhà thầu sẽ lát gạch mới ở sảnh vào cuối tuần này.
+q | The resort ------- between the mountains and the sea. | lies | lays | laid | lying | Không có tân ngữ, chỉ vị trí → lies. | Khu nghỉ dưỡng nằm giữa núi và biển.
+q | The new water pipes were ------- in just four days. | laid | lain | lay | lied | Bị động của lay (đặt ống) → were laid. | Đường ống nước mới được lắp đặt chỉ trong bốn ngày.
+
+# arrive / reach
+- arrive at / in + nơi chốn: đến. Cần giới từ.
+- reach + nơi chốn: đến. Không có giới từ; còn nghĩa đạt được, liên lạc.
+ex | The group arrived at the hotel at six. | Đoàn đến khách sạn lúc sáu giờ.
+ex | The group reached the hotel at six. | Đoàn đến khách sạn lúc sáu giờ.
+q | The delegation will ------- the factory at around 10 A.M. | reach | arrive | come | go | Theo sau trực tiếp bởi nơi chốn, không có giới từ → reach. | Phái đoàn sẽ đến nhà máy vào khoảng 10 giờ sáng.
+q | All packages must ------- at the warehouse before noon. | arrive | reach | enter | deliver | Có giới từ "at" → arrive at. | Mọi kiện hàng phải đến kho trước buổi trưa.
+q | After weeks of talks, the two sides finally ------- an agreement. | reached | arrived | came | went | reach an agreement = đạt được thoả thuận. | Sau nhiều tuần đàm phán, hai bên cuối cùng đã đạt được thoả thuận.
+
+# comprehensive / comprehensible
+- comprehensive: toàn diện, đầy đủ.
+- comprehensible: dễ hiểu, có thể hiểu được.
+ex | The guide offers comprehensive coverage of the region. | Cuốn cẩm nang giới thiệu đầy đủ về vùng này.
+ex | The manual must be comprehensible to beginners. | Sách hướng dẫn phải dễ hiểu với người mới.
+q | New hires receive ------- training that covers every department. | comprehensive | comprehensible | comprehend | comprehensively | Đào tạo "toàn diện", bao gồm mọi phòng ban → comprehensive. | Nhân viên mới được đào tạo toàn diện về mọi phòng ban.
+q | The editor rewrote the instructions to make them ------- to the general public. | comprehensible | comprehensive | comprehension | comprehensibly | Dễ hiểu đối với ai → comprehensible to. | Biên tập viên viết lại hướng dẫn để công chúng dễ hiểu.
+q | The policy provides ------- coverage, including fire, flood, and theft. | comprehensive | comprehensible | comprehend | comprehensively | Bảo hiểm "toàn diện", kể ra nhiều rủi ro → comprehensive. | Hợp đồng cung cấp bảo hiểm toàn diện, gồm hoả hoạn, lũ lụt và trộm cắp.
+
+# reliable / reliant
+- reliable: đáng tin cậy.
+- reliant on: phụ thuộc vào.
+ex | We need a reliable supplier. | Chúng tôi cần một nhà cung cấp đáng tin cậy.
+ex | The town is reliant on tourism. | Thị trấn phụ thuộc vào du lịch.
+q | The café has become too ------- on a single coffee supplier. | reliant | reliable | reliably | rely | be reliant on = phụ thuộc vào. | Quán cà phê đã trở nên quá phụ thuộc vào một nhà cung cấp cà phê.
+q | Commuters want a bus service that is fast and -------. | reliable | reliant | rely | reliably | Dịch vụ "đáng tin cậy" → reliable. | Người đi làm muốn dịch vụ xe buýt nhanh và đáng tin cậy.
+q | Mr. Yoon is known as a ------- technician who always finishes on time. | reliable | reliant | reliably | relying | Kỹ thuật viên "đáng tin" → reliable. | Ông Yoon nổi tiếng là kỹ thuật viên đáng tin cậy, luôn hoàn thành đúng hạn.
+
+# responsible / responsive
+- responsible for: chịu trách nhiệm về.
+- responsive to: phản hồi nhanh, đáp ứng tốt.
+ex | Ms. Bell is responsible for payroll. | Cô Bell phụ trách tiền lương.
+ex | The company is responsive to complaints. | Công ty phản hồi nhanh các khiếu nại.
+q | The facilities team is ------- for maintaining the heating system. | responsible | responsive | response | responsibly | be responsible for = chịu trách nhiệm. | Đội cơ sở vật chất chịu trách nhiệm bảo trì hệ thống sưởi.
+q | Good online stores are ------- to customer questions. | responsive | responsible | response | responsibility | responsive to = nhanh chóng phản hồi. | Các cửa hàng trực tuyến tốt luôn phản hồi nhanh câu hỏi của khách.
+q | Reviewers liked the tablet’s ------- touch screen. | responsive | responsible | responsibly | response | Màn hình cảm ứng "nhạy" → responsive. | Người đánh giá thích màn hình cảm ứng nhạy của chiếc máy tính bảng.
+
+# sensible / sensitive
+- sensible: hợp lý, biết điều. a sensible decision.
+- sensitive (to): nhạy cảm; (thông tin) nhạy cảm, cần giữ kín.
+ex | Leaving early was a sensible decision. | Về sớm là một quyết định hợp lý.
+ex | The device is sensitive to heat. | Thiết bị nhạy với nhiệt.
+q | These plants are ------- to cold and should be kept indoors. | sensitive | sensible | sense | sensibly | be sensitive to = nhạy cảm với. | Những cây này nhạy cảm với lạnh và nên để trong nhà.
+q | Booking the venue a year ahead was a ------- decision. | sensible | sensitive | sense | sensibly | Quyết định "hợp lý" → sensible. | Đặt địa điểm trước một năm là quyết định hợp lý.
+q | Files containing ------- customer data must be encrypted. | sensitive | sensible | sensibly | sense | Dữ liệu "nhạy cảm" → sensitive. | Các tệp chứa dữ liệu nhạy cảm của khách hàng phải được mã hoá.
+
+# lose / loose / loss
+- lose (động từ): làm mất, thua (lose – lost – lost).
+- loose (tính từ): lỏng, rộng.
+- loss (danh từ): sự mất mát, khoản lỗ.
+ex | Do not lose your receipt. | Đừng làm mất biên lai.
+ex | A loose screw caused the noise. | Một con ốc lỏng gây ra tiếng ồn.
+q | Passengers who ------- their tickets must buy new ones. | lose | loose | loss | loosen | Cần động từ "làm mất" → lose. | Hành khách làm mất vé phải mua vé mới.
+q | The mechanic discovered a ------- wire behind the control panel. | loose | lose | loss | loosely | Trước danh từ "wire" cần tính từ "lỏng" → loose. | Thợ máy phát hiện một dây điện lỏng phía sau bảng điều khiển.
+q | The airline reported a small ------- in the first quarter. | loss | lose | loose | lost | Sau tính từ "small" cần danh từ → loss (khoản lỗ). | Hãng hàng không báo lỗ nhẹ trong quý một.
+
+# proceed / precede
+- proceed (to / with): tiến hành, đi tiếp đến. Nội động từ.
+- precede + tân ngữ: đứng trước, xảy ra trước.
+ex | Please proceed to Gate 5. | Xin mời đến Cổng 5.
+ex | A short video preceded the talk. | Một đoạn phim ngắn được chiếu trước bài nói.
+q | After check-in, please ------- to the security area. | proceed | precede | process | produce | proceed to + nơi chốn = đi tiếp đến. | Sau khi làm thủ tục, xin mời đi tiếp đến khu an ninh.
+q | A brief welcome speech will ------- the awards dinner. | precede | proceed | process | proceed to | Có tân ngữ, nghĩa "diễn ra trước" → precede. | Một bài phát biểu chào mừng ngắn sẽ diễn ra trước bữa tối trao giải.
+q | The board has decided to ------- with the merger. | proceed | precede | process | progress to | proceed with = tiến hành. | Hội đồng quản trị đã quyết định tiến hành việc sáp nhập.
+
+# quite / quiet
+- quite (trạng từ): khá, hoàn toàn.
+- quiet (tính từ): yên tĩnh.
+ex | The test was quite difficult. | Bài kiểm tra khá khó.
+ex | Please be quiet in the library. | Xin giữ yên lặng trong thư viện.
+q | The inspector was ------- satisfied with the kitchen’s cleanliness. | quite | quiet | quit | quietness | Bổ nghĩa cho tính từ "satisfied" → trạng từ quite. | Thanh tra viên khá hài lòng với độ sạch của nhà bếp.
+q | The second floor has a ------- area for reading. | quiet | quite | quit | quietly | Khu vực "yên tĩnh" → quiet. | Tầng hai có khu yên tĩnh để đọc sách.
+q | The new dishwasher is surprisingly ------- even at full power. | quiet | quite | quit | quietly | Sau "is" cần tính từ "êm, không ồn" → quiet. | Máy rửa bát mới êm đến bất ngờ ngay cả khi chạy hết công suất.
+
+# hire / rent
+- hire: thuê người làm, tuyển dụng.
+- rent: thuê nhà, xe, thiết bị và trả tiền theo kỳ.
+ex | We hired two cooks. | Chúng tôi đã tuyển hai đầu bếp.
+ex | We rented a van for the move. | Chúng tôi thuê một xe tải nhỏ để chuyển đồ.
+q | The hotel plans to ------- twenty seasonal workers this spring. | hire | rent | lease | borrow | Đối tượng là người lao động → hire. | Khách sạn dự định tuyển hai mươi lao động thời vụ vào mùa xuân này.
+q | The start-up ------- a small office near the harbor for 900 dollars a month. | rents | hires | recruits | employs | Thuê văn phòng, trả tiền theo tháng → rents. | Công ty khởi nghiệp thuê một văn phòng nhỏ gần cảng với giá 900 đô la một tháng.
+q | The museum ------- an outside firm to redesign its website. | hired | rented | leased | lent | Thuê một công ty làm việc cho mình → hired. | Bảo tàng đã thuê một công ty bên ngoài thiết kế lại trang web.
+
+# percent / percentage
+- percent đi sau con số: 20 percent of …
+- percentage không đi ngay sau con số: a large percentage of …
+ex | Ten percent of the staff work from home. | Mười phần trăm nhân viên làm việc tại nhà.
+ex | A small percentage of parcels arrive late. | Một tỷ lệ nhỏ bưu kiện đến muộn.
+q | A large ------- of our subscribers renew every year. | percentage | percent | percents | percentile | Sau tính từ "large", không có con số → percentage. | Tỷ lệ lớn người đăng ký của chúng tôi gia hạn mỗi năm.
+q | About 40 ------- of the seats have already been reserved. | percent | percentage | percentages | percentile | Ngay sau con số 40 → percent. | Khoảng 40 phần trăm số ghế đã được đặt.
+q | The report shows the ------- of orders delivered on time. | percentage | percent | percents | percentile | Sau "the", không có con số → percentage. | Báo cáo cho thấy tỷ lệ đơn hàng được giao đúng hạn.
+
+# stationary / stationery
+- stationary (tính từ): đứng yên, cố định.
+- stationery (danh từ không đếm được): văn phòng phẩm.
+ex | The bus was stationary at the light. | Xe buýt đứng yên ở đèn giao thông.
+ex | Order more stationery for the office. | Hãy đặt thêm văn phòng phẩm cho công ty.
+q | Pens, envelopes, and other ------- are kept in the supply closet. | stationery | stationary | stations | stationed | Bút, phong bì là văn phòng phẩm → stationery. | Bút, phong bì và văn phòng phẩm khác được để trong tủ vật tư.
+q | Remain seated until the vehicle is completely -------. | stationary | stationery | station | stations | Xe "đứng yên hẳn", sau "is" cần tính từ → stationary. | Hãy ngồi tại chỗ cho đến khi xe dừng hẳn.
+q | The gym replaced its old ------- bicycles last month. | stationary | stationery | station | stations | Xe đạp tập "cố định" → stationary bicycles. | Phòng tập đã thay các xe đạp tập cũ vào tháng trước.
+
+# imply / infer
+- imply: ngụ ý. Người nói, bài viết ngụ ý.
+- infer (from): suy ra. Người nghe, người đọc suy ra.
+ex | The e-mail implies that the order is late. | E-mail ngụ ý rằng đơn hàng bị trễ.
+ex | We can infer from the e-mail that the order is late. | Từ e-mail có thể suy ra đơn hàng bị trễ.
+q | The article ------- that the airline may add new routes. | implies | infers | inquires | invites | Bài báo là bên "ngụ ý" → implies. | Bài báo ngụ ý rằng hãng hàng không có thể mở thêm đường bay mới.
+q | From the survey results, we can ------- that most shoppers prefer weekends. | infer | imply | inform | involve | Người đọc "suy ra" từ kết quả → infer. | Từ kết quả khảo sát, chúng ta có thể suy ra phần lớn người mua sắm thích cuối tuần.
+q | Mr. Webb’s comment ------- that he was unhappy with the layout. | implied | inferred | informed | invited | Lời nhận xét là bên "ngụ ý" → implied. | Nhận xét của ông Webb ngụ ý rằng ông không hài lòng với cách bố trí.
+
+# historic / historical
+- historic: có ý nghĩa lịch sử, quan trọng. a historic building.
+- historical: thuộc về lịch sử, liên quan đến quá khứ. historical records.
+ex | The leaders signed a historic agreement. | Các nhà lãnh đạo đã ký một thoả thuận lịch sử.
+ex | The archive holds historical maps. | Kho lưu trữ có các bản đồ lịch sử.
+q | The tour stops at several ------- landmarks in the old town. | historic | history | historically | historian | Trước danh từ "landmarks" cần tính từ → historic. | Chuyến tham quan dừng ở vài địa danh lịch sử trong phố cổ.
+q | Researchers may request ------- weather data from the archive. | historical | history | historically | historian | Dữ liệu của quá khứ, cần tính từ → historical. | Nhà nghiên cứu có thể yêu cầu dữ liệu thời tiết trong quá khứ từ kho lưu trữ.
+q | The town hall is a ------- significant building that dates from 1820. | historically | historic | historical | history | Bổ nghĩa cho tính từ "significant" cần trạng từ → historically. | Toà thị chính là công trình có ý nghĩa lịch sử, xây từ năm 1820.
+
+# produce / product / production
+- produce: (động từ) sản xuất; (danh từ không đếm được) nông sản, rau quả.
+- product (danh từ đếm được): sản phẩm.
+- production (danh từ): việc sản xuất, sản lượng.
+ex | The market sells fresh local produce. | Chợ bán rau quả tươi địa phương.
+ex | Our newest product is a folding bike. | Sản phẩm mới nhất của chúng tôi là xe đạp gấp.
+q | The grocery store buys fresh ------- from nearby farms. | produce | product | producer | production | Rau quả mua từ nông trại, không có mạo từ → produce. | Cửa hàng thực phẩm mua rau quả tươi từ các nông trại gần đó.
+q | The company introduced a new cleaning ------- at the trade show. | product | produce | production | productive | Sau "a new cleaning" cần danh từ đếm được "sản phẩm" → product. | Công ty giới thiệu một sản phẩm tẩy rửa mới tại hội chợ thương mại.
+q | Bad weather slowed the ------- of olive oil last year. | production | productive | producer | produced | Việc sản xuất dầu ô liu → production. | Thời tiết xấu đã làm chậm việc sản xuất dầu ô liu năm ngoái.

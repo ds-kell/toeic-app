@@ -1,0 +1,139 @@
+// Câu Part 5 tự soạn cho các chủ điểm ít câu. Dựng bằng scripts/build-part5.mjs
+// ## id chủ điểm (trong src/data/grammar.ts)
+// q | câu có ------- | ĐÁP ÁN ĐÚNG | sai | sai | sai | giải thích | bản dịch
+
+## conditionals
+q | ------- you need a larger meeting room, please contact the front desk. | Should | Would | Could | Had | Đảo ngữ điều kiện loại 1: Should + S + V nguyên mẫu. | Nếu bạn cần phòng họp lớn hơn, vui lòng liên hệ quầy lễ tân.
+q | If the printer runs out of ink, a red light ------- on the front panel. | appears | appeared | has appeared | appearing | Sự thật luôn đúng: If + hiện tại, hiện tại → appears. | Nếu máy in hết mực, đèn đỏ sẽ hiện trên bảng phía trước.
+q | If we ------- a bigger truck, we could move everything in one trip. | had | have | will have | have had | Mệnh đề chính có "could move" → loại 2, If + quá khứ đơn. | Nếu có xe tải lớn hơn, chúng tôi có thể chuyển hết đồ trong một chuyến.
+q | If Ms. Doyle ------- the earlier train, she would not have missed the opening remarks. | had taken | took | has taken | takes | "would not have missed" → loại 3, If + had V3. | Nếu cô Doyle đi chuyến tàu sớm hơn, cô ấy đã không lỡ phần phát biểu khai mạc.
+q | The outdoor market will be held on Sunday ------- it rains heavily. | unless | if | because | so that | Nghĩa "trừ khi mưa to" → unless. | Chợ ngoài trời sẽ diễn ra vào Chủ nhật trừ khi mưa to.
+q | Had the order been placed on Monday, it ------- by now. | would have arrived | will arrive | had arrived | arrives | Đảo ngữ loại 3: Had + S + V3, S + would have V3. | Nếu đơn được đặt vào thứ Hai thì giờ này hàng đã đến rồi.
+q | Members can bring a guest ------- they register the guest’s name in advance. | as long as | even though | unless | as well as | "miễn là" + mệnh đề → as long as. | Hội viên có thể dẫn theo một khách miễn là đăng ký trước tên khách.
+q | If you ------- your receipt, we can exchange the jacket today. | have | had | will have | would have | Mệnh đề chính "can exchange" → If + hiện tại đơn. Không dùng will sau if. | Nếu bạn có biên lai, chúng tôi có thể đổi áo khoác hôm nay.
+q | The clinic would open on weekends if it ------- more nurses. | employed | employs | will employ | employing | Mệnh đề chính "would open" → loại 2, quá khứ đơn. | Phòng khám sẽ mở cửa cuối tuần nếu có thêm y tá.
+q | ------- the weather remains clear, the rooftop dinner will start at seven. | Provided that | In spite of | As though | Rather than | "với điều kiện là" + mệnh đề → Provided that. | Với điều kiện trời vẫn quang, bữa tối trên sân thượng sẽ bắt đầu lúc bảy giờ.
+q | If the supplier had warned us earlier, we ------- another source. | could have found | can find | could find | will have found | Loại 3: could have V3 = đã có thể. | Nếu nhà cung cấp báo sớm hơn, chúng tôi đã có thể tìm nguồn khác.
+q | Keep a copy of the contract ------- questions arise later. | in case | in case of | despite | so as to | Phòng khi + mệnh đề → in case; "in case of" đi với danh từ. | Hãy giữ một bản hợp đồng phòng khi sau này có thắc mắc.
+q | ------- the rent lower, the bakery would move downtown. | Were | Is | Had | Should | Đảo ngữ loại 2: Were + S + tính từ, S + would V. | Nếu tiền thuê thấp hơn, tiệm bánh sẽ chuyển vào trung tâm.
+q | Unless the invoice ------- by Friday, a late fee will be added. | is paid | will be paid | paid | is paying | Sau unless dùng hiện tại đơn; hoá đơn "được trả" → is paid. | Nếu hoá đơn không được thanh toán trước thứ Sáu, sẽ bị cộng phí trễ hạn.
+q | In the event ------- a sudden storm, move the patio chairs indoors. | of | that | if | for | in the event of + danh từ; "that" cần theo sau bởi mệnh đề. | Trong trường hợp có bão bất ngờ, hãy chuyển ghế ngoài hiên vào trong nhà.
+
+## modals
+q | Guests ------- leave their luggage at the front desk until 6 P.M. | may | ought | have | are able | Cho phép: may + V nguyên mẫu; các đáp án khác thiếu "to". | Khách có thể gửi hành lý ở quầy lễ tân đến 6 giờ tối.
+q | The missing package ------- delivered to the wrong floor yesterday. | might have been | might be | must be | should be | Suy đoán về quá khứ (yesterday), bị động → might have been. | Kiện hàng thất lạc có thể đã được giao nhầm tầng vào hôm qua.
+q | Helmets must ------- at all times on the construction site. | be worn | wear | wearing | have worn | Mũ "được đội" → must be V3. | Phải luôn đội mũ bảo hộ tại công trường.
+q | You ------- print the ticket; showing it on your phone is enough. | don’t have to | must not | cannot | ought | "là đủ rồi" → không cần thiết phải: don’t have to. | Bạn không cần in vé; chỉ cần đưa vé trên điện thoại là đủ.
+q | Mr. Abbott ------- to work by train, but now he drives. | used to go | is used to going | used going | uses to go | Thói quen cũ nay không còn → used to + V. | Ông Abbott trước đây đi làm bằng tàu, nhưng giờ ông ấy lái xe.
+q | The lights are off, so the office ------- be closed already. | must | can | ought | need | Suy luận chắc chắn từ dấu hiệu → must be. | Đèn đã tắt, vậy văn phòng hẳn là đã đóng cửa.
+q | We ------- rather hold the interview online than postpone it. | would | must | could | had | Cụm would rather + V + than + V = thà ... hơn. | Chúng tôi thà phỏng vấn trực tuyến còn hơn hoãn lại.
+q | Drivers had ------- check the road conditions before leaving. | better | rather | sooner | well | had better + V nguyên mẫu = nên. | Tài xế nên kiểm tra tình trạng đường trước khi đi.
+q | The caterer said that the desserts ------- ready by noon. | would be | will being | are being | would have | Câu tường thuật lùi thì: will → would; cần "be" trước tính từ. | Bên phục vụ tiệc nói rằng món tráng miệng sẽ sẵn sàng trước buổi trưa.
+q | You ------- have called ahead; we always have free tables on Mondays. | needn’t | mustn’t | haven’t | don’t | Đã làm việc không cần thiết → needn’t have V3. | Bạn không cần phải gọi trước đâu; thứ Hai chúng tôi luôn có bàn trống.
+q | Last winter, the crew ------- to reopen the road within two hours. | was able | could | can | must | Có "to" theo sau và là việc đã làm được một lần → was able to. | Mùa đông năm ngoái, đội đã mở lại được con đường trong vòng hai giờ.
+q | Applicants ------- submit two letters of reference along with the form. | must | ought | have | need to be | must + V nguyên mẫu; "ought", "have" cần thêm "to". | Ứng viên phải nộp hai thư giới thiệu kèm theo mẫu đơn.
+q | The report ------- be accurate, because it lists a store that closed years ago. | cannot | must | should | need | Có bằng chứng trái ngược → chắc chắn không: cannot be. | Báo cáo không thể chính xác được, vì nó ghi cả một cửa hàng đã đóng nhiều năm.
+q | Someone ------- have told us that the entrance had moved; we waited at the wrong door for an hour. | should | must | shall | will | Trách việc đáng lẽ phải làm mà không làm → should have V3. | Đáng lẽ ai đó phải báo cho chúng tôi rằng lối vào đã được chuyển; chúng tôi đợi nhầm cửa cả tiếng.
+q | ------- I take your coat while you wait for Ms. Lind? | Shall | Will | Would | Ought | Lời đề nghị giúp với "I" → Shall I ...? | Tôi cất áo khoác giúp bạn trong lúc chờ cô Lind nhé?
+
+## nouns-articles
+q | The technician installed new ------- in all of the classrooms. | equipment | equipments | an equipment | equip | "equipment" không đếm được: không có số nhiều, không đi với "an". | Kỹ thuật viên đã lắp thiết bị mới trong tất cả phòng học.
+q | It took ------- hour to unload the truck. | an | a | the | some | "hour" bắt đầu bằng nguyên âm khi đọc (h câm) → an. | Mất một giờ để dỡ hàng khỏi xe tải.
+q | Mr. Farouk teaches business writing at ------- university in Leeds. | a | an | much | several | "university" đọc bắt đầu bằng âm /j/ → a. | Ông Farouk dạy viết thương mại tại một trường đại học ở Leeds.
+q | The company offers legal ------- to small business owners. | assistance | assistances | an assistance | assist | "assistance" không đếm được → không thêm s, không có "an". | Công ty hỗ trợ pháp lý cho chủ doanh nghiệp nhỏ.
+q | Two ------- have been scheduled to test the fire alarm. | inspections | inspection | inspects | inspected | Sau "Two" cần danh từ số nhiều. | Hai buổi kiểm tra đã được lên lịch để thử chuông báo cháy.
+q | ------- only hotel on the island has been sold. | The | A | An | Any | "only" = duy nhất, đã xác định → The. | Khách sạn duy nhất trên đảo đã được bán.
+q | Please update the ------- list before sending the newsletter. | customer | customizes | customize | customarily | Danh từ ghép: danh từ đứng trước giữ số ít → customer list. | Hãy cập nhật danh sách khách hàng trước khi gửi bản tin.
+q | The shuttle bus leaves from the hotel twice ------- day. | a | an | the | in | Tần suất: twice a day = hai lần mỗi ngày. | Xe đưa đón rời khách sạn hai lần một ngày.
+q | Ms. Novak gave us an interesting piece of ------- about the property market. | information | informations | informed | an information | a piece of + danh từ không đếm được. | Cô Novak cho chúng tôi một thông tin thú vị về thị trường bất động sản.
+q | The ------- office is on the third floor, next to the lounge. | manager’s | managers | manage | manages | Văn phòng "của quản lý" → sở hữu cách manager’s. | Văn phòng của quản lý ở tầng ba, cạnh phòng chờ.
+q | There is heavy ------- on the bridge every morning. | traffic | traffics | a traffic | trafficked | "traffic" không đếm được, đi với động từ số ít. | Sáng nào trên cầu cũng đông xe.
+q | All passengers must fill out ------- customs form before landing. | a | an | much | few | Danh từ đếm được số ít "form" cần mạo từ; "customs" bắt đầu bằng phụ âm → a. | Mọi hành khách phải điền tờ khai hải quan trước khi hạ cánh.
+q | The hikers bought their ------- from a shop near the park entrance. | supplies | supply of | supplying | supplied | Sau "their" cần danh từ; "đồ dùng" thường ở số nhiều → supplies. | Người đi bộ đường dài mua đồ dùng ở cửa hàng gần cổng công viên.
+q | The warehouse is ------- largest building on the street. | the | a | an | one | So sánh nhất cần "the". | Nhà kho là toà nhà lớn nhất trên phố.
+q | The hotel provides ------- to the airport free of charge. | transportation | transportations | a transportation | transported | "transportation" không đếm được; sau "provides" cần danh từ. | Khách sạn cung cấp phương tiện ra sân bay miễn phí.
+
+## noun-clauses
+q | ------- the festival will be held outdoors depends on the weather. | Whether | If | That | What | Đầu câu làm chủ ngữ, nghĩa "liệu có ... không" → Whether, không dùng if. | Lễ hội có được tổ chức ngoài trời hay không còn tuỳ thời tiết.
+q | The guide explained ------- the old mill was built on the river. | why | what | which | who | Mệnh đề sau đã đủ thành phần, nghĩa "tại sao" → why. | Hướng dẫn viên giải thích vì sao cối xay cũ được xây trên sông.
+q | Please let us know ------- many people will attend the dinner. | how | what | that | which | how many + danh từ số nhiều. | Vui lòng cho chúng tôi biết bao nhiêu người sẽ dự bữa tối.
+q | ------- surprised the judges was the low cost of the design. | What | That | Which | Whether | Mệnh đề thiếu chủ ngữ của "surprised" → What = điều mà. | Điều làm ban giám khảo ngạc nhiên là chi phí thấp của thiết kế.
+q | The fact ------- the store is near a subway station attracts many shoppers. | that | what | which | whether | the fact that + mệnh đề đủ thành phần. | Việc cửa hàng gần ga tàu điện ngầm thu hút nhiều người mua sắm.
+q | The technician asked when the machine ------- making the noise. | had started | did it start | has it started | starting | Câu hỏi gián tiếp: S + V, không đảo; lùi thì → had started. | Kỹ thuật viên hỏi máy bắt đầu phát ra tiếng ồn từ khi nào.
+q | Nobody at the front desk knew ------- umbrella had been left behind. | whose | who | whom | that | Trước danh từ "umbrella", hỏi "của ai" → whose. | Không ai ở quầy lễ tân biết chiếc ô bị bỏ quên là của ai.
+q | The committee will hire ------- has the most experience with children. | whoever | whomever | whatever | whichever of | Làm chủ ngữ của "has", chỉ người → whoever. | Uỷ ban sẽ tuyển bất cứ ai có nhiều kinh nghiệm nhất với trẻ em.
+q | We have not yet decided ------- to repair the van or replace it. | whether | if | that | what | whether + to V ... or; "if" không đi với to V. | Chúng tôi chưa quyết định sửa hay thay xe tải nhỏ.
+q | The label shows ------- the medicine should be stored at room temperature. | that | what | which | who | Mệnh đề sau đầy đủ → that. | Nhãn cho biết thuốc cần được bảo quản ở nhiệt độ phòng.
+q | Guests may choose ------- dessert they like from the evening menu. | whichever | whoever | whenever | however | Trước danh từ "dessert", nghĩa "bất cứ món nào" → whichever. | Khách có thể chọn bất kỳ món tráng miệng nào trong thực đơn buổi tối.
+q | Do you know how long ------- to renew a passport? | it takes | does it take | takes it | taking | Câu hỏi gián tiếp giữ trật tự S + V → it takes. | Bạn có biết gia hạn hộ chiếu mất bao lâu không?
+q | The mayor announced ------- the new library would open in October. | that | what | of | which | announce that + mệnh đề đủ thành phần. | Thị trưởng thông báo rằng thư viện mới sẽ mở cửa vào tháng Mười.
+q | The final price depends on ------- material the customer selects. | which | that | whether | who | Trước danh từ "material", nghĩa "loại nào" → which. | Giá cuối cùng tuỳ vào loại vật liệu khách hàng chọn.
+q | The trainer showed the volunteers ------- to use the ticket scanner. | how | what | that | about | show + người + how to V = chỉ cách làm. | Người hướng dẫn chỉ cho tình nguyện viên cách dùng máy quét vé.
+
+## subjunctive
+q | The auditor recommended that the firm ------- its records for seven years. | keep | keeps | kept | keeping | recommend that + S + V nguyên mẫu. | Kiểm toán viên khuyến nghị công ty lưu hồ sơ trong bảy năm.
+q | It is important that each visitor ------- a badge inside the plant. | wear | wears | wore | wearing | It is important that + S + V nguyên mẫu. | Điều quan trọng là mỗi khách đều đeo thẻ khi ở trong nhà máy.
+q | The landlord asked that the keys ------- to the office by noon. | be returned | are returned | returned | returning | ask that + S + be V3 (bị động). | Chủ nhà yêu cầu trả chìa khoá về văn phòng trước buổi trưa.
+q | The doctor advised that Mr. Lopes ------- heavy boxes for a month. | not lift | does not lift | did not lift | not lifting | Phủ định của giả định: not + V nguyên mẫu. | Bác sĩ khuyên ông Lopes không nâng thùng nặng trong một tháng.
+q | The architect proposed that the entrance ------- wider. | be | is | was | being | propose that + S + be. | Kiến trúc sư đề xuất làm lối vào rộng hơn.
+q | I wish our office ------- closer to the subway station. | were | is | will be | has been | wish + quá khứ, trái với hiện tại → were. | Tôi ước văn phòng chúng tôi gần ga tàu điện ngầm hơn.
+q | Mr. Grant spoke as if he ------- the owner of the building. | were | is | be | being | as if + quá khứ, điều không có thật → were. | Ông Grant nói như thể ông là chủ toà nhà.
+q | It is necessary that the oven ------- before it is cleaned. | be unplugged | is unplugging | unplugs | unplugged | It is necessary that + S + be V3. | Cần rút phích cắm lò nướng trước khi lau chùi.
+q | The residents demanded that the city ------- the broken streetlights. | repair | repairs | repaired | repairing | demand that + S + V nguyên mẫu. | Cư dân yêu cầu thành phố sửa các đèn đường bị hỏng.
+q | We wish we ------- about the sale before we bought the sofa. | had known | know | have known | would know | Ước về quá khứ → wish + had V3. | Chúng tôi ước đã biết về đợt giảm giá trước khi mua ghế sofa.
+q | It is high time the lobby -------. | was repainted | is repainting | repaints | be repainting | It is high time + S + quá khứ đơn; sảnh "được sơn" → was repainted. | Đã đến lúc sơn lại sảnh rồi.
+q | The contract requires that the work ------- before the end of March. | be finished | is finishing | finishes | finishing | require that + S + be V3. | Hợp đồng yêu cầu công việc được hoàn thành trước cuối tháng Ba.
+q | Ms. Ferrer suggested that her assistant ------- the opening slides. | prepare | prepares | preparing | to prepare | suggest that + S + V nguyên mẫu. | Cô Ferrer đề nghị trợ lý của mình chuẩn bị các trang chiếu mở đầu.
+q | The airline ------- that passengers arrive two hours before departure. | advises | speaks | hopes for | looks | Động từ đề nghị + that + S + V nguyên mẫu → advises. | Hãng hàng không khuyên hành khách đến trước giờ khởi hành hai tiếng.
+q | It is vital that the vaccine ------- at a low temperature. | be stored | stores | is storing | storing | It is vital that + S + be V3. | Điều thiết yếu là vắc-xin phải được bảo quản ở nhiệt độ thấp.
+
+## relative
+q | The bakery ------- supplies our café is closed on Mondays. | that | who | whose | where | Thay cho vật, làm chủ ngữ của "supplies" → that. | Tiệm bánh cung cấp cho quán cà phê của chúng tôi đóng cửa vào thứ Hai.
+q | The actor, ------- first film was made here, will open the exhibition. | whose | who | whom | which | Trước danh từ "first film", nghĩa "của người đó" → whose. | Nam diễn viên có bộ phim đầu tay quay tại đây sẽ khai mạc triển lãm.
+q | The storage room ------- we keep the old files is locked at night. | where | which | whose | when | Mệnh đề sau đủ thành phần, chỉ nơi chốn → where. | Phòng kho nơi chúng tôi giữ hồ sơ cũ được khoá vào ban đêm.
+q | The volunteers with ------- we spoke were very helpful. | whom | who | that | which | Sau giới từ, chỉ người → whom. | Những tình nguyện viên chúng tôi trò chuyện cùng rất nhiệt tình.
+q | The hotel has eighty rooms, all of ------- face the lake. | which | them | that | whom | Mệnh đề quan hệ sau dấu phẩy, chỉ vật → all of which. | Khách sạn có tám mươi phòng, tất cả đều nhìn ra hồ.
+q | The bridge ------- in 1950 is still used by trains. | built | building | was built | builds | Rút gọn bị động của "which was built" → built. | Cây cầu xây năm 1950 vẫn được tàu hoả sử dụng.
+q | Anyone ------- a locker should speak to the gym manager. | needing | needs | need | is needing | Rút gọn chủ động của "who needs" → needing. | Ai cần tủ đồ nên nói với quản lý phòng tập.
+q | The train was late, ------- meant that we missed the first session. | which | that | what | it | Thay cho cả mệnh đề trước, sau dấu phẩy → which. | Tàu đến trễ, khiến chúng tôi lỡ phiên đầu tiên.
+q | The reporter ------- wrote the article visited our farm twice. | who | whom | whose | which | Chỉ người, làm chủ ngữ của "wrote" → who. | Phóng viên viết bài báo đã đến thăm nông trại chúng tôi hai lần.
+q | Ms. Adeyemi was the first employee ------- the safety course. | to complete | completes | completed | complete | Sau "the first + danh từ" → to V. | Cô Adeyemi là nhân viên đầu tiên hoàn thành khoá học an toàn.
+q | The chair on ------- the package was left belongs to the clinic. | which | that | where | whose | Sau giới từ "on", chỉ vật → which, không dùng that. | Chiếc ghế nơi gói hàng được đặt là của phòng khám.
+q | Summer is the season ------- the island receives the most tourists. | when | which | where | whose | Chỉ thời gian, mệnh đề sau đủ thành phần → when. | Mùa hè là mùa hòn đảo đón nhiều du khách nhất.
+q | The gallery hired two guides, both of ------- speak Portuguese. | whom | them | who | which | Sau "both of", chỉ người, nối hai mệnh đề → whom. | Phòng tranh thuê hai hướng dẫn viên, cả hai đều nói tiếng Bồ Đào Nha.
+q | The map ------- the tour company gave us was out of date. | that | who | where | what | Thay cho vật, làm tân ngữ của "gave" → that. | Tấm bản đồ công ty du lịch đưa cho chúng tôi đã lỗi thời.
+q | Travelers ------- flights are canceled can rebook at the service counter. | whose | who | whom | which | Trước danh từ "flights", nghĩa "của họ" → whose. | Hành khách có chuyến bay bị huỷ có thể đặt lại tại quầy dịch vụ.
+
+## quantifiers
+q | There is very ------- parking near the concert hall, so take the bus. | little | few | many | a few | "parking" không đếm được, nghĩa "rất ít" → little. | Gần phòng hoà nhạc có rất ít chỗ đỗ xe, vì vậy hãy đi xe buýt.
+q | ------- of the two proposals was accepted by the client. | Neither | None | No | All | Nói về hai cái, "không cái nào" → Neither of the two. | Không đề xuất nào trong hai đề xuất được khách hàng chấp nhận.
+q | How ------- paint will be needed for the hallway? | much | many | few | several | "paint" không đếm được → How much. | Cần bao nhiêu sơn cho hành lang?
+q | The café closes early because ------- customers come in after three o’clock. | few | little | much | every | Danh từ số nhiều, nghĩa "rất ít" → few. | Quán cà phê đóng cửa sớm vì ít khách đến sau ba giờ.
+q | ------- of the rooms on this floor has its own balcony. | Each | All | Most | Both | Động từ số ít "has" → Each of + N số nhiều. | Mỗi phòng ở tầng này đều có ban công riêng.
+q | If this charger does not work, please ask for ------- one. | another | other | others | each other | Trước "one" số ít, nghĩa "một cái khác" → another. | Nếu cục sạc này không hoạt động, vui lòng hỏi xin cái khác.
+q | ------- all of the apartments have been sold. | Almost | Most | Mostly of | Almost of | Trạng từ bổ nghĩa cho "all" → Almost all. | Gần như tất cả căn hộ đã được bán.
+q | The hotel has two pools; one is indoors, and ------- is on the roof. | the other | other | others | another one of | Cái còn lại trong hai → the other. | Khách sạn có hai hồ bơi; một ở trong nhà, cái còn lại ở trên mái.
+q | A great deal of ------- was spent on the advertising campaign. | money | dollars | coins | expenses | A great deal of + danh từ không đếm được. | Rất nhiều tiền đã được chi cho chiến dịch quảng cáo.
+q | ------- the tour guides and the drivers wear a green uniform. | Both | Either | Neither | Each | Cặp both ... and. | Cả hướng dẫn viên lẫn tài xế đều mặc đồng phục xanh lá.
+q | Buses to the stadium run ------- ten minutes on game days. | every | each other | all | several | every + khoảng thời gian = cứ mỗi. | Xe buýt đến sân vận động chạy mười phút một chuyến vào ngày thi đấu.
+q | The survey was completed by ------- than 600 residents. | more | many | most | much | Có "than" + con số → more than. | Hơn 600 cư dân đã hoàn thành khảo sát.
+q | We still have ------- time before the store opens, so let’s check the shelves again. | a little | a few | few | many | "time" không đếm được, nghĩa "còn một ít" → a little. | Chúng ta vẫn còn một ít thời gian trước khi mở cửa hàng, nên hãy kiểm tra lại các kệ.
+q | The rental company has a large ------- of vans available this week. | number | amount | deal | much | "vans" đếm được số nhiều → a large number of. | Công ty cho thuê có rất nhiều xe tải nhỏ sẵn trong tuần này.
+q | ------- member of the cleaning crew has a separate locker. | Every | All | Most | Several | Danh từ số ít "member" + động từ số ít → Every. | Mỗi thành viên đội vệ sinh đều có tủ riêng.
+
+## agreement
+q | The quality of the photographs ------- greatly since the first issue. | has improved | have improved | improve | are improving | Chủ ngữ chính là "The quality" (số ít); có "since" → has improved. | Chất lượng ảnh đã cải thiện nhiều kể từ số đầu tiên.
+q | Either the supervisor or the assistants ------- the store at closing time. | lock | locks | is locking | has locked | Either ... or: chia theo chủ ngữ gần nhất "assistants" → lock. | Giám sát hoặc các trợ lý khoá cửa hàng vào giờ đóng cửa.
+q | Everyone on the two teams ------- to receive a copy of the schedule. | needs | need | are needing | have needed | Everyone → động từ số ít. | Mọi người trong hai đội đều cần nhận một bản lịch trình.
+q | Fifty dollars ------- a reasonable price for this tour. | is | are | were | have been | Số tiền xem như một khối → động từ số ít. | Năm mươi đô la là mức giá hợp lý cho chuyến tham quan này.
+q | The museum’s collection of antique clocks ------- on the second floor. | is displayed | are displayed | display | have displayed | Chủ ngữ chính là "collection" (số ít), bị động → is displayed. | Bộ sưu tập đồng hồ cổ của bảo tàng được trưng bày ở tầng hai.
+q | There ------- several reasons for the change in suppliers. | are | is | has been | was | There + be chia theo danh từ phía sau "several reasons" → are. | Có một số lý do cho việc đổi nhà cung cấp.
+q | Two-thirds of the seats ------- reserved for local residents. | are | is | was | has been | Phân số + of + danh từ số nhiều → động từ số nhiều. | Hai phần ba số ghế được dành cho cư dân địa phương.
+q | Reading the instructions carefully ------- a lot of time later. | saves | save | are saving | have saved | V-ing làm chủ ngữ → động từ số ít. | Đọc kỹ hướng dẫn giúp tiết kiệm nhiều thời gian về sau.
+q | The news about the harbor project ------- encouraging. | is | are | were | have been | "news" là danh từ số ít dù có s. | Tin tức về dự án bến cảng rất đáng khích lệ.
+q | The chef, as well as two of the waiters, ------- fluent Italian. | speaks | speak | are speaking | have spoken | Cụm "as well as ..." không ảnh hưởng; chủ ngữ chính "The chef" → speaks. | Đầu bếp, cũng như hai người phục vụ, nói tiếng Ý lưu loát.
+q | Half of the building ------- currently empty. | is | are | were | have been | Half of + danh từ số ít → động từ số ít; có "currently" → is. | Một nửa toà nhà hiện đang trống.
+q | The members of the design team ------- in different cities. | live | lives | is living | has lived | Chủ ngữ chính là "The members" (số nhiều) → live. | Các thành viên của nhóm thiết kế sống ở những thành phố khác nhau.
+q | Bread and butter ------- served free with every meal. | is | are | were | have been | "Bread and butter" xem như một món → động từ số ít. | Bánh mì bơ được phục vụ miễn phí kèm mỗi bữa ăn.
+q | One of the elevators ------- out of order since Tuesday. | has been | have been | are | were | One of + N số nhiều → số ít; có "since" → has been. | Một trong các thang máy bị hỏng từ thứ Ba.
+q | What the customers want ------- faster service at the checkout. | is | are | were | have been | Mệnh đề danh từ làm chủ ngữ → động từ số ít. | Điều khách hàng muốn là được phục vụ nhanh hơn ở quầy thanh toán.

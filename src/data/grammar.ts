@@ -1,9 +1,11 @@
 // Câu hỏi ngữ pháp kiểu TOEIC Part 5.
 // - Câu soạn riêng: thêm object vào `questions` của chủ điểm. `answer` là chỉ số đáp án đúng (0–3).
 // - Câu từ đề thật: src/data/exam-part5.json (gộp vào chủ điểm theo `topicId`, có `source`).
+// - Từ dễ nhầm và câu bổ sung cho chủ điểm ít câu: scripts/part5/*.txt → src/data/part5-extra.json.
 // - Bản dịch tiếng Việt của câu soạn riêng: src/data/grammar-vi.json (khoá = câu tiếng Anh).
 import EXAM from './exam-part5.json';
 import VI from './grammar-vi.json';
+import PART5 from './part5-extra.json';
 
 export type Question = {
   q: string; // dùng "-------" cho chỗ trống
@@ -244,6 +246,17 @@ export const GRAMMAR: GrammarTopic[] = [
     ],
   },
   {
+    id: 'confusables',
+    name: 'Từ dễ nhầm',
+    tips: [
+      'Xem chỗ trống cần loại từ gì trước: affect là động từ, effect là danh từ.',
+      'Nhìn ngay sau động từ: có tân ngữ → raise, lay, reach; không có → rise, lie, arrive.',
+      'Nhìn giới từ đi kèm: adapt to, reliant on, responsible for, responsive to, borrow from.',
+      'Đuôi -ly có thể đổi hẳn nghĩa: hardly (hầu như không), lately (gần đây), nearly (gần như), highly (rất).',
+    ],
+    questions: [], // từ scripts/part5/confusables.txt
+  },
+  {
     id: 'modals',
     name: 'Động từ khuyết thiếu',
     tips: [
@@ -442,11 +455,12 @@ const EXTRA: Record<string, Question[]> = {
 };
 const EXAM_BY_TOPIC: Record<string, Question[]> = {};
 for (const { topicId, ...q } of EXAM as ExamQuestion[]) (EXAM_BY_TOPIC[topicId] ??= []).push(q);
+const PART5_BY_TOPIC = PART5.questions as unknown as Record<string, Question[]>;
 const VI_MAP = VI as Record<string, string>;
 
-// Thứ tự gộp giữ nguyên chỉ số câu cũ (khoá `${topic}#${i}` đang lưu trong danh sách câu sai)
+// Nguồn mới luôn gộp sau cùng: thứ tự gộp giữ nguyên chỉ số câu cũ (khoá `${topic}#${i}` đang lưu trong danh sách câu sai)
 for (const t of GRAMMAR) {
-  t.questions.push(...(EXTRA[t.id] ?? []), ...(EXAM_BY_TOPIC[t.id] ?? []));
+  t.questions.push(...(EXTRA[t.id] ?? []), ...(EXAM_BY_TOPIC[t.id] ?? []), ...(PART5_BY_TOPIC[t.id] ?? []));
   for (const q of t.questions) q.vi ??= VI_MAP[q.q];
 }
 

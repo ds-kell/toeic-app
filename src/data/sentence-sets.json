@@ -7673,6 +7673,1088 @@
      ]
     }
    ]
+  },
+  {
+   "id": "set-career",
+   "en": "Building a career",
+   "vi": "Sự nghiệp: từ việc đầu tiên đến nghỉ hưu",
+   "emoji": "🧭",
+   "sentences": [
+    {
+     "id": "set-career:d28bdfb0",
+     "en": "My first employer gave me the opportunity to work abroad.",
+     "vi": "Người chủ đầu tiên đã cho tôi cơ hội làm việc ở nước ngoài.",
+     "words": [
+      {
+       "id": "extra:employer",
+       "at": 9,
+       "len": 8
+      },
+      {
+       "id": "extra:opportunity",
+       "at": 30,
+       "len": 11
+      }
+     ]
+    },
+    {
+     "id": "set-career:fb8d8ca0",
+     "en": "A coworker took my evening shift when I was sick.",
+     "vi": "Một đồng nghiệp đã nhận ca tối giúp tôi khi tôi ốm.",
+     "words": [
+      {
+       "id": "extra:coworker",
+       "at": 2,
+       "len": 8
+      },
+      {
+       "id": "extra:shift",
+       "at": 27,
+       "len": 5
+      }
+     ]
+    },
+    {
+     "id": "set-career:5ab8c700",
+     "en": "She built her career on hard work and good leadership.",
+     "vi": "Cô ấy xây dựng sự nghiệp nhờ chăm chỉ và khả năng lãnh đạo tốt.",
+     "words": [
+      {
+       "id": "extra:career",
+       "at": 14,
+       "len": 6
+      },
+      {
+       "id": "extra:leadership",
+       "at": 43,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-career:87926e44",
+     "en": "The museum will appoint a new director after Mr. Lang's retirement.",
+     "vi": "Bảo tàng sẽ bổ nhiệm giám đốc mới sau khi ông Lang nghỉ hưu.",
+     "words": [
+      {
+       "id": "extra:appoint",
+       "at": 16,
+       "len": 7
+      },
+      {
+       "id": "extra:retirement",
+       "at": 56,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-career:1a5e99df",
+     "en": "A senior nurse will oversee the training of each assistant.",
+     "vi": "Một y tá lâu năm sẽ giám sát việc đào tạo từng trợ lý.",
+     "words": [
+      {
+       "id": "extra:oversee",
+       "at": 20,
+       "len": 7
+      },
+      {
+       "id": "hiring-and-training:training",
+       "at": 32,
+       "len": 8,
+       "vi": "đào tạo"
+      },
+      {
+       "id": "extra:assistant",
+       "at": 49,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-career:88a6e4be",
+     "en": "Our instructor has expertise in food safety.",
+     "vi": "Người hướng dẫn của chúng tôi có chuyên môn về an toàn thực phẩm.",
+     "words": [
+      {
+       "id": "extra:instructor",
+       "at": 4,
+       "len": 10
+      },
+      {
+       "id": "extra:expertise",
+       "at": 19,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-career:b65b926c",
+     "en": "The workshop teaches ways to make the workplace safer.",
+     "vi": "Buổi tập huấn dạy cách làm cho nơi làm việc an toàn hơn.",
+     "words": [
+      {
+       "id": "extra:workshop",
+       "at": 4,
+       "len": 8
+      },
+      {
+       "id": "extra:workplace",
+       "at": 38,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-career:5a246109",
+     "en": "Please assign this task to someone with more time.",
+     "vi": "Vui lòng giao việc này cho người có nhiều thời gian hơn.",
+     "words": [
+      {
+       "id": "extra:assign",
+       "at": 7,
+       "len": 6
+      },
+      {
+       "id": "extra:task",
+       "at": 19,
+       "len": 4
+      }
+     ]
+    },
+    {
+     "id": "set-career:f16891ff",
+     "en": "Full-time staff earn extra pay for overtime.",
+     "vi": "Nhân viên toàn thời gian được trả thêm tiền khi làm ngoài giờ.",
+     "words": [
+      {
+       "id": "extra:full-time",
+       "at": 0,
+       "len": 9
+      },
+      {
+       "id": "extra:overtime",
+       "at": 35,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-career:7d85693a",
+     "en": "The two schools collaborate on a certification course for drivers.",
+     "vi": "Hai trường hợp tác mở khóa học cấp chứng chỉ cho tài xế.",
+     "words": [
+      {
+       "id": "extra:collaborate",
+       "at": 16,
+       "len": 11
+      },
+      {
+       "id": "extra:certification",
+       "at": 33,
+       "len": 13
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-paperwork",
+   "en": "Paperwork and messages",
+   "vi": "Giấy tờ, thư từ và thuyết trình",
+   "emoji": "📎",
+   "sentences": [
+    {
+     "id": "set-paperwork:ddb10657",
+     "en": "Please attach the signed document to your e-mail.",
+     "vi": "Vui lòng đính kèm tài liệu đã ký vào e-mail của bạn.",
+     "words": [
+      {
+       "id": "extra:attach",
+       "at": 7,
+       "len": 6
+      },
+      {
+       "id": "extra:document",
+       "at": 25,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-paperwork:8cbb4395",
+     "en": "A guest called to inquire about the seminar on Friday.",
+     "vi": "Một vị khách gọi đến hỏi về hội thảo chuyên đề hôm thứ Sáu.",
+     "words": [
+      {
+       "id": "extra:inquire",
+       "at": 18,
+       "len": 7
+      },
+      {
+       "id": "extra:seminar",
+       "at": 36,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-paperwork:f0057e6e",
+     "en": "We will inform you as soon as they reply.",
+     "vi": "Chúng tôi sẽ báo cho bạn ngay khi họ trả lời.",
+     "words": [
+      {
+       "id": "extra:inform",
+       "at": 8,
+       "len": 6
+      },
+      {
+       "id": "extra:reply",
+       "at": 35,
+       "len": 5
+      }
+     ]
+    },
+    {
+     "id": "set-paperwork:1c6b5809",
+     "en": "Start your presentation with a short summary.",
+     "vi": "Hãy mở đầu bài thuyết trình bằng một phần tóm tắt ngắn.",
+     "words": [
+      {
+       "id": "extra:presentation",
+       "at": 11,
+       "len": 12
+      },
+      {
+       "id": "extra:summary",
+       "at": 37,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-paperwork:9f7954ab",
+     "en": "The first draft of the newsletter had two spelling mistakes.",
+     "vi": "Bản nháp đầu tiên của bản tin có hai lỗi chính tả.",
+     "words": [
+      {
+       "id": "extra:draft",
+       "at": 10,
+       "len": 5
+      },
+      {
+       "id": "extra:newsletter",
+       "at": 23,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-paperwork:56f8ee5e",
+     "en": "The new system will reduce our paperwork by half.",
+     "vi": "Hệ thống mới sẽ giảm một nửa giấy tờ của chúng tôi.",
+     "words": [
+      {
+       "id": "extra:reduce",
+       "at": 20,
+       "len": 6
+      },
+      {
+       "id": "extra:paperwork",
+       "at": 31,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-paperwork:1c923007",
+     "en": "The questionnaire takes approximately ten minutes.",
+     "vi": "Bảng câu hỏi mất khoảng mười phút để làm.",
+     "words": [
+      {
+       "id": "extra:questionnaire",
+       "at": 4,
+       "len": 13
+      },
+      {
+       "id": "extra:approximately",
+       "at": 24,
+       "len": 13
+      }
+     ]
+    },
+    {
+     "id": "set-paperwork:96fc17de",
+     "en": "These guidelines will help you improve your writing.",
+     "vi": "Các hướng dẫn này sẽ giúp bạn cải thiện kỹ năng viết.",
+     "words": [
+      {
+       "id": "extra:guideline",
+       "at": 6,
+       "len": 10
+      },
+      {
+       "id": "extra:improve",
+       "at": 31,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-paperwork:5d4632f0",
+     "en": "We apologize for the noise and appreciate your patience.",
+     "vi": "Chúng tôi xin lỗi vì tiếng ồn và cảm ơn sự kiên nhẫn của bạn.",
+     "words": [
+      {
+       "id": "extra:apologize",
+       "at": 3,
+       "len": 9
+      },
+      {
+       "id": "extra:appreciate",
+       "at": 31,
+       "len": 10,
+       "vi": "cảm kích, trân trọng"
+      }
+     ]
+    },
+    {
+     "id": "set-paperwork:e5c2fc66",
+     "en": "The speaker highlighted three reasons to upgrade the software.",
+     "vi": "Diễn giả nhấn mạnh ba lý do để nâng cấp phần mềm.",
+     "words": [
+      {
+       "id": "extra:highlight",
+       "at": 12,
+       "len": 11
+      },
+      {
+       "id": "extra:upgrade",
+       "at": 41,
+       "len": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-customers",
+   "en": "Winning customers",
+   "vi": "Thu hút và giữ khách hàng",
+   "emoji": "🏷️",
+   "sentences": [
+    {
+     "id": "set-customers:c1c3470d",
+     "en": "This coupon will expire at the end of the month.",
+     "vi": "Phiếu giảm giá này sẽ hết hạn vào cuối tháng.",
+     "words": [
+      {
+       "id": "extra:coupon",
+       "at": 5,
+       "len": 6
+      },
+      {
+       "id": "extra:expire",
+       "at": 17,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-customers:d097e8c6",
+     "en": "Every new subscription comes with a gift voucher.",
+     "vi": "Mỗi gói đăng ký mới được tặng kèm một phiếu quà tặng.",
+     "words": [
+      {
+       "id": "extra:subscription",
+       "at": 10,
+       "len": 12
+      },
+      {
+       "id": "extra:voucher",
+       "at": 41,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-customers:079333d9",
+     "en": "The store will exchange any item if the label is still on it.",
+     "vi": "Cửa hàng sẽ đổi mọi món hàng nếu nhãn vẫn còn nguyên.",
+     "words": [
+      {
+       "id": "extra:exchange",
+       "at": 15,
+       "len": 8
+      },
+      {
+       "id": "extra:label",
+       "at": 40,
+       "len": 5
+      }
+     ]
+    },
+    {
+     "id": "set-customers:061414a2",
+     "en": "The manufacturer answered every complaint within a day.",
+     "vi": "Nhà sản xuất trả lời mọi khiếu nại trong vòng một ngày.",
+     "words": [
+      {
+       "id": "extra:manufacturer",
+       "at": 4,
+       "len": 12
+      },
+      {
+       "id": "extra:complaint",
+       "at": 32,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-customers:d05b9461",
+     "en": "They advertise mostly to young consumers.",
+     "vi": "Họ chủ yếu quảng cáo tới người tiêu dùng trẻ.",
+     "words": [
+      {
+       "id": "extra:advertise",
+       "at": 5,
+       "len": 9
+      },
+      {
+       "id": "extra:consumer",
+       "at": 31,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-customers:d33e1528",
+     "en": "The campaign helped the shop double its profit.",
+     "vi": "Chiến dịch đã giúp cửa hàng tăng gấp đôi lợi nhuận.",
+     "words": [
+      {
+       "id": "extra:campaign",
+       "at": 4,
+       "len": 8
+      },
+      {
+       "id": "extra:profit",
+       "at": 40,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-customers:6d07e694",
+     "en": "Each package contains a small promotional gift.",
+     "vi": "Mỗi gói hàng có một món quà quảng bá nhỏ.",
+     "words": [
+      {
+       "id": "extra:package",
+       "at": 5,
+       "len": 7
+      },
+      {
+       "id": "extra:promotional",
+       "at": 30,
+       "len": 11
+      }
+     ]
+    },
+    {
+     "id": "set-customers:764d3cae",
+     "en": "After the merger, the company closed five retail shops.",
+     "vi": "Sau vụ sáp nhập, công ty đã đóng năm cửa hàng bán lẻ.",
+     "words": [
+      {
+       "id": "extra:merger",
+       "at": 10,
+       "len": 6
+      },
+      {
+       "id": "extra:retail",
+       "at": 42,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-customers:c1db01ab",
+     "en": "The auction is popular with art collectors.",
+     "vi": "Cuộc đấu giá được các nhà sưu tầm nghệ thuật ưa thích.",
+     "words": [
+      {
+       "id": "extra:auction",
+       "at": 4,
+       "len": 7
+      },
+      {
+       "id": "extra:popular",
+       "at": 15,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-customers:38f9a8aa",
+     "en": "A food vendor offers lower prices to anyone with a membership card.",
+     "vi": "Một người bán đồ ăn giảm giá cho bất cứ ai có thẻ hội viên.",
+     "words": [
+      {
+       "id": "extra:vendor",
+       "at": 7,
+       "len": 6
+      },
+      {
+       "id": "extra:membership",
+       "at": 51,
+       "len": 10,
+       "vi": "tư cách hội viên"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-building",
+   "en": "Looking after a building",
+   "vi": "Nhà ở: xây, thuê và sửa chữa",
+   "emoji": "🏘️",
+   "sentences": [
+    {
+     "id": "set-building:b946df4e",
+     "en": "The tenant decided to renew the lease for another year.",
+     "vi": "Người thuê quyết định gia hạn hợp đồng thuê thêm một năm.",
+     "words": [
+      {
+       "id": "extra:tenant",
+       "at": 4,
+       "len": 6
+      },
+      {
+       "id": "extra:renew",
+       "at": 22,
+       "len": 5
+      }
+     ]
+    },
+    {
+     "id": "set-building:72885f84",
+     "en": "Residents complained about noise from the construction site.",
+     "vi": "Cư dân phàn nàn về tiếng ồn từ công trường xây dựng.",
+     "words": [
+      {
+       "id": "extra:resident",
+       "at": 0,
+       "len": 9
+      },
+      {
+       "id": "extra:construction",
+       "at": 42,
+       "len": 12
+      }
+     ]
+    },
+    {
+     "id": "set-building:09d14625",
+     "en": "The elevator will be closed for inspection this afternoon.",
+     "vi": "Thang máy sẽ đóng để kiểm tra vào chiều nay.",
+     "words": [
+      {
+       "id": "extra:elevator",
+       "at": 4,
+       "len": 8
+      },
+      {
+       "id": "extra:inspection",
+       "at": 32,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-building:1f983bb9",
+     "en": "We need to repair or replace the old kitchen appliances.",
+     "vi": "Chúng tôi cần sửa hoặc thay các thiết bị nhà bếp cũ.",
+     "words": [
+      {
+       "id": "extra:repair",
+       "at": 11,
+       "len": 6
+      },
+      {
+       "id": "extra:appliance",
+       "at": 45,
+       "len": 10,
+       "vi": "thiết bị gia dụng"
+      }
+     ]
+    },
+    {
+     "id": "set-building:863cc2b3",
+     "en": "Workers will install shelves in the storage room.",
+     "vi": "Thợ sẽ lắp kệ trong phòng chứa đồ.",
+     "words": [
+      {
+       "id": "extra:install",
+       "at": 13,
+       "len": 7
+      },
+      {
+       "id": "extra:storage",
+       "at": 36,
+       "len": 7,
+       "vi": "chỗ chứa, sự lưu trữ"
+      }
+     ]
+    },
+    {
+     "id": "set-building:96e358af",
+     "en": "The property is in a quiet neighborhood near a school.",
+     "vi": "Bất động sản này nằm trong một khu phố yên tĩnh gần trường học.",
+     "words": [
+      {
+       "id": "extra:property",
+       "at": 4,
+       "len": 8
+      },
+      {
+       "id": "extra:neighborhood",
+       "at": 27,
+       "len": 12
+      }
+     ]
+    },
+    {
+     "id": "set-building:b0bcc623",
+     "en": "The designer chose light furniture for the interior.",
+     "vi": "Nhà thiết kế chọn đồ nội thất màu sáng cho phần bên trong.",
+     "words": [
+      {
+       "id": "extra:furniture",
+       "at": 25,
+       "len": 9
+      },
+      {
+       "id": "extra:interior",
+       "at": 43,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-building:e28c5c76",
+     "en": "The exterior was painted green to match the landscape.",
+     "vi": "Mặt ngoài được sơn xanh lá cho hợp với cảnh quan.",
+     "words": [
+      {
+       "id": "extra:exterior",
+       "at": 4,
+       "len": 8
+      },
+      {
+       "id": "extra:landscape",
+       "at": 44,
+       "len": 9,
+       "vi": "cảnh quan"
+      }
+     ]
+    },
+    {
+     "id": "set-building:6022c1d0",
+     "en": "Rent is higher downtown, and utilities cost extra.",
+     "vi": "Tiền thuê ở trung tâm cao hơn, và điện nước tính riêng.",
+     "words": [
+      {
+       "id": "extra:downtown",
+       "at": 15,
+       "len": 8
+      },
+      {
+       "id": "extra:utility",
+       "at": 29,
+       "len": 9,
+       "vi": "dịch vụ điện nước"
+      }
+     ]
+    },
+    {
+     "id": "set-building:1a461c73",
+     "en": "It is hard to find a replacement for these tiles in our region.",
+     "vi": "Khó tìm được loại thay thế cho những viên gạch này trong vùng chúng tôi.",
+     "words": [
+      {
+       "id": "extra:replacement",
+       "at": 21,
+       "len": 11
+      },
+      {
+       "id": "extra:region",
+       "at": 56,
+       "len": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-on-the-road",
+   "en": "On the road and at events",
+   "vi": "Trên đường và tại lễ hội",
+   "emoji": "🎪",
+   "sentences": [
+    {
+     "id": "set-on-the-road:ebc423e0",
+     "en": "Heavy traffic made my commute an hour longer.",
+     "vi": "Đường đông xe làm quãng đường đi làm của tôi dài thêm một tiếng.",
+     "words": [
+      {
+       "id": "extra:traffic",
+       "at": 6,
+       "len": 7
+      },
+      {
+       "id": "extra:commute",
+       "at": 22,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-on-the-road:c917fdea",
+     "en": "Because the highway was closed, the bus made a detour.",
+     "vi": "Vì đường cao tốc bị đóng, xe buýt phải đi đường vòng.",
+     "words": [
+      {
+       "id": "extra:highway",
+       "at": 12,
+       "len": 7
+      },
+      {
+       "id": "extra:detour",
+       "at": 47,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-on-the-road:f52dac65",
+     "en": "Which route is best for a large vehicle?",
+     "vi": "Tuyến đường nào tốt nhất cho xe cỡ lớn?",
+     "words": [
+      {
+       "id": "extra:route",
+       "at": 6,
+       "len": 5
+      },
+      {
+       "id": "extra:vehicle",
+       "at": 32,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-on-the-road:e69da730",
+     "en": "Passengers can check their luggage at Counter 4.",
+     "vi": "Hành khách có thể ký gửi hành lý ở quầy số 4.",
+     "words": [
+      {
+       "id": "extra:passenger",
+       "at": 0,
+       "len": 10
+      },
+      {
+       "id": "extra:luggage",
+       "at": 27,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-on-the-road:0d809acc",
+     "en": "Please be at the terminal an hour before your departure.",
+     "vi": "Vui lòng có mặt ở nhà ga một tiếng trước giờ khởi hành.",
+     "words": [
+      {
+       "id": "extra:terminal",
+       "at": 17,
+       "len": 8
+      },
+      {
+       "id": "extra:departure",
+       "at": 46,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-on-the-road:b41ed783",
+     "en": "Admission to the festival is free on the first day.",
+     "vi": "Vào cửa lễ hội miễn phí trong ngày đầu tiên.",
+     "words": [
+      {
+       "id": "extra:admission",
+       "at": 0,
+       "len": 9
+      },
+      {
+       "id": "extra:festival",
+       "at": 17,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-on-the-road:bda82127",
+     "en": "The organizer introduced each presenter by name.",
+     "vi": "Người tổ chức giới thiệu tên từng người thuyết trình.",
+     "words": [
+      {
+       "id": "extra:organizer",
+       "at": 4,
+       "len": 9
+      },
+      {
+       "id": "extra:presenter",
+       "at": 30,
+       "len": 9
+      }
+     ]
+    },
+    {
+     "id": "set-on-the-road:a81b2cfa",
+     "en": "The awards ceremony ended with a dance performance.",
+     "vi": "Lễ trao giải kết thúc bằng một tiết mục múa.",
+     "words": [
+      {
+       "id": "extra:ceremony",
+       "at": 11,
+       "len": 8
+      },
+      {
+       "id": "extra:performance",
+       "at": 39,
+       "len": 11,
+       "vi": "tiết mục, buổi biểu diễn"
+      }
+     ]
+    },
+    {
+     "id": "set-on-the-road:509bbbd1",
+     "en": "We celebrated the occasion with cake and music.",
+     "vi": "Chúng tôi ăn mừng dịp này bằng bánh ngọt và âm nhạc.",
+     "words": [
+      {
+       "id": "extra:celebrate",
+       "at": 3,
+       "len": 10
+      },
+      {
+       "id": "extra:occasion",
+       "at": 18,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-on-the-road:8d3f2a9e",
+     "en": "A nearby gallery will exhibit his photographs in May.",
+     "vi": "Một phòng tranh gần đó sẽ trưng bày ảnh của ông ấy vào tháng Năm.",
+     "words": [
+      {
+       "id": "extra:nearby",
+       "at": 2,
+       "len": 6
+      },
+      {
+       "id": "extra:exhibit",
+       "at": 22,
+       "len": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "set-describing",
+   "en": "Describing plans and products",
+   "vi": "Miêu tả kế hoạch, sản phẩm",
+   "emoji": "🔎",
+   "sentences": [
+    {
+     "id": "set-describing:8ff3ea3a",
+     "en": "The annual report is longer than the previous one.",
+     "vi": "Báo cáo hằng năm dài hơn bản trước.",
+     "words": [
+      {
+       "id": "extra:annual",
+       "at": 4,
+       "len": 6
+      },
+      {
+       "id": "extra:previous",
+       "at": 37,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-describing:02934c1d",
+     "en": "The initial cost is high, but there are no additional fees.",
+     "vi": "Chi phí ban đầu cao nhưng không có phí nào thêm.",
+     "words": [
+      {
+       "id": "extra:initial",
+       "at": 4,
+       "len": 7
+      },
+      {
+       "id": "extra:additional",
+       "at": 43,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-describing:d6808c13",
+     "en": "Our current office is similar in size to the old one.",
+     "vi": "Văn phòng hiện tại của chúng tôi có diện tích tương tự văn phòng cũ.",
+     "words": [
+      {
+       "id": "extra:current",
+       "at": 4,
+       "len": 7
+      },
+      {
+       "id": "extra:similar",
+       "at": 22,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-describing:ebac3eb4",
+     "en": "The lamp won numerous prizes for its innovative shape.",
+     "vi": "Chiếc đèn giành được nhiều giải thưởng nhờ hình dáng sáng tạo.",
+     "words": [
+      {
+       "id": "extra:numerous",
+       "at": 13,
+       "len": 8
+      },
+      {
+       "id": "extra:innovative",
+       "at": 37,
+       "len": 10
+      }
+     ]
+    },
+    {
+     "id": "set-describing:acb7e2cf",
+     "en": "The entire street is closed for ongoing repairs.",
+     "vi": "Cả con phố bị đóng vì việc sửa chữa đang diễn ra.",
+     "words": [
+      {
+       "id": "extra:entire",
+       "at": 4,
+       "len": 6
+      },
+      {
+       "id": "extra:ongoing",
+       "at": 32,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-describing:d22982bf",
+     "en": "The guide gives a brief history of various temples.",
+     "vi": "Cuốn cẩm nang giới thiệu ngắn gọn lịch sử của nhiều ngôi đền khác nhau.",
+     "words": [
+      {
+       "id": "extra:brief",
+       "at": 18,
+       "len": 5
+      },
+      {
+       "id": "extra:various",
+       "at": 35,
+       "len": 7
+      }
+     ]
+    },
+    {
+     "id": "set-describing:8055524f",
+     "en": "The recent change to the menu was made without prior notice.",
+     "vi": "Thay đổi gần đây trong thực đơn được thực hiện mà không báo trước.",
+     "words": [
+      {
+       "id": "extra:recent",
+       "at": 4,
+       "len": 6
+      },
+      {
+       "id": "extra:prior",
+       "at": 47,
+       "len": 5
+      }
+     ]
+    },
+    {
+     "id": "set-describing:c9744edc",
+     "en": "We recommend keeping valuable items in the hotel safe.",
+     "vi": "Chúng tôi khuyên bạn nên giữ đồ có giá trị trong két của khách sạn.",
+     "words": [
+      {
+       "id": "extra:recommend",
+       "at": 3,
+       "len": 9
+      },
+      {
+       "id": "extra:valuable",
+       "at": 21,
+       "len": 8
+      }
+     ]
+    },
+    {
+     "id": "set-describing:f6dffd9a",
+     "en": "The course offers extensive practice and unique study trips.",
+     "vi": "Khóa học có nhiều giờ thực hành và những chuyến đi học tập độc đáo.",
+     "words": [
+      {
+       "id": "extra:extensive",
+       "at": 18,
+       "len": 9,
+       "vi": "nhiều, bao quát"
+      },
+      {
+       "id": "extra:unique",
+       "at": 41,
+       "len": 6
+      }
+     ]
+    },
+    {
+     "id": "set-describing:65b3a27d",
+     "en": "Managers should encourage staff to choose appropriate clothing.",
+     "vi": "Quản lý nên khuyến khích nhân viên chọn trang phục phù hợp.",
+     "words": [
+      {
+       "id": "extra:encourage",
+       "at": 16,
+       "len": 9
+      },
+      {
+       "id": "extra:appropriate",
+       "at": 42,
+       "len": 11
+      }
+     ]
+    }
+   ]
   }
  ]
 }
