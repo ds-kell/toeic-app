@@ -1,11 +1,13 @@
-// Vẽ hình minh hoạ từ vựng: scripts/illustrations/*.mjs → assets/illustrations/*.webp + src/data/illustrations.ts
+// Vẽ hình minh hoạ từ vựng → assets/illustrations/*.webp + src/data/illustrations.ts
+//   scripts/illustrations/scenes/*.mjs  cảnh có nhân vật, khung 256 (kiểu dùng cho hình mới)
+//   scripts/illustrations/*.mjs         hình biểu tượng, khung 128 (kiểu cũ, sẽ thay dần)
 // Chạy: node scripts/build-illustrations.mjs <thư-mục-có-@resvg/resvg-js>   (cần cwebp: brew install webp)
 //   --sheet <file.png> [từ1,từ2…]  chỉ xuất bảng xem thử, không ghi vào app
 //   --only <từ1,từ2…>               chỉ vẽ lại các từ này, giữ nguyên hình khác
 import { execFile } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { createRequire } from 'node:module';
-import { mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { availableParallelism, tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -17,14 +19,20 @@ if (!resvgDir) throw new Error('Thiếu thư mục chứa node_modules/@resvg/re
 const { Resvg } = createRequire(join(resvgDir, 'package.json'))('@resvg/resvg-js');
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const OUT = join(ROOT, 'assets/illustrations');
-const SIZE = 288; // hiện tối đa 96pt trên màn hình 3x
+// Hiện tối đa 140pt trên màn hình 3x. Cảnh có nền chuyển màu nên nén mất dữ liệu nhẹ hơn hẳn; hình phẳng thì ngược lại
+const ICON = { px: 288, webp: ['-lossless', '-z', '7'] };
+const SCENE = { px: 432, webp: ['-q', '80', '-m', '6', '-sharp_yuv'] };
 
 const ART = {};
-const dir = join(ROOT, 'scripts/illustrations');
-for (const f of readdirSync(dir).filter((x) => x.endsWith('.mjs') && x !== 'kit.mjs').sort()) {
-  for (const [w, a] of Object.entries((await import(pathToFileURL(join(dir, f)))).default)) {
-    if (ART[w]) throw new Error(`Trùng hình "${w}" (${f})`);
-    ART[w] = a;
+const scenes = new Set();
+for (const sub of ['', 'scenes']) {
+  const dir = join(ROOT, 'scripts/illustrations', sub);
+  for (const f of readdirSync(dir).filter((x) => x.endsWith('.mjs') && x !== 'kit.mjs').sort()) {
+    for (const [w, a] of Object.entries((await import(pathToFileURL(join(dir, f)))).default)) {
+      if (ART[w]) throw new Error(`Trùng hình "${w}" (${join(sub, f)})`);
+      ART[w] = a;
+      if (sub) scenes.add(w);
+    }
   }
 }
 
@@ -37,14 +45,18 @@ for (const w of Object.keys(ART)) if (!known.has(w)) throw new Error(`Hình "${w
 
 const BG = ['#DBEAFE', '#FEF3C7', '#EDE9FE', '#FCE7F3', '#DCFCE7', '#FFEDD5', '#CFFAFE'];
 const hash = (s) => createHash('sha1').update(s).digest();
+// Nạp cả bộ font hệ thống rất chậm: máy Mac có sẵn Arial thì chỉ nạp đúng các file đó
+const ARIAL = ['Arial.ttf', 'Arial Bold.ttf', 'Arial Unicode.ttf'].map((f) => `/System/Library/Fonts/Supplemental/${f}`);
+const FONT = ARIAL.every(existsSync) ? { loadSystemFonts: false, fontFiles: ARIAL, defaultFontFamily: 'Arial' } : { loadSystemFonts: true };
 let uid = 0;
 const tile = (w) => {
   const id = `c${uid++}`;
   const body = [ART[w]].flat(9).join('');
   if (/undefined|NaN|\[object|=>/.test(body)) throw new Error(`Hình "${w}" có giá trị hỏng`);
+  if (scenes.has(w)) return `<clipPath id="${id}"><rect width="256" height="256" rx="46"/></clipPath><g transform="scale(.5)"><g clip-path="url(#${id})" stroke="#22315A" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">${body}</g></g>`;
   return `<clipPath id="${id}"><rect width="128" height="128" rx="24"/></clipPath><g clip-path="url(#${id})"><rect width="128" height="128" fill="${BG[hash(w)[0] % BG.length]}"/><g stroke="${N}" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">${body}</g></g>`;
 };
-const render = (w, h, body, px) => new Resvg(`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}">${body}</svg>`, { fitTo: { mode: 'width', value: px }, font: { loadSystemFonts: body.includes('<text') } }).render().asPng(); // nạp font hệ thống rất chậm, chỉ làm khi hình có chữ
+const render = (w, h, body, px) => new Resvg(`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}">${body}</svg>`, { fitTo: { mode: 'width', value: px }, font: body.includes('<text') ? FONT : { loadSystemFonts: false } }).render().asPng();
 
 if (flag === '--sheet') {
   const list = only ? only.split(',') : Object.keys(ART);
@@ -62,9 +74,10 @@ if (flag === '--sheet') {
   const queue = [...(redo ?? names)];
   const worker = async () => {
     for (let w = queue.shift(); w; w = queue.shift()) {
+      const { px, webp } = scenes.has(w) ? SCENE : ICON;
       const png = join(tmp, `${fileOf(w)}.png`);
-      writeFileSync(png, render(128, 128, tile(w), SIZE));
-      await promisify(execFile)('cwebp', ['-quiet', '-lossless', '-z', '7', png, '-o', join(OUT, fileOf(w))]);
+      writeFileSync(png, render(128, 128, tile(w), px));
+      await promisify(execFile)('cwebp', ['-quiet', ...webp, png, '-o', join(OUT, fileOf(w))]);
     }
   };
   await Promise.all(Array.from({ length: Math.max(1, availableParallelism() - 2) }, worker));

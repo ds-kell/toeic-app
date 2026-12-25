@@ -1,48 +1,29 @@
-import { A, B, C, D, F, G, I, K, M, N, O, P, R, S, T, V, W, X, Y, Z, apple, arc, arr, at, bag$, bar, bars, bolt, book, bowl, box, brief, bub, bulb, burger, burst, c, cake, cal, carrot, chartUp, check, clip, clock, cloud, coin, coins, cross, crowd, cup, cyc, doc, dog, dot, drop, dumb, e, ear, ex, eye, fade, flag, game, gear, gem, germ, globe, heart, hosp, house, key, l, laptop, leaf, lens, lock, mail, medal, meds, mega, mirror, news, no, num, office, p, palm, papers, pc, pen, phone, pie, pin, pizza, plane, plant, qm, r, radio, rain, road, robot, row, ruler, scis, scope, shake, shield, shop, soccer, soil, spark, sprout, stairs, star, sun, target, think, thumb, ticket, tree, tube, tube1, txt, umb, wallet, warn, wave, wrench } from './kit.mjs';
+import { A, B, C, F, G, I, M, N, O, P, R, S, T, V, W, Y, Z, apple, arc, arr, at, bag$, bar, bars, book, bowl, box, brief, bub, bulb, burger, c, cake, cal, carrot, chartUp, check, clock, coin, coins, cross, doc, dog, dot, dumb, ex, eye, fade, flag, germ, heart, hosp, house, l, leaf, lens, medal, mega, mirror, news, no, office, p, palm, pc, phone, pie, pin, pizza, plane, plant, r, radio, robot, row, scis, scope, shake, shop, soil, spark, sprout, star, think, thumb, tree, tube, tube1, txt, umb, warn, wave } from './kit.mjs';
 
 export default {
   // Đầu tư
   investment: [soil(64, 116, 90), sprout(64, 74, 1.4, 26), coin(40, 44, 0.65), coin(90, 38, 0.65), coin(64, 20, 0.7)],
-  aggressively: [P(38, 66, 1.25, 'R angry'), bub(90, 38, 58, 42, l('M-18 8 L-8 -8 L0 6 L8 -8 L18 8', R, 5), 'l'), bolt(100, 94, 0.8)],
-  attitude: [P(26, 74, 0.85, 'B sad'), P(64, 74, 0.85, 'Y flat bun'), P(102, 74, 0.85, 'G joy dark'), cloud(26, 30, 0.6, A), cloud(64, 30, 0.6), sun(102, 30, 0.6)],
-  commit: [bag$(30, 44, 0.85), arr(52, 50, 74, 62, O, 7), r(76, 40, 44, 66, Z, 5), c(98, 73, 13, A), l('M98 63 V83 M88 73 H108', N, 4), pie(30, 98, 0.6, 0.25, G)],
   conservative: [P(38, 62, 1.15, 'M gray glasses flat'), radio(94, 40, 0.8, M), phone(94, 92, 0.75), no(110, 74, 0.6)],
   fund: [r(28, 44, 72, 66, I, 6), r(24, 34, 80, 13, B, 4), bar(50, 38, 28, 5, N), row(3, 48, 98, 16, 0, (x, y) => coins(x, y - 14, 0.4)), coin(64, 18, 0.65), heart(64, 66, 0.55)],
   invest: [F(36, 72, 1.05, 'O carry'), coin(66, 58, 0.7), bars(98, 74, 0.95), arr(78, 24, 112, 24, G, 7)],
   'long-term': [p('M8 118 Q86 100 60 74 T92 44 L100 46 Q86 62 96 76 T64 118 Z', Z), l('M36 114 Q88 98 74 78 T94 52', W, 2.5, 'stroke-dasharray="6 6"'), flag(96, 28, 0.6), cal(30, 34, 0.7), txt(30, 88, 15, '10 Y', B)],
   portfolio: [brief(48, 66, 1.3), pie(98, 34, 0.75, 0.3), chartUp(100, 92, 0.6), doc(48, 28, 0.6, 'chart')],
   'pull-out': [office(40, 62, 1.25, B), bag$(88, 60, 0.75), arr(70, 98, 118, 98, R, 9)],
-  resource: [P(64, 56, 0.9, 'O hard'), [0, 1, 2, 3].map((i) => [bolt, tree, drop, coin][i]([24, 104, 24, 104][i], [30, 30, 98, 98][i], 0.7)), l('M40 42 L46 46 M88 42 L82 46 M40 88 L46 84 M88 88 L82 84', N, 4)],
-  return: [coin(30, 78, 0.95), arc(62, 72, 34, -160, -20, G, 7), coins(98, 92, 1.05, 4, G), txt(92, 24, 20, '+15%', D), txt(30, 116, 14, '$100')],
   wisely: [at(44, 62, 1.45, p('M-22 -26 L-10 -20 H10 L22 -26 V10 Q22 30 0 30 Q-22 30 -22 10 Z', M) + c(-9, -6, 9, W) + c(9, -6, 9, W) + dot(-9, -6, 4) + dot(9, -6, 4) + p('M-4 2 H4 L0 9 Z', O) + l('M-8 16 l4 4 l4 -4 l4 4 l4 -4', T, 2.5)), book(98, 88, 0.85), coins(98, 40, 0.75)],
 
   // Hợp đồng
   contract: [doc(46, 52, 1.35, 'sig'), shake(80, 98, 1.05)],
   'abide by': [at(40, 46, 0.95, r(-4, -4, 8, 46, M, 3) + r(-22, -22, 44, 20, T, 4) + r(-26, -24, 7, 24, M, 2) + r(19, -24, 7, 24, M, 2), -40), P(94, 50, 0.95, 'B happy'), check(94, 104, 0.8), doc(44, 98, 0.65, 'sig')],
   agreement: [P(28, 46, 0.95, 'B joy'), P(100, 46, 0.95, 'O joy long'), shake(64, 92, 1.35), check(64, 30, 0.8)],
-  assurance: [P(38, 60, 1.15, 'N tie happy'), shield(92, 56, 1.1, G), palm(76, 106, 0.8)],
-  cancellation: [ticket(64, 50, 1.55), cross(64, 50, 1.6), plane(64, 104, 0.7, A)],
-  determine: [doc(42, 58, 1.3), lens(76, 62, 1.15, check(0, 0, 0.7)), qm(106, 26, 0.7)],
-  engage: [P(38, 58, 1.1, 'V talk'), crowd([[82, 88, 'B wow'], [106, 78, 'O joy'], [104, 102, 'G dark wow']], 0.6), star(82, 30, 0.55), l('M64 42 L74 36 M66 56 H78', Y, 4)],
   establish: [office(74, 60, 1.35), flag(32, 40, 0.75, G), scis(26, 92, [0.75, 90]), l('M34 92 H120', R, 6)],
   obligate: [F(60, 70, 1.2, 'O stand worry'), l('M44 54 Q62 64 78 54 M44 66 Q62 76 78 66', N, 8), l('M44 54 Q62 64 78 54 M44 66 Q62 76 78 66', A, 3.6), doc(100, 80, 0.8, 'seal'), l('M78 62 L86 72', N, 4)],
   party: [P(18, 50, 0.6, 'B'), P(44, 44, 0.7, 'B tie'), P(84, 44, 0.7, 'O tie dark'), P(110, 50, 0.6, 'O'), r(10, 82, 108, 28, M, 5), doc(64, 88, 0.55, 'sig'), l('M64 16 V66', N, 3, 'stroke-dasharray="6 6"')],
   provision: [umb(64, 40, 1.4, V), P(40, 88, 0.75, 'O joy'), P(66, 88, 0.75, 'K long happy'), coins(98, 98, 0.85)],
-  resolve: [l('M10 34 H36 Q66 34 60 20 Q50 8 46 28 Q44 54 70 50 Q92 44 76 26 Q62 16 58 36 Q62 44 90 34 H118', N, 9), l('M10 34 H36 Q66 34 60 20 Q50 8 46 28 Q44 54 70 50 Q92 44 76 26 Q62 16 58 36 Q62 44 90 34 H118', R, 4.5), arr(64, 54, 64, 72, G, 7), l('M14 98 H114', N, 11), l('M14 98 H114', O, 5.5), check(100, 74, 0.6)],
-  specific: [row(3, 28, 28, 36, 0, (x, y) => row(3, x, y, 0, 34, (a, b) => c(a, b, 10, A))), lens(68, 66, 1.05, c(0, 0, 10, R), W), arr(116, 20, 84, 44, O, 6)],
-
   // Báo cáo tài chính
   desire: [P(38, 78, 1.2, 'O joy'), think(84, 38, 1.35, house(0, 0, 0.55)), heart(108, 88, 0.55)],
   detail: [r(12, 20, 62, 88, W, 4), house(43, 48, 0.75), row(3, 20, 82, 0, 8, (x, y) => bar(x, y, 44, 4)), lens(88, 62, 1.3, at(0, 0, 0.6, r(-14, -18, 28, 40, M, 2) + dot(8, 2, 3.4, Y)))],
-  forecast: [chartUp(46, 56, 1.1), l('M68 34 L96 20', G, 5, 'stroke-dasharray="7 7"'), sun(98, 50, 0.7), cloud(92, 84, 0.85), rain(92, 100, 0.65)],
-  level: [r(20, 90, 88, 18, A, 3), r(28, 68, 72, 18, S, 3), r(36, 46, 56, 18, B, 3), r(44, 24, 40, 18, O, 3), star(64, 33, 0.25, W), arr(114, 104, 114, 26, G, 6)],
-  overall: [globe(64, 64, 1.2), `<circle cx="64" cy="64" r="50" fill="none" stroke-width="7"/><circle cx="64" cy="64" r="50" fill="none" stroke="${O}" stroke-width="3"/>`],
   perspective: [at(64, 52, 1.2, txt(0, 14, 48, '6', R)), P(22, 84, 0.85, 'B talk'), P(106, 84, 0.85, 'O talk long'), bub(24, 36, 26, 24, txt(0, 6, 17, '6'), 'l'), bub(104, 36, 26, 24, txt(0, 6, 17, '9'), 'r'), l('M44 84 L54 72 M84 84 L74 72', Z, 3, 'stroke-dasharray="3 5"')],
-  project: [bars(46, 62, 1.15, [14, 22, 30, 0], B), r(66, 40, 15, 52, X, 2, 'stroke-dasharray="4 4"'), r(86, 26, 15, 66, X, 2, 'stroke-dasharray="4 4"'), l('M66 92 H108', N, 4), arr(22, 48, 90, 14, O, 6), cal(98, 108, 0.45)],
-  realistic: [F(34, 72, 1.1, 'B stand'), l('M8 110 H120', N, 5), think(84, 34, 1.15, bars(0, 2, 0.4, [10, 16, 22, 28])), ruler(92, 92, 0.8), check(108, 68, 0.6)],
-  target: [target(64, 64, 1.75)],
   translation: [r(10, 20, 54, 46, B, 7), txt(37, 53, 30, 'A', W), r(64, 62, 54, 46, O, 7), txt(91, 95, 28, 'あ', W), arc(84, 44, 20, -120, 30, G, 5), arc(44, 84, 20, 60, 210, G, 5)],
-  typically: [papers(30, 40, 0.75), house(64, 38, 0.75), pen(98, 40, [0.8, 30]), coins(64, 92, 0.8), l('M16 68 H112', A, 3), check(100, 92, 0.8), wallet(28, 94, 0.65)],
   yield: [tree(64, 60, 1.65), coin(46, 38, 0.42), coin(78, 34, 0.42), coin(62, 56, 0.42), coin(88, 56, 0.42), coin(40, 60, 0.42), coins(28, 104, 0.7), coins(102, 104, 0.7)],
 
   // Chọn nhà hàng
@@ -55,62 +36,31 @@ export default {
   majority: [row(4, 20, 44, 24, 0, (x, y, i) => i < 4 ? P(x, y, 0.6, 'G joy' + ['', ' bun', ' dark', ' long'][i]) : ''), row(3, 32, 86, 24, 0, (x, y) => P(x, y, 0.6, 'G')), P(110, 86, 0.6, 'A flat'), pie(108, 34, 0.5, 0.88, G, A)],
   mix: [bowl(60, 82, 1.5, B, O), l('M62 74 L92 22', N, 9), l('M62 74 L92 22', T, 5), c(38, 74, 4, R), c(78, 77, 4, G), c(56, 80, 3.5, Y), arc(60, 40, 24, 170, 20, G, 5), carrot(20, 30, 0.6)],
   rely: [F(50, 72, 1.15, 'O stand happy'), F(88, 72, 1.15, 'B hips'), heart(70, 22, 0.45), l('M8 108 H120', N, 4)],
-  secure: [lock(56, 64, 1.55), shield(98, 92, 0.85, G)],
-  subjective: [P(34, 74, 1.1, 'K long joy'), book(92, 84, 0.9), bub(84, 32, 60, 32, heart(-16, 0, 0.35) + star(4, 0, 0.35) + thumb(21, 0, 0.3), 'l')],
   suggestion: [P(32, 74, 1.05, 'G happy'), bub(84, 40, 66, 52, bulb(0, 0, 0.75), 'l'), thumb(98, 100, 0.6)],
 
   // Kiểm kê
-  adjustment: [wrench(34, 60, [1.3, 30]), row(3, 72, 30, 0, 28, (x, y, i) => l(`M${x} ${y} H114`, N, 8) + l(`M${x} ${y} H114`, A, 4) + c([84, 102, 92][i], y, 7.5, [O, B, G][i]))],
   automatically: [r(18, 14, 92, 96, A, 3), r(24, 24, 24, 86, S, 1), r(80, 24, 24, 86, S, 1), r(48, 24, 32, 86, C), arr(44, 60, 26, 60, G, 6), arr(84, 60, 102, 60, G, 6), F(64, 86, 0.75, 'O walk'), r(56, 12, 16, 8, R, 3)],
-  crucial: [key(64, 50, 1.55), ex(98, 94, 1.2), star(28, 96, 0.55)],
-  discrepancy: [doc(34, 56, 1.05, txt(0, 6, 22, '98', B)), doc(94, 56, 1.05, txt(0, 6, 22, '89', R)), txt(64, 66, 28, '≠', R), warn(64, 104, 0.55)],
   disturb: [P(40, 82, 1.05, 'B angry'), mega(86, 38, -1), l('M46 24 l-8 -6 M42 38 h-10 M46 50 l-8 5', R, 4)],
-  liability: [stairs(92, 70, 0.95, 3, A), F(48, 60, [0.95, -38], 'O up wow'), p('M12 110 Q40 98 80 110 Q60 120 12 110 Z', S), warn(100, 32, 0.65)],
   reflection: [P(28, 72, 1.05, 'K long happy'), mirror(90, 62, 1.6, P(0, 2, 0.6, 'K long happy'))],
-  run: [laptop(60, 64, 1.55, gear(0, 0, 0.4, G)), cyc(108, 26, 14, O, 4)],
   scan: [news(56, 60, 1.4), eye(94, 30, 0.75), arr(34, 104, 100, 104, O, 7)],
   subtract: [txt(64, 50, 36, '9−6'), row(3, 24, 84, 18, 0, (x, y) => apple(x, y, 0.4)), row(3, 80, 84, 16, 0, (x, y) => fade(0.4, apple(x, y, 0.36))), l('M72 98 L118 70', R, 5)],
   tedious: [P(42, 72, 1.2, 'B sleep'), row(3, 92, 100, 0, -26, (x, y) => box(x, y, 0.55)), txt(66, 38, 17, 'z', V), txt(76, 26, 22, 'Z', V)],
-  verify: [doc(44, 56, 1.3, 'photo'), lens(84, 72, 1.15, check(0, 0, 0.75))],
-
   // Nhà thuốc
   consult: [P(34, 64, 1.05, 'G worry'), P(94, 64, 1.05, 'B coat steth happy'), bub(40, 24, 34, 24, txt(0, 7, 19, '?', R), 'l'), bub(90, 24, 44, 24, bar(-14, -5, 28, 4, B) + bar(-14, 3, 18, 4, B), 'r'), r(12, 104, 104, 11, M, 4)],
-  control: [game(64, 92, 0.85, N), robot(64, 38, 0.95), l('M64 66 V74', Z, 4, 'stroke-dasharray="2 5"'), l('M34 60 Q28 48 34 36 M94 60 Q100 48 94 36', O, 4)],
   convenient: [house(34, 78, 1.05), shop(94, 38, 0.7), hosp(98, 92, 0.65), txt(38, 42, 13, '5 min', R), clock(38, 20, 0.45), l('M58 62 L72 50 M62 88 H76', O, 4, 'stroke-dasharray="4 5"')],
   detect: [lens(56, 56, 1.65, germ(0, 0, 0.45, R)), ex(104, 28, 0.85), scope(106, 96, 0.55)],
-  factor: [target(64, 64, 0.8), arr(22, 26, 44, 46, O, 6), arr(106, 26, 84, 46, B, 6), arr(22, 102, 44, 82, G, 6), arr(106, 102, 84, 82, V, 6), num(14, 18, 0.65, 'x', O), num(114, 18, 0.65, 'y', B), num(14, 110, 0.65, 'z', G), num(114, 110, 0.65, 'w', V)],
-  interaction: [meds(30, 72, 0.95), meds(98, 72, 0.95, B), arr(48, 40, 82, 40, R, 6), arr(82, 54, 48, 54, R, 6), burst(64, 90, 0.55), warn(64, 18, 0.45)],
-  limit: [r(18, 20, 92, 70, W, 45, ''), `<circle cx="64" cy="52" r="38" fill="${W}" stroke-width="17"/><circle cx="64" cy="52" r="38" fill="none" stroke="${R}" stroke-width="11"/>`, txt(64, 64, 34, '50'), l('M64 98 V122', N, 9), l('M64 99 V122', A, 4.5)],
   monitor: [pc(58, 58, 1.5, l('M-23 0 H-12 L-7 -10 L0 12 L6 -6 L10 0 H23', G, 3)), heart(108, 34, 0.55), eye(104, 96, 0.7)],
-  potential: [soil(38, 104, 60), e(38, 92, 9, 7, M), l('M96 104 V60', M, 9), fade(0.55, tree(94, 62, 1.35)), arr(54, 84, 72, 76, O, 6), sprout(38, 62, 0.75, 12)],
   sample: [tube1(34, 60, 1.25, R), tube1(64, 60, 1.25, G), tube1(94, 60, 1.25, B), r(16, 78, 96, 14, T, 3)],
-  sense: [eye(64, 24, 0.75), ear(24, 62, 0.8), at(44, 98, 0.85, p('M2 -26 Q0 -6 -14 8 Q-16 20 -4 19 Q4 25 12 18 Q20 16 14 6 Q8 -4 8 -26 Z', '#F6C9A0') + dot(-3, 14, 2.4) + dot(8, 13, 2.4)), at(86, 100, 0.85, p('M-26 -4 Q-12 -18 0 -10 Q12 -18 26 -4 Q14 16 0 16 Q-14 16 -26 -4 Z', R) + p('M-14 2 Q0 -4 14 2 V8 Q14 24 0 24 Q-14 24 -14 8 Z', K) + l('M0 6 V16', R, 2)), palm(104, 66, -0.6)],
   volunteer: [P(64, 66, 1.25, 'R joy'), heart(64, 100, 0.55, W), tube('M88 96 L98 58', R, 9), c(100, 48, 8, '#F6C9A0'), P(22, 86, 0.65, 'G joy'), P(106, 86, 0.65, 'B joy long')],
 
   // Kế hoạch kinh doanh
-  address: [P(30, 66, 1.1, 'N tie talk'), arr(54, 54, 84, 54, O, 8), shop(98, 56, 0.85), target(98, 100, 0.55)],
-  avoid: [road(64, 74, 1.6), p('M44 76 L52 60 H70 L78 74 L70 84 H50 Z', A), arc(58, 74, 34, 100, -60, G, 7), warn(26, 28, 0.5)],
   demonstrate: [P(30, 64, 1.1, 'O talk'), r(58, 88, 62, 22, M, 3), robot(88, 58, 0.95), l('M52 60 L64 54', Y, 4), spark(88, 54, 34, 8, Y, 5, 4)],
   develop: [sprout(24, 88, 0.6), plant(58, 78, 0.9), tree(98, 66, 1.3), l('M8 106 H120', M, 6), arr(16, 34, 72, 14, G, 7)],
-  evaluate: [clip(46, 62, 1.4, row(3, -12, -10, 0, 14, (x, y, i) => row(3, x, y, 12, 0, (a, b, j) => dot(a, b, 4.4, j < 3 - i ? O : A)))), P(96, 56, 1.05, 'G glasses flat')],
-  gather: [r(40, 66, 48, 44, T, 4), doc(24, 28, 0.55), news(64, 22, 0.55), mail(104, 30, 0.5), arr(30, 48, 48, 64, O, 6), arr(64, 40, 64, 62, O, 6), arr(98, 46, 82, 64, O, 6), bar(48, 84, 32, 6, C)],
   offer: [P(30, 60, 1, 'N tie happy'), palm(66, 92, 0.85), doc(76, 60, 0.75, 'sig'), P(106, 66, 0.8, 'O long wow')],
-  primarily: [num(36, 40, 1.35, '1', O), bar(64, 30, 48, 20, N, 4), num(36, 80, 0.75, '2', A), bar(64, 76, 34, 9, A, 3), num(36, 106, 0.75, '3', A), bar(64, 102, 26, 9, A, 3)],
   risk: [p('M8 72 H40 V120 H8 Z', Z), p('M88 72 H120 V120 H88 Z', Z), l('M40 74 H88', M, 5), F(64, 46, 0.9, 'O out wow'), warn(64, 100, 0.6)],
-  strategy: [r(14, 14, 100, 100, W, 4), row(4, 14, 14, 0, 25, (_, y, j) => row(2, 14 + (j % 2 ? 25 : 0), y, 50, 0, (x) => bar(x, y, 25, 25, S, 0))), at(40, 80, 1.05, p('M-14 26 H14 L10 16 Q14 -4 4 -18 L6 -26 Q-14 -24 -16 -4 L-20 4 L-14 10 L-4 4 Q-10 12 -10 16 Z', N) + dot(-6, -10, 2.2, W)), at(94, 88, 0.7, c(0, -14, 9, O) + p('M-12 20 H12 Q6 4 5 -6 H-5 Q-6 4 -12 20 Z', O)), arc(74, 62, 26, -150, 40, R, 5)],
   strong: [F(64, 86, 1.25, 'R up happy'), dumb(64, 30, 1.45), l('M26 62 l-10 -4 M102 62 l10 -4 M24 78 h-10 M104 78 h10', Y, 5)],
-  substitution: [P(34, 46, 0.85, 'B'), P(94, 46, 0.85, 'O'), arr(40, 96, 90, 96, G, 7), arr(90, 112, 40, 112, R, 7), soccer(64, 24, 0.5)],
-
   // Thăng chức, khen thưởng
   achievement: [medal(64, 54, 1.6), leaf(24, 90, [0.75, -30]), leaf(104, 90, [-0.75, 30])],
-  contribute: [r(32, 66, 64, 48, B, 5), r(48, 62, 32, 7, N, 3), heart(64, 92, 0.6), coin(64, 40, 0.75), palm(28, 34, 0.6), palm(100, 34, -0.6, 1)],
-  dedication: [P(56, 60, 1.2, 'O flat'), laptop(56, 98, 0.85), heart(100, 62, 0.6), p('M100 14 A18 18 0 1 0 116 40 A15 15 0 0 1 100 14 Z', Y), clock(26, 28, 0.55)],
   'look forward to': [P(40, 78, 1.2, 'O joy'), cal(94, 40, 1, heart(0, 7, 0.45)), row(3, 74, 88, 14, 0, (x, y) => cross(x, y, 0.32)), star(56, 24, 0.4)],
-  'look to': [P(92, 46, 1.15, 'N tie happy'), P(28, 82, 0.8, 'O wow'), P(56, 92, 0.75, 'G wow bun'), l('M36 62 L62 48 M62 72 L74 62', Z, 3, 'stroke-dasharray="3 6"'), bulb(48, 26, 0.65)],
   loyal: [dog(52, 60, 1.35), heart(102, 36, 0.7), at(98, 98, 0.9, p('M-14 -5 H14 Q14 -14 22 -12 Q28 -8 24 0 Q28 8 22 12 Q14 14 14 5 H-14 Q-14 14 -22 12 Q-28 8 -24 0 Q-28 -8 -22 -12 Q-14 -14 -14 -5 Z', W), -20)],
-  merit: [star(64, 46, 1.35), r(26, 86, 76, 24, Y, 4), txt(64, 104, 15, 'TOP 1', M)],
-  obviously: [r(12, 20, 72, 90, W, 4), txt(48, 74, 38, '1+1'), bub(100, 42, 40, 32, txt(0, 8, 24, '2', G), 'l'), eye(98, 92, 0.7)],
-  promote: [mega(38, 60, 1.2, G), arr(100, 100, 100, 28, G, 11), P(72, 98, 0.65, 'O joy'), star(76, 34, 0.45)],
-  recognition: [P(64, 78, 1.15, 'K long joy'), cup(64, 28, 0.8), star(26, 34, 0.45), star(102, 34, 0.45)],
-  value: [gem(48, 46, 1.1), lens(82, 60, 1.05, txt(0, 8, 22, '$', D)), r(28, 92, 72, 24, Y, 5), txt(64, 110, 17, '$7,000', M)],
 };
