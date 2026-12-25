@@ -37,6 +37,8 @@ const ICONS = {
   translate: { ios: 'character.bubble', android: 'translate' },
   target: { ios: 'target', android: 'track_changes' },
   play: { ios: 'play.fill', android: 'play_arrow' },
+  pause: { ios: 'pause.fill', android: 'pause' },
+  back5: { ios: 'gobackward.5', android: 'replay_5' },
   lock: { ios: 'lock.fill', android: 'lock' },
   info: { ios: 'info.circle', android: 'info' },
 } as const satisfies Record<string, { ios: SymbolViewProps['name'] & string; android: string }>;

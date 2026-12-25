@@ -1,0 +1,448 @@
+# Listening Part 4 (Bài nói): tự soạn, không chép từ đề hay sách. Build: node scripts/build-listening.mjs
+# Định dạng như part3.txt; người nói duy nhất ghi W: hoặc M:, mỗi dòng là một câu/đoạn ngắn.
+
+@ market-bakery | Thông báo ở siêu thị
+W: Attention, Marlow Market shoppers. Our bakery section will close at six this evening so that new ovens can be installed.
+= Quý khách của Marlow Market chú ý. Quầy bánh sẽ đóng cửa lúc sáu giờ tối nay để lắp lò nướng mới.
+W: Until then, all fresh bread is half price. The rest of the store will stay open until ten as usual.
+= Từ giờ đến lúc đó, mọi loại bánh mì tươi giảm nửa giá. Các khu còn lại vẫn mở đến mười giờ như thường lệ.
+W: If you ordered a cake for pickup tonight, please go to the customer service counter near the main entrance.
+= Nếu quý khách đặt bánh kem lấy tối nay, xin đến quầy chăm sóc khách hàng gần lối vào chính.
+Q: Why will the bakery section close early? | Vì sao quầy bánh đóng cửa sớm?
++ Equipment will be installed.
+- A holiday is being observed. | Supplies have run out. | Staff will attend a class.
+E: "so that new ovens can be installed" (ovens = equipment).
+Q: What is offered at a discount? | Mặt hàng nào được giảm giá?
++ Bread
+- Cakes | Coffee | Kitchen tools
+E: "all fresh bread is half price".
+Q: Where should customers pick up cake orders? | Khách nên lấy bánh kem đã đặt ở đâu?
++ At the customer service counter
+- At the bakery section | In the parking area | At the checkout lanes
+E: "please go to the customer service counter".
+
+@ dentist-voicemail | Tin nhắn thoại của phòng nha
+M: Hello, this message is for Carol Jensen. I'm calling from Dr. Rao's dental office.
+= Xin chào, tin nhắn này gửi chị Carol Jensen. Tôi gọi từ phòng nha của bác sĩ Rao.
+M: You have a cleaning scheduled for Wednesday at four, but the water in our building will be shut off that afternoon for pipe repairs.
+= Chị có lịch lấy cao răng lúc bốn giờ thứ Tư, nhưng chiều hôm đó toà nhà bị cắt nước để sửa đường ống.
+M: We can see you at nine that same morning, or on Thursday at any time. Please call us back before noon tomorrow to let us know which you prefer.
+= Chúng tôi có thể đón chị lúc chín giờ sáng cùng ngày, hoặc bất cứ lúc nào thứ Năm. Xin gọi lại trước trưa mai để cho biết chị chọn giờ nào.
+M: As an apology, we'll give you a free electric toothbrush at your visit.
+= Để xin lỗi, chúng tôi sẽ tặng chị một bàn chải điện khi chị đến khám.
+Q: Why is the speaker calling? | Vì sao người nói gọi điện?
++ To change an appointment
+- To discuss a bill | To confirm an address | To offer a job
+E: Lịch hẹn chiều thứ Tư không thực hiện được → đổi giờ khác.
+Q: What will happen on Wednesday afternoon? | Chuyện gì sẽ diễn ra chiều thứ Tư?
++ Some pipes will be repaired.
+- A dentist will retire. | An office will be painted. | A class will be held.
+E: "the water… will be shut off that afternoon for pipe repairs".
+Q: What will the listener receive? | Người nghe sẽ nhận được gì?
++ A free product
+- A partial refund | A parking pass | A printed schedule
+E: "a free electric toothbrush" → sản phẩm miễn phí.
+
+@ factory-tour | Tham quan nhà máy
+W: Welcome to Bellweather Glass. I'm Nadia, and I'll be showing you how our bottles are made.
+= Chào mừng quý vị đến Bellweather Glass. Tôi là Nadia, tôi sẽ cho quý vị xem chai lọ được làm ra thế nào.
+W: Before we go in, please put on the safety glasses and earplugs from the box beside the door. The machines are quite loud.
+= Trước khi vào, xin đeo kính bảo hộ và nút tai lấy trong hộp cạnh cửa. Máy móc khá ồn.
+W: You may take photographs in most areas, but not in the design room, where we're working on products that haven't been released.
+= Quý vị được chụp ảnh ở hầu hết các khu, trừ phòng thiết kế, nơi chúng tôi đang làm những sản phẩm chưa ra mắt.
+W: The tour ends in our gift shop, where today's visitors get ten percent off.
+= Chuyến tham quan kết thúc ở cửa hàng quà tặng, hôm nay khách tham quan được giảm mười phần trăm.
+Q: What does the company make? | Công ty làm ra gì?
++ Glass bottles
+- Safety clothing | Cameras | Door locks
+E: "Bellweather Glass… how our bottles are made".
+Q: What are the listeners asked to do first? | Người nghe được yêu cầu làm gì trước tiên?
++ Wear protective items
+- Sign a form | Turn off their phones | Leave their bags
+E: "put on the safety glasses and earplugs" → đồ bảo hộ.
+Q: Why is photography not allowed in the design room? | Vì sao không được chụp ảnh trong phòng thiết kế?
++ It contains unreleased products.
+- The lighting is poor. | Workers have complained. | The space is too narrow.
+E: "products that haven't been released".
+
+@ radio-traffic | Bản tin giao thông
+M: Good morning. This is Leo Marsh with your traffic update on Radio Ninety-Two.
+= Chào buổi sáng. Tôi là Leo Marsh với bản tin giao thông trên Radio 92.
+M: Drivers heading downtown should avoid Canal Street. A water pipe burst overnight, and two lanes are closed.
+= Tài xế đi vào trung tâm nên tránh phố Canal. Đêm qua một ống nước bị vỡ, và hai làn đường đang đóng.
+M: City crews expect to finish the repairs by three this afternoon. Until then, Bridge Road is your best choice.
+= Đội sửa chữa của thành phố dự kiến xong trước ba giờ chiều nay. Trong lúc đó, đường Bridge là lựa chọn tốt nhất.
+M: Also, remember that the marathon takes place this Sunday, so many downtown streets will be closed to cars. Stay tuned. The weather is next.
+= Ngoài ra, xin nhớ Chủ nhật này có giải marathon, nên nhiều phố trung tâm sẽ cấm ô tô. Đừng chuyển kênh, tiếp theo là thời tiết.
+Q: What caused the problem on Canal Street? | Điều gì gây ra sự cố trên phố Canal?
++ A broken pipe
+- A car accident | Heavy snow | A fallen tree
+E: "A water pipe burst overnight" (burst = vỡ).
+Q: What are drivers advised to do this morning? | Sáng nay tài xế được khuyên làm gì?
++ Use another road
+- Take a bus | Leave home later | Park outside the city
+E: "Bridge Road is your best choice" → đi đường khác.
+Q: What will happen on Sunday? | Chủ nhật sẽ có gì?
++ A sports event
+- A music festival | A road opening | A street market
+E: "the marathon takes place this Sunday".
+
+@ team-meeting | Họp nhóm bán hàng
+W: Thanks for coming, everyone. I have good news. Our sales went up eighteen percent last quarter, mainly because of the new online store.
+= Cảm ơn mọi người đã đến. Tôi có tin vui. Quý trước doanh số tăng mười tám phần trăm, chủ yếu nhờ cửa hàng trực tuyến mới.
+W: However, we're also getting more questions from customers, and some wait two days for an answer. That's too long.
+= Tuy nhiên, khách hàng cũng hỏi nhiều hơn, và có người phải chờ hai ngày mới được trả lời. Như vậy là quá lâu.
+W: So starting next week, two of you will handle only customer messages. If you're interested, speak with me after the meeting.
+= Vì vậy từ tuần sau, hai người trong nhóm sẽ chỉ phụ trách tin nhắn của khách. Ai quan tâm thì gặp tôi sau cuộc họp.
+W: Now, let's look at the figures for each region.
+= Giờ mình xem số liệu của từng khu vực.
+Q: What does the speaker say about sales? | Người nói cho biết gì về doanh số?
++ They have increased.
+- They were lower than expected. | They have not been calculated. | They are the same as last year.
+E: "Our sales went up eighteen percent".
+Q: What problem does the speaker mention? | Người nói nêu vấn đề gì?
++ Slow replies to customers
+- A shortage of products | Errors on a Web site | High shipping costs
+E: "some wait two days for an answer" → trả lời chậm.
+Q: What are interested listeners asked to do? | Người quan tâm được yêu cầu làm gì?
++ Talk to the speaker
+- Send an e-mail | Sign a list | Attend a workshop
+E: "speak with me after the meeting".
+
+@ flight-announcement | Thông báo ở sân bay
+M: Attention, passengers on Flight 482 to Vancouver. Your departure gate has been changed from Gate 12 to Gate 27.
+= Hành khách chuyến bay 482 đi Vancouver chú ý. Cửa ra máy bay của quý khách đã đổi từ cửa 12 sang cửa 27.
+M: Gate 27 is in the north terminal, and the walk takes about fifteen minutes. A free shuttle leaves every five minutes from beside the information desk.
+= Cửa 27 ở nhà ga phía bắc, đi bộ mất khoảng mười lăm phút. Xe đưa đón miễn phí chạy năm phút một chuyến từ cạnh quầy thông tin.
+M: Boarding will still begin at six forty. This flight is completely full, so we're looking for passengers who are willing to check their carry-on bags at no cost.
+= Giờ lên máy bay vẫn là sáu giờ bốn mươi. Chuyến bay đã kín chỗ, nên chúng tôi cần những hành khách sẵn lòng ký gửi hành lý xách tay, không mất phí.
+Q: What has changed? | Điều gì đã thay đổi?
++ A gate number
+- A departure time | A destination | A seat assignment
+E: "Your departure gate has been changed". Giờ lên máy bay "still" như cũ.
+Q: What is available near the information desk? | Gần quầy thông tin có gì?
++ Free transportation
+- Meal vouchers | Luggage carts | Wireless Internet access
+E: "A free shuttle leaves… from beside the information desk".
+Q: What are some passengers invited to do? | Một số hành khách được mời làm gì?
++ Check their bags
+- Take a later flight | Upgrade their seats | Board first
+E: "willing to check their carry-on bags at no cost".
+
+@ museum-audio | Giới thiệu triển lãm
+W: Good afternoon, and welcome to the Hartwell Gallery. Today's tour features the paintings of Ines Duarte, who lived in this town for most of her life.
+= Chào buổi chiều, chào mừng quý vị đến phòng tranh Hartwell. Hôm nay chúng ta xem tranh của Ines Duarte, người sống ở thị trấn này gần như cả đời.
+W: She worked as a schoolteacher and painted only at night, so very few people knew about her art while she was alive.
+= Bà là giáo viên và chỉ vẽ vào ban đêm, nên lúc bà còn sống rất ít người biết đến tranh của bà.
+W: Her family gave these forty pictures to the gallery last year.
+= Năm ngoái gia đình bà đã tặng bốn mươi bức này cho phòng tranh.
+W: We'll begin upstairs with her earliest work. Please don't touch the frames, and feel free to ask questions as we go.
+= Chúng ta sẽ bắt đầu trên lầu với các tác phẩm đầu tiên. Xin đừng chạm vào khung tranh, và cứ thoải mái đặt câu hỏi.
+Q: What is mentioned about Ines Duarte? | Bài nói cho biết gì về Ines Duarte?
++ She was a teacher.
+- She founded the gallery. | She studied abroad. | She was famous as a child.
+E: "She worked as a schoolteacher".
+Q: How did the gallery get the paintings? | Phòng tranh có những bức tranh này bằng cách nào?
++ They were donated by relatives.
+- They were bought at an auction. | They were borrowed from a school. | They were found in a storeroom.
+E: "Her family gave these forty pictures to the gallery" (gave = donated).
+Q: Where will the tour start? | Buổi tham quan bắt đầu ở đâu?
++ On an upper floor
+- In the garden | At the gift shop | In a workshop
+E: "We'll begin upstairs".
+
+@ software-ad | Quảng cáo phần mềm
+M: Is your small business still keeping track of invoices on paper? It's time to try TallyDesk.
+= Doanh nghiệp nhỏ của bạn vẫn theo dõi hoá đơn trên giấy? Đã đến lúc thử TallyDesk.
+M: With TallyDesk, you can create invoices, record payments, and see who still owes you money, all from your phone.
+= Với TallyDesk, bạn có thể tạo hoá đơn, ghi nhận thanh toán và xem ai còn nợ, tất cả trên điện thoại.
+M: Unlike other programs, it needs no special training. Most customers are up and running in ten minutes.
+= Khác với các chương trình khác, phần mềm này không cần đào tạo. Hầu hết khách hàng dùng được ngay sau mười phút.
+M: Visit our Web site before June thirtieth, and your first three months are free.
+= Truy cập trang web của chúng tôi trước ngày ba mươi tháng Sáu để được miễn phí ba tháng đầu.
+Q: Who is the advertisement intended for? | Quảng cáo nhắm tới ai?
++ Small business owners
+- University students | Phone repair technicians | Bank employees
+E: "Is your small business still…".
+Q: What does the speaker emphasize about the product? | Người nói nhấn mạnh điều gì về sản phẩm?
++ It is easy to learn.
+- It works without electricity. | It is sold in many countries. | It has won an award.
+E: "it needs no special training… in ten minutes" → dễ học.
+Q: What is offered until June 30? | Ưu đãi nào kéo dài đến 30/6?
++ A free trial period
+- A printed manual | A new phone | A personal consultation
+E: "your first three months are free".
+
+@ train-delay | Thông báo trên tàu
+W: Ladies and gentlemen, this is your conductor. We're stopped just outside Ashford because of a signal problem ahead.
+= Thưa quý khách, tôi là trưởng tàu. Tàu đang dừng ngay ngoài ga Ashford vì sự cố tín hiệu phía trước.
+W: Engineers are already working on it, and we expect to be moving again in about twenty minutes.
+= Kỹ sư đang xử lý, và dự kiến khoảng hai mươi phút nữa tàu chạy lại.
+W: If you're changing trains at Ashford for the coast, don't worry. That train will wait for us.
+= Quý khách đổi tàu ở Ashford để ra vùng biển xin yên tâm. Chuyến tàu đó sẽ chờ chúng ta.
+W: In the meantime, the dining car is serving free coffee and tea. We're sorry for the delay.
+= Trong lúc chờ, toa ăn phục vụ cà phê và trà miễn phí. Chúng tôi xin lỗi về sự chậm trễ.
+Q: What is the reason for the delay? | Lý do chậm trễ là gì?
++ A signal is not working.
+- A door will not close. | The weather is bad. | A crew member is late.
+E: "because of a signal problem ahead".
+Q: What does the speaker say about the train to the coast? | Người nói cho biết gì về chuyến tàu ra vùng biển?
++ It will not leave without the passengers.
+- It has been canceled. | It is already full. | It departs from a different station.
+E: "That train will wait for us".
+Q: What can passengers do now? | Bây giờ hành khách có thể làm gì?
++ Get a free drink
+- Request a refund | Walk to the station | Change their seats
+E: "the dining car is serving free coffee and tea".
+
+@ library-renovation | Thư viện sửa chữa
+M: Hello, you've reached the Easton Public Library. Our main building is closed for renovation until September.
+= Xin chào, đây là Thư viện công cộng Easton. Toà nhà chính đóng cửa để sửa chữa đến tháng Chín.
+M: During this time, you can borrow and return books at our temporary location inside the community center on Grove Street.
+= Trong thời gian này, quý vị có thể mượn và trả sách tại địa điểm tạm trong trung tâm cộng đồng trên phố Grove.
+M: It's smaller, so please reserve the books you want on our Web site first. Most requests are ready the next day.
+= Chỗ đó nhỏ hơn, nên xin đặt trước sách quý vị cần trên trang web. Hầu hết yêu cầu có sách vào hôm sau.
+M: To speak with a librarian, press one now.
+= Để nói chuyện với thủ thư, xin bấm phím một.
+Q: Why is the main building closed? | Vì sao toà nhà chính đóng cửa?
++ It is being renovated.
+- It was sold. | A holiday is being celebrated. | Its staff is being trained.
+E: "closed for renovation until September".
+Q: Where is the temporary location? | Địa điểm tạm ở đâu?
++ In a community center
+- In a school | In a shopping mall | In a town hall
+E: "inside the community center on Grove Street".
+Q: What does the speaker advise listeners to do? | Người nói khuyên người nghe làm gì?
++ Reserve books online
+- Arrive early in the day | Bring identification | Return books by mail
+E: "please reserve the books you want on our Web site first".
+
+@ award-speech | Phát biểu nhận giải
+W: Thank you so much. It's an honor to accept this award for Restaurant of the Year.
+= Cảm ơn mọi người rất nhiều. Thật vinh dự khi nhận giải Nhà hàng của năm.
+W: When my brother and I opened our doors six years ago, we had eight tables and one cook. Many people told us this neighborhood was too quiet for a restaurant.
+= Sáu năm trước khi hai anh em tôi mở cửa, chúng tôi có tám bàn và một đầu bếp. Nhiều người bảo khu này vắng quá, không mở nhà hàng được.
+W: Well, tonight we have a two-month waiting list!
+= Vậy mà tối nay danh sách chờ của chúng tôi đã dài hai tháng!
+W: I want to thank our staff, who make every guest feel at home. And I'm excited to share that we'll open a second location in the spring.
+= Tôi muốn cảm ơn đội ngũ nhân viên, những người khiến mọi thực khách thấy như ở nhà. Và tôi rất vui báo tin chúng tôi sẽ mở chi nhánh thứ hai vào mùa xuân.
+Q: What is the purpose of the speech? | Mục đích của bài phát biểu là gì?
++ To accept an award
+- To introduce a chef | To announce a retirement | To open a conference
+E: "It's an honor to accept this award".
+Q: What does the speaker imply when she says, "we have a two-month waiting list"? | Người nói ngụ ý gì khi nói "we have a two-month waiting list"?
++ The restaurant has become popular.
+- The restaurant needs more cooks. | A reservation system is broken. | An opening has been delayed.
+E: Đối lập với lời chê khu này quá vắng → nay nhà hàng rất đông khách.
+Q: What does the speaker plan to do in the spring? | Người nói dự định làm gì vào mùa xuân?
++ Open another restaurant
+- Publish a cookbook | Change the menu | Take a long vacation
+E: "open a second location in the spring".
+
+@ workshop-intro | Mở đầu hội thảo
+M: Good morning, and welcome to our workshop on writing better business e-mails. I'm Andre Koval, and I've been teaching communication skills for fifteen years.
+= Chào buổi sáng, chào mừng đến với hội thảo viết e-mail công việc hiệu quả hơn. Tôi là Andre Koval, tôi dạy kỹ năng giao tiếp đã mười lăm năm.
+M: This morning, we'll look at some common mistakes. After lunch, you'll rewrite an e-mail of your own with a partner.
+= Sáng nay chúng ta xem một số lỗi thường gặp. Sau bữa trưa, các bạn sẽ viết lại một e-mail của chính mình cùng một bạn học.
+M: Now, some of you received a folder with a missing page. If page four isn't there, please raise your hand, and my assistant will bring you a copy.
+= Một số bạn nhận được tập tài liệu thiếu trang. Nếu không có trang bốn, xin giơ tay, trợ lý của tôi sẽ mang cho bạn một bản.
+Q: What is the topic of the workshop? | Chủ đề hội thảo là gì?
++ Writing e-mails
+- Managing time | Designing Web sites | Giving speeches
+E: "our workshop on writing better business e-mails".
+Q: What will the listeners do in the afternoon? | Buổi chiều người nghe sẽ làm gì?
++ Work in pairs
+- Take a test | Watch a video | Tour an office
+E: "rewrite an e-mail… with a partner" → làm theo cặp.
+Q: Why should some listeners raise their hands? | Vì sao một số người nên giơ tay?
++ They need a missing page.
+- They want to ask a question. | They arrived late. | They would like to volunteer.
+E: "If page four isn't there, please raise your hand".
+
+@ weather-weekend | Dự báo thời tiết cuối tuần
+W: Here's your Channel Five weather forecast. If you're planning to be outdoors this weekend, choose your day carefully.
+= Sau đây là dự báo thời tiết của Kênh 5. Nếu cuối tuần này bạn định ra ngoài, hãy chọn ngày cho kỹ.
+W: The rain we've had all week will continue through Friday night. Saturday will be dry but windy, so it's not a good day for boating.
+= Mưa cả tuần nay sẽ kéo dài đến hết đêm thứ Sáu. Thứ Bảy khô ráo nhưng nhiều gió, không hợp để đi thuyền.
+W: Sunday is the day to be outside, with clear skies and very little wind.
+= Chủ nhật mới là ngày nên ra ngoài, trời quang và rất ít gió.
+W: The organizers of the food festival in Lark Park have already moved it to that day. Admission is free.
+= Ban tổ chức lễ hội ẩm thực ở công viên Lark đã dời sự kiện sang ngày đó. Vào cửa miễn phí.
+T: Weekend Forecast
+T= Day | Weather
+T- Thursday | Rain
+T- Friday | Rain
+T- Saturday | Windy
+T- Sunday | Sunny
+Q: What does the speaker say about the past week? | Người nói cho biết gì về tuần vừa qua?
++ It has been rainy.
+- It has been unusually hot. | It was good for boating. | It was colder than expected.
+E: "The rain we've had all week".
+Q: Look at the graphic. On which day will the food festival be held? | Nhìn bảng. Lễ hội ẩm thực sẽ diễn ra ngày nào?
++ Sunday
+- Thursday | Friday | Saturday
+E: "moved it to that day", that day = Sunday, ngày trời nắng.
+Q: What is mentioned about the festival? | Bài nói cho biết gì về lễ hội?
++ It does not charge an entrance fee.
+- It has been held for ten years. | It will take place indoors. | It needs more volunteers.
+E: "Admission is free" = không thu phí vào cửa.
+
+@ supplier-voicemail | Tin nhắn về đơn vải
+M: Hi, Ms. Osei. It's Daniel from Crown Fabrics. I'm calling about your order for the hotel curtains.
+= Chào chị Osei. Tôi là Daniel ở Crown Fabrics. Tôi gọi về đơn vải may rèm khách sạn của chị.
+M: The dark green material you chose is out of stock, and the factory can't send more until next month.
+= Loại vải xanh đậm chị chọn đã hết hàng, và nhà máy phải tháng sau mới gửi thêm được.
+M: I know your client wants the rooms finished by the fifteenth, so I found a very similar green that we have here now.
+= Tôi biết khách của chị muốn xong phòng trước ngày mười lăm, nên tôi tìm được một màu xanh rất giống mà chúng tôi đang có sẵn.
+M: I'll mail you a small piece today so you can see the color yourself. If you like it, just call me, and we'll start cutting right away.
+= Hôm nay tôi sẽ gửi chị một mẩu nhỏ để chị tự xem màu. Nếu ưng thì chị gọi tôi, chúng tôi cắt vải ngay.
+Q: What is the problem with the order? | Đơn hàng gặp vấn đề gì?
++ A material is unavailable.
+- A payment was not received. | A measurement was wrong. | A color has faded.
+E: "out of stock" = hết hàng (unavailable).
+Q: What does the speaker say about the client? | Người nói cho biết gì về người khách?
++ The client has a deadline.
+- The client dislikes green. | The client changed hotels. | The client lives abroad.
+E: "wants the rooms finished by the fifteenth".
+Q: What will the speaker send? | Người nói sẽ gửi gì?
++ A fabric sample
+- A revised contract | A set of curtains | A store catalog
+E: "mail you a small piece" → mẫu vải.
+
+@ podcast-host | Mở đầu podcast
+W: Welcome back to Smart Steps, the podcast for people who are starting a new career.
+= Chào mừng trở lại với Smart Steps, podcast dành cho người bắt đầu một nghề mới.
+W: Last week, we talked about writing a résumé. Today, my guest is Farid Nasser, who left his job as an accountant to become a baker at the age of forty-five.
+= Tuần trước chúng ta nói về cách viết hồ sơ xin việc. Khách mời hôm nay là Farid Nasser, người bỏ nghề kế toán để làm thợ bánh ở tuổi bốn mươi lăm.
+W: He'll tell us how he saved enough money to make the change, and what surprised him most.
+= Anh sẽ kể đã để dành đủ tiền ra sao để đổi nghề, và điều gì khiến anh bất ngờ nhất.
+W: Before we start, a quick reminder. You can send us your own career questions through our Web site, and I'll answer a few at the end of each show.
+= Trước khi bắt đầu, xin nhắc nhanh. Bạn có thể gửi câu hỏi về nghề nghiệp qua trang web, tôi sẽ trả lời vài câu ở cuối mỗi chương trình.
+Q: What is the podcast about? | Podcast nói về chủ đề gì?
++ Changing careers
+- Cooking at home | Saving for retirement | Traveling for work
+E: "for people who are starting a new career".
+Q: What was Farid Nasser's previous job? | Nghề trước đây của Farid Nasser là gì?
++ Accountant
+- Baker | Journalist | Web designer
+E: "left his job as an accountant to become a baker": nghề cũ là kế toán.
+Q: What can listeners do on the Web site? | Người nghe có thể làm gì trên trang web?
++ Submit questions
+- Download recipes | Buy tickets | Read résumés
+E: "send us your own career questions through our Web site" (send = submit).
+
+@ parking-notice | Đóng bãi đỗ xe công ty
+M: Before we end the meeting, I have an announcement about parking.
+= Trước khi kết thúc cuộc họp, tôi có một thông báo về chỗ đỗ xe.
+M: From Monday, the north lot will be closed for three weeks while solar panels are put up over the spaces.
+= Từ thứ Hai, bãi phía bắc đóng cửa ba tuần để lắp tấm pin mặt trời phía trên chỗ đỗ.
+M: You can use the south lot, but it only holds sixty cars, and there are ninety of us who drive.
+= Mọi người có thể dùng bãi phía nam, nhưng ở đó chỉ chứa sáu mươi xe, mà mình có chín mươi người lái xe.
+M: So the company will give a twenty-dollar lunch card each week to anyone who shares a ride. To find a partner, write your name and neighborhood on the board in the kitchen.
+= Vì vậy, mỗi tuần công ty sẽ tặng phiếu ăn trưa hai mươi đô la cho ai đi chung xe. Để tìm người đi cùng, hãy ghi tên và khu mình ở lên bảng trong bếp.
+Q: Why will the north lot be closed? | Vì sao bãi phía bắc đóng cửa?
++ Solar panels will be installed.
+- It will be used for an event. | The ground will be repaved. | Trees will be planted.
+E: "while solar panels are put up over the spaces".
+Q: Why does the speaker say, "there are ninety of us who drive"? | Vì sao người nói nhắc "there are ninety of us who drive"?
++ To point out a lack of space
+- To praise the staff | To correct a report | To suggest building a new lot
+E: Bãi nam chỉ có 60 chỗ → không đủ chỗ cho 90 xe.
+Q: How can employees receive a lunch card? | Nhân viên làm thế nào để nhận phiếu ăn trưa?
++ By sharing a ride
+- By arriving early | By walking to work | By completing a survey
+E: "to anyone who shares a ride".
+
+@ book-event | Buổi gặp tác giả
+W: Good evening, everyone, and thank you for coming to Harbor Books on such a rainy night.
+= Chào buổi tối mọi người, cảm ơn đã đến Harbor Books trong một tối mưa thế này.
+W: Our guest is Marcus Bell, whose new book describes his two years of cycling across South America. It has already been translated into nine languages.
+= Khách mời của chúng ta là Marcus Bell, tác giả cuốn sách mới kể về hai năm đạp xe khắp Nam Mỹ. Sách đã được dịch ra chín thứ tiếng.
+W: Mr. Bell will read a chapter and then show some of his photographs. After that, he'll sign copies at the table by the window.
+= Ông Bell sẽ đọc một chương rồi cho xem một số ảnh ông chụp. Sau đó ông sẽ ký tặng sách ở bàn cạnh cửa sổ.
+W: Please hold your questions until the signing, as we have to finish by nine.
+= Xin để dành câu hỏi đến lúc ký tặng, vì chúng ta phải kết thúc trước chín giờ.
+Q: What is Marcus Bell's book about? | Sách của Marcus Bell nói về gì?
++ A long bicycle trip
+- Learning a language | Taking photographs | The history of a harbor
+E: "his two years of cycling across South America".
+Q: What will Mr. Bell do first? | Ông Bell sẽ làm gì đầu tiên?
++ Read from his book
+- Answer questions | Sign some copies | Show some pictures
+E: "will read a chapter and then show some of his photographs".
+Q: When should listeners ask questions? | Người nghe nên đặt câu hỏi khi nào?
++ During the book signing
+- Before the reading | While photographs are shown | After nine o'clock
+E: "hold your questions until the signing".
+
+@ building-tour-schedule | Lịch ngày hội nhân viên mới
+M: Welcome to your first day at Penrose Insurance. I'm Hugo from Human Resources. You should each have a copy of today's schedule.
+= Chào mừng các bạn đến ngày làm việc đầu tiên ở Penrose Insurance. Tôi là Hugo ở phòng Nhân sự. Mỗi bạn chắc đã có lịch hôm nay.
+M: There's one change. Our security manager is stuck in traffic, so we'll take the building tour at nine, and the security talk will move to ten thirty.
+= Có một thay đổi. Quản lý an ninh đang kẹt xe, nên chín giờ mình đi tham quan toà nhà, còn phần an ninh chuyển sang mười giờ rưỡi.
+M: Everything else stays the same. At lunch, you'll sit with the manager of your own department.
+= Những phần khác giữ nguyên. Bữa trưa các bạn sẽ ngồi cùng quản lý phòng mình.
+M: And please keep your visitor stickers on today. Your permanent badges will be ready tomorrow morning.
+= Hôm nay xin đeo nhãn khách. Sáng mai sẽ có thẻ chính thức.
+T: New Employee Schedule
+T= Time | Activity
+T- 9:00 | Security talk
+T- 10:30 | Building tour
+T- 12:00 | Lunch
+T- 1:30 | Computer setup
+Q: Who most likely are the listeners? | Người nghe có lẽ là ai?
++ New employees
+- Security guards | Insurance customers | Computer technicians
+E: "Welcome to your first day at Penrose Insurance".
+Q: Look at the graphic. What time will the security talk be held? | Nhìn bảng. Phần an ninh sẽ diễn ra lúc mấy giờ?
++ At 10:30
+- At 9:00 | At 12:00 | At 1:30
+E: Hai phần đầu đổi chỗ cho nhau → phần an ninh lúc 10:30.
+Q: What will the listeners receive tomorrow? | Ngày mai người nghe sẽ nhận được gì?
++ Permanent badges
+- New computers | Lunch vouchers | Parking stickers
+E: "Your permanent badges will be ready tomorrow morning".
+
+@ garden-center | Quảng cáo trung tâm cây cảnh
+W: Spring is here, and Willow Lane Garden Center has everything you need to bring your garden back to life.
+= Xuân đã về, và Trung tâm cây cảnh Willow Lane có mọi thứ bạn cần để khu vườn xanh tươi trở lại.
+W: This weekend only, buy two fruit trees and get a third one free.
+= Chỉ cuối tuần này, mua hai cây ăn quả tặng cây thứ ba.
+W: Not sure what will grow in your yard? Bring in a small bag of soil, and our experts will test it while you shop.
+= Bạn chưa biết vườn nhà hợp trồng gì? Hãy mang theo một túi đất nhỏ, chuyên gia của chúng tôi sẽ kiểm tra trong lúc bạn mua sắm.
+W: And because trees don't fit in most cars, we now deliver anywhere in the county. We're on Route 9, across from the fire station.
+= Và vì cây khó để vừa xe hơi, giờ chúng tôi giao hàng khắp quận. Chúng tôi ở Đường số 9, đối diện trạm cứu hoả.
+Q: What special offer is available this weekend? | Cuối tuần này có ưu đãi gì?
++ A free tree with a purchase
+- A discount on tools | A gardening class | A gift card
+E: "buy two fruit trees and get a third one free".
+Q: What are listeners invited to bring? | Người nghe được mời mang theo gì?
++ A soil sample
+- A photograph of a yard | A coupon | An old plant pot
+E: "Bring in a small bag of soil" → mẫu đất.
+Q: What new service does the business offer? | Cơ sở này có dịch vụ mới nào?
++ Delivery
+- Tree trimming | Garden design | Equipment rental
+E: "we now deliver anywhere in the county".
+
+@ recall-notice | Thu hồi ấm đun nước
+M: You've reached Kestrel Home Products. If you're calling about the recall of our K-20 electric kettle, please listen to the following message.
+= Quý khách đang gọi đến Kestrel Home Products. Nếu quý khách gọi về việc thu hồi ấm điện K-20, xin nghe thông báo sau.
+M: We've learned that the handle can become loose after several months of use. Please stop using the kettle immediately.
+= Chúng tôi được biết tay cầm có thể bị lỏng sau vài tháng sử dụng. Xin ngừng dùng ấm ngay.
+M: You do not need to send it back. Simply enter the serial number on our Web site, and we'll mail you a new model at no charge.
+= Quý khách không cần gửi trả. Chỉ cần nhập số sê-ri trên trang web, chúng tôi sẽ gửi một chiếc đời mới, không mất phí.
+M: The number is printed on the bottom of the kettle. We apologize for the inconvenience.
+= Số này in dưới đáy ấm. Chúng tôi xin lỗi vì sự bất tiện.
+Q: What is wrong with the product? | Sản phẩm bị lỗi gì?
++ A part may come loose.
+- It heats too slowly. | It makes a loud noise. | Its cord is too short.
+E: "the handle can become loose" (handle = a part).
+Q: What are customers told to do? | Khách hàng được yêu cầu làm gì?
++ Provide a serial number
+- Return the item to a store | Keep a receipt | Tighten a screw
+E: "Simply enter the serial number on our Web site".
+Q: What will the company send customers? | Công ty sẽ gửi gì cho khách?
++ A replacement
+- A refund check | An instruction manual | A repair kit
+E: "we'll mail you a new model at no charge" → hàng thay thế.

@@ -217,7 +217,8 @@ export async function speak(text: string, rateOverride?: number) {
 const NEXT_DELAY = 300; // ms: chờ màn hình mới hiện ra rồi mới đọc
 const VOICE_GAP = 1000; // ms: khoảng lặng tối thiểu sau giọng của câu trước
 
-function stopSpeaking() {
+/** Tắt giọng đang đọc (từ, câu); trình phát bài nghe là trình phát riêng, không bị ảnh hưởng. */
+export function stopSpeaking() {
   turn++;
   player?.pause();
   Speech.isSpeakingAsync()

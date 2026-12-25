@@ -38,6 +38,8 @@ export type State = {
   vocabQuiz: { answered: number; correct: number };
   /** Bộ câu: lần ôn gần nhất của mỗi câu (id câu → có sai lần nào không) */
   sentences: Record<string, { ok: boolean; at: number }>;
+  /** Bài nghe: kết quả lần làm gần nhất (id câu Part 2 hoặc id bài Part 3/4 → số câu đúng/tổng) */
+  listening: Record<string, { correct: number; total: number; at: number }>;
   /** Số lần trả lời sai của từng từ (bài học, trắc nghiệm, nghe, gõ) → chọn "từ khó" cho widget */
   misses: Record<string, number>;
   settings: Settings;
@@ -57,6 +59,7 @@ export const initialState: State = {
   reading: {},
   vocabQuiz: { answered: 0, correct: 0 },
   sentences: {},
+  listening: {},
   misses: {},
   settings: {
     newPerDay: 10,
@@ -154,6 +157,7 @@ type Store = {
   saveTest: (r: TestResult) => void;
   answerReading: (correct: boolean) => void;
   finishReading: (setId: string, correct: number, total: number) => void;
+  finishListening: (id: string, correct: number, total: number) => void;
   addCustomWord: (w: Word) => void;
   removeCustomWord: (id: string) => void;
   setSettings: (s: Partial<Settings>) => void;
@@ -248,6 +252,14 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     setState((s) => ({ ...s, reading: { ...s.reading, [setId]: { correct, total, at: Date.now() } } }));
   }, []);
 
+  const finishListening = useCallback((id: string, correct: number, total: number) => {
+    setState((s) => ({
+      ...s,
+      listening: { ...s.listening, [id]: { correct, total, at: Date.now() } },
+      daily: bumpDay(s, { xp: correct * XP.correct + (total - correct) * XP.wrong, answered: total, correct }),
+    }));
+  }, []);
+
   const addCustomWord = useCallback((w: Word) => {
     setState((s) => ({ ...s, customWords: { ...s.customWords, [w.id]: w } }));
   }, []);
@@ -287,6 +299,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       saveTest,
       answerReading,
       finishReading,
+      finishListening,
       addCustomWord,
       removeCustomWord,
       setSettings,
@@ -294,7 +307,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       replaceAll,
       resetAll,
     }),
-    [state, ready, gradeCard, answerQuestion, answerVocab, finishSentence, saveTest, answerReading, finishReading, addCustomWord, removeCustomWord, setSettings, completeOnboarding, replaceAll, resetAll],
+    [state, ready, gradeCard, answerQuestion, answerVocab, finishSentence, saveTest, answerReading, finishReading, finishListening, addCustomWord, removeCustomWord, setSettings, completeOnboarding, replaceAll, resetAll],
   );
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }

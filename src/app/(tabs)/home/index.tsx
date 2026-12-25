@@ -47,7 +47,8 @@ export default function Home() {
   const activities: { title: string; sub: string; icon: IconName; color: string; href: Parameters<typeof router.push>[0]; badge?: number }[] = [
     { title: 'Flashcard', sub: due ? `${due} thẻ đến hạn` : 'Lật thẻ ôn nhanh', icon: 'cards', color: c.gold, href: due ? '/learn/flashcards?src=due' : '/learn/flashcards?src=new' },
     { title: 'Luyện từ tổng hợp', sub: 'Trắc nghiệm, nghe, gõ', icon: 'bolt', color: c.purple, href: '/learn/vocab?mode=mix' },
-    { title: 'Nghe chọn từ', sub: 'Luyện tai cho Listening', icon: 'headphones', color: c.good, href: '/learn/vocab?mode=listen' },
+    { title: 'Luyện nghe', sub: 'Part 2, 3, 4 như đề thi', icon: 'headphones', color: c.good, href: '/home/listening' },
+    { title: 'Nghe chọn từ', sub: 'Luyện tai cho Listening', icon: 'speaker', color: c.good, href: '/learn/vocab?mode=listen' },
     { title: 'Part 5 nhanh', sub: '10 câu trộn chủ điểm', icon: 'pencil', color: c.primary, href: '/learn/quiz?src=mix' },
     { title: 'Thi thử Part 5', sub: '30 câu · 15 phút', icon: 'timer', color: c.fire, href: '/learn/test' },
   ];
