@@ -3,7 +3,7 @@ import { View } from 'react-native';
 import { Icon } from '@/components/Icon';
 import { PhraseTopics } from '@/components/PhraseTopics';
 import { Button, Card, IconTile, Progress, Screen, SectionTitle, T } from '@/components/ui';
-import { ALL_QUESTIONS, EXAM_COUNT, GRAMMAR } from '@/data/grammar';
+import { ALL_QUESTIONS, GRAMMAR, TEST_COUNT } from '@/data/grammar';
 import { questionCount, setsOfPart } from '@/data/reading';
 import { STRUCTURE_TOPICS } from '@/data/vocab';
 import { useStore } from '@/lib/store';
@@ -40,8 +40,8 @@ export default function GrammarHome() {
         <Card onPress={() => router.push('/learn/quiz?src=exam')} style={{ flexDirection: 'row', alignItems: 'center', gap: space.md }}>
           <IconTile icon="star" hue={0} color={c.primary} size={44} />
           <View style={{ flex: 1 }}>
-            <T kind="h2">Câu từ đề thật</T>
-            <T kind="sub">{`10 câu ngẫu nhiên trong ${EXAM_COUNT} câu ETS 2026 & đề luyện, có dịch nghĩa`}</T>
+            <T kind="h2">Câu trong 10 đề tự soạn</T>
+            <T kind="sub">{`10 câu ngẫu nhiên trong ${TEST_COUNT} câu theo khung đề TOEIC, có dịch nghĩa`}</T>
           </View>
           <Icon name="chevron" size={14} color={c.sub} />
         </Card>
@@ -62,7 +62,7 @@ export default function GrammarHome() {
         <SectionTitle>Cấu trúc ngữ pháp · học bằng thẻ</SectionTitle>
         <PhraseTopics topics={STRUCTURE_TOPICS} href={(id) => `/grammar/cards/${id}`} />
 
-        <SectionTitle>Đọc hiểu từ đề thật</SectionTitle>
+        <SectionTitle>Đọc hiểu · 10 đề tự soạn</SectionTitle>
         {([6, 7] as const).map((part) => {
           const sets = setsOfPart(part);
           if (!sets.length) return null;

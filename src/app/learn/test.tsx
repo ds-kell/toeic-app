@@ -1,12 +1,13 @@
 import { router } from 'expo-router';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { Alert, Platform, Pressable, ScrollView, View } from 'react-native';
+import { Pressable, ScrollView, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Choice } from '@/components/learn';
 import { Glow, HoloRing } from '@/components/Holo';
 import { Icon } from '@/components/Icon';
 import { Button, Card, Pill, Progress, SectionTitle, T } from '@/components/ui';
-import { GRAMMAR, LETTERS, QMAP, TOPIC_NAME } from '@/data/grammar';
+import { ALL_QUESTIONS, GRAMMAR, LETTERS, QMAP, TOPIC_NAME } from '@/data/grammar';
+import { ask } from '@/lib/confirm';
 import { haptic } from '@/lib/feedback';
 import { shuffle } from '@/lib/session';
 import { useStore } from '@/lib/store';
@@ -17,7 +18,7 @@ const SECONDS = 15 * 60;
 
 /** Lấy câu rải đều các chủ điểm như đề thật. */
 function buildTest(): string[] {
-  const per = GRAMMAR.map((t) => shuffle(t.questions.map((_, i) => `${t.id}#${i}`)));
+  const per = GRAMMAR.map((t) => shuffle(ALL_QUESTIONS.filter((q) => q.topicId === t.id).map((q) => q.key)));
   const out: string[] = [];
   for (let round = 0; out.length < TOTAL; round++) {
     let added = false;
@@ -30,17 +31,6 @@ function buildTest(): string[] {
     if (!added) break;
   }
   return shuffle(out);
-}
-
-function ask(title: string, msg: string, ok: string, onOk: () => void) {
-  if (Platform.OS === 'web') {
-    if (window.confirm(`${title}\n\n${msg}`)) onOk();
-    return;
-  }
-  Alert.alert(title, msg, [
-    { text: 'Ở lại', style: 'cancel' },
-    { text: ok, onPress: onOk },
-  ]);
 }
 
 const fmt = (s: number) => `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`;

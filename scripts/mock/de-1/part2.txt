@@ -1,0 +1,77 @@
+# Part 2 (Hỏi đáp). ## dạng câu hỏi (id nhóm trong scripts/listening/part2.txt)
+# câu hỏi | dịch | đáp án đúng | dịch đáp án đúng | đáp án sai | đáp án sai | giải thích
+
+## where
+Where can I leave my coat? | Tôi để áo khoác ở đâu được? | There's a closet behind you. | Có tủ áo ngay sau lưng bạn. | It's rather cold outside today. | At half past six. | Hỏi nơi chốn → "closet behind you". "cold" liên tưởng tới áo khoác nhưng không trả lời câu hỏi.
+
+## who
+Who's picking up the guests from the station? | Ai sẽ đón khách ở nhà ga? | Marcus offered to do it. | Marcus đã xung phong làm việc đó. | On platform four. | They picked the dark blue one. | Hỏi người → "Marcus". "picked" lặp âm với "picking up" nhưng nghĩa là chọn.
+
+## when
+When will the new uniforms arrive? | Khi nào đồng phục mới về? | Not until next Thursday. | Phải tới thứ Năm tuần sau. | In the storage room upstairs. | Yes, they fit well. | Hỏi thời gian → "Not until..." (phải tới lúc đó mới...). Câu When không trả lời bằng Yes.
+
+## yesno
+Did you remember to lock the side door? | Bạn có nhớ khoá cửa hông không? | I'd better go and check. | Để tôi ra xem lại cho chắc. | A new set of keys. | Along the other side of the road. | Đáp án gián tiếp: không chắc đã khoá nên đi kiểm tra. "side" lặp lại để gây nhiễu.
+
+## how
+How many copies of the handbook should I print? | Tôi nên in bao nhiêu bản sổ tay? | Twenty should be enough. | Hai mươi bản chắc là đủ. | On both sides, please. | It's a handy tool. | "How many" → con số. "On both sides" nói về cách in, không phải số lượng.
+
+## what
+What's the best way to get to the harbor? | Đi tới bến cảng cách nào tốt nhất? | Take the number nine tram. | Đi xe điện số chín. | It was built last year. | The seafood there is excellent. | Hỏi cách đi → phương tiện. "seafood" chỉ liên tưởng tới bến cảng.
+
+## tag
+You're coming to the picnic on Sunday, aren't you? | Chủ nhật bạn đi dã ngoại chứ? | Only if it doesn't rain. | Trời không mưa thì tôi mới đi. | Mostly sandwiches and fresh fruit. | I came by bicycle. | Trả lời kèm điều kiện = có, nếu trời không mưa. "Sandwiches" là món đem theo, không trả lời đi hay không.
+
+## why
+Why did the bakery change its opening hours? | Sao tiệm bánh đổi giờ mở cửa? | To attract morning commuters. | Để thu hút người đi làm buổi sáng. | From seven in the morning to three. | Fresh bread every day. | Hỏi lý do → "To + V" (để...). "From seven to three" trả lời cho câu hỏi mấy giờ.
+
+## choice
+Would you rather present first or second? | Bạn muốn thuyết trình trước hay sau? | It makes no difference to me. | Với tôi thế nào cũng được. | Just a few seconds. | Yes, that was a very nice present. | Câu hỏi lựa chọn → "thế nào cũng được". "seconds" (giây) và "present" (món quà) là từ cùng âm, khác nghĩa.
+
+## where
+Where did Ms. Adeyemi put the signed contracts? | Cô Adeyemi để các hợp đồng đã ký ở đâu? | Have you looked in her tray? | Bạn đã xem trong khay của cô ấy chưa? | No, she hasn't signed up for it yet. | About a five-year term. | Trả lời bằng câu hỏi ngược, gợi ý chỗ tìm. "signed up" (đăng ký) lặp âm.
+
+## statement
+I'm having trouble hearing the speaker from here. | Ngồi đây tôi khó nghe được diễn giả. | There are empty seats in the front row. | Hàng đầu còn ghế trống đấy. | He'll be speaking at our conference in May. | I bought it here. | Câu than phiền → gợi ý cách giải quyết: lên hàng đầu ngồi. "here" lặp lại để gây nhiễu.
+
+## who
+Who's responsible for watering the office plants? | Ai phụ trách tưới cây trong văn phòng? | We take turns every week. | Chúng tôi thay phiên mỗi tuần. | Two bottles of water. | It's planned for next Monday. | Không nêu tên mà nói "thay phiên nhau". "planned" gần âm với "plants".
+
+## request
+Could you show me how to use the label maker? | Bạn chỉ tôi cách dùng máy in nhãn được không? | Sure, once I finish this e-mail. | Được, đợi tôi viết xong e-mail này. | No, the show doesn't start until eight. | It's made of plastic. | Đồng ý, nhưng phải chờ một chút. "show" ở câu sai là buổi diễn.
+
+## when
+When was this bridge last inspected? | Cây cầu này được kiểm tra lần gần nhất khi nào? | The report should have the date. | Trong báo cáo chắc có ghi ngày. | By a team of engineers from the city. | It lasts for two hours. | Trả lời gián tiếp: chỉ nơi có thông tin. "By a team" trả lời cho câu hỏi Ai. "lasts" (kéo dài) lặp âm.
+
+## yesno
+Isn't there a cheaper flight on Wednesday? | Không có chuyến nào rẻ hơn vào thứ Tư à? | There was, but it's sold out. | Có đấy, nhưng hết vé rồi. | A window seat, please. | We had to walk up one flight. | "There was" = từng có, nay đã hết vé. "one flight" ở câu sai là một tầng cầu thang.
+
+## how
+How long have you been waiting for a table? | Anh chị đợi bàn bao lâu rồi? | Since about seven fifteen. | Từ khoảng bảy giờ mười lăm. | It's nearly two meters long. | For six people. | "How long have you been..." → mốc bắt đầu với Since. "two meters long" là độ dài.
+
+## what
+Which of these samples did the client like? | Khách hàng thích mẫu nào trong số này? | She hasn't seen them yet. | Cô ấy còn chưa xem. | Yes, very much. | It's a simple form to fill out. | Tiền đề của câu hỏi chưa xảy ra: khách chưa xem mẫu. "simple" gần âm với "sample".
+
+## statement
+The printer keeps jamming today. | Hôm nay máy in cứ kẹt giấy. | Try using the one upstairs. | Thử dùng máy ở tầng trên xem. | Strawberry jam, please. | I'll keep the receipt in my wallet. | Báo sự cố → gợi ý dùng máy khác. "jam" (mứt) và "keep" lặp âm.
+
+## tag
+The invoices haven't gone out yet, have they? | Hoá đơn chưa gửi đi phải không? | I mailed them this morning. | Sáng nay tôi gửi rồi. | He's gone out for lunch. | In a different voice. | Đính chính: đã gửi sáng nay. "gone out" ở câu sai là ra ngoài; "voice" gần âm "invoice".
+
+## why
+Why aren't the lights on in the showroom? | Sao phòng trưng bày không bật đèn? | An electrician is working in there. | Có thợ điện đang làm trong đó. | They're fairly light boxes. | From the furniture showroom. | Nêu lý do dù không có "Because": thợ điện đang làm nên phải tắt điện. "light" ở câu sai nghĩa là nhẹ.
+
+## choice
+Do you need the report today, or can it wait? | Bạn cần báo cáo hôm nay hay để sau được? | My meeting's at two this afternoon. | Hai giờ chiều nay tôi họp rồi. | He's a news reporter. | It weighs three kilos. | Trả lời gián tiếp: hai giờ chiều nay họp nên cần ngay hôm nay. "weighs" gần âm "wait".
+
+## yesno
+Have the actors received their new scripts? | Các diễn viên đã nhận kịch bản mới chưa? | The writer is still making changes. | Biên kịch vẫn đang sửa. | A very funny play. | Yes, I have a receipt. | Biên kịch còn đang sửa → chưa nhận. "receipt" gần âm "received".
+
+## request
+Why don't we eat out on the terrace? | Hay mình ra sân hiên ăn đi? | It's a little windy for me. | Với tôi thì hơi nhiều gió. | Because I was already full. | Yes, it tasted great. | "Why don't we" là lời rủ, không hỏi lý do nên "Because" sai. Đáp án là lời từ chối khéo.
+
+## how
+How did the job candidate do in the interview? | Ứng viên phỏng vấn thế nào? | I'd hire her right away. | Tôi mà quyết thì nhận cô ấy ngay. | At the front desk. | By reading the job listing. | Hỏi kết quả → "tôi sẽ nhận ngay" = rất tốt. "By reading..." trả lời cho cách thức.
+
+## statement
+I think we should repaint the waiting area. | Tôi nghĩ nên sơn lại khu vực chờ. | What color did you have in mind? | Bạn định sơn màu gì? | He's been waiting outside for an hour. | A famous painting. | Đề xuất → hỏi thêm chi tiết, tức là quan tâm. "waiting", "painting" lặp âm để gây nhiễu.

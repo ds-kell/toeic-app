@@ -1,0 +1,542 @@
+#SOURCE Đề tự soạn 5
+
+@SET 131-134 web-page
+P: Volunteer at the Heron Lake Nature Reserve
+P: Do you enjoy spending time outdoors? The Heron Lake Nature Reserve is looking for people to help visitors on weekends. Volunteers [131] visitors at the welcome desk, answer questions, and lead short walks along the lake. [132] We will teach you everything during a one-day course in April.
+P: Each volunteer gives a minimum of two days a month [133] May and September. In return, you will receive a warm jacket, free entry to all six reserves in the region, and the [134] of sharing your love of nature with others.
+@131
+O: greet | greeting | greets | to greet
+E: Ba động từ song song "greet, answer, and lead", chủ ngữ số nhiều "Volunteers" → greet.
+V: Tình nguyện viên đón khách ở bàn tiếp tân, trả lời câu hỏi và dẫn các chuyến đi bộ ngắn.
+@132
+O: You do not need any experience. | The lake is two kilometers long. | Dogs must be kept on a leash. | Our desk is closed in winter.
+E: Câu sau "We will teach you everything" → không cần kinh nghiệm.
+V: Bạn không cần có kinh nghiệm.
+@133
+O: between | both | since | within
+E: "between A and B" = từ ... đến: between May and September.
+V: Tình nguyện viên làm ít nhất hai ngày mỗi tháng trong khoảng tháng 5 đến tháng 9.
+@134
+O: satisfaction | satisfied | satisfying | satisfactory
+E: Giữa "the" và "of" cần danh từ → satisfaction (sự hài lòng).
+V: Bạn còn có niềm vui được chia sẻ tình yêu thiên nhiên với người khác.
+
+@SET 135-138 letter
+P: Dear Mr. Falk,
+P: Thank you for your letter of October 3 about the noise from our delivery trucks. We understand how [135] it must be to wake up at four in the morning.
+P: We have spoken with our drivers, and they will no longer leave their engines on while they unload. In addition, starting next week, the first delivery will [136] at six o'clock instead of four. [137]
+P: We have been part of this neighborhood for nineteen years, and we want to be good neighbors. If the problem [138], please call me at any time on the number below.
+P: Yours sincerely,
+P: Marta Holub, Manager, Holub's Fresh Foods
+@135
+O: annoying | annoyed | annoy | annoyance
+E: "how + tính từ + it must be": tả sự việc gây khó chịu → annoying. annoyed chỉ cảm giác của người.
+V: Chúng tôi hiểu việc bị đánh thức lúc bốn giờ sáng khó chịu thế nào.
+@136
+O: arrive | purchase | remind | invent
+E: Chuyến hàng "đến" lúc sáu giờ → arrive.
+V: Từ tuần sau, chuyến hàng đầu tiên sẽ đến lúc sáu giờ thay vì bốn giờ.
+@137
+O: We hope that these changes will help. | Our fruit comes from nearby farms. | The trucks were painted last month. | Thank you for shopping with us online.
+E: Hai câu trước nêu hai thay đổi → "these changes".
+V: Chúng tôi mong những thay đổi này sẽ có ích.
+@138
+O: continues | continue | to continue | continuing
+E: Mệnh đề "If" ở hiện tại, chủ ngữ số ít "the problem" → continues.
+V: Nếu tình trạng này vẫn tiếp diễn, xin cứ gọi cho tôi bất cứ lúc nào.
+
+@SET 139-142 article
+P: Local School Goes Paperless
+P: MARLOW BEND (January 15)—Students at Eastgate High School will soon carry much lighter bags. Beginning next month, all textbooks at the school will be [139] by tablet computers. Each student will be lent a tablet for the school year [140] charge.
+P: Principal Ngozi Eze says that the change will save money over time. "We spend about $90,000 a year on books," she explained. "[141]"
+P: Not everyone is convinced. Some parents worry that students will spend too much time looking at screens. The school has [142] promised to keep a set of printed books in the library for those who prefer them.
+@139
+O: replaced | improved | arranged | described
+E: "be replaced by" = được thay bằng.
+V: Từ tháng sau, toàn bộ sách giáo khoa của trường sẽ được thay bằng máy tính bảng.
+@140
+O: without | against | beyond | except
+E: "without charge" = miễn phí.
+V: Mỗi học sinh được mượn một máy tính bảng miễn phí trong năm học.
+@141
+O: The digital versions cost half as much. | Our library is on the second floor. | The tablets come in three colors. | Most students walk to school.
+E: Bà đang giải thích việc tiết kiệm tiền so với 90.000 đô tiền sách → bản điện tử chỉ tốn một nửa.
+V: "Bản điện tử chỉ tốn một nửa số đó."
+@142
+O: therefore | similarly | otherwise | likewise
+E: Phụ huynh lo ngại → "vì vậy" trường hứa giữ sách in: therefore.
+V: Vì vậy, trường đã hứa giữ một bộ sách in trong thư viện cho ai thích dùng.
+
+@SET 143-146 email
+P: To: Ruben Castillo
+P: From: Technical Support, Zephyr Printers
+P: Date: March 19 · Subject: Your question
+P: Dear Mr. Castillo,
+P: Thank you for contacting us about your Zephyr 300 printer. The gray lines on your pages are [143] caused by dust inside the machine. To remove it, open the front cover and take out the black roller. Wipe the roller [144] a soft, dry cloth, and then put it back. [145]
+P: If the lines do not disappear after cleaning, the roller may need to be replaced. In that case, please send us a photograph of a printed page so that we can [146] you further. Your printer is still under warranty, so any new parts will be free.
+P: Technical Support
+@143
+O: usually | usual | unusual | usualness
+E: Bổ nghĩa cho phân từ "caused" cần trạng từ → usually.
+V: Các vệt xám trên trang giấy thường do bụi bên trong máy gây ra.
+@144
+O: with | in | from | by
+E: "wipe ... with a cloth" = lau bằng khăn.
+V: Lau trục lăn bằng khăn mềm, khô rồi lắp lại.
+@145
+O: Never use water or soap. | The machine weighs nine kilograms. | Our newest model prints in color. | Paper is sold in packs of five hundred.
+E: Đang hướng dẫn lau trục lăn bằng khăn khô → dặn thêm không dùng nước hay xà phòng.
+V: Tuyệt đối không dùng nước hoặc xà phòng.
+@146
+O: assist | assistance | assistant | assisting
+E: Sau "can" cần động từ nguyên mẫu → assist.
+V: Trong trường hợp đó, vui lòng gửi ảnh một trang in để chúng tôi hỗ trợ thêm.
+
+@SET 147-148 notice
+P: Notice to Passengers — Line 6
+P: Because of the city marathon, trams on Line 6 will not stop at Castle Street or Museum Square on Sunday, October 12, between 7:00 A.M. and 3:00 P.M. The nearest open stop is Weaver Lane, a five-minute walk from both.
+P: Trams will run every ten minutes, twice as often as on a normal Sunday. A map of roads closed to cars can be found on the city's Web site.
+@147
+Q: What is the notice mainly about?
+O: A temporary change in tram service | The opening of a new tram line | An increase in ticket prices | A repair to a city street
+E: Tàu điện tuyến 6 không dừng ở hai trạm trong ngày có giải chạy.
+V: Thông báo chủ yếu nói về điều gì? – Thay đổi tạm thời của tàu điện.
+@148
+Q: How often do Line 6 trams usually run on Sundays?
+O: Every 5 minutes | Every 10 minutes | Every 20 minutes | Every 60 minutes
+A: Every 20 minutes
+E: Hôm đó 10 phút một chuyến, "twice as often as on a normal Sunday" → bình thường 20 phút.
+V: Chủ nhật bình thường tàu tuyến 6 chạy bao lâu một chuyến? – 20 phút.
+
+@SET 149-150 email
+P: To: Accounting Department
+P: From: Fernanda Lopes
+P: Date: May 21 · Subject: Friday lunch
+P: Hi, all,
+P: On Friday, our summer intern, Kenji Mori, will finish his time with us. I have booked a table for nine at Trattoria Gallo at 12:15. The department will pay for Kenji's meal, and the rest of us will pay for our own.
+P: The restaurant has asked us to choose from the menu ahead of time because Fridays are very busy. Please write your choice on the sheet outside my office by Wednesday at noon. I have also left a card for Kenji on my desk. Do stop by and sign it when he is not around!
+P: Fernanda
+@149
+Q: Why has the lunch been arranged?
+O: A colleague is leaving. | A project has been completed. | A new employee is being welcomed. | A restaurant is reopening.
+E: Thực tập sinh Kenji Mori "will finish his time with us" → ăn trưa chia tay.
+V: Vì sao có bữa trưa này? – Một đồng nghiệp sắp rời đi.
+@150
+Q: What are employees asked to do by Wednesday?
+O: Select a meal | Pay for lunch | Reserve a table | Buy a card
+E: "Please write your choice on the sheet outside my office by Wednesday at noon" (chọn món trong thực đơn).
+V: Nhân viên được yêu cầu làm gì trước thứ Tư? – Chọn món ăn.
+
+@SET 151-152 text-message
+P: Malik Johnson (4:12 P.M.) Hi, Astrid. I'm at the hardware store. They have the blue paint, but only in small cans.
+P: Astrid Lund (4:14 P.M.) How many would we need for the waiting room?
+P: Malik Johnson (4:15 P.M.) Seven. That comes to $84. One large can would be $55, but they won't have any until Monday.
+P: Astrid Lund (4:17 P.M.) The clinic is closed this weekend, and that's our only chance to paint without patients around.
+P: Malik Johnson (4:18 P.M.) Say no more. I'll load them into the van.
+P: Astrid Lund (4:19 P.M.) Thanks. Keep the receipt, please.
+@151
+Q: At 4:18 P.M., what does Mr. Johnson most likely mean when he writes, "Say no more"?
+O: He will buy the small cans. | He wants Ms. Lund to stop writing. | He will wait until Monday. | He disagrees with a plan.
+E: Cô Lund nói chỉ sơn được cuối tuần này → không thể đợi thứ Hai, anh hiểu và mua lon nhỏ.
+V: Lúc 4:18, anh Johnson có ý gì khi viết "Không cần nói thêm"? – Anh sẽ mua các lon nhỏ.
+@152
+Q: What is suggested about the clinic?
+O: Patients are usually there on other days. | It was painted last weekend. | It sells its own paint. | It is located beside a hardware store.
+E: Cuối tuần là "our only chance to paint without patients around" → ngày khác luôn có bệnh nhân.
+V: Có thể suy ra điều gì về phòng khám? – Những ngày khác thường có bệnh nhân.
+
+@SET 153-154 advertisement
+P: Harvest Table Cooking Classes
+P: Learn to make fresh pasta, bread, or soup in a small, friendly group. Classes are held every Saturday morning at our farmhouse kitchen in Dunbrook, and each one ends with lunch around the big table.
+P: $65 per person, ingredients and apron included. Bring a friend and you each save $10. Gift certificates are available. Our March classes are already full, so book your April place soon at harvesttable.example.
+@153
+Q: How much will each person pay if two friends take a class together?
+O: $10 | $45 | $55 | $65
+A: $55
+E: Giá 65 đô; đi cùng bạn thì mỗi người bớt 10 đô → 55 đô.
+V: Nếu hai người bạn cùng học, mỗi người trả bao nhiêu? – 55 đô.
+@154
+Q: What is indicated about the classes?
+O: They include a meal. | They are held every day. | They take place in a restaurant. | They still have space in March.
+E: "each one ends with lunch around the big table". Lớp tháng 3 đã kín.
+V: Quảng cáo cho biết gì về các lớp học? – Có kèm một bữa ăn.
+
+@SET 155-157 article
+P: Keeping Warm without Waste
+P: Every winter, hot water from the swimming pool in Skelby used to run straight into the drains. Now it warms the public library next door.
+P: The idea came from Tove Aronsson, an engineer who swims at the pool each morning. She noticed that the ground above the drainpipe was always free of snow. "I thought, that's our money melting the snow," she said. She drew a simple plan on a napkin and showed it to the pool's manager.
+P: The system, finished in November, passes the used water through a tank, where its heat is moved to clean water that flows through the library's radiators. It cost $38,000, and the town expects to earn that back in four years. Officials from three other towns have already come to see it.
+@155
+Q: What gave Ms. Aronsson her idea?
+O: An area without snow | A problem at a library | A drawing on a napkin | A visit to another town
+E: Cô thấy mặt đất phía trên ống thoát nước luôn không có tuyết.
+V: Điều gì khiến cô Aronsson nảy ra ý tưởng? – Một khoảng đất không có tuyết.
+@156
+Q: What is moved from the pool to the library?
+O: Heat | Clean water | Snow | Furniture
+E: Nhiệt từ nước đã dùng được chuyển sang nước sạch chạy trong lò sưởi thư viện.
+V: Thứ gì được chuyển từ hồ bơi sang thư viện? – Nhiệt.
+@157
+Q: What is suggested about the system?
+O: Other towns are interested in it. | It has stopped working. | It cost less than planned. | It was paid for by swimmers.
+E: Thông tin nằm ở câu: "Officials from three other towns have already come to see it".
+V: Có thể suy ra điều gì về hệ thống? – Các thị trấn khác quan tâm đến nó.
+
+@SET 158-160 form
+P: Fenton Tool Library — Borrowing Agreement
+P: Member: Ibrahim Saleh · Member since: 2021
+P: Item: Electric floor sander · Value: $340
+P: Borrowed: Friday, April 4 · Due: Tuesday, April 8
+P: Condition when borrowed: Good. Small scratch on the handle.
+P: I agree to return the item clean and on time. Late items cost $5 per day. If a tool breaks during normal use, I will tell the library and will not be asked to pay. If it is lost or damaged through carelessness, I will pay for its repair or replacement.
+P: Staff note: Mr. Saleh has watched the safety video. Two packs of sandpaper given (free for first-time users of this tool). Extension cord also lent.
+@158
+Q: What is indicated about the floor sander?
+O: It had a mark on it when it was borrowed. | It must be returned on a Friday. | It was bought in 2021. | It has been repaired recently.
+E: "Small scratch on the handle" (vết xước nhỏ trên tay cầm).
+V: Mẫu đơn cho biết gì về máy chà sàn? – Có một vết xước khi được cho mượn.
+@159
+Q: When would a borrower NOT have to pay for a broken tool?
+O: When it breaks during ordinary use | When it is returned late | When it is worth less than $340 | When the borrower is a new member
+E: Thông tin nằm ở câu: "If a tool breaks during normal use, ... will not be asked to pay".
+V: Khi nào người mượn KHÔNG phải trả tiền cho dụng cụ hỏng? – Khi hỏng trong lúc dùng bình thường.
+@160
+Q: What is suggested about Mr. Saleh?
+O: He has not used this sander before. | He owns an extension cord. | He joined the library this year. | He teaches a safety class.
+E: Ông được tặng giấy nhám "free for first-time users of this tool" → lần đầu dùng máy này.
+V: Có thể suy ra điều gì về ông Saleh? – Ông chưa từng dùng máy chà này.
+
+@SET 161-163 letter
+P: Dear Editor,
+P: I enjoyed your article about the best walks near Port Hollis ("Ten Paths to Peace," July issue). My wife and I have now completed seven of them. I am writing about the eighth, the Gannet Head walk.
+P: Your article says that the walk takes two hours and can be done at any time of day. In fact, the last part of the path crosses a beach that is under water at high tide. We arrived in the afternoon and had to wait on the rocks for nearly three hours before we could go on. We were in no danger, and the seals kept us company, but a family with small children might have been frightened.
+P: Perhaps you could print the tide times, or at least a warning, in your next issue. The walk itself is as lovely as you say.
+P: Leopold Brandt
+@161
+Q: Why did Mr. Brandt write to the editor?
+O: To point out missing information | To suggest a new walk | To ask for a map | To complain about a delivery
+E: Bài báo không nói đoạn cuối bị ngập khi triều lên; ông đề nghị in cảnh báo.
+V: Vì sao ông Brandt viết cho ban biên tập? – Để chỉ ra thông tin còn thiếu.
+@162
+Q: What happened to Mr. Brandt on the Gannet Head walk?
+O: He had to wait for the water to go down. | He lost his way on the rocks. | He was hurt by an animal. | He met a frightened family.
+E: Đoạn qua bãi biển bị ngập lúc triều cao, ông phải chờ gần ba tiếng.
+V: Chuyện gì xảy ra với ông Brandt? – Ông phải chờ nước rút.
+@163
+Q: What is suggested about Mr. Brandt?
+O: He plans to do more of the walks. | He works for a magazine. | He has small children. | He dislikes Port Hollis.
+E: "have now completed seven of them" trong mười lối đi, và ông đang nói đến lối thứ tám → vợ chồng ông đang lần lượt đi hết danh sách.
+V: Có thể suy ra điều gì về ông Brandt? – Ông định đi thêm các lối còn lại.
+
+@SET 164-167 chat
+P: Yolanda Pierce (10:02 A.M.) Hi, both. The Dunmore account wants our answer today. Can we translate their safety manual by March 1?
+P: Stefan Kowal (10:04 A.M.) How long is it?
+P: Yolanda Pierce (10:05 A.M.) About 200 pages, from German into Spanish and Italian.
+P: Stefan Kowal (10:07 A.M.) Spanish is no problem. Lucia finishes the hotel brochure tomorrow, and she can start right after that.
+P: Grace Amadi (10:09 A.M.) Italian is harder. Paolo is away until February 20.
+P: Yolanda Pierce (10:10 A.M.) What about the freelancer we used for the wine catalog?
+P: Grace Amadi (10:11 A.M.) Chiara? She's excellent, but she only translates from English.
+P: Stefan Kowal (10:13 A.M.) Then why don't we ask Dunmore whether there's an English version? Most manuals have one.
+P: Yolanda Pierce (10:14 A.M.) That's worth a try. I'll call them now. Grace, could you find out how busy Chiara is?
+P: Grace Amadi (10:15 A.M.) Writing to her as we speak.
+@164
+Q: What type of business do the writers most likely work for?
+O: A translation agency | A hotel | A wine producer | A travel magazine
+E: Họ nhận dịch tài liệu cho khách hàng từ tiếng Đức sang tiếng Tây Ban Nha và Ý.
+V: Những người nhắn tin có lẽ làm việc cho loại công ty nào? – Công ty dịch thuật.
+@165
+Q: Why is Paolo unable to help?
+O: He is not available until later in February. | He does not read German. | He is working on a brochure. | He now works for Dunmore.
+E: "Paolo is away until February 20", trong khi hạn là 1/3.
+V: Vì sao Paolo không giúp được? – Đến cuối tháng 2 anh mới rảnh.
+@166
+Q: At 10:14 A.M., what does Ms. Pierce mean when she writes, "That's worth a try"?
+O: She will ask for a different version of a document. | She wants to hire more employees. | She thinks a price is fair. | She plans to learn another language.
+E: Cô đồng ý với gợi ý hỏi Dunmore xem có bản tiếng Anh không.
+V: Lúc 10:14, cô Pierce có ý gì khi viết "Đáng thử đấy"? – Cô sẽ hỏi xin một bản khác của tài liệu.
+@167
+Q: What is Ms. Amadi doing at 10:15 A.M.?
+O: Contacting a freelancer | Calling a client | Reading a manual | Preparing an invoice
+E: Cô được nhờ hỏi Chiara có rảnh không và trả lời "Writing to her as we speak".
+V: Lúc 10:15, cô Amadi đang làm gì? – Liên hệ một người làm tự do.
+
+@SET 168-171 article
+P: The Quiet Success of the Night Bakery
+P: Most people in Alderbrook are asleep when Joaquin Mendoza unlocks his door. The Night Bakery opens at ten in the evening and closes at six in the morning, and it has never advertised. [1]
+P: Mr. Mendoza drove a taxi for eleven years before he learned to bake. "At three in the morning, you could buy fuel or a cold sandwich, and that was all," he said. "I promised myself that one day there would be hot bread." He took a course, saved his money, and rented a former shoe shop across from the hospital. [2]
+P: That address turned out to be a wise choice. Nurses began stopping by after late shifts, then police officers, then bus drivers. [3] Many of them have become friends, and a wall near the oven is covered with photographs of regular customers.
+P: Large companies have offered to help him open more shops, but he has turned them all down. [4] Instead, he has begun teaching a free baking course for people who are out of work. Four of his former students now have bakeries of their own.
+@168
+Q: What is indicated about the Night Bakery?
+O: It serves customers while most shops are closed. | It is owned by a large company. | It advertises on local buses. | It is located inside a hospital.
+E: Mở từ 10 giờ tối đến 6 giờ sáng. Tiệm nằm đối diện bệnh viện, không phải bên trong.
+V: Bài báo cho biết gì về Night Bakery? – Phục vụ khách khi phần lớn cửa hàng đã đóng.
+@169
+Q: Why did Mr. Mendoza want to open a bakery?
+O: He could not find warm food while working at night. | He was told to do so by a nurse. | He inherited a shoe shop. | He had always worked as a baker.
+E: Hồi lái taxi, lúc ba giờ sáng chỉ mua được xăng hoặc bánh mì nguội.
+V: Vì sao ông Mendoza muốn mở tiệm bánh? – Vì khi làm đêm ông không tìm được đồ ăn nóng.
+@170
+Q: What does Mr. Mendoza do to help other people?
+O: He gives lessons at no charge. | He delivers bread to hospitals. | He lends money to small shops. | He drives workers home.
+E: Thông tin nằm ở câu: "he has begun teaching a free baking course for people who are out of work".
+V: Ông Mendoza làm gì để giúp người khác? – Dạy miễn phí.
+@171
+Q: In which position would the following sentence fit best? "He says he would miss knowing everyone's name."
+O: [1] | [2] | [3] | [4]
+A: [4]
+E: Câu này nêu lý do ông từ chối mở thêm cửa hàng, nên đứng ngay sau câu "he has turned them all down" → vị trí [4].
+V: Câu "Ông nói sẽ nhớ cảm giác biết tên từng người" hợp nhất ở vị trí nào? – [4].
+
+@SET 172-175 email
+P: To: All Tenants, Kingfisher Business Park
+P: From: Lorna McAllister, Site Manager
+P: Date: September 8 · Subject: Changes to waste collection
+P: Dear tenants,
+P: From October 1, paper, glass, and food waste must be placed in separate containers. [1] This follows a new city rule, and buildings that do not follow it can be fined up to $500.
+P: Color-coded containers will be placed behind each building on September 26: blue for paper, green for glass, and brown for food. [2] Black containers for all other waste will stay where they are now. Small boxes in the same colors are available for your offices. Please tell me by September 15 how many you need.
+P: Collection days will also change. Food waste will be collected every Monday and Thursday, and everything else on Wednesdays only. [3] Large cardboard boxes should be folded flat; otherwise, the drivers will leave them behind.
+P: I know that new habits take time. [4] A representative of the city will be in the ground-floor café on September 29 from noon to 2:00 P.M. to answer your questions, and I will be there as well.
+P: Lorna McAllister
+@172
+Q: Why are the changes being made?
+O: To follow a city regulation | To lower tenants' rent | To make room for a café | To reduce the number of drivers
+E: Thông tin nằm ở câu: "This follows a new city rule".
+V: Vì sao có những thay đổi này? – Để tuân theo quy định của thành phố.
+@173
+Q: What are tenants asked to tell Ms. McAllister?
+O: The number of boxes they want | The kind of waste they produce | The day they prefer for collection | The names of their employees
+E: "Please tell me by September 15 how many you need" (số hộp nhỏ cho văn phòng).
+V: Người thuê được yêu cầu báo gì cho bà McAllister? – Số hộp họ cần.
+@174
+Q: How often will glass be collected?
+O: Once a week | Twice a week | Every day | Once a month
+A: Once a week
+E: Thức ăn thừa thu thứ Hai và thứ Năm; "everything else on Wednesdays only" → thuỷ tinh mỗi tuần một lần.
+V: Thuỷ tinh được thu gom bao lâu một lần? – Mỗi tuần một lần.
+@175
+Q: In which position would the following sentence fit best? "To help you get started, the city is offering advice."
+O: [1] | [2] | [3] | [4]
+A: [4]
+E: Câu sau vị trí [4] nói đại diện thành phố sẽ có mặt trả lời câu hỏi → nối với "the city is offering advice".
+V: Câu "Để giúp quý vị bắt đầu, thành phố có hỗ trợ tư vấn" hợp nhất ở vị trí nào? – [4].
+
+@SET 176-180 article+email
+P: Can a Town Eat Its Own Bread?
+P: By Harriet Quist, Dunley Herald, March 2
+P: Three years ago, not a single grain of the wheat grown around Dunley was eaten here. All of it was shipped abroad. Then farmer Gerald Okoro, miller Ana Petrescu, and baker Will Tanaka met at a village dance and decided to try something different.
+P: Mr. Okoro set aside two fields for an old kind of wheat. Ms. Petrescu repaired a stone mill that had not turned since 1958. Mr. Tanaka spent months adjusting his recipes. Last week, their "Dunley Loaf" won a silver medal at the National Bread Awards. It is sold at Mr. Tanaka's bakery and at the Saturday market, where it is usually gone by ten o'clock.
+P: ---
+P: To: Harriet Quist
+P: From: Ana Petrescu
+P: Date: March 4 · Subject: Your article
+P: Dear Ms. Quist,
+P: Thank you for the kind article. The telephone at the mill has not stopped ringing since Sunday!
+P: May I correct one point? You wrote that I repaired the mill. In truth, my father, Ion, did most of the work. He is 78 and learned the trade as a boy from the last miller in Dunley. He would never complain, but I would like people to know.
+P: You might also want to tell your readers that we are holding an open day on April 6. Visitors can watch the stones turn, taste the bread, and buy flour to take home. Two schools have already arranged to come. If you would like to bring a photographer, any time before eleven would be best, as the light in the mill is wonderful then.
+P: Ana Petrescu
+@176
+Q: What is suggested about the Dunley Loaf?
+O: It sells out quickly. | It is shipped to other countries. | It is based on a recipe from 1958. | It won first prize in a contest.
+E: Ở chợ thứ Bảy, bánh "is usually gone by ten o'clock". Giải là huy chương bạc.
+V: Có thể suy ra điều gì về bánh Dunley Loaf? – Bán hết nhanh.
+@177
+Q: In the article, what is indicated about Mr. Okoro?
+O: He grows a special type of wheat. | He owns a bakery. | He organized a village dance. | He repaired a mill.
+E: Thông tin nằm ở câu: "Mr. Okoro set aside two fields for an old kind of wheat".
+V: Bài báo cho biết gì về ông Okoro? – Ông trồng một giống lúa mì đặc biệt.
+@178
+Q: What did the article get wrong?
+O: Who repaired a mill | When a mill was built | Where bread is sold | How a contest was judged
+E: Bà Petrescu nói cha bà, ông Ion, mới là người làm phần lớn việc sửa cối xay.
+V: Bài báo sai ở điểm nào? – Người đã sửa cối xay.
+@179
+Q: What will happen on April 6?
+O: The mill will be open to visitors. | A second article will be published. | A school will begin a baking course. | A competition will be held.
+E: Thông tin nằm ở câu: "we are holding an open day on April 6".
+V: Điều gì sẽ diễn ra ngày 6/4? – Cối xay mở cửa đón khách.
+@180
+Q: Why does Ms. Petrescu recommend coming before eleven o'clock?
+O: The conditions are good for taking pictures. | The bread will still be warm. | The school groups will have left. | Parking will be easier to find.
+E: Nếu dẫn theo thợ ảnh thì nên đến trước 11 giờ vì "the light in the mill is wonderful then".
+V: Vì sao bà Petrescu khuyên đến trước 11 giờ? – Vì ánh sáng đẹp để chụp ảnh.
+
+@SET 181-185 web-page+email
+P: Rivet & Rye Co-Working — Membership Plans
+P: Day Pass: $20 per day. Any free desk, 8 A.M.–6 P.M.
+P: Part-Time: $140 per month. Any free desk, ten days a month, 8 A.M.–8 P.M.
+P: Full-Time: $260 per month. Your own desk and a locker, open 24 hours.
+P: Team Room: $900 per month. Private room for up to six people, open 24 hours, eight hours of meeting-room use included.
+P: All plans include coffee, printing (up to 100 pages a month), and mail service. Meeting rooms cost $15 per hour for everyone except Team Room members. Give one month's notice to change or end a plan.
+P: ---
+P: To: Rivet & Rye Co-Working
+P: From: Nils Oberg
+P: Date: April 28 · Subject: Change of plan
+P: Hello,
+P: I have been a Part-Time member since January, and I like the space very much. My business is growing, though, and from June I will be working with two partners. We will need a place where we can speak on the phone without disturbing anyone, and we expect to meet clients about once a week. Our work with customers in Asia also means that we will often be here late at night. Could you move us to the plan that fits these needs?
+P: If a room with a window is free, we would prefer it. I would also like to bring in a coffee machine of our own, if that is allowed. No offense to yours!
+P: Finally, I printed about 160 pages in April because of a trade fair. Please let me know what I owe for the extra pages.
+P: Nils Oberg
+@181
+Q: What is available to all members?
+O: Mail service | A locker | Access at any hour | A private room
+E: Thông tin nằm ở câu: "All plans include coffee, printing ..., and mail service".
+V: Mọi hội viên đều được dùng gì? – Dịch vụ thư tín.
+@182
+Q: What plan is most suitable for Mr. Oberg from June?
+O: Team Room | Full-Time | Part-Time | Day Pass
+E: Ba người, cần chỗ riêng để gọi điện, gặp khách hằng tuần và làm khuya → Team Room.
+V: Từ tháng 6 gói nào hợp nhất với ông Oberg? – Team Room.
+@183
+Q: What is suggested about Mr. Oberg's request?
+O: It gives enough notice for the change. | It was sent in January. | It requires him to pay a fine. | It must be made on paper.
+E: Trang web yêu cầu báo trước một tháng; ông viết ngày 28/4 cho thay đổi từ tháng 6.
+V: Có thể suy ra điều gì về yêu cầu của ông Oberg? – Báo trước đủ thời hạn.
+@184
+Q: What does Mr. Oberg ask permission to do?
+O: Use his own equipment | Bring clients at night | Paint a room | Hold a trade fair
+E: Ông muốn mang máy pha cà phê riêng "if that is allowed".
+V: Ông Oberg xin phép làm gì? – Dùng thiết bị của mình.
+@185
+Q: What is indicated about Mr. Oberg's printing in April?
+O: It was over the monthly limit. | It was free of charge. | It was done at a trade fair. | It was of poor quality.
+E: Ông in 160 trang, giới hạn là 100 trang một tháng.
+V: Có thông tin gì về số trang ông Oberg in trong tháng 4? – Vượt mức cho phép trong tháng.
+
+@SET 186-190 flyer+email+text-message
+P: Lost Your Spark? Join the Pedal Repair Night!
+P: Every second Thursday, 6:30–9:00 P.M., Kestrel Street Community Workshop
+P: Bring your bicycle, and our volunteers will help you fix it yourself. Tools are free to use. You pay only for new parts, at the price we pay for them. Tea and cake are served at eight.
+P: Next dates: March 13, March 27, April 10. Please write ahead if your bicycle has an electric motor so that Ravi, our specialist, can be there.
+P: ---
+P: To: Kestrel Street Community Workshop
+P: From: Hanne Vestergaard
+P: Date: March 18 · Subject: Thursday
+P: Hello,
+P: I would like to come to your next repair night with my electric bicycle. The motor works well, but the back brake makes a terrible noise, and the front light goes on and off. I have never repaired anything in my life, so please be patient with me!
+P: One question: I finish work at seven and cannot reach you before seven thirty. Is that too late to begin?
+P: Hanne Vestergaard
+P: ---
+P: From: Kestrel Street Workshop
+P: To: Hanne Vestergaard
+P: March 27, 5:10 P.M.
+P: Hi, Hanne! We're looking forward to seeing you tonight. Seven thirty is fine. Brakes usually take about half an hour, so you'll still have time for cake. I have a new set of brake pads here for $9 in case yours are worn out. If the light turns out to be a bigger job, we can finish it next time. Come in by the side door, as the front one is locked after seven. —Ravi
+@186
+Q: What is true about the repair nights?
+O: Participants do the repairs with help. | Participants must buy their own tools. | They take place every week. | They are only for electric bicycles.
+E: "our volunteers will help you fix it yourself". Dụng cụ dùng miễn phí, tổ chức hai tuần một lần.
+V: Điều gì đúng về các buổi sửa xe? – Người tham gia tự sửa với sự giúp đỡ.
+@187
+Q: Why did Ms. Vestergaard write in advance?
+O: Her bicycle has a motor. | She wanted to bring a cake. | She needed to borrow a bicycle. | She hoped to become a volunteer.
+E: Tờ rơi đề nghị viết trước nếu xe có động cơ điện để Ravi có mặt.
+V: Vì sao cô Vestergaard viết trước? – Vì xe của cô có động cơ.
+@188
+Q: What is suggested about the $9 price?
+O: It is what the workshop paid for the part. | It includes tea and cake. | It is a fee for using the tools. | It is lower for new members.
+E: Tờ rơi: khách chỉ trả tiền linh kiện mới "at the price we pay for them".
+V: Có thể suy ra điều gì về giá 9 đô? – Đó là giá xưởng đã mua linh kiện.
+@189
+Q: When might Ms. Vestergaard's light be repaired if there is not enough time?
+O: On March 13 | On March 18 | On March 27 | On April 10
+A: On April 10
+E: Tin nhắn: "we can finish it next time"; buổi kế tiếp sau 27/3 là 10/4.
+V: Nếu không đủ thời gian, đèn của cô Vestergaard có thể được sửa khi nào? – Ngày 10/4.
+@190
+Q: What does Ravi tell Ms. Vestergaard to do?
+O: Use a different entrance | Arrive before seven | Bring a new light | Lock her bicycle outside
+E: Thông tin nằm ở câu: "Come in by the side door, as the front one is locked after seven".
+V: Ravi bảo cô Vestergaard làm gì? – Đi vào bằng cửa khác.
+
+@SET 191-195 agenda+email+memo
+P: Winslow Toys — Product Meeting, Agenda
+P: Tuesday, June 3, 1:30 P.M., Room 204
+P: 1. Sales report for spring (Colin Mbatha)
+P: 2. Wooden train set: results of safety tests (Dr. Freya Lindholm)
+P: 3. Puzzle map of the world: choice of colors (Tara Singh)
+P: 4. New box for the marble run (Diego Santos)
+P: 5. Other business
+P: ---
+P: To: Colin Mbatha
+P: From: Freya Lindholm
+P: Date: June 2 · Subject: Tomorrow's meeting
+P: Hi, Colin,
+P: The laboratory has just called. One of the wheels on the train set came loose in the last test, so they want to repeat it with a stronger glue. I will not have a final report until June 10. It makes little sense for me to talk about half of the results, so please take my item off the agenda. Could I have the same place at the next meeting?
+P: The good news is that the paint passed every test without difficulty.
+P: Freya
+P: ---
+P: To: Product Team
+P: From: Colin Mbatha
+P: Date: June 4 · Re: Decisions from yesterday's meeting
+P: – Spring sales were 12 percent higher than last year, mainly because of the marble run.
+P: – The puzzle map will be printed in soft greens and blues. Tara will order 5,000 copies.
+P: – Diego's box was well liked, but the window on the front should be larger so that customers can see the marbles. He will show a new version at our next meeting on June 17.
+P: – The wooden train set will be discussed on June 17. If its wheels pass the test, the set will be in shops by October, in time for the holiday season.
+@191
+Q: Who will talk about sales figures at the meeting?
+O: Mr. Mbatha | Dr. Lindholm | Ms. Singh | Mr. Santos
+E: Mục 1 "Sales report for spring (Colin Mbatha)".
+V: Ai sẽ nói về số liệu bán hàng? – Ông Mbatha.
+@192
+Q: Why does Dr. Lindholm want to change the agenda?
+O: Her information is incomplete. | She will be away on June 3. | The room is too small. | A laboratory has closed.
+E: Phải thử lại, đến 10/6 mới có báo cáo cuối cùng; nói một nửa kết quả thì không hợp lý.
+V: Vì sao tiến sĩ Lindholm muốn đổi chương trình họp? – Vì thông tin của bà chưa đầy đủ.
+@193
+Q: When will Dr. Lindholm most likely give her report?
+O: On June 3 | On June 4 | On June 10 | On June 17
+A: On June 17
+E: Bà xin nói ở cuộc họp kế tiếp; bản ghi nhớ cho biết cuộc họp đó là 17/6. Ngày 10/6 chỉ là ngày có kết quả.
+V: Tiến sĩ Lindholm có lẽ sẽ báo cáo khi nào? – Ngày 17/6.
+@194
+Q: What is indicated about the marble run?
+O: It sold well in the spring. | It failed a safety test. | It will be printed in green. | It will be removed from shops.
+E: Doanh số mùa xuân tăng 12% "mainly because of the marble run".
+V: Có thông tin gì về bộ đường trượt bi? – Bán chạy vào mùa xuân.
+@195
+Q: What does the team want Mr. Santos to change?
+O: The size of an opening in a box | The number of marbles in a set | The price of a toy | The color of a puzzle
+E: "the window on the front should be larger" (ô cửa sổ trên mặt hộp).
+V: Nhóm muốn anh Santos thay đổi điều gì? – Kích thước ô hở trên hộp.
+
+@SET 196-200 advertisement+review+letter
+P: Larkfield Farm Stay
+P: Wake up to birdsong on a working sheep farm. We have three cottages: the Barn (sleeps six), the Dairy (sleeps four), and the Shepherd's Hut (sleeps two). Each has a kitchen and a wood stove. Children may help to feed the lambs at 5:00 P.M.
+P: From $90 a night. Two-night minimum. Stay six nights and the seventh is free. Well-behaved dogs are welcome in the Barn only.
+P: ---
+P: Guest Reviews — Larkfield Farm Stay
+P: Four stars · Posted by Tomasz W., June 30
+P: Our family of four, plus our dog Biscuit, had a wonderful week here. The children fed the lambs every evening and cried when we left. The cottage was spotless, and the owners, Mr. and Mrs. Hale, brought us fresh eggs each morning.
+P: I am giving four stars rather than five for one reason. The road to the farm is narrow and full of holes, and there are no signs. We arrived after dark and drove past the gate twice. Go in daylight!
+P: ---
+P: July 8
+P: Dear Mr. Wolski,
+P: Thank you for your kind words about your stay with us. You were quite right about the road. It belongs to the county, so we are unable to repair the holes ourselves, though we have written to ask that it be done. We have, however, put up two large signs with lights, and we now send every guest a map.
+P: We hope that you will come back and see the difference. Please accept the enclosed voucher for one free night, which you may use at any time next year. The lambs will be bigger by then, but there will be new ones in the spring.
+P: Give Biscuit a pat from us.
+P: Philippa Hale
+@196
+Q: What is indicated about the cottages?
+O: Guests can prepare meals in them. | They can be rented for a single night. | They are heated by gas. | They are open only in the spring.
+E: "Each has a kitchen and a wood stove". Phải ở ít nhất hai đêm.
+V: Quảng cáo cho biết gì về các căn nhà? – Khách có thể tự nấu ăn.
+@197
+Q: Where did Mr. Wolski's family most likely stay?
+O: In the Barn | In the Dairy | In the Shepherd's Hut | In the owners' house
+E: Gia đình mang theo chó; chó chỉ được ở căn Barn.
+V: Gia đình ông Wolski có lẽ đã ở đâu? – Căn Barn.
+@198
+Q: What is suggested about the price Mr. Wolski paid?
+O: It did not include one of the nights. | It was higher because of his dog. | It included a voucher. | It was paid after he left.
+E: Ông ở một tuần; ở sáu đêm thì đêm thứ bảy miễn phí.
+V: Có thể suy ra điều gì về số tiền ông Wolski đã trả? – Không tính một đêm.
+@199
+Q: What problem did Mr. Wolski mention?
+O: The farm was difficult to find. | The cottage was not clean. | The lambs were noisy. | The eggs were not fresh.
+E: Đường không có biển báo, ông chạy quá cổng hai lần.
+V: Ông Wolski nêu vấn đề gì? – Khó tìm đường đến trang trại.
+@200
+Q: What have the Hales done since June?
+O: They have installed signs. | They have repaired a road. | They have sold their sheep. | They have built a new cottage.
+E: "put up two large signs with lights". Đường thuộc hạt quản lý nên họ không tự sửa được.
+V: Từ tháng 6 đến nay gia đình Hale đã làm gì? – Lắp biển báo.

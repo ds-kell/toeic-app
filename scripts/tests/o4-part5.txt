@@ -1,0 +1,151 @@
+#SOURCE Đề tự soạn 4
+@101 prepositions
+Q: The guided tour of the castle begins promptly ------- ten o'clock.
+O: at | in | on | to
+E: Trước giờ cụ thể dùng "at".
+V: Chuyến tham quan lâu đài có hướng dẫn bắt đầu đúng mười giờ.
+@102 word-form
+Q: Our new line of cookware is both durable and -------.
+O: affordable | afford | affordably | affordability
+E: "both durable and ___": cần tính từ song song → affordable (giá hợp lý).
+V: Dòng dụng cụ nấu ăn mới của chúng tôi vừa bền vừa có giá hợp lý.
+@103 vocab-in-context
+Q: The electrician will arrive tomorrow to ------- the broken light in the stairwell.
+O: repair | conduct | admit | recite
+E: "repair a broken light" = sửa đèn hỏng.
+V: Ngày mai thợ điện sẽ đến sửa bóng đèn hỏng ở cầu thang.
+@104 pronouns
+Q: Each department must submit ------- budget proposal no later than Thursday.
+O: its | it | they | itself
+E: Trước cụm danh từ "budget proposal" cần tính từ sở hữu; "Each department" số ít → its.
+V: Mỗi phòng ban phải nộp đề xuất ngân sách của mình chậm nhất là thứ Năm.
+@105 word-form
+Q: Ms. Ivanova answered every question from the audience -------.
+O: confidently | confident | confidence | confide
+E: Bổ nghĩa cho động từ "answered" cần trạng từ → confidently (tự tin).
+V: Cô Ivanova tự tin trả lời mọi câu hỏi của khán giả.
+@106 conjunctions
+Q: Please lock the storage cabinet ------- you finish taking inventory.
+O: when | that | nor | than
+E: Mệnh đề chỉ thời gian → when (khi).
+V: Vui lòng khoá tủ kho khi bạn kiểm kê xong.
+@107 vocab-in-context
+Q: The orchard's apples are ------- to restaurants throughout the region.
+O: supplied | reminded | satisfied | performed
+E: "be supplied to" = được cung cấp cho.
+V: Táo của vườn được cung cấp cho các nhà hàng trong khắp vùng.
+@108 agreement
+Q: Both the lobby and the conference room ------- repainted last month.
+O: were | was | is | has been
+E: Chủ ngữ "Both A and B" là số nhiều, "last month" là quá khứ → were.
+V: Cả sảnh và phòng họp đều được sơn lại vào tháng trước.
+@109 vocab-in-context
+Q: Before the tour, every visitor receives a safety helmet and a brief list of -------.
+O: instructions | professions | celebrations | temperatures
+E: "a list of instructions" = danh sách hướng dẫn, phát cùng mũ bảo hộ.
+V: Trước chuyến tham quan, mỗi khách nhận một mũ bảo hộ và một bản hướng dẫn ngắn.
+@110 word-form
+Q: The gallery's ------- of glass lamps is one of the finest in the country.
+O: collection | collect | collective | collectively
+E: Sau sở hữu cách "gallery's" cần danh từ → collection (bộ sưu tập).
+V: Bộ sưu tập đèn thuỷ tinh của phòng trưng bày thuộc hàng đẹp nhất cả nước.
+@111 vocab-in-context
+Q: Due to a ------- error, two guests were given keys to the same room.
+O: clerical | medical | seasonal | musical
+E: "clerical error" = lỗi giấy tờ, lỗi nhập liệu.
+V: Do một lỗi giấy tờ, hai vị khách được đưa chìa khoá của cùng một phòng.
+@112 verb-forms
+Q: Mr. Haldane is looking forward to ------- his former classmates at the reunion.
+O: seeing | see | seen | saw
+E: Cấu trúc "look forward to + V-ing" → seeing.
+V: Ông Haldane mong được gặp lại các bạn học cũ tại buổi họp lớp.
+@113 prepositions
+Q: Parking is permitted on the left side of the street ------- weekdays only.
+O: on | at | into | of
+E: Trước ngày/ngày trong tuần dùng "on" → on weekdays.
+V: Chỉ được đỗ xe bên trái đường vào các ngày trong tuần.
+@114 vocab-in-context
+Q: The two software programs are not -------, so files cannot be shared between them.
+O: compatible | comfortable | competitive | comparable
+E: Hai phần mềm không "tương thích" nên không chia sẻ tệp được → compatible.
+V: Hai phần mềm không tương thích nên không thể chia sẻ tệp với nhau.
+@115 word-form
+Q: The council will hold a public meeting to discuss the ------- changes to the bus routes.
+O: proposed | propose | proposes | proposal
+E: Trước danh từ "changes" cần phân từ làm tính từ mang nghĩa bị động → proposed (được đề xuất).
+V: Hội đồng sẽ tổ chức họp công khai để bàn về những thay đổi được đề xuất cho các tuyến xe buýt.
+@116 conjunctions
+Q: ------- it was raining heavily, more than a hundred people came to the outdoor market.
+O: Even though | In spite of | In order that | Not only
+E: Hai vế trái ngược, theo sau là mệnh đề → Even though. In spite of chỉ đi với danh từ/V-ing.
+V: Dù trời mưa to, hơn một trăm người vẫn đến khu chợ ngoài trời.
+@117 vocab-in-context
+Q: The dentist recommends that patients ------- an appointment every six months.
+O: schedule | perform | resolve | contain
+E: "schedule an appointment" = đặt lịch hẹn. Sau "recommend that" động từ ở dạng nguyên mẫu.
+V: Nha sĩ khuyên bệnh nhân đặt lịch khám sáu tháng một lần.
+@118 tenses
+Q: While the technicians ------- the server, the Web site was unavailable for two hours.
+O: were updating | update | will update | have updated
+E: "While" + hành động đang diễn ra trong quá khứ ("was unavailable") → were updating.
+V: Trong khi các kỹ thuật viên cập nhật máy chủ, trang web ngừng hoạt động hai giờ.
+@119 word-form
+Q: Without the ------- of our sponsors, the marathon could not take place.
+O: generosity | generous | generously | more generous
+E: Giữa "the" và "of" cần danh từ → generosity (sự hào phóng).
+V: Nếu không có sự hào phóng của các nhà tài trợ, giải chạy đã không thể diễn ra.
+@120 pronouns
+Q: The manager thanked ------- who stayed late to prepare the exhibition.
+O: those | that | they | themselves
+E: "those who" = những người mà. they không làm tân ngữ.
+V: Quản lý cảm ơn những người đã ở lại muộn để chuẩn bị triển lãm.
+@121 vocab-in-context
+Q: Shoppers can now ------- their groceries themselves at one of six new machines.
+O: scan | wear | attend | hire
+E: Máy tự thanh toán: khách tự "quét" hàng → scan.
+V: Giờ đây khách có thể tự quét hàng ở một trong sáu máy mới.
+@122 relative
+Q: Ms. Obuya, ------- founded the company in 2009, will retire at the end of March.
+O: who | whose | whom | which
+E: Làm chủ ngữ của "founded", chỉ người → who.
+V: Bà Obuya, người sáng lập công ty năm 2009, sẽ nghỉ hưu vào cuối tháng 3.
+@123 vocab-in-context
+Q: Hotel guests are ------- to swim in the heated pool until 10 P.M.
+O: welcome | possible | typical | equal
+E: "be welcome to + V" = được tự do làm gì. "possible" không dùng với chủ ngữ chỉ người theo cách này.
+V: Khách của khách sạn được tự do bơi ở hồ nước ấm đến 10 giờ tối.
+@124 prepositions
+Q: Mr. Popescu transferred to the Vienna branch ------- his own request.
+O: at | with | into | for
+E: Cụm cố định "at someone's request" = theo yêu cầu của ai.
+V: Ông Popescu chuyển sang chi nhánh Vienna theo nguyện vọng của chính mình.
+@125 word-form
+Q: The two paint colors are so ------- that most customers cannot tell them apart.
+O: similar | similarly | similarity | similarities
+E: Cấu trúc "are so + tính từ + that" → similar.
+V: Hai màu sơn giống nhau đến mức hầu hết khách không phân biệt được.
+@126 conjunctions
+Q: The package was sent to the old address, ------- it did not arrive on time.
+O: and so | rather than | whether | as well
+E: Vế sau là kết quả → and so (vì thế).
+V: Gói hàng bị gửi đến địa chỉ cũ, vì thế không đến đúng hạn.
+@127 vocab-in-context
+Q: After a ------- search, the committee named Dr. Lindgren as the new director.
+O: thorough | shallow | fragrant | crowded
+E: "a thorough search" = quá trình tìm kiếm kỹ lưỡng.
+V: Sau quá trình tìm kiếm kỹ lưỡng, uỷ ban đã chọn tiến sĩ Lindgren làm giám đốc mới.
+@128 word-form
+Q: The report explains ------- why the first design was not successful.
+O: clearly | clear | clarity | clearer
+E: Bổ nghĩa cho động từ "explains" cần trạng từ → clearly.
+V: Báo cáo giải thích rõ vì sao thiết kế đầu tiên không thành công.
+@129 comparison
+Q: The more carefully the seeds are planted, the ------- they are to grow.
+O: likelier | likely | likeliest | likelihood
+E: Cấu trúc "The more ..., the + so sánh hơn" → likelier.
+V: Hạt giống được gieo càng cẩn thận thì càng dễ nảy mầm.
+@130 vocab-in-context
+Q: The magazine's editors reserve the right to ------- letters that are too long.
+O: shorten | borrow | import | applaud
+E: Thư quá dài thì ban biên tập có quyền "rút ngắn" → shorten.
+V: Ban biên tập tạp chí có quyền rút ngắn những lá thư quá dài.

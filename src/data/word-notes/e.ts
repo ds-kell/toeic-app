@@ -15,7 +15,7 @@ export const NOTES_E: Record<string, WordNote> = {
   proximity: { n: "in close proximity to = ở rất gần (≈ near)" },
   regulate: { f: "Danh từ: regulation (quy định)", n: "strictly regulated = được kiểm soát chặt" },
   site: { n: "construction site = công trường; on site = tại chỗ; website" },
-  stage: { n: "Sân khấu; giai đoạn (in the early stages)" },
+  stage: { n: "Động từ: stage an event = tổ chức, dàn dựng. Danh từ: sân khấu; giai đoạn (in the early stages)" },
 
   // ---------- Tin tuyển dụng ----------
   abundant: { n: "abundant resources = nguồn lực dồi dào", f: "Danh từ: abundance" },
@@ -27,7 +27,7 @@ export const NOTES_E: Record<string, WordNote> = {
   match: { n: "a perfect match = sự phù hợp hoàn hảo; động từ match = khớp với" },
   profile: { n: "company profile = hồ sơ công ty; high-profile = nổi bật, được chú ý" },
   qualification: { f: "Danh từ của qualify", n: "Bằng cấp, tiêu chuẩn: Qualifications include …" },
-  recruit: { n: "Động từ: tuyển dụng; danh từ: tân binh; recruitment (n), recruiter (người tuyển)" },
+  recruit: { n: "Động từ: tuyển dụng; danh từ: nhân viên mới tuyển; recruitment (n), recruiter (người tuyển)" },
   submit: { n: "submit an application / a report by Friday = nộp đơn / báo cáo trước thứ Sáu", f: "Danh từ: submission" },
   "time-consuming": { p: "time (thời gian) + consuming (tiêu tốn)", n: "a time-consuming task = việc tốn thời gian" },
 

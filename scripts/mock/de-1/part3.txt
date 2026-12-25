@@ -1,0 +1,365 @@
+# Part 3 (Hội thoại). Định dạng như scripts/listening/part3.txt; T: tên bảng | loại bảng (tiếng Anh, giọng đọc nhắc tới)
+
+@ lost-parcel | Bưu kiện giao nhầm
+W: Swift Lane Couriers, this is Dana. How can I help you?
+= Swift Lane Couriers xin nghe, tôi là Dana. Tôi giúp gì được cho anh?
+M: Hello. Your website says my parcel was delivered yesterday at four, but there's nothing here, and nobody in my household signed for it.
+= Chào chị. Trang web bên chị ghi bưu kiện của tôi đã giao lúc bốn giờ hôm qua, nhưng ở đây không có gì, và nhà tôi không ai ký nhận cả.
+W: I'm sorry about that. Let me look at the driver's photo. Hmm, it shows a red door with the number sixty-one.
+= Tôi xin lỗi. Để tôi xem ảnh tài xế chụp. Ừm, trong ảnh là cánh cửa đỏ có số sáu mươi mốt.
+M: Ah, I'm at sixteen. The Petersons live at sixty-one. I know them well.
+= À, nhà tôi số mười sáu. Nhà Peterson ở số sáu mươi mốt. Tôi quen họ lắm.
+W: I can send a driver to collect it, but that would take until tomorrow evening.
+= Tôi có thể cử tài xế tới lấy lại, nhưng phải tới tối mai.
+M: No need. I'll walk over there right now. Could you just correct the address in your system for next time?
+= Không cần đâu. Tôi đi bộ qua đó ngay bây giờ. Chị chỉ cần sửa lại địa chỉ trong hệ thống cho lần sau được không?
+Q: Why is the man calling? | Vì sao người đàn ông gọi điện?
++ A package did not reach him.
+- An item was damaged in transit. | He was charged the wrong amount. | He wants to change a delivery time.
+E: "Your website says my parcel was delivered yesterday at four, but there's nothing here" → hệ thống ghi đã giao nhưng anh chưa nhận được.
+Q: What does the woman check? | Người phụ nữ kiểm tra thứ gì?
++ A photograph
+- A signature | A contract | A road map
+E: "Let me look at the driver's photo".
+Q: What will the man most likely do next? | Người đàn ông nhiều khả năng sẽ làm gì tiếp theo?
++ Visit a neighbor
+- Wait for a driver | Fill out a claim form | Repaint a door
+E: Bưu kiện nằm ở nhà Peterson, số 61, và anh nói "I'll walk over there right now" → sang nhà hàng xóm.
+
+@ solar-panels | Lắp pin mặt trời
+M: Good morning, Ms. Whitlock. I've finished measuring your roof, and it's in excellent condition for solar panels.
+= Chào cô Whitlock. Tôi đo mái nhà xong rồi, mái còn rất tốt để lắp pin mặt trời.
+W: That's a relief. The house is over fifty years old, so I was worried the roof might need repairs first.
+= Nhẹ cả người. Căn nhà hơn năm mươi năm rồi nên tôi cứ lo phải sửa mái trước.
+M: Not at all. The only thing is that tall oak on the south side. It'll keep the panels in the shade for most of the afternoon.
+= Không cần đâu. Chỉ có cây sồi cao ở phía nam. Nó sẽ che nắng các tấm pin gần hết buổi chiều.
+W: Oh, my grandmother planted that tree. I'd hate to cut it down.
+= Ôi, cây đó bà tôi trồng. Tôi không nỡ chặt đâu.
+M: You won't have to. We could put the panels on your garage instead. It gets sun all day.
+= Không phải chặt. Ta có thể lắp trên mái nhà để xe. Chỗ đó có nắng cả ngày.
+W: Perfect. How much would that cost?
+= Tuyệt. Như vậy hết bao nhiêu?
+M: I'll work out the figures at the office and send you a written estimate tonight.
+= Tôi về văn phòng tính rồi tối nay gửi cô bản báo giá.
+Q: What was the woman concerned about? | Người phụ nữ đã lo về điều gì?
++ The condition of a roof
+- The price of electricity | The noise of construction | The size of a garage
+E: "I was worried the roof might need repairs first" → lo về tình trạng mái nhà.
+Q: What does the man say about a tree? | Người đàn ông nói gì về cái cây?
++ It blocks the sunlight.
+- It has a disease. | It is close to a power line. | It was planted recently.
+E: "It'll keep the panels in the shade for most of the afternoon" (shade = bóng râm).
+Q: What does the man say he will do tonight? | Người đàn ông nói sẽ làm gì tối nay?
++ Send a cost estimate
+- Take some measurements | Order some equipment | Trim some branches
+E: "send you a written estimate tonight". Việc đo mái thì đã làm xong rồi.
+
+@ manual-translation | Dịch sách hướng dẫn
+W: Kenji, we're launching the rice cooker in Brazil in March, and the user manual still exists only in English and Japanese.
+= Kenji, tháng Ba này mình ra mắt nồi cơm điện ở Brazil mà sách hướng dẫn vẫn chỉ có tiếng Anh và tiếng Nhật.
+M: I know. I contacted the translation agency we used last year, but they're fully booked through February.
+= Tôi biết. Tôi đã liên hệ công ty dịch mình dùng năm ngoái, nhưng họ kín lịch tới hết tháng Hai.
+W: That won't work. What about hiring a freelancer? My former colleague Beatriz grew up in São Paulo, and she specializes in technical documents.
+= Thế thì không được. Hay thuê người làm tự do? Đồng nghiệp cũ của tôi, Beatriz, lớn lên ở São Paulo và chuyên dịch tài liệu kỹ thuật.
+M: She sounds ideal. Would she be willing to do a short sample first? Our director always asks for one.
+= Nghe rất hợp. Cô ấy có chịu dịch thử một đoạn ngắn trước không? Giám đốc lúc nào cũng yêu cầu.
+W: I'm sure she would. Choose a page, and I'll forward it to her before lunch.
+= Chắc chắn là được. Anh chọn một trang đi, tôi sẽ chuyển cho cô ấy trước giờ trưa.
+Q: What are the speakers preparing to do? | Hai người đang chuẩn bị làm gì?
++ Release a product in another country
+- Relocate an office | Attend a cooking competition | Interview a new director
+E: "we're launching the rice cooker in Brazil in March".
+Q: What does the woman say about Beatriz? | Người phụ nữ nói gì về Beatriz?
++ She has experience with technical writing.
+- She owns a translation agency. | She recently moved to Japan. | She designed a kitchen appliance.
+E: "she specializes in technical documents".
+Q: What is the man asked to do? | Người đàn ông được nhờ làm gì?
++ Select a page
+- Call an agency | Reserve a table | Sign an agreement
+E: "Choose a page, and I'll forward it to her before lunch" (choose = select).
+
+@ three-farm-film | Tìm bối cảnh quay phim (3 người)
+W: Thanks for letting us visit your farm, Mr. Doyle. I'm Priya, and this is Stefan, our director.
+= Cảm ơn ông Doyle đã cho chúng tôi tới thăm trang trại. Tôi là Priya, còn đây là Stefan, đạo diễn của chúng tôi.
+M: Glad to have you. So, you'd like to film a television drama here?
+= Rất vui được đón anh chị. Vậy anh chị muốn quay phim truyền hình ở đây à?
+M2: Just two scenes, in the old barn. It has exactly the look I've been searching for.
+= Chỉ hai cảnh thôi, trong nhà kho cũ. Nó có đúng cái vẻ mà tôi tìm bấy lâu.
+M: You're welcome to use it. My one concern is the horses. Loud noises upset them.
+= Anh chị cứ dùng. Tôi chỉ lo cho lũ ngựa. Tiếng ồn lớn làm chúng hoảng.
+W: We thought of that. We'd pay for them to stay at a stable nearby during the shoot.
+= Chúng tôi đã nghĩ tới. Chúng tôi sẽ trả tiền để chúng ở một chuồng ngựa gần đây trong lúc quay.
+M: That's very considerate. When would you start?
+= Chu đáo quá. Khi nào anh chị bắt đầu?
+M2: The second week of June. But first, I'd like to see how the light comes in. Could you open the barn doors for us?
+= Tuần thứ hai của tháng Sáu. Nhưng trước hết tôi muốn xem ánh sáng chiếu vào thế nào. Ông mở cửa nhà kho giúp được không?
+Q: Why are the visitors at the farm? | Vì sao khách tới trang trại?
++ To look at a filming location
+- To buy some horses | To repair a building | To write a news story
+E: "you'd like to film a television drama here?" và "Just two scenes, in the old barn" → xem bối cảnh quay.
+Q: What is Mr. Doyle worried about? | Ông Doyle lo về điều gì?
++ His animals being disturbed
+- His crops being damaged | His barn being too small | His neighbors complaining
+E: "My one concern is the horses. Loud noises upset them".
+Q: What will Mr. Doyle most likely do next? | Ông Doyle nhiều khả năng sẽ làm gì tiếp theo?
++ Open some doors
+- Turn on some lights | Feed some horses | Sign a payment form
+E: Đạo diễn nhờ: "Could you open the barn doors for us?".
+
+@ dry-cleaner | Tiệm giặt ủi mất cúc áo
+M: Hi, I'm here for a gray suit. The name's Lindqvist.
+= Chào chị, tôi tới lấy bộ vest xám. Tên tôi là Lindqvist.
+W: Here it is. We got the ink stain out of the sleeve, but I should mention that one of the jacket buttons came off during cleaning.
+= Đây ạ. Chúng tôi tẩy được vết mực ở tay áo rồi, nhưng phải báo với anh là lúc giặt có một chiếc cúc áo khoác bị rơi ra.
+M: Oh, no. I'm wearing this to my sister's wedding on Saturday.
+= Ôi không. Thứ Bảy tôi phải mặc nó đi đám cưới em gái.
+W: Don't worry. We found it, and our tailor can sew it back on. She just doesn't come in until noon.
+= Anh đừng lo. Chúng tôi tìm thấy cúc rồi, thợ may của tiệm sẽ đính lại. Có điều trưa cô ấy mới tới.
+M: I work across the street, so I could stop by again at the end of the day.
+= Tôi làm ngay bên kia đường, nên cuối ngày tôi ghé lại được.
+W: That would be fine. And since this was our fault, there'll be no charge for the cleaning.
+= Vậy thì tốt quá. Và vì đây là lỗi của tiệm, chúng tôi sẽ không tính tiền giặt.
+Q: What problem does the woman mention? | Người phụ nữ nhắc tới vấn đề gì?
++ A button came off a jacket.
+- A stain could not be removed. | A suit was given to someone else. | A sleeve was torn.
+E: "one of the jacket buttons came off during cleaning". Vết mực thì đã tẩy được.
+Q: What will the man do on Saturday? | Người đàn ông sẽ làm gì vào thứ Bảy?
++ Attend a family event
+- Start a new job | Meet with a tailor | Go on a business trip
+E: "I'm wearing this to my sister's wedding on Saturday" → đám cưới = sự kiện gia đình.
+Q: What does the woman offer the man? | Người phụ nữ đề nghị gì với người đàn ông?
++ A free service
+- A replacement suit | A home delivery | A discount coupon
+E: "there'll be no charge for the cleaning" → không tính tiền giặt. Không phải phiếu giảm giá cho lần sau.
+
+@ radio-interview | Hẹn phỏng vấn trên đài
+W: Hello, Mr. Osei. This is Clara Voss from Morning City Radio. We'd love to have you on our show to talk about your bicycle-sharing company.
+= Chào ông Osei. Tôi là Clara Voss của đài Morning City. Chúng tôi rất muốn mời ông lên chương trình nói về công ty xe đạp dùng chung của ông.
+M: I'd be delighted. When were you thinking?
+= Tôi rất sẵn lòng. Chị định khi nào?
+W: Next Wednesday at eight, live in our studio.
+= Tám giờ thứ Tư tới, phát trực tiếp tại phòng thu.
+M: Hmm, I'll be in Lisbon all week for an investors' conference. Could I join by phone?
+= Ừm, cả tuần đó tôi ở Lisbon dự hội nghị nhà đầu tư. Tôi tham gia qua điện thoại được không?
+W: We prefer guests in the studio because the sound is so much better. We could move you to the following Wednesday.
+= Chúng tôi thích khách tới phòng thu hơn vì âm thanh tốt hơn nhiều. Chúng tôi có thể dời ông sang thứ Tư tuần sau nữa.
+M: That suits me. Is there anything I should prepare?
+= Vậy thì tiện cho tôi. Tôi có cần chuẩn bị gì không?
+W: Just a short biography for our host. A few lines will do.
+= Chỉ cần một đoạn tiểu sử ngắn cho người dẫn. Vài dòng là được.
+Q: Who most likely is the man? | Người đàn ông nhiều khả năng là ai?
++ A business owner
+- A radio host | A travel agent | A professional cyclist
+E: "talk about your bicycle-sharing company" → chủ doanh nghiệp.
+Q: Why is the man unavailable next Wednesday? | Vì sao thứ Tư tới người đàn ông không rảnh?
++ He will be at a conference.
+- He will be on vacation. | He will be moving to Lisbon. | He will be recording a program.
+E: "I'll be in Lisbon all week for an investors' conference".
+Q: What does the woman ask the man to provide? | Người phụ nữ đề nghị người đàn ông cung cấp gì?
++ Some information about himself
+- Some photographs of bicycles | A list of questions | A telephone number
+E: "Just a short biography for our host" (biography = thông tin về bản thân).
+
+@ ferry-timetable | Chọn chuyến phà
+T: Ferries to Gull Island | schedule
+T= Ferry | Departs | Arrives
+T- Seabird | 9:00 | 9:50
+T- Osprey | 10:15 | 11:05
+T- Heron | 11:30 | 12:20
+T- Pelican | 1:45 | 2:35
+M: Rosa, have you booked our ferry to Gull Island for Friday? Our lunch with the hotel owner is at half past twelve.
+= Rosa, chị đặt phà đi đảo Gull thứ Sáu chưa? Bữa trưa với chủ khách sạn là mười hai rưỡi.
+W: Not yet. I was looking at the eleven thirty, but it gets in at twelve twenty, and the hotel is on the far side of the island.
+= Chưa. Tôi đang xem chuyến mười một rưỡi, nhưng mười hai giờ hai mươi mới tới nơi, mà khách sạn lại ở tận đầu kia đảo.
+M: Yes, that's cutting it too close. And I have a video call that ends at nine thirty.
+= Ừ, vậy sát giờ quá. Mà tôi có cuộc gọi video tới chín rưỡi mới xong.
+W: Then there's really only one choice. I'll buy the tickets now.
+= Thế thì chỉ còn đúng một lựa chọn. Tôi mua vé luôn đây.
+M: Thanks. Do we need a taxi when we land?
+= Cảm ơn chị. Tới nơi mình có cần taxi không?
+W: No, the owner is sending a van to meet us at the pier.
+= Không, chủ khách sạn cho xe ra đón mình ở bến.
+Q: What is the purpose of the speakers' trip? | Mục đích chuyến đi của hai người là gì?
++ To meet with a hotel owner
+- To inspect a ferry | To make a video | To take a vacation
+E: "Our lunch with the hotel owner is at half past twelve".
+Q: Look at the graphic. Which ferry will the speakers most likely take? | Nhìn bảng. Hai người nhiều khả năng sẽ đi phà nào?
++ Osprey
+- Seabird | Heron | Pelican
+E: 9:30 mới họp xong nên lỡ Seabird (9:00); Heron tới 12:20 là "cutting it too close"; Pelican tới sau giờ hẹn → chỉ còn Osprey (10:15).
+Q: How will the speakers get to the hotel from the pier? | Hai người sẽ đi từ bến tới khách sạn bằng cách nào?
++ In a van
+- On foot | In a taxi | By bicycle
+E: "the owner is sending a van to meet us at the pier". Taxi được hỏi tới nhưng câu trả lời là không cần.
+
+@ three-tasting | Nếm thử món mới (3 người)
+M: Thanks for staying after closing, both of you. I want your honest opinion on this mushroom soup before it goes on the winter menu.
+= Cảm ơn hai bạn đã ở lại sau giờ đóng cửa. Tôi muốn nghe ý kiến thật lòng về món súp nấm này trước khi đưa vào thực đơn mùa đông.
+W: Mmm, the flavor's wonderful. It might be a bit salty for some customers, though.
+= Ừm, vị tuyệt lắm. Nhưng với vài khách thì có thể hơi mặn.
+W2: I agree with Helen. And it's very thick. Maybe add a little more cream?
+= Tôi đồng ý với Helen. Mà nó đặc quá. Hay thêm chút kem?
+M: Good points. I'll adjust it tomorrow. How should we serve it?
+= Ý hay đấy. Mai tôi chỉnh lại. Mình nên dọn món này thế nào?
+W: We have those blue bowls that we never use.
+= Mình có mấy cái bát xanh chẳng bao giờ dùng tới.
+W2: They'd look lovely, but there are only ten of them. That's not enough for a weekend.
+= Bát đó đẹp, nhưng chỉ có mười cái. Cuối tuần không đủ đâu.
+M: I'll call the supplier in the morning and find out whether they still make them.
+= Sáng mai tôi gọi nhà cung cấp hỏi xem họ còn sản xuất không.
+Q: Where do the speakers most likely work? | Những người này nhiều khả năng làm việc ở đâu?
++ At a restaurant
+- At a grocery store | At a pottery studio | At a food magazine
+E: "before it goes on the winter menu" và "staying after closing" → nhà hàng.
+Q: What do the women suggest changing? | Hai người phụ nữ gợi ý thay đổi điều gì?
++ A recipe
+- A price | A work schedule | A menu design
+E: Món súp hơi mặn và quá đặc, "Maybe add a little more cream?" → sửa công thức.
+Q: Why will the man contact a supplier? | Vì sao người đàn ông sẽ liên hệ nhà cung cấp?
++ To ask about some dishes
+- To order more cream | To return some bowls | To complain about an invoice
+E: "find out whether they still make them", trong đó "them" là những chiếc bát xanh → hỏi về bát đĩa (dishes).
+
+@ charity-run | Áo cho người chạy từ thiện
+W: Omar, the T-shirts for the charity run just arrived. Can you help me sort them by size?
+= Omar, áo thun cho cuộc chạy từ thiện vừa về. Anh giúp tôi xếp theo cỡ được không?
+M: Sure. Wow, that's a lot of boxes. How many people have registered?
+= Được chứ. Chà, nhiều thùng quá. Có bao nhiêu người đăng ký rồi?
+W: Three hundred and ten as of this morning. Last year we had a hundred and eighty.
+= Tính tới sáng nay là ba trăm mười. Năm ngoái mới một trăm tám mươi.
+M: That's incredible. So the ads on the buses really paid off.
+= Không tin nổi. Vậy là quảng cáo trên xe buýt hiệu quả thật.
+W: They did. The trouble is, we only have six people signed up to hand out water along the route.
+= Đúng vậy. Khổ nỗi mới có sáu người đăng ký phát nước dọc đường chạy.
+M: Well, my hiking club has forty members, and they love this kind of thing.
+= À, câu lạc bộ leo núi của tôi có bốn mươi thành viên, mà họ thích mấy việc này lắm.
+W: Oh, that would be amazing! Could you write to them today?
+= Ồ, được thế thì tuyệt quá! Hôm nay anh viết cho họ được không?
+Q: What are the speakers preparing for? | Hai người đang chuẩn bị cho việc gì?
++ A fund-raising event
+- A store opening | A hiking trip | A clothing sale
+E: "the T-shirts for the charity run just arrived" → chạy từ thiện là sự kiện gây quỹ.
+Q: How was the event advertised? | Sự kiện được quảng cáo bằng cách nào?
++ On public transportation
+- On T-shirts | On the radio | In a club newsletter
+E: "the ads on the buses really paid off" (buses = public transportation; paid off = có hiệu quả).
+Q: Why does the man say, "my hiking club has forty members"? | Vì sao người đàn ông nói "my hiking club has forty members"?
++ To suggest a source of volunteers
+- To invite the woman to join a club | To explain why he cannot help | To correct a registration number
+E: Người phụ nữ vừa nói thiếu người phát nước: "we only have six people signed up to hand out water" → anh gợi ý nhờ câu lạc bộ mình.
+
+@ plant-delivery | Giao cây cho văn phòng
+T: Harwell Tower | directory
+T= Floor | Tenant
+T- 2 | Bright Dental
+T- 3 | Lowe Accounting
+T- 4 | Vista Travel
+T- 5 | Kemper Law
+M: Good afternoon. I'm from Green Corner Nursery. I've got twelve plants here for Lowe Accounting.
+= Chào chị. Tôi ở vườn ươm Green Corner. Tôi có mười hai chậu cây giao cho Lowe Accounting.
+W: Oh, that list on the wall is out of date. Lowe Accounting and Vista Travel switched floors last month.
+= Ồ, danh sách trên tường cũ rồi. Tháng trước Lowe Accounting và Vista Travel đổi tầng cho nhau.
+M: Good thing I asked. Can I take the elevator? Some of these are heavy.
+= May mà tôi hỏi. Tôi đi thang máy được không? Mấy chậu này nặng lắm.
+W: Please use the freight elevator, around the corner. You'll need this access card.
+= Anh dùng thang chở hàng ở góc kia nhé. Anh sẽ cần thẻ này.
+M: Thank you. My van's parked right in front. Is that all right?
+= Cảm ơn chị. Xe tải của tôi đậu ngay trước cửa. Có được không?
+W: For fifteen minutes, yes. After that, you'd have to move it to the loading area behind the building.
+= Mười lăm phút thì được. Quá giờ đó anh phải chuyển ra khu bốc dỡ phía sau toà nhà.
+Q: Look at the graphic. Which floor will the man most likely go to? | Nhìn bảng. Người đàn ông nhiều khả năng sẽ lên tầng mấy?
++ Floor 4
+- Floor 2 | Floor 3 | Floor 5
+E: "Lowe Accounting and Vista Travel switched floors last month": bảng ghi Lowe ở tầng 3, Vista ở tầng 4 → nay Lowe ở tầng 4.
+Q: What does the woman give the man? | Người phụ nữ đưa gì cho người đàn ông?
++ An access card
+- A parking ticket | A building map | A delivery receipt
+E: "You'll need this access card".
+Q: What does the woman say about the man's van? | Người phụ nữ nói gì về xe của người đàn ông?
++ It can stay in front for a short time.
+- It is blocking another vehicle. | It is too large for the garage. | It should be locked.
+E: Hỏi đậu trước cửa được không, chị đáp "For fifteen minutes, yes".
+
+@ payroll-error | Lỗi bảng lương
+M: Hi, Ingrid. A few people on my team say their overtime is missing from this month's pay slips.
+= Chào Ingrid. Vài người trong nhóm tôi nói bảng lương tháng này thiếu tiền làm thêm giờ.
+W: You're the third manager to call today. We switched to new payroll software on the first, and it isn't reading the overtime sheets correctly.
+= Anh là quản lý thứ ba gọi hôm nay. Mùng một chúng tôi chuyển sang phần mềm lương mới, và nó đọc sai bảng làm thêm giờ.
+M: I see. So what should I tell them? Some of them are counting on that money.
+= Ra vậy. Thế tôi nên nói gì với họ? Có người đang trông vào khoản đó.
+W: Tell them they'll get a separate payment by Friday. The software company has an engineer here now.
+= Anh nói với họ là chậm nhất thứ Sáu sẽ có một khoản trả riêng. Công ty phần mềm đang có kỹ sư ở đây.
+M: Good. Do you need anything from me?
+= Tốt rồi. Chị có cần gì từ tôi không?
+W: Actually, yes. Could you e-mail me the overtime sheets for your team? I'd like to check the figures by hand.
+= Có đấy. Anh gửi e-mail cho tôi bảng làm thêm giờ của nhóm anh nhé? Tôi muốn tự tay kiểm tra số liệu.
+Q: What does the woman imply when she says, "You're the third manager to call today"? | Người phụ nữ ngụ ý gì khi nói "You're the third manager to call today"?
++ She is already aware of a problem.
+- She is too busy to talk. | She has been promoted recently. | She expected the man to call earlier.
+E: Anh báo lương thiếu tiền làm thêm; chị nói đã có người khác báo rồi giải thích ngay nguyên nhân → chị đã biết vấn đề.
+Q: What recently changed at the company? | Gần đây công ty có gì thay đổi?
++ The computer program used for payroll
+- The rate paid for overtime | The manager of a department | The date of a holiday
+E: "We switched to new payroll software on the first".
+Q: What does the woman ask the man to send? | Người phụ nữ đề nghị người đàn ông gửi gì?
++ Records of extra hours
+- Names of new employees | A copy of a contract | A bank account form
+E: "Could you e-mail me the overtime sheets for your team?" (overtime = extra hours).
+
+@ pottery-class | Đăng ký lớp làm gốm
+W: Hello, I saw a flyer for your pottery classes. Do you still have space in the beginners' course?
+= Chào anh, tôi thấy tờ rơi về lớp làm gốm. Khoá cho người mới còn chỗ không ạ?
+M: The evening group is full, I'm afraid, but there are two places left on Saturday mornings.
+= Tiếc là nhóm buổi tối kín rồi, nhưng sáng thứ Bảy còn hai chỗ.
+W: Saturdays are fine. Do I have to bring my own tools?
+= Thứ Bảy được ạ. Tôi có phải mang dụng cụ không?
+M: No, clay and tools are included in the fee. Just wear something you don't mind getting dirty.
+= Không, đất sét và dụng cụ đã gồm trong học phí. Chị chỉ cần mặc đồ nào bẩn cũng không tiếc.
+W: Great. And may I keep the pieces I make?
+= Tuyệt. Còn sản phẩm tôi làm thì được mang về chứ?
+M: Of course. They need about a week in the kiln and on the drying shelves, so you'd collect them at the next lesson. If you'd like to see the studio, a class is just finishing. Come on through.
+= Tất nhiên. Phải mất khoảng một tuần nung và để trên giá phơi, nên buổi học sau chị lấy. Nếu chị muốn xem xưởng thì có một lớp sắp xong. Mời chị vào.
+Q: What does the man say about the evening group? | Người đàn ông nói gì về nhóm buổi tối?
++ No places are available.
+- It is for advanced students. | It costs more than other classes. | It has been canceled.
+E: "The evening group is full" → hết chỗ.
+Q: What is included in the course fee? | Học phí đã gồm những gì?
++ Materials
+- Protective clothing | Refreshments | A parking space
+E: "clay and tools are included in the fee" → vật liệu.
+Q: What does the man invite the woman to do? | Người đàn ông mời người phụ nữ làm gì?
++ Look around a studio
+- Buy a finished piece | Try a free lesson | Speak with an instructor
+E: "If you'd like to see the studio, a class is just finishing. Come on through".
+
+@ floor-tiles | Đặt gạch lát sàn
+T: Corvo Floor Tiles | price list
+T= Style | Price per box
+T- Sand | $28
+T- Slate | $34
+T- Ivory | $41
+T- Copper | $55
+W: Hi, Dmitri. The owners of the Bayside Café have finally decided on a tile for their dining area.
+= Chào Dmitri. Chủ quán Bayside cuối cùng cũng chọn được gạch cho khu ăn uống.
+M: Oh, good. The last time we spoke, they wanted the most expensive one.
+= Ồ, tốt rồi. Lần trước nói chuyện họ muốn loại đắt nhất.
+W: They did, but it was over their budget. They can spend up to forty dollars a box, and they said the twenty-eight-dollar style was too light for a busy floor.
+= Đúng, nhưng vượt ngân sách. Họ chi được tối đa bốn mươi đô một thùng, mà họ bảo loại hai mươi tám đô sáng màu quá, không hợp sàn đông người đi.
+M: Then I know which one you mean. How many boxes should I order?
+= Vậy tôi biết chị nói loại nào rồi. Tôi nên đặt bao nhiêu thùng?
+W: Sixty. And we need them by the eighteenth, because the café reopens on the twenty-fifth.
+= Sáu mươi. Và mình cần trước ngày mười tám, vì hai mươi lăm quán mở cửa lại.
+M: That's tight. I'll ask the warehouse if they have that many in stock.
+= Gấp đấy. Để tôi hỏi kho xem có sẵn chừng đó không.
+Q: Look at the graphic. Which style of tile did the café owners choose? | Nhìn bảng. Chủ quán chọn kiểu gạch nào?
++ Slate
+- Sand | Ivory | Copper
+E: "They can spend up to forty dollars a box" loại Ivory ($41) và Copper ($55); loại $28 (Sand) bị chê sáng màu → còn Slate ($34).
+Q: What will happen on the twenty-fifth? | Chuyện gì sẽ diễn ra vào ngày hai mươi lăm?
++ A business will reopen.
+- A shipment will arrive. | A budget will be approved. | A price will go up.
+E: "the café reopens on the twenty-fifth". Ngày mười tám mới là hạn nhận gạch.
+Q: What does the man say he will do? | Người đàn ông nói sẽ làm gì?
++ Check the available stock
+- Visit the café | Negotiate a discount | Measure a dining area
+E: "I'll ask the warehouse if they have that many in stock".

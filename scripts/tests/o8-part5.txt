@@ -1,0 +1,151 @@
+#SOURCE Đề tự soạn 8
+@101 conjunctions
+Q: Passengers may choose ------- a window seat or an aisle seat when they check in.
+O: either | both | neither | whether
+E: Cặp liên từ "either A or B" = hoặc A hoặc B. "choose whether" cần theo sau bởi động từ/mệnh đề, không phải hai danh từ.
+V: Hành khách có thể chọn ghế cạnh cửa sổ hoặc ghế cạnh lối đi khi làm thủ tục.
+@102 word-form
+Q: The recipe calls for a ------- amount of salt than most people expect.
+O: smaller | small | smallest | smallness
+E: Có "than" → so sánh hơn của tính từ: smaller.
+V: Công thức cần lượng muối ít hơn nhiều người nghĩ.
+@103 vocab-in-context
+Q: Our lawyers will ------- the contract carefully before the directors sign it.
+O: examine | overhear | decorate | imitate
+E: "examine a contract" = xem xét hợp đồng.
+V: Luật sư của chúng tôi sẽ xem xét kỹ hợp đồng trước khi ban giám đốc ký.
+@104 pronouns
+Q: The hotel manager introduced ------- to the guests before the concert began.
+O: himself | his | he | who
+E: Người quản lý tự giới thiệu mình với khách: tân ngữ trùng chủ ngữ → himself.
+V: Quản lý khách sạn tự giới thiệu với khách trước khi buổi hoà nhạc bắt đầu.
+@105 prepositions
+Q: The office supplies were delivered ------- mistake to the building next door.
+O: by | in | on | from
+E: Cụm cố định "by mistake" = do nhầm lẫn.
+V: Văn phòng phẩm bị giao nhầm sang toà nhà bên cạnh.
+@106 word-form
+Q: The new vacuum cleaner is powerful but ------- quiet.
+O: remarkably | remarkable | remark | remarked
+E: Bổ nghĩa cho tính từ "quiet" cần trạng từ → remarkably (đáng ngạc nhiên).
+V: Máy hút bụi mới mạnh nhưng êm đến đáng ngạc nhiên.
+@107 vocab-in-context
+Q: A ------- of cold weather is expected to reach the northern coast tonight.
+O: period | member | payment | manner
+E: "a period of cold weather" = một đợt thời tiết lạnh.
+V: Một đợt thời tiết lạnh dự kiến sẽ đến bờ biển phía bắc tối nay.
+@108 passive
+Q: The original photographs ------- in a fireproof cabinet since 1978.
+O: have been kept | have kept | are keeping | kept
+E: "since 1978" → hiện tại hoàn thành; ảnh "được cất" → bị động: have been kept.
+V: Những bức ảnh gốc được cất trong tủ chống cháy từ năm 1978.
+@109 vocab-in-context
+Q: The manager was ------- to hear that nobody had been hurt in the accident.
+O: relieved | expired | located | divided
+E: "relieved to hear" = nhẹ nhõm khi nghe tin.
+V: Người quản lý nhẹ nhõm khi biết không ai bị thương trong vụ tai nạn.
+@110 word-form
+Q: Ms. Bjork was promoted in ------- of her outstanding work on the Asian project.
+O: recognition | recognize | recognizable | recognized
+E: Cụm "in recognition of" = để ghi nhận.
+V: Bà Bjork được thăng chức để ghi nhận thành tích xuất sắc trong dự án châu Á.
+@111 vocab-in-context
+Q: Drivers should ------- speed when they approach the school crossing.
+O: reduce | delete | forbid | resign
+E: "reduce speed" = giảm tốc độ.
+V: Tài xế nên giảm tốc độ khi đến gần lối qua đường của trường học.
+@112 tenses
+Q: By next April, the company ------- its hundredth store.
+O: will have opened | has opened | opened | opens
+E: "By + mốc tương lai" → tương lai hoàn thành: will have opened.
+V: Đến tháng 4 tới, công ty sẽ khai trương xong cửa hàng thứ một trăm.
+@113 prepositions
+Q: Visitors are not allowed ------- the red line without a safety vest.
+O: beyond | among | during | of
+E: "beyond the line" = vượt quá vạch.
+V: Khách không được vượt quá vạch đỏ nếu không mặc áo bảo hộ.
+@114 word-form
+Q: The software allows doctors to share information with patients -------.
+O: securely | secure | security | secured
+E: Bổ nghĩa cho động từ "share" cần trạng từ → securely (một cách an toàn).
+V: Phần mềm cho phép bác sĩ chia sẻ thông tin với bệnh nhân một cách an toàn.
+@115 vocab-in-context
+Q: Because the two events were held at the same time, ------- at both was lower than usual.
+O: attendance | assistance | abundance | allowance
+E: "attendance" = số người dự.
+V: Vì hai sự kiện tổ chức cùng lúc, lượng người dự ở cả hai đều thấp hơn bình thường.
+@116 relative
+Q: Mr. Said is the only employee ------- knows how to repair the old elevator.
+O: who | whom | whose | which
+E: Làm chủ ngữ của "knows", chỉ người → who.
+V: Ông Said là nhân viên duy nhất biết sửa chiếc thang máy cũ.
+@117 vocab-in-context
+Q: The apartment is small, but its large windows make it seem -------.
+O: spacious | delicate | annual | punctual
+E: "nhỏ, nhưng cửa sổ lớn khiến nó có vẻ rộng rãi" → spacious.
+V: Căn hộ nhỏ, nhưng cửa sổ lớn khiến nó có vẻ rộng rãi.
+@118 conjunctions
+Q: ------- the workers have finished painting, the furniture will be moved back in.
+O: As soon as | Owing to | In case of | Rather than
+E: Nối mệnh đề thời gian → As soon as (ngay khi). Owing to và In case of đi với danh từ.
+V: Ngay khi thợ sơn xong, đồ đạc sẽ được chuyển vào lại.
+@119 word-form
+Q: The company is known for treating its suppliers with -------.
+O: fairness | fair | fairly | fairest
+E: Sau giới từ "with" cần danh từ → fairness (sự công bằng).
+V: Công ty nổi tiếng vì đối xử công bằng với nhà cung cấp.
+@120 vocab-in-context
+Q: Please allow ten business days for your application to be -------.
+O: processed | possessed | professed | promised
+E: "process an application" = xử lý đơn. Các từ còn lại chỉ giống mặt chữ.
+V: Vui lòng chờ mười ngày làm việc để đơn của bạn được xử lý.
+@121 verb-forms
+Q: The director insisted on ------- every member of the staff in person.
+O: thanking | thank | thanked | to thank
+E: Sau giới từ "on" dùng V-ing → thanking.
+V: Giám đốc nhất quyết đích thân cảm ơn từng nhân viên.
+@122 pronouns
+Q: Although Ms. Weiss and Mr. Cole share an office, ------- have very different duties.
+O: they | them | their | theirs
+E: Làm chủ ngữ của "have", chỉ hai người → they.
+V: Dù cô Weiss và ông Cole dùng chung văn phòng, họ có nhiệm vụ rất khác nhau.
+@123 vocab-in-context
+Q: The hospital has ------- opened a new wing for young patients.
+O: recently | shortly | yearly | tightly
+E: "has recently opened" = mới mở gần đây. shortly (sắp) dùng cho tương lai.
+V: Bệnh viện mới mở một khu dành cho bệnh nhân nhỏ tuổi.
+@124 comparison
+Q: Traveling to the coast by train is far less ------- than flying.
+O: expensive | expensively | expense | expend
+E: Sau "is far less" cần tính từ → less expensive than.
+V: Đi tàu ra bờ biển rẻ hơn nhiều so với đi máy bay.
+@125 word-form
+Q: Every ------- to the science magazine includes access to its online archive.
+O: subscription | subscribe | subscribed | subscribing
+E: "Every" + danh từ số ít, đi với "to" → subscription (gói đăng ký dài hạn).
+V: Mỗi gói đăng ký tạp chí khoa học đều kèm quyền truy cập kho lưu trữ trực tuyến.
+@126 prepositions
+Q: The path leads ------- a pine forest before reaching the lake.
+O: through | about | until | upon
+E: "lead through a forest" = đi xuyên qua rừng.
+V: Con đường đi xuyên qua một rừng thông rồi mới đến hồ.
+@127 vocab-in-context
+Q: The restaurant's success is largely ------- to its talented young chef.
+O: due | able | full | aware
+E: "be due to" = là nhờ, do. full và aware đi với "of".
+V: Thành công của nhà hàng phần lớn là nhờ bếp trưởng trẻ tài năng.
+@128 conjunctions
+Q: The printer stopped working, ------- the technician had repaired it only a day earlier.
+O: even though | in order that | as well as | no sooner
+E: Hai vế trái ngược → even though.
+V: Máy in ngừng hoạt động dù kỹ thuật viên mới sửa hôm trước.
+@129 word-form
+Q: The city offers a guide to ------- restaurants for travelers on a budget.
+O: inexpensive | inexpensively | inexpensiveness | expensively
+E: Trước danh từ "restaurants" cần tính từ → inexpensive (không đắt).
+V: Thành phố có cẩm nang các nhà hàng giá rẻ cho du khách ít tiền.
+@130 vocab-in-context
+Q: Mr. Tanaka will ------- as chairperson until a new one is elected.
+O: serve | obey | carry | treat
+E: "serve as + chức vụ" = đảm nhiệm vai trò.
+V: Ông Tanaka sẽ làm chủ tịch cho đến khi bầu được người mới.

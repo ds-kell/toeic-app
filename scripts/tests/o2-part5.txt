@@ -1,0 +1,151 @@
+#SOURCE Đề tự soạn 2
+@101 word-form
+Q: The hotel's rooftop garden has become a ------- place for wedding photographs.
+O: popular | popularly | popularity | popularize
+E: Giữa "a" và danh từ "place" cần tính từ → popular.
+V: Khu vườn trên sân thượng của khách sạn đã trở thành nơi được ưa chuộng để chụp ảnh cưới.
+@102 prepositions
+Q: The spare keys are kept in a small metal box ------- the reception desk.
+O: behind | during | into | without
+E: Chỉ vị trí của chiếc hộp → behind (phía sau). during chỉ thời gian; into chỉ hướng chuyển động; without (không có) sai nghĩa.
+V: Chìa khoá dự phòng được cất trong một hộp kim loại nhỏ phía sau quầy lễ tân.
+@103 vocab-in-context
+Q: Guests with food allergies should ------- the kitchen staff before ordering.
+O: notify | prepare | deliver | taste
+E: "notify + người" = báo cho ai biết. prepare (chuẩn bị), deliver (giao), taste (nếm) không hợp nghĩa.
+V: Khách bị dị ứng thực phẩm nên báo cho nhân viên bếp trước khi gọi món.
+@104 pronouns
+Q: Dr. Mbeki has agreed to give the opening speech because ------- original speaker is ill.
+O: our | we | us | ours
+E: Trước cụm danh từ "original speaker" cần tính từ sở hữu → our.
+V: Tiến sĩ Mbeki đã đồng ý đọc bài phát biểu khai mạc vì diễn giả ban đầu của chúng tôi bị ốm.
+@105 word-form
+Q: The two companies reached an ------- after only three days of talks.
+O: agreement | agree | agreeable | agreeably
+E: Sau "an" làm tân ngữ của "reached" cần danh từ → reach an agreement (đạt thoả thuận).
+V: Hai công ty đã đạt được thoả thuận chỉ sau ba ngày đàm phán.
+@106 tenses
+Q: Ms. Kowalski ------- the regional sales team since it was formed four years ago.
+O: has led | leads | will lead | is leading
+E: "since + mốc quá khứ" → hiện tại hoàn thành: has led.
+V: Bà Kowalski đã dẫn dắt đội bán hàng khu vực từ khi đội được thành lập cách đây bốn năm.
+@107 vocab-in-context
+Q: The museum shop sells postcards at ------- prices, starting at just fifty cents.
+O: reasonable | talented | urgent | nervous
+E: "reasonable prices" = giá phải chăng, khớp với "just fifty cents".
+V: Cửa hàng bảo tàng bán bưu thiếp với giá phải chăng, chỉ từ năm mươi xu.
+@108 conjunctions
+Q: The main elevator is being repaired, ------- visitors must use the stairs until noon.
+O: so | but | or | for
+E: Vế sau là kết quả của vế trước → so (nên). for (vì) nêu nguyên nhân, ngược chiều.
+V: Thang máy chính đang được sửa nên khách phải dùng cầu thang bộ đến trưa.
+@109 word-form
+Q: Before leaving the laboratory, make sure that every container is ------- sealed.
+O: tightly | tight | tighten | tightness
+E: Bổ nghĩa cho phân từ "sealed" cần trạng từ → tightly sealed (đậy kín).
+V: Trước khi rời phòng thí nghiệm, hãy chắc chắn mọi hộp đựng đều được đậy kín.
+@110 vocab-in-context
+Q: Tickets for the evening performance must be collected at least thirty minutes in -------.
+O: advance | front | progress | charge
+E: "in advance" = trước. in front (phía trước), in progress (đang tiến hành), in charge (phụ trách) không đi với khoảng thời gian "thirty minutes".
+V: Vé buổi diễn tối phải được nhận trước ít nhất ba mươi phút.
+@111 relative
+Q: The bridge ------- connects the two islands was built without any public funds.
+O: that | who | whose | where
+E: Thay cho vật "the bridge" và làm chủ ngữ của "connects" → that.
+V: Cây cầu nối hai hòn đảo được xây mà không dùng vốn nhà nước.
+@112 word-form
+Q: Customers praised the store's new layout for being both attractive and -------.
+O: practical | practice | practically | practicality
+E: "both A and B" cần hai từ cùng loại; "attractive" là tính từ → practical.
+V: Khách hàng khen cách bố trí mới của cửa hàng vừa đẹp vừa tiện dụng.
+@113 vocab-in-context
+Q: Because of the holiday, the deadline for submitting design entries has been ------- to January 8.
+O: extended | invited | repeated | attracted
+E: "extend a deadline to + ngày" = gia hạn đến ngày.
+V: Do kỳ nghỉ lễ, hạn nộp bài dự thi thiết kế được gia hạn đến ngày 8 tháng 1.
+@114 comparison
+Q: Of the five apartments we visited, the one on Birch Street was the -------.
+O: quietest | quieter | quiet | quietly
+E: "Of the five..." (trong số năm) + "the" → so sánh nhất: quietest.
+V: Trong năm căn hộ chúng tôi đã xem, căn ở phố Birch là yên tĩnh nhất.
+@115 prepositions
+Q: Mr. Delacroix has worked as a tour guide ------- more than two decades.
+O: for | since | at | from
+E: "for + khoảng thời gian" → for more than two decades. since cần mốc thời gian.
+V: Ông Delacroix đã làm hướng dẫn viên du lịch hơn hai thập kỷ.
+@116 vocab-in-context
+Q: The charity relies ------- on donations from local businesses.
+O: heavily | narrowly | politely | brightly
+E: "rely heavily on" = phụ thuộc nhiều vào.
+V: Tổ chức từ thiện phụ thuộc nhiều vào tiền quyên góp của doanh nghiệp địa phương.
+@117 verb-forms
+Q: The theater is offering half-price tickets ------- its hundredth anniversary.
+O: to celebrate | celebrates | celebrated | celebration
+E: Chỉ mục đích → to + V nguyên mẫu: to celebrate.
+V: Nhà hát bán vé nửa giá để kỷ niệm một trăm năm thành lập.
+@118 word-form
+Q: The latest survey shows a ------- increase in the number of people who cycle to work.
+O: considerable | consider | considerably | consideration
+E: Giữa "a" và danh từ "increase" cần tính từ → considerable (đáng kể).
+V: Khảo sát mới nhất cho thấy số người đạp xe đi làm tăng đáng kể.
+@119 pronouns
+Q: Mr. Osei left his umbrella at the restaurant, so a colleague lent him -------.
+O: hers | she | her | herself
+E: Làm tân ngữ thay cho "her umbrella" → đại từ sở hữu hers.
+V: Ông Osei để quên ô ở nhà hàng nên một đồng nghiệp đã cho ông mượn ô của cô ấy.
+@120 conjunctions
+Q: ------- the rain stops soon, the tennis final will be moved to tomorrow afternoon.
+O: Unless | While | Since | Whether
+E: "Unless" = trừ khi. Trận đấu sẽ dời lại nếu mưa không tạnh. Whether cần đi với "or not" khi đứng đầu câu như vậy.
+V: Trừ khi mưa sớm tạnh, trận chung kết quần vợt sẽ dời sang chiều mai.
+@121 vocab-in-context
+Q: The pharmacy on Elm Road is open late for the ------- of people who work at night.
+O: convenience | appearance | ingredient | permission
+E: "for the convenience of" = để thuận tiện cho.
+V: Hiệu thuốc trên đường Elm mở cửa muộn để thuận tiện cho người làm ca đêm.
+@122 passive
+Q: The names of the prize winners will ------- on the club's notice board on Friday.
+O: be displayed | display | displaying | have displayed
+E: Tên "được niêm yết", sau "will" → bị động: be displayed.
+V: Tên những người đoạt giải sẽ được niêm yết trên bảng thông báo của câu lạc bộ vào thứ Sáu.
+@123 word-form
+Q: Trainees must demonstrate that they can operate the crane -------.
+O: safely | safe | safety | safer
+E: Bổ nghĩa cho động từ "operate" cần trạng từ → safely.
+V: Học viên phải chứng minh mình vận hành cần cẩu an toàn.
+@124 vocab-in-context
+Q: Several readers wrote to point out an ------- in last week's article about the harbor.
+O: error | origin | outcome | effort
+E: "point out an error" = chỉ ra lỗi sai.
+V: Một số độc giả viết thư chỉ ra một lỗi trong bài báo tuần trước về bến cảng.
+@125 prepositions
+Q: All visitors must be accompanied by an employee ------- their stay in the factory.
+O: throughout | among | onto | besides
+E: "throughout + khoảng thời gian" = trong suốt.
+V: Mọi khách đều phải có nhân viên đi cùng trong suốt thời gian ở nhà máy.
+@126 vocab-in-context
+Q: The city plans to ------- the old fire station into a community arts center.
+O: convert | replace | assign | expose
+E: "convert A into B" = biến A thành B. replace đi với "with".
+V: Thành phố dự định cải tạo trạm cứu hoả cũ thành trung tâm nghệ thuật cộng đồng.
+@127 word-form
+Q: The success of the festival depends on the ------- of nearly two hundred volunteers.
+O: participation | participate | participating | participated
+E: Giữa "the" và "of" cần danh từ → participation (sự tham gia).
+V: Thành công của lễ hội phụ thuộc vào sự tham gia của gần hai trăm tình nguyện viên.
+@128 conjunctions
+Q: The new tablet is ------- lighter and more durable than the previous model.
+O: both | either | neither | not only
+E: "both A and B" = vừa ... vừa. either đi với or, neither với nor, not only với but also.
+V: Máy tính bảng mới vừa nhẹ hơn vừa bền hơn mẫu trước.
+@129 vocab-in-context
+Q: Ms. Farouk was promoted because she ------- meets her sales goals.
+O: consistently | mutually | loosely | accidentally
+E: "consistently meets" = đều đặn đạt được; đây là lý do hợp lý để được thăng chức.
+V: Cô Farouk được thăng chức vì luôn đều đặn đạt chỉ tiêu bán hàng.
+@130 vocab-in-context
+Q: The instruction manual is ------- in eight languages on the manufacturer's Web site.
+O: available | eligible | capable | responsible
+E: "available in + ngôn ngữ" = có bản bằng. eligible đi với for, capable với of, responsible với for.
+V: Sách hướng dẫn có bản bằng tám thứ tiếng trên trang web của nhà sản xuất.

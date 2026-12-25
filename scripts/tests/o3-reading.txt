@@ -1,0 +1,543 @@
+#SOURCE Đề tự soạn 3
+
+@SET 131-134 memo
+P: To: All Warehouse Staff
+P: From: Graham Oduya, Security
+P: Re: New identification cards
+P: On Monday, May 5, we will begin using new identification cards. The cards contain a small chip that [131] the doors to the building automatically. Your current card will stop working at the end of that week, so please collect your new [132] from the security desk as soon as possible. Bring your old card with you. [133]
+P: If you lose your card, report it to us immediately. We can cancel it within minutes and [134] prevent anyone else from using it. A replacement costs $10.
+@131
+O: opens | open | opening | to open
+E: "that" thay cho "a small chip" (số ít) → động từ chia số ít: opens.
+V: Thẻ có một con chip nhỏ tự động mở các cửa vào toà nhà.
+@132
+O: one | it | them | those
+E: "your new one" = thẻ mới của bạn; one thay cho danh từ đếm được số ít "card". it không đứng sau tính từ.
+V: Vui lòng nhận thẻ mới tại bàn an ninh càng sớm càng tốt.
+@133
+O: You will be asked to hand it in. | The desk is made of recycled wood. | Deliveries arrive twice a day. | The building has five doors.
+E: Câu trước "Bring your old card with you" → giải thích lý do: phải nộp lại thẻ cũ.
+V: Bạn sẽ được yêu cầu nộp lại thẻ đó.
+@134
+O: thereby | however | likewise | otherwise
+E: Huỷ thẻ và "nhờ đó" ngăn người khác dùng → thereby.
+V: Chúng tôi có thể huỷ thẻ trong vài phút và nhờ đó ngăn người khác sử dụng.
+
+@SET 135-138 article
+P: Lighthouse Opens to Overnight Guests
+P: GULL POINT (April 30)—After 140 years of guiding ships, the Gull Point Lighthouse is now welcoming overnight guests. The keeper's house, [135] stood empty for two decades, has been turned into a small inn with four bedrooms.
+P: Innkeeper Rosa Iglesias spent two years [136] the building. She kept many original features, including the iron stove and the narrow wooden stairs. "People don't come here for luxury," she said. [137]
+P: Rooms are already fully booked for July and August, but some are still [138] in the fall. Guests may climb the tower at sunset with Ms. Iglesias, who tells stories about the ships that once passed the point.
+@135
+O: which | what | where | whose
+E: Mệnh đề quan hệ bổ nghĩa cho "house", làm chủ ngữ của "stood" → which.
+V: Ngôi nhà của người gác đèn, vốn bỏ trống suốt hai thập kỷ, đã được biến thành một nhà trọ nhỏ.
+@136
+O: restoring | restore | restored | to restore
+E: "spend + thời gian + V-ing" → restoring.
+V: Chủ nhà trọ Rosa Iglesias dành hai năm phục hồi toà nhà.
+@137
+O: "They come for the quiet and the view." | "The stove was sold last week." | "I have never liked the sea." | "Ships are faster today."
+E: Nối ý "không đến vì sự xa hoa" → họ đến vì sự yên tĩnh và cảnh đẹp.
+V: "Họ đến vì sự yên tĩnh và khung cảnh."
+@138
+O: vacant | crowded | strict | eager
+E: "fully booked for July and August, but..." → vẫn còn phòng trống vào mùa thu: vacant.
+V: Phòng đã kín chỗ tháng 7 và 8, nhưng mùa thu vẫn còn một số phòng trống.
+
+@SET 139-142 email
+P: To: Preston Achterman
+P: From: Customer Care, Oakline Kitchens
+P: Date: February 11 · Subject: Order 7719
+P: Dear Mr. Achterman,
+P: Thank you for your order. Unfortunately, the ceramic sink you selected is [139] unavailable. The factory that makes it was closed for repairs in January and is only now starting to fill orders again. We expect to receive the sink by March 3.
+P: [140] The faucet and the shelves can be sent right away, and the sink will follow at no extra cost. Alternatively, we can hold [141] until the entire order is ready.
+P: Please tell us which option suits you. We are sorry for the [142] and have added a $20 credit to your account.
+@139
+O: temporarily | temporary | temporariness | more temporary
+E: Bổ nghĩa cho tính từ "unavailable" cần trạng từ → temporarily (tạm thời).
+V: Rất tiếc, chiếc bồn rửa bằng sứ quý khách chọn tạm thời hết hàng.
+@140
+O: You have two choices. | We no longer sell faucets. | The factory offers tours. | Your payment was not received.
+E: Sau đó nêu cách giao trước một phần và "Alternatively" (cách khác) → giới thiệu hai lựa chọn.
+V: Quý khách có hai lựa chọn.
+@141
+O: everything | nobody | ourselves | other
+E: Giữ lại "tất cả mọi thứ" đến khi đủ đơn → everything.
+V: Hoặc chúng tôi có thể giữ lại tất cả cho đến khi toàn bộ đơn hàng sẵn sàng.
+@142
+O: inconvenience | encouragement | improvement | attendance
+E: "sorry for the inconvenience" = xin lỗi vì sự bất tiện.
+V: Chúng tôi xin lỗi vì sự bất tiện này và đã cộng 20 đô vào tài khoản của quý khách.
+
+@SET 143-146 advertisement
+P: Learn a Language over Breakfast
+P: Think you are too busy to learn a language? With Morning Phrase, ten minutes a day is all you need. Each morning, the app sends you one short conversation [143] on a real situation, such as ordering a meal or asking for directions. Listen to it, repeat it, and then [144] your voice with that of a native speaker.
+P: Morning Phrase offers courses in fourteen languages. [145] After that, a subscription costs just $6 a month, and you can cancel [146] you like. Download the app today and say hello to a new world.
+@143
+O: based | base | bases | basing
+E: Rút gọn "which is based on" → based on (dựa trên).
+V: Mỗi sáng, ứng dụng gửi cho bạn một đoạn hội thoại ngắn dựa trên tình huống thật.
+@144
+O: compare | gather | donate | invent
+E: "compare A with B" = so sánh A với B.
+V: Hãy nghe, nhắc lại, rồi so sánh giọng của bạn với giọng người bản ngữ.
+@145
+O: The first two weeks are free. | Breakfast is served until ten. | Our office is closed on weekends. | Teachers must speak two languages.
+E: Câu sau "After that, a subscription costs just $6" → trước đó là giai đoạn miễn phí.
+V: Hai tuần đầu được miễn phí.
+@146
+O: whenever | whoever | whatever | whichever
+E: "cancel whenever you like" = huỷ bất cứ lúc nào bạn muốn.
+V: Sau đó, thuê bao chỉ 6 đô một tháng và bạn có thể huỷ bất cứ lúc nào.
+
+@SET 147-148 sign
+P: Hargrove Street Parking Garage
+P: Take a ticket when you enter. Pay at the machine on level 1 before returning to your car; there is no payment at the exit gate. After paying, you have fifteen minutes to leave the garage.
+P: Rates: $3 per hour, $18 per day. Evening rate (after 6 P.M.): $5
+P: Customers of the Hargrove Cinema: have your ticket stamped at the box office for two free hours.
+@147
+Q: What are drivers instructed to do?
+O: Pay before going back to their cars | Pay when they enter the garage | Leave their keys with an attendant | Show a ticket at the box office of a museum
+E: Thông tin nằm ở câu: "Pay at the machine on level 1 before returning to your car".
+V: Tài xế được hướng dẫn làm gì? – Trả tiền trước khi quay lại xe.
+@148
+Q: What is offered to people who go to the cinema?
+O: Reduced parking costs | A free film ticket | Parking on level 1 | A longer time to exit
+E: Khách rạp phim đóng dấu vé để được hai giờ miễn phí → giảm chi phí đỗ xe.
+V: Người đi xem phim được ưu đãi gì? – Giảm chi phí đỗ xe.
+
+@SET 149-150 text-message
+P: Leila Farsi (8:20 A.M.) Hi, Bruno. I'm at the train station, and the 8:15 to Carrow has been canceled.
+P: Bruno Keller (8:22 A.M.) Oh, no. When's the next one?
+P: Leila Farsi (8:23 A.M.) Not until 9:40. I won't make it in time to open the shop.
+P: Bruno Keller (8:24 A.M.) I live five minutes away, and I still have a key from last summer.
+P: Leila Farsi (8:25 A.M.) That would be wonderful. The flower delivery comes at 9:00, so someone needs to be there to sign for it.
+P: Bruno Keller (8:26 A.M.) Leave it to me. See you around eleven.
+@149
+Q: Why is Ms. Farsi unable to open the shop?
+O: Her train is not running. | She lost her key. | She is waiting for a delivery. | She is on vacation.
+E: "the 8:15 to Carrow has been canceled", chuyến sau 9:40 mới có.
+V: Vì sao cô Farsi không mở cửa hàng được? – Vì chuyến tàu của cô bị huỷ.
+@150
+Q: At 8:24 A.M., what does Mr. Keller imply when he writes, "I still have a key from last summer"?
+O: He can open the shop. | He would like to return a key. | He needs to change a lock. | He has moved to a new home.
+E: Cô Farsi không kịp mở cửa hàng; anh ở gần và có chìa khoá → ngỏ ý mở giúp.
+V: Lúc 8:24, anh Keller ngụ ý gì khi viết "Tôi vẫn còn chìa khoá từ mùa hè năm ngoái"? – Anh có thể mở cửa hàng.
+
+@SET 151-152 advertisement
+P: For Rent: Bright Studio Apartment
+P: One room with kitchen corner and private bath, third floor, no elevator. Large south-facing windows. Ten-minute walk to Dalby University and close to the number 7 bus line. Water and heating are included in the rent of $690 a month; electricity is not.
+P: Available from September 1 for at least twelve months. Sorry, no pets. The current tenant will show the apartment on August 9 and 10. Call Mrs. Lindqvist at 555-0177 to choose a time.
+@151
+Q: What will the tenant have to pay for separately?
+O: Electricity | Water | Heating | Use of an elevator
+E: Tiền thuê đã gồm nước và sưởi; "electricity is not". Nhà không có thang máy.
+V: Người thuê phải trả riêng khoản nào? – Tiền điện.
+@152
+Q: What is suggested about the apartment?
+O: Someone is living in it now. | It is on the ground floor. | It can be rented for one month. | It was recently repainted.
+E: "The current tenant will show the apartment" → hiện có người đang thuê.
+V: Có thể suy ra điều gì về căn hộ? – Hiện có người đang ở.
+
+@SET 153-154 ticket
+P: Silverline Ferries — Boarding Pass
+P: Passenger: Kwame Boateng + 1 vehicle
+P: From: Port Rennick, Dock 4 · To: Isle of Marr
+P: Date: August 16 · Departure: 2:20 P.M. · Arrival: 5:05 P.M.
+P: Vehicles must be in line 45 minutes before departure. Passengers may not stay in their vehicles during the crossing. Hot meals are served in the upper-deck restaurant until 4:00 P.M.
+P: This pass may be changed once, free of charge, up to 24 hours before departure.
+@153
+Q: By what time should Mr. Boateng be in line?
+O: 1:35 P.M. | 2:20 P.M. | 4:00 P.M. | 5:05 P.M.
+A: 1:35 P.M.
+E: Tàu chạy 2:20, xe phải xếp hàng trước 45 phút → 1:35.
+V: Ông Boateng phải có mặt trong hàng lúc mấy giờ? – 1:35 chiều.
+@154
+Q: What is indicated about the ferry?
+O: It has a restaurant. | It leaves every 45 minutes. | It does not carry vehicles. | It arrives in the morning.
+E: "Hot meals are served in the upper-deck restaurant". 45 phút là thời gian phải xếp hàng trước, không phải tần suất chạy.
+V: Thẻ lên tàu cho biết gì về chiếc phà? – Trên phà có nhà hàng.
+
+@SET 155-157 email
+P: To: Zainab Malik
+P: From: Edwin Schroeder, Tidewell Shipping
+P: Date: June 18 · Subject: Your interview
+P: Dear Ms. Malik,
+P: It was a pleasure to meet you last week. Although we chose another candidate for the position of office manager, everyone on the panel was impressed by your knowledge of customs rules.
+P: I am writing because a different position has just opened. We need someone to lead a team of five that prepares documents for shipments to South America. The job is based at our Norwick office rather than the main office, and it includes a company car.
+P: If this interests you, there is no need to fill out another application. Simply tell me when you could speak by phone with Teresa Campos, who runs the Norwick office. She is traveling until June 24 but is free any day after that.
+P: Edwin Schroeder
+@155
+Q: What is the purpose of the e-mail?
+O: To suggest another job | To request additional documents | To arrange a business trip | To offer an office manager position
+E: Vị trí quản lý văn phòng đã chọn người khác; ông viết để giới thiệu vị trí mới.
+V: Mục đích của e-mail là gì? – Gợi ý một công việc khác.
+@156
+Q: What impressed the panel about Ms. Malik?
+O: Her understanding of certain regulations | Her experience in South America | Her ability to manage a large office | Her knowledge of languages
+E: "everyone on the panel was impressed by your knowledge of customs rules" → hiểu biết về quy định hải quan.
+V: Điều gì ở cô Malik gây ấn tượng với ban phỏng vấn? – Hiểu biết về một số quy định.
+@157
+Q: What is indicated about Ms. Campos?
+O: She is away from the office. | She interviewed Ms. Malik last week. | She works at the main office. | She recently bought a car.
+E: "She is traveling until June 24"; e-mail viết ngày 18/6.
+V: E-mail cho biết gì về bà Campos? – Bà đang đi vắng.
+
+@SET 158-160 article
+P: Pharmacy Tries a New Helper
+P: WEXCOMBE (October 3)—Customers at Garland's Pharmacy may notice that they are served a little faster these days. Since August, a machine the size of a small van has been collecting medicines from the shelves behind the counter.
+P: "It used to take us about eight minutes to prepare an order," said pharmacist Imani Garland. "Now it takes three." The machine was bought second-hand from a hospital and cost less than half the price of a new one.
+P: No jobs have been lost. In fact, Ms. Garland has hired a nurse who gives free advice on sleep and diet. "The machine finds the boxes," she said, "so that my staff can talk to people." Two other pharmacies in the region are now planning to visit the shop to see how the system works.
+@158
+Q: What does the machine do?
+O: It gathers medicines for orders. | It delivers medicines to homes. | It gives health advice. | It takes payments from customers.
+E: Thông tin nằm ở câu: "a machine ... has been collecting medicines from the shelves".
+V: Chiếc máy làm gì? – Lấy thuốc cho các đơn.
+@159
+Q: What is stated about the machine?
+O: It was previously used elsewhere. | It takes eight minutes to start. | It was a gift from a hospital. | It is sold by Ms. Garland.
+E: "bought second-hand from a hospital" → từng dùng ở bệnh viện. Máy được mua, không phải tặng.
+V: Bài báo nói gì về chiếc máy? – Trước đây đã được dùng ở nơi khác.
+@160
+Q: What is suggested about Ms. Garland?
+O: She wants her employees to spend more time with customers. | She plans to open two more shops. | She used to work as a nurse. | She expects to reduce her staff.
+E: "The machine finds the boxes so that my staff can talk to people". Bà còn tuyển thêm một y tá.
+V: Có thể suy ra điều gì về bà Garland? – Bà muốn nhân viên dành nhiều thời gian hơn cho khách.
+
+@SET 161-163 web-page
+P: Become a Friend of the Alden Science Museum
+P: Friends of the museum enjoy a full year of benefits. Choose the level that suits you:
+P: Explorer ($45): free entry for one adult and a monthly newsletter
+P: Family ($80): free entry for two adults and up to four children, plus 10 percent off in the gift shop
+P: Inventor ($150): all Family benefits, plus invitations to evening talks and a tour of the workshop where exhibits are built
+P: Sign up online or at the ticket counter. If you have bought a ticket within the past seven days, show it at the counter and we will take its price off your membership. Memberships cannot be shared or transferred. Friends must show their card at the entrance.
+@161
+Q: What is the least expensive level that includes a gift shop discount?
+O: Family | Explorer | Inventor | Student
+E: Giảm 10% ở cửa hàng quà bắt đầu từ mức Family (80 đô); Inventor đắt hơn; không có mức Student.
+V: Mức rẻ nhất có giảm giá ở cửa hàng quà là mức nào? – Family.
+@162
+Q: What is available only to Inventor members?
+O: A tour of a workshop | Free entry for children | A monthly newsletter | A membership card
+E: Tham quan xưởng làm hiện vật chỉ có ở mức Inventor.
+V: Quyền lợi nào chỉ dành cho hội viên Inventor? – Tham quan xưởng.
+@163
+Q: Why would someone show a recent ticket at the counter?
+O: To pay less for a membership | To enter the museum a second time | To replace a lost card | To join an evening talk
+E: Vé mua trong bảy ngày gần đây được trừ vào phí hội viên.
+V: Vì sao ai đó nên đưa vé mua gần đây ở quầy? – Để trả ít hơn cho thẻ hội viên.
+
+@SET 164-167 chat
+P: Hector Salinas (11:15 A.M.) Good morning. The tiles for the Beaumont Hotel bathrooms are here, but they're the wrong shade of blue.
+P: Wendy Cho (11:17 A.M.) How different are they?
+P: Hector Salinas (11:18 A.M.) Much darker than the sample. I put one next to the wall we finished last week, and anyone would notice.
+P: Nikolai Orlov (11:20 A.M.) I have the order form here. We asked for Sky 12, and the label on your boxes should say the same.
+P: Hector Salinas (11:21 A.M.) It says Sky 21.
+P: Nikolai Orlov (11:22 A.M.) Well, there's our answer. I'll ask the supplier to send the right ones today.
+P: Wendy Cho (11:24 A.M.) What will your crew do in the meantime, Hector? The hotel wants the second floor finished by the 30th.
+P: Hector Salinas (11:26 A.M.) We can paint the hallway ceilings. That was planned for next week anyway.
+P: Wendy Cho (11:27 A.M.) Good thinking. I'll let the hotel manager know so she isn't surprised.
+@164
+Q: Where do the writers most likely work?
+O: At a construction company | At a hotel | At a paint store | At a tile factory
+E: Họ lát gạch, sơn trần cho khách hàng là khách sạn Beaumont và đặt gạch từ nhà cung cấp.
+V: Những người nhắn tin có lẽ làm việc ở đâu? – Công ty xây dựng.
+@165
+Q: At 11:22 A.M., what does Mr. Orlov mean when he writes, "there's our answer"?
+O: The supplier sent the wrong product. | The order form was never sent. | The hotel changed its mind about a color. | The tiles were damaged on the way.
+E: Đơn đặt Sky 12 nhưng hộp ghi Sky 21 → nhà cung cấp giao nhầm.
+V: Lúc 11:22, ông Orlov có ý gì khi viết "đó là câu trả lời"? – Nhà cung cấp giao nhầm hàng.
+@166
+Q: What will Mr. Salinas's crew most likely do next?
+O: Paint some ceilings | Return some boxes | Finish a bathroom wall | Meet with a hotel manager
+E: "We can paint the hallway ceilings" trong lúc chờ gạch đúng màu.
+V: Đội của ông Salinas có lẽ sẽ làm gì tiếp theo? – Sơn một số trần nhà.
+@167
+Q: What does Ms. Cho say she will do?
+O: Inform a client about a change | Order more paint | Visit a supplier | Extend a deadline
+E: Thông tin nằm ở câu: "I'll let the hotel manager know so she isn't surprised".
+V: Cô Cho nói sẽ làm gì? – Báo cho khách hàng về thay đổi.
+
+@SET 168-171 article
+P: The Last Mapmaker on Tanner Street
+P: By Curtis Bellweather
+P: Most of us carry a map of the whole world in our pockets, inside our phones. Yet business has rarely been better for Agnes Thornbury, who draws maps by hand in a small studio above a shoe shop. [1]
+P: Ms. Thornbury, 71, began her career at a publishing house, where she prepared maps for school textbooks. When the company switched to computers, she was offered a job in another department. She declined and set out on her own. [2] "For two years I drew nothing but wedding maps, showing guests how to get from the church to the party," she recalled with a laugh.
+P: Today her customers include wineries, national parks, and writers who need maps of places that do not exist. A single map can take her from three weeks to four months. [3] She walks every trail and street herself before picking up a pen.
+P: Two young artists now share the studio and are learning her methods. Ms. Thornbury has no plans to retire, but she likes knowing that the craft will continue. [4] "A phone tells you where to turn," she said. "A good map tells you where you are."
+@168
+Q: What is the main purpose of the article?
+O: To describe a person's unusual career | To compare printed maps with phone maps | To advertise a drawing course | To explain how textbooks are produced
+E: Bài viết kể về bà Thornbury, người vẽ bản đồ bằng tay.
+V: Mục đích chính của bài báo là gì? – Kể về sự nghiệp đặc biệt của một người.
+@169
+Q: Why did Ms. Thornbury leave the publishing house?
+O: She did not want to change to a different kind of work. | She was asked to work longer hours. | She wanted to become a writer. | She was planning her wedding.
+E: Công ty chuyển sang máy tính và mời bà sang bộ phận khác; bà từ chối và ra làm riêng.
+V: Vì sao bà Thornbury rời nhà xuất bản? – Vì không muốn chuyển sang loại công việc khác.
+@170
+Q: What is NOT mentioned as a type of customer Ms. Thornbury has had?
+O: Shoe shops | Couples getting married | Authors | National parks
+E: Tiệm giày chỉ nằm bên dưới xưởng của bà. Bà từng vẽ bản đồ đám cưới, cho vườn quốc gia và nhà văn.
+V: Loại khách nào KHÔNG được nhắc đến? – Tiệm giày.
+@171
+Q: In which position would the following sentence fit best? "It was not an easy start."
+O: [1] | [2] | [3] | [4]
+A: [2]
+E: "start" nhắc lại việc ra làm riêng ("set out on her own"); câu sau kể hai năm đầu chỉ vẽ bản đồ đám cưới → vị trí [2].
+V: Câu "Khởi đầu không hề dễ dàng" hợp nhất ở vị trí nào? – [2].
+
+@SET 172-175 letter
+P: November 2
+P: Dear Residents of Quarry Road,
+P: From November 18 to December 6, the Water Department will replace the pipes under Quarry Road between Mill Lane and the fire station. The present pipes are more than seventy years old and have broken three times since the spring. [1]
+P: Work will take place on weekdays from 8:00 A.M. to 5:00 P.M. One side of the road will stay open to traffic at all times. [2] Because trucks will need space, street parking will not be allowed during these hours. You are welcome to leave your car in the lot behind the fire station.
+P: Your water will be turned off for one day only. A card will be left on your door at least two days before this happens so that you can fill some bottles in advance. [3] When your water comes back on, it may look brown for a few minutes. This is harmless. Let the cold tap run until the water is clear.
+P: The road surface will be repaired in the spring, when the weather is warm enough. [4] If you have questions, or if someone in your home needs water for medical reasons, please call me directly at 555-0126.
+P: Sincerely,
+P: Rupert Vance, Water Department
+@172
+Q: Why are the pipes being replaced?
+O: They have been damaged several times. | They are too small for the area. | They were put in the wrong place. | They make the water taste bad.
+E: Ống hơn bảy mươi năm tuổi và "have broken three times since the spring".
+V: Vì sao thay đường ống? – Vì đã hỏng nhiều lần.
+@173
+Q: What are residents advised to do during the project?
+O: Park in a different place | Use another road | Boil their drinking water | Stay home on weekdays
+E: Không được đỗ xe trên phố trong giờ làm; có thể đỗ ở bãi sau trạm cứu hoả. Đường vẫn mở một bên.
+V: Người dân được khuyên làm gì trong thời gian thi công? – Đỗ xe ở chỗ khác.
+@174
+Q: Who is asked to contact Mr. Vance?
+O: People with a medical need for water | People who own trucks | People who find a card on their door | People whose water looks brown
+E: "if someone in your home needs water for medical reasons, please call me directly". Nước nâu là vô hại, chỉ cần xả nước.
+V: Ai được đề nghị liên hệ ông Vance? – Người cần nước vì lý do y tế.
+@175
+Q: In which position would the following sentence fit best? "Until then, please drive slowly over the uneven areas."
+O: [1] | [2] | [3] | [4]
+A: [4]
+E: "Until then" chỉ mùa xuân, lúc mặt đường được sửa, ở câu ngay trước vị trí [4].
+V: Câu "Cho đến lúc đó, xin lái xe chậm qua các đoạn gồ ghề" hợp nhất ở vị trí nào? – [4].
+
+@SET 176-180 schedule+email
+P: Regional Beekeepers' Conference — Saturday, March 22 · Denholm Hall
+P: 9:00 Welcome: Lucille Garnier
+P: 9:30 Keeping Bees in the City: Tobias Wren
+P: 11:00 Honey and the Law — What the Label Must Say: Priscilla Yang
+P: 12:30 Lunch (tickets $12, sold until March 15)
+P: 1:30 Preparing Hives for Winter: Lucille Garnier
+P: 3:00 Market: buy tools, plants, and honey from thirty sellers
+P: ---
+P: To: Lucille Garnier
+P: From: Priscilla Yang
+P: Date: March 17 · Subject: Saturday
+P: Hi, Lucille,
+P: I'm afraid I have to ask a favor. My daughter's school play has been moved to Saturday morning, and it won't end until 11:30. The hall is only fifteen minutes from the school, so I could easily be there by noon. Could you and I trade places on the program?
+P: My talk needs a screen and a sound system because I will be showing a short video. Last year the sound failed halfway through, so I would like to test everything beforehand if someone can let me in during lunch.
+P: On another matter, I tried to buy a lunch ticket yesterday and found that they are no longer being sold. Don't worry about me, though. I'll bring a sandwich.
+P: See you Saturday,
+P: Priscilla
+@176
+Q: What is the topic of Ms. Yang's talk?
+O: Rules for labeling honey | Raising bees in urban areas | Caring for bees in cold weather | Selling tools and plants
+E: Bài của Priscilla Yang: "Honey and the Law — What the Label Must Say".
+V: Bài nói của cô Yang về chủ đề gì? – Quy định ghi nhãn mật ong.
+@177
+Q: Why does Ms. Yang write to Ms. Garnier?
+O: To request a schedule change | To cancel a talk | To order lunch for a group | To invite her to a school play
+E: Thông tin nằm ở câu: "Could you and I trade places on the program?"
+V: Vì sao cô Yang viết cho bà Garnier? – Để xin đổi lịch.
+@178
+Q: At what time does Ms. Yang hope to speak?
+O: 9:30 | 11:00 | 1:30 | 3:00
+A: 1:30
+E: Cô muốn đổi chỗ với bà Garnier. Bà Garnier có bài lúc 1:30; giờ chào mừng 9:00 cô Yang không có mặt được.
+V: Cô Yang hy vọng được nói lúc mấy giờ? – 1:30.
+@179
+Q: What does Ms. Yang say about last year's conference?
+O: There was a problem with some equipment. | Her talk was too long. | Lunch was not provided. | The hall was hard to find.
+E: Thông tin nằm ở câu: "Last year the sound failed halfway through".
+V: Cô Yang nói gì về hội nghị năm ngoái? – Có trục trặc thiết bị.
+@180
+Q: Why was Ms. Yang unable to buy a lunch ticket?
+O: The sales period had ended. | The tickets cost more than expected. | She does not live in the region. | Speakers may not buy tickets.
+E: Vé ăn trưa bán đến 15/3; cô thử mua "yesterday", tức 16/3.
+V: Vì sao cô Yang không mua được vé ăn trưa? – Vì đã hết thời hạn bán.
+
+@SET 181-185 web-page+review
+P: Bramble & Finch — Handmade Garden Benches
+P: The Ashdown: oak, seats two, $310
+P: The Bramley: pine, seats three, $240
+P: The Colne: oak, seats three, $420
+P: The Dunmow: steel and pine, folds flat, seats two, $195
+P: Benches are made to order and are ready in four to five weeks. Add a line of up to thirty letters, cut into the wood by hand, for $35. We deliver free within 50 kilometers of our workshop in Tolver; beyond that, the charge is $60.
+P: ---
+P: Customer Reviews
+P: Five stars · Marguerite Oyelowo · September 9
+P: When our school caretaker retired after thirty years, the parents wanted to give him something that would last. We chose an oak bench with room for three so that he can sit with his grandchildren. The words "Thank you, Mr. Pike" look beautiful across the back.
+P: Everything went smoothly except for one small thing: the bench was finished a week later than promised. The owner, Joel Finch, called to explain that he had not been happy with the first piece of wood and had started again. I was glad that he told me the truth, and we still had it in time for the ceremony. As we live well over 100 kilometers away, I had also expected damage on the road, but it arrived without a scratch.
+@181
+Q: What is indicated about the Dunmow bench?
+O: It can be folded. | It is the largest bench. | It is made entirely of wood. | It is ready in one week.
+E: Dòng Dunmow ghi "folds flat" (gập phẳng được), làm từ thép và gỗ thông.
+V: Trang web cho biết gì về ghế Dunmow? – Có thể gập lại.
+@182
+Q: Which bench did Ms. Oyelowo most likely buy?
+O: The Colne | The Ashdown | The Bramley | The Dunmow
+E: Ghế gỗ sồi (oak) ngồi được ba người → The Colne.
+V: Bà Oyelowo có lẽ đã mua chiếc ghế nào? – The Colne.
+@183
+Q: Why was the bench purchased?
+O: As a retirement gift | As a prize for students | For a school playground | For Ms. Oyelowo's garden
+E: Phụ huynh tặng người bảo vệ trường nghỉ hưu sau ba mươi năm.
+V: Chiếc ghế được mua để làm gì? – Quà nghỉ hưu.
+@184
+Q: What does Ms. Oyelowo say about Mr. Finch?
+O: He was honest about a delay. | He delivered the bench himself. | He gave her a discount. | He attended a ceremony.
+E: Ông gọi giải thích lý do trễ một tuần; bà mừng vì "he told me the truth".
+V: Bà Oyelowo nói gì về ông Finch? – Ông thành thật về việc chậm trễ.
+@185
+Q: What is suggested about the delivery of the bench?
+O: It cost $60. | It was free of charge. | It took place after the ceremony. | It was made in two parts.
+E: Nối hai văn bản: khách ở xa hơn 100 km; ngoài 50 km phí giao là 60 đô.
+V: Có thể suy ra điều gì về việc giao ghế? – Tốn 60 đô.
+
+@SET 186-190 article+web-page+email
+P: Town Bikes Roll into Selwick
+P: SELWICK (May 2)—Beginning this Saturday, anyone in Selwick can borrow a bright yellow bicycle for a short trip. The town has placed 120 bicycles at fifteen stations, including the hospital, the market square, and both ends of Riverside Park.
+P: "Half of all car trips in town are shorter than three kilometers," said Mayor Ulla Brandstrom, who rode one of the bicycles to Thursday's news conference. Riders under sixteen must be with an adult. If the program does well, stations will be added in the villages of Orton and Crale next year.
+P: ---
+P: Selwick Town Bikes — How It Works
+P: 1. Register online with a phone number and a bank card.
+P: 2. Enter your code at any station to unlock a bicycle.
+P: 3. Return it to any station.
+P: Prices: first 30 minutes free, then $1 for each additional 30 minutes. A bicycle kept for more than 24 hours will be reported as missing.
+P: Is something wrong with your bicycle? Turn the seat to face backward and lock the bicycle at the station. Our staff will see it and take it away for repair.
+P: ---
+P: To: help@selwickbikes.example
+P: From: Florian Aust
+P: Date: May 29 · Subject: Charge on my account
+P: Hello,
+P: I have used your bicycles nearly every day since the program started, and I am very pleased with them. Yesterday, however, I was charged $2 for a ride from the market square to the hospital, where I work. The ride takes me twelve minutes. When I arrived, every space at the hospital station was full. I waited for about an hour, hoping that somebody would take a bicycle, but in the end I had to go on to the park and walk back.
+P: I don't mind the walk, but I don't think I should pay because a station had no room. Could you return the $2? Also, please consider adding spaces at the hospital, as this happens most mornings.
+P: Florian Aust
+@186
+Q: What is indicated about the bicycle program?
+O: It may be expanded next year. | It is only for adults. | It was started by a hospital. | It replaced a bus service.
+E: Thông tin nằm ở câu: "If the program does well, stations will be added in the villages of Orton and Crale next year".
+V: Bài báo cho biết gì về chương trình xe đạp? – Có thể được mở rộng vào năm sau.
+@187
+Q: What does Mayor Brandstrom suggest about car trips in Selwick?
+O: Many could be made by bicycle. | They cause accidents near the park. | They take longer than before. | Most begin in nearby villages.
+E: Bà nói một nửa số chuyến ô tô ngắn hơn ba kilômét → có thể thay bằng xe đạp.
+V: Thị trưởng Brandstrom ngụ ý gì về các chuyến đi bằng ô tô? – Nhiều chuyến có thể đi bằng xe đạp.
+@188
+Q: How should riders show that a bicycle needs repair?
+O: By changing the position of the seat | By calling a phone number | By leaving it at the hospital | By sending a photograph
+E: Thông tin nằm ở câu: "Turn the seat to face backward and lock the bicycle at the station".
+V: Người dùng báo xe cần sửa bằng cách nào? – Xoay yên xe.
+@189
+Q: For about how long did Mr. Aust most likely have the bicycle on May 28?
+O: 12 minutes | 30 minutes | 80 minutes | 24 hours
+A: 80 minutes
+E: 30 phút đầu miễn phí, mỗi 30 phút thêm 1 đô; bị tính 2 đô → từ hơn 60 đến 90 phút. 12 phút là thời gian đi bình thường.
+V: Ngày 28/5 ông Aust có lẽ giữ xe trong khoảng bao lâu? – 80 phút.
+@190
+Q: What does Mr. Aust recommend?
+O: Making a station larger | Lowering the hourly price | Moving a station to the market | Repairing bicycles more often
+E: Thông tin nằm ở câu: "please consider adding spaces at the hospital".
+V: Ông Aust đề xuất gì? – Mở rộng một trạm.
+
+@SET 191-195 job-posting+email+email
+P: Position Open: Assistant Costume Maker — Rowan Theater
+P: The Rowan Theater is seeking an assistant costume maker for its winter season, October 1 to February 28. The assistant will sew and repair costumes, keep records of materials, and help actors dress on performance nights.
+P: Requirements: a certificate in clothing design or three years of similar work; ability to work four evenings a week. Experience with historical clothing is a plus.
+P: Send a résumé and photographs of three items you have made to Delphine Roux by August 31.
+P: ---
+P: To: Delphine Roux
+P: From: Andre Kimura
+P: Date: August 20 · Subject: Assistant position
+P: Dear Ms. Roux,
+P: I am very interested in the position of assistant costume maker. I have spent the past five years repairing and altering suits at a tailor's shop, and I sew costumes for a local history club in my free time. My résumé and three photographs are attached.
+P: The second photograph shows a soldier's coat that I copied from one in the Fairmont Museum. It took me four months to finish.
+P: I should mention that I teach a sewing class on Tuesday evenings until the middle of November. I am free on all other evenings.
+P: Andre Kimura
+P: ---
+P: To: Andre Kimura
+P: From: Delphine Roux
+P: Date: September 3 · Subject: RE: Assistant position
+P: Dear Mr. Kimura,
+P: Your work is lovely. The coat in particular caught my attention, since our main play this winter is set in the same period. Could you come to the theater on September 9 at 3:00 P.M. and bring it with you? I would like to see how you finished the inside.
+P: Your class should not be a problem. We have no performances on Mondays or Tuesdays.
+P: Delphine Roux
+@191
+Q: What is one duty of the assistant costume maker?
+O: Helping performers get dressed | Selling tickets to performances | Designing stage lighting | Photographing costumes
+E: Thông tin nằm ở câu: "help actors dress on performance nights".
+V: Một nhiệm vụ của trợ lý phục trang là gì? – Giúp diễn viên mặc trang phục.
+@192
+Q: How does Mr. Kimura meet the requirements for the position?
+O: He has done similar work for more than three years. | He has a certificate in clothing design. | He has performed in several plays. | He has worked in a museum.
+E: Yêu cầu chứng chỉ hoặc ba năm kinh nghiệm tương tự; anh có năm năm sửa quần áo ở tiệm may.
+V: Anh Kimura đáp ứng yêu cầu của vị trí như thế nào? – Có hơn ba năm làm việc tương tự.
+@193
+Q: What is suggested about the theater's main winter play?
+O: It includes characters from an earlier time in history. | It will be performed on Tuesdays. | It was written by Ms. Roux. | It will open in the middle of November.
+E: Vở kịch lấy bối cảnh "in the same period" với chiếc áo lính sao chép từ hiện vật bảo tàng.
+V: Có thể suy ra điều gì về vở diễn chính mùa đông? – Có nhân vật thuộc một thời kỳ lịch sử trước đây.
+@194
+Q: What does Ms. Roux ask Mr. Kimura to do?
+O: Bring an item to a meeting | Send more photographs | Stop teaching a class | Repair a coat
+E: "Could you come to the theater on September 9 ... and bring it with you?" ("it" là chiếc áo).
+V: Bà Roux nhờ anh Kimura làm gì? – Mang một món đồ đến buổi gặp.
+@195
+Q: In the second e-mail, the word "finished" in paragraph 1 is closest in meaning to
+O: completed | ended | used up | closed
+E: "finished the inside" = hoàn thiện phần bên trong → completed. ended/closed nói về kết thúc sự việc.
+V: Trong e-mail thứ hai, từ "finished" gần nghĩa nhất với – hoàn thiện (completed).
+
+@SET 196-200 memo+form+email
+P: To: All Staff, Penhale Insurance
+P: From: Human Resources
+P: Date: April 4 · Re: Shorter workweek trial
+P: From June through August, we will try a four-day workweek. Each department will be divided into two groups. Group A will have Fridays off, and Group B will have Mondays off, so that someone is always here to answer clients' calls. Working days will be one hour longer than they are now. Salaries will not change.
+P: Please complete the attached form by April 18 to tell us which group you would like to join. We will try to follow your wishes.
+P: ---
+P: Shorter Workweek Trial — Employee Form
+P: Name: Sunita Rao · Department: Claims
+P: First choice: Group A · Second choice: Group B
+P: Do you have regular duties that must be done on a certain day? Yes. I lead the training session for new employees every Monday at 10:00.
+P: Comments: I am looking forward to the trial. My only concern is child care, since the day care center near the office closes at 5:30.
+P: ---
+P: To: Sunita Rao
+P: From: Malcolm Teague, Human Resources
+P: Date: April 25 · Subject: Your group
+P: Dear Sunita,
+P: Thank you for returning your form so quickly. Because of the training session you lead, we have placed you in your first-choice group. As for your concern, the longer workday means that most people will leave at 6:00. However, employees with young children may start and finish an hour early. If you would like to do so, please talk with your department head before the end of May.
+P: In September, we will ask everyone to answer some questions about how the trial went. Your honest opinion will help the directors decide whether to continue.
+P: Malcolm
+@196
+Q: What is the purpose of the memo?
+O: To describe a temporary schedule | To announce higher salaries | To introduce new department heads | To explain a holiday policy
+E: Thông báo thử tuần làm bốn ngày từ tháng 6 đến tháng 8.
+V: Mục đích của bản ghi nhớ là gì? – Mô tả một lịch làm việc tạm thời.
+@197
+Q: Why will employees be divided into groups?
+O: To make sure clients can always reach the company | To give each group a different salary | To compare the work of two offices | To allow time for training sessions
+E: Thông tin nằm ở câu: "so that someone is always here to answer clients' calls".
+V: Vì sao nhân viên được chia nhóm? – Để khách luôn liên lạc được với công ty.
+@198
+Q: On what day will Ms. Rao most likely NOT work in July?
+O: Friday | Monday | Tuesday | Thursday
+E: Cô vào nhóm chọn đầu là Group A; theo bản ghi nhớ, nhóm này nghỉ thứ Sáu.
+V: Tháng 7 cô Rao có lẽ KHÔNG làm việc vào ngày nào? – Thứ Sáu.
+@199
+Q: What should Ms. Rao do if she wants to leave work earlier?
+O: Speak with her department head | Move to Group B | Complete a second form | Find another day care center
+E: Thông tin nằm ở câu: "please talk with your department head before the end of May".
+V: Cô Rao nên làm gì nếu muốn về sớm hơn? – Nói chuyện với trưởng bộ phận.
+@200
+Q: What will happen in September?
+O: Employees will be asked for their opinions. | The office will close on Mondays. | New employees will be trained. | The workday will become shorter.
+E: Thông tin nằm ở câu: "In September, we will ask everyone to answer some questions about how the trial went".
+V: Điều gì sẽ xảy ra vào tháng 9? – Nhân viên được hỏi ý kiến.

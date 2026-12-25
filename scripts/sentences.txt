@@ -135,7 +135,7 @@ The [shipment] left our [warehouse] this morning, so the [customer] should recei
 
 ## set-logistics | Warehouse and transport | Kho bãi và vận chuyển | 🚚
 A boat brings fresh [supplies] to the [harbor] each week. | Mỗi tuần một chiếc thuyền chở đồ tiếp tế mới đến bến cảng.
-Workers [cataloged] the goods and [stocked] the shelves. | Công nhân đã phân loại hàng hóa và xếp đầy các kệ. | stock=xếp hàng lên kệ
+Workers [cataloged] the goods and [stocked] the shelves. | Công nhân đã lập danh mục hàng hóa và xếp đầy các kệ. | stock=xếp hàng lên kệ
 Careful packing is an [integral] part of the [delivery] [process]. | Đóng gói cẩn thận là một phần không thể thiếu của quá trình giao hàng.
 We need a [lead time] of ten days to [ship] large orders. | Chúng tôi cần thời gian chuẩn bị mười ngày để gửi các đơn hàng lớn. | lead time=thời gian chuẩn bị trước khi giao
 [Remember] to keep the shelves [sufficiently] full. | Hãy nhớ giữ cho các kệ đủ hàng.

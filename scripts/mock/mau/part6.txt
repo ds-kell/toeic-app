@@ -1,0 +1,26 @@
+# Part 6. @ id     P: đoạn văn (P: --- sang văn bản khác); chỗ trống viết {1}…{4} theo thứ tự câu
+# Mỗi câu:  V: bản dịch câu chứa chỗ trống    + đúng    - sai | sai | sai    E: giải thích
+
+@ laundry-room
+P: To: All residents, Harborview Apartments
+P: From: Denise Okoro, Building Manager
+P: Subject: Laundry room improvements
+P: Beginning on May 6, the laundry room on the ground floor will be closed for approximately ten days while we replace all of the washing machines. The new models use far less water than the current {1}. They are also operated with a phone app, so coins will no longer be needed.
+P: {2} the work, residents may use the laundry room in our other building, at 40 Pier Street. {3} Simply show the attendant your Harborview key card.
+P: We understand that this may be inconvenient, and we appreciate your {4}. My office door is always open if anything is unclear.
+V: Các máy mới dùng ít nước hơn nhiều so với những máy hiện tại.
++ ones
+- them | itself | much
+E: Thay cho danh từ số nhiều "machines" và đứng sau tính từ "current" → ones.
+V: Trong thời gian thi công, cư dân có thể dùng phòng giặt ở toà nhà kia của chúng tôi.
++ During
+- While | Among | Meanwhile
+E: Trước danh từ "the work", nghĩa "trong suốt" → During. While cần mệnh đề theo sau.
+V: Dịch vụ này không tính phí.
++ There is no charge for this service.
+- The app was updated in April. | Rent is due on the first of the month. | Parking spaces are assigned by unit number.
+E: Câu trước nói được dùng phòng giặt khác, câu sau nói "Simply show the attendant" → ở giữa là thông tin về việc dùng phòng giặt đó: miễn phí.
+V: Chúng tôi hiểu việc này có thể gây bất tiện và cảm ơn sự kiên nhẫn của quý vị.
++ patience
+- patient | patiently | patients
+E: Sau "your" cần danh từ → patience (sự kiên nhẫn). "patients" là bệnh nhân.

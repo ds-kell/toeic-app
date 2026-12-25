@@ -1,0 +1,536 @@
+#SOURCE Đề tự soạn 4
+
+@SET 131-134 advertisement
+P: Moving soon? Let Two Oaks Movers do the heavy lifting. Our trained crews pack, carry, and unpack everything from grand pianos to wine glasses. [131] we wrap each item individually, nothing is left to chance. In fact, fewer than one in a thousand of our customers has ever [132] a broken item.
+P: [133] We send a member of our team to your home, and you receive a written price the same day. That price will not change, [134] long the move takes. Call 555-0119 to arrange your visit.
+@131
+O: Because | Though | Until | Unless
+E: Bọc riêng từng món là lý do "nothing is left to chance" → Because.
+V: Vì chúng tôi bọc riêng từng món đồ nên không có gì bị phó mặc cho may rủi.
+@132
+O: reported | report | reporting | reports
+E: "has ever + quá khứ phân từ" → has ever reported.
+V: Chưa đến một phần nghìn khách hàng của chúng tôi từng báo có đồ bị vỡ.
+@133
+O: Getting an estimate is simple. | Pianos require regular tuning. | Our trucks are washed every week. | We are closed on public holidays.
+E: Hai câu sau tả cách báo giá: cử người đến nhà, nhận giá bằng văn bản trong ngày.
+V: Việc nhận báo giá rất đơn giản.
+@134
+O: however | whatever | whoever | wherever
+E: "however long" = dù mất bao lâu; chỉ however đi trực tiếp với tính từ/trạng từ "long".
+V: Giá đó sẽ không thay đổi dù việc chuyển nhà kéo dài bao lâu.
+
+@SET 135-138 email
+P: To: All Members, Fairlea Tennis Club
+P: From: Bernadette Koh, Club Secretary
+P: Date: August 30 · Subject: Court lights
+P: Dear members,
+P: Many of you have asked for more playing time in the evenings. The wait is over: lights [135] on courts 3 and 4 last week. Starting on September 2, both courts will be open until 10:00 P.M. every day.
+P: [136] Simply sign up on our Web site, as you do for daytime play. Because we expect a lot of interest at first, please limit [137] to one evening session per week through the end of the month.
+P: To keep our neighbors happy, we ask that you leave the parking area as [138] as possible after nine o'clock.
+P: Bernadette Koh
+@135
+O: were installed | installed | are installing | will install
+E: Đèn "được lắp", mốc "last week" → quá khứ đơn bị động: were installed.
+V: Không phải chờ nữa: đèn đã được lắp ở sân 3 và 4 tuần trước.
+@136
+O: Evening courts can be reserved online. | Our coach has moved to another city. | Tennis balls are sold at the front desk. | The club was founded by three friends.
+E: Câu sau "Simply sign up on our Web site" → câu trước nói đặt sân tối qua mạng.
+V: Có thể đặt sân buổi tối qua mạng.
+@137
+O: yourselves | you | your | yours
+E: Câu mệnh lệnh, chủ ngữ ngầm là "you" trùng tân ngữ → đại từ phản thân yourselves.
+V: Xin các bạn tự giới hạn mỗi tuần một buổi tối cho đến hết tháng.
+@138
+O: quietly | quieter | quietness | quietest
+E: "leave ... as + trạng từ + as possible" bổ nghĩa cho động từ "leave" → quietly.
+V: Chúng tôi mong các bạn rời bãi đỗ xe thật khẽ sau chín giờ.
+
+@SET 139-142 article
+P: Why Your Office Needs a Plant
+P: A few green leaves can do more than brighten a desk. In a recent study, workers who could see at least one plant from their chairs [139] taking fewer sick days than those who could not. They also described their offices as more pleasant.
+P: Even people with no gardening skill can enjoy these [140]. Snake plants and pothos grow well in low light and need water only every two weeks. [141] More office plants die from too much care than from too little.
+P: Start with one plant near a window. [142] it is doing well after a month, try adding another.
+@139
+O: reported | explained | told | talked
+E: "report + V-ing" = cho biết mình đã làm gì. tell cần tân ngữ chỉ người; talk cần about.
+V: Trong một nghiên cứu gần đây, những người nhìn thấy ít nhất một chậu cây từ chỗ ngồi cho biết họ nghỉ ốm ít ngày hơn.
+@140
+O: benefits | expenses | requests | seasons
+E: Đoạn trước nêu lợi ích của cây → these benefits.
+V: Ngay cả người không biết làm vườn cũng hưởng được những lợi ích này.
+@141
+O: Be careful not to water them more often than that. | Most offices are cleaned at night. | Tall plants are usually more expensive. | Some gardens are open to the public.
+E: Câu trước nói hai tuần tưới một lần; câu sau nói cây chết vì chăm quá nhiều → nhắc đừng tưới nhiều hơn.
+V: Hãy cẩn thận, đừng tưới nhiều hơn mức đó.
+@142
+O: If | Whether | So | During
+E: Mệnh đề điều kiện → If. During là giới từ, không đi với mệnh đề.
+V: Nếu sau một tháng cây vẫn khoẻ, hãy thử thêm một chậu nữa.
+
+@SET 143-146 letter
+P: Dear Ms. Szabo,
+P: We are writing to remind you that your subscription to Coastal Living Monthly will end with the June issue. We hope you have enjoyed the past year of stories, recipes, and travel ideas.
+P: If you renew before May 31, you will pay the same price [143] last year. After that date, the [144] rate of $48 will apply. [145] Just check the box on the enclosed card and drop it in the mail; we will send you a bill later.
+P: As a thank-you to loyal readers, we will also include a free copy of our new cookbook, which [146] sixty recipes from seaside towns around the world.
+P: Sincerely,
+P: The Coastal Living Team
+@143
+O: as | than | like | from
+E: "the same ... as" = giống như.
+V: Nếu gia hạn trước ngày 31 tháng 5, bà sẽ trả cùng mức giá như năm ngoái.
+@144
+O: regular | regularly | regulate | regularity
+E: Trước danh từ "rate" cần tính từ → regular (thông thường).
+V: Sau ngày đó sẽ áp dụng mức giá thông thường 48 đô.
+@145
+O: There is no need to send payment now. | The magazine is printed on thick paper. | Your June issue has already arrived. | Many readers live near the sea.
+E: Câu sau: chỉ cần đánh dấu vào thẻ, "we will send you a bill later" → chưa cần trả tiền ngay.
+V: Bà chưa cần gửi tiền ngay bây giờ.
+@146
+O: features | is featured | featuring | feature
+E: "which" thay cho "cookbook" (số ít), sách "có" công thức → chủ động số ít: features.
+V: Chúng tôi cũng tặng kèm cuốn sách nấu ăn mới gồm sáu mươi công thức từ các thị trấn ven biển.
+
+@SET 147-148 email
+P: To: Dina Rosetti
+P: From: Appointments, Clearwell Eye Clinic
+P: Date: May 6 · Subject: Your visit
+P: Dear Ms. Rosetti,
+P: This is a reminder of your eye examination with Dr. Abara on May 13 at 3:15 P.M. Please bring your current glasses and a list of any medicines you take. The doctor may use drops that make it hard to see clearly for a few hours, so we suggest that you not drive yourself home.
+P: To change your appointment, please call us at least one day in advance.
+@147
+Q: What is Ms. Rosetti asked to bring?
+O: A list of medications | A form from her doctor | A payment card | A pair of sunglasses
+E: Bà cần mang kính đang dùng và "a list of any medicines you take".
+V: Bà Rosetti được yêu cầu mang gì? – Danh sách thuốc đang dùng.
+@148
+Q: What does the clinic recommend?
+O: Arranging a ride home | Arriving fifteen minutes early | Using eye drops before the visit | Buying a new pair of glasses
+E: "we suggest that you not drive yourself home" vì thuốc nhỏ mắt làm nhìn mờ → nên nhờ người đưa về.
+V: Phòng khám khuyên điều gì? – Sắp xếp người đưa về.
+
+@SET 149-150 notice
+P: Found at the Brookdale Farmers' Market
+P: The following items were left behind on Saturday, June 7:
+P: – a child's red raincoat
+P: – a pair of reading glasses in a green case
+P: – a silver bracelet
+P: – a canvas bag with a library book inside
+P: To claim an item, visit the information tent this Saturday between 8:00 A.M. and 1:00 P.M. and describe it to a volunteer. Anything not claimed by June 28 will be given to the Brookdale charity shop. The library book has already been returned.
+@149
+Q: What must people do to get an item back?
+O: Tell a volunteer what it looks like | Show a photograph of it | Pay a small fee | Visit a charity shop
+E: Thông tin nằm ở câu: "describe it to a volunteer".
+V: Muốn nhận lại đồ, mọi người phải làm gì? – Mô tả món đồ cho tình nguyện viên.
+@150
+Q: What is indicated about the library book?
+O: It is no longer at the market. | It belongs to a child. | It will be sold after June 28. | It was found in a tent.
+E: "The library book has already been returned" → đã trả về thư viện.
+V: Thông báo cho biết gì về cuốn sách thư viện? – Không còn ở chợ nữa.
+
+@SET 151-152 chat
+P: Rashida Bello (3:31 P.M.) Hi, Tom. The new tenants on the fifth floor say their heating isn't working.
+P: Tom Vickers (3:33 P.M.) I was there this morning. The heater is fine, but someone has to press the reset button on the wall panel.
+P: Rashida Bello (3:34 P.M.) Is it the small white one under the screen?
+P: Tom Vickers (3:35 P.M.) That's it. Hold it down for ten seconds.
+P: Rashida Bello (3:41 P.M.) They tried, and it worked. You've saved yourself a trip!
+P: Tom Vickers (3:42 P.M.) Music to my ears. I'm still at the Garfield building, and the elevator there is out of order.
+@151
+Q: Who most likely is Mr. Vickers?
+O: A maintenance worker | A new tenant | An elevator inspector | A music teacher
+E: Anh kiểm tra máy sưởi buổi sáng và đang xử lý ở một toà nhà khác → nhân viên bảo trì.
+V: Ông Vickers có lẽ là ai? – Nhân viên bảo trì.
+@152
+Q: At 3:42 P.M., what does Mr. Vickers mean when he writes, "Music to my ears"?
+O: He is glad he does not have to return. | He can hear a noise in the building. | He enjoys working with new tenants. | He would like to listen to a recording.
+E: Cô Bello báo đã xong, anh khỏi phải quay lại → anh mừng vì tin đó.
+V: Lúc 3:42, ông Vickers có ý gì khi viết "Nghe thật mát lòng"? – Ông mừng vì không phải quay lại.
+
+@SET 153-154 coupon
+P: The Copper Kettle Café — Birthday Treat
+P: Happy birthday from all of us! Bring this card to any of our four locations during the month of your birthday and enjoy a free slice of cake with any hot drink.
+P: One card per person. Please show a document with your date of birth. Not valid together with other offers. Whole cakes may be ordered two days ahead at our Market Street location only.
+@153
+Q: What must a person do to receive free cake?
+O: Buy a beverage | Order two days ahead | Go to Market Street | Bring a friend
+E: Bánh miễn phí "with any hot drink" → phải mua đồ uống nóng. Đặt trước hai ngày là cho bánh nguyên chiếc.
+V: Phải làm gì để nhận bánh miễn phí? – Mua một đồ uống.
+@154
+Q: What is suggested about the café?
+O: Its staff will check customers' birth dates. | It opened one month ago. | It delivers birthday cakes. | It has only one location.
+E: "Please show a document with your date of birth" → nhân viên sẽ kiểm tra ngày sinh.
+V: Có thể suy ra điều gì về quán cà phê? – Nhân viên sẽ kiểm tra ngày sinh của khách.
+
+@SET 155-157 web-page
+P: Norrland Knitwear — Our Story
+P: In 1974, Astrid Haugen began selling sweaters from the back of her car. She knitted them at night, after her children had gone to bed, and drove to a different village each weekend. Within five years, she had a shop, eight employees, and a waiting list.
+P: Today the company is run by Astrid's grandson Lars, but some things have not changed. Every sweater is still made in the village of Voss, and each one still carries the first name of the person who knitted it on a small tag inside the collar.
+P: We do ask one thing in return: wear your sweater for many years. If it needs repair, send it back to us. We will mend it free of charge, however old it is.
+@155
+Q: What is indicated about Ms. Haugen in the 1970s?
+O: She sold her products in various places. | She employed her grandson. | She taught children to knit. | She drove a delivery truck for a store.
+E: "drove to a different village each weekend" để bán áo.
+V: Trang web cho biết gì về bà Haugen vào thập niên 1970? – Bà bán hàng ở nhiều nơi.
+@156
+Q: What can be found inside each sweater?
+O: The name of its maker | A repair guide | The date it was sold | A picture of Voss
+E: Nhãn nhỏ trong cổ áo ghi tên người đan.
+V: Bên trong mỗi chiếc áo len có gì? – Tên người làm ra nó.
+@157
+Q: What service does the company provide?
+O: Repairs at no cost | Free knitting lessons | Discounts on second-hand sweaters | Same-day delivery
+E: Thông tin nằm ở câu: "We will mend it free of charge, however old it is".
+V: Công ty cung cấp dịch vụ gì? – Sửa chữa miễn phí.
+
+@SET 158-160 memo
+P: To: Hotel Managers, Castellan Group
+P: From: Beatriz Fonseca, Operations
+P: Date: October 5
+P: Re: Towels
+P: As part of our effort to use less water, we tried a new system at the Castellan Lisbon for three months. A card in each bathroom explained that towels left on the rack would not be replaced, while towels left on the floor would be. During the trial, the amount of laundry fell by 28 percent, and guest satisfaction scores did not change.
+P: We will therefore introduce the cards at all eleven hotels on November 1. Boxes of printed cards will reach you by October 25. Please explain the system to your cleaning teams before then. In Lisbon, some guests put wet towels over chairs or doors, and staff members were unsure what to do. The rule is simple: replace only what is on the floor.
+P: If you have questions, speak with Paulo Seixas in Lisbon, who led the trial.
+@158
+Q: What was a result of the trial?
+O: The hotel washed fewer towels. | Guests complained more often. | Guests stayed for fewer nights. | The hotel bought new racks.
+E: "the amount of laundry fell by 28 percent"; điểm hài lòng của khách không đổi.
+V: Kết quả của đợt thử là gì? – Khách sạn giặt ít khăn hơn.
+@159
+Q: What should staff do with a towel left on a chair?
+O: Leave it where it is | Replace it | Put it on the floor | Report it to a manager
+E: "replace only what is on the floor" → khăn trên ghế thì để nguyên.
+V: Nhân viên nên làm gì với khăn để trên ghế? – Để nguyên.
+@160
+Q: What are managers asked to do?
+O: Prepare their employees for a change | Print cards for each room | Visit the Lisbon hotel | Send in their laundry records
+E: "Please explain the system to your cleaning teams". Thẻ đã in sẵn và gửi đến.
+V: Quản lý được yêu cầu làm gì? – Chuẩn bị cho nhân viên trước thay đổi.
+
+@SET 161-163 article
+P: Night Market Returns to Canal Square
+P: RIDGEMONT (June 20)—After a two-year break, the Ridgemont Night Market will be back in Canal Square on the first Friday of every month, beginning on July 5. The market was halted when the square was dug up to build an underground parking garage.
+P: Visitors will find about seventy stalls selling street food, crafts, and used records. "We had twice as many applications as spaces," said organizer Femi Adebayo, "so we chose sellers who offer something you can't buy in a regular shop."
+P: The new garage will be free after 6:00 P.M. on market nights. Still, Mr. Adebayo suggests taking the tram, which stops right beside the square and will run until midnight.
+@161
+Q: Why was the market stopped two years ago?
+O: Because of construction | Because of bad weather | Because of a lack of sellers | Because of complaints about noise
+E: Quảng trường bị đào lên để xây bãi đỗ xe ngầm.
+V: Vì sao chợ bị dừng hai năm trước? – Vì công trình xây dựng.
+@162
+Q: What is suggested about the sellers at the market?
+O: They offer unusual goods. | They own shops in Canal Square. | They sell only food. | They pay a high fee.
+E: Ban tổ chức chọn người bán món "you can't buy in a regular shop".
+V: Có thể suy ra điều gì về người bán ở chợ? – Họ bán hàng lạ, khó tìm.
+@163
+Q: What does Mr. Adebayo recommend?
+O: Using public transportation | Arriving before 6:00 P.M. | Bringing cash | Reserving a parking space
+E: Thông tin nằm ở câu: "Mr. Adebayo suggests taking the tram".
+V: Ông Adebayo khuyên điều gì? – Đi phương tiện công cộng.
+
+@SET 164-167 letter
+P: February 10
+P: Dear Mr. Okonjo,
+P: Congratulations! The judges of the Harmon Prize for Young Inventors have selected your solar-powered water filter as one of this year's five finalists. We received 312 entries, more than in any previous year. [1]
+P: The final round will take place on April 12 at the Institute of Design in Glenbrook. You will have ten minutes to show how your filter works, followed by ten minutes of questions. [2] A table, a screen, and running water will be available. If you need any other equipment, please write to me by March 15.
+P: We will pay for your train ticket and one night at the Glenbrook Inn. You are welcome to bring one guest. [3] However, we are unable to cover that person's travel.
+P: The winner will receive $15,000 and will spend six months working with engineers at Harmon Industries. [4] The remaining finalists will each receive $1,000. To accept your place in the final round, please sign the enclosed form and return it by February 28.
+P: Yours sincerely,
+P: Dr. Helga Strand, Prize Director
+@164
+Q: Why did Dr. Strand write to Mr. Okonjo?
+O: To invite him to the next stage of a contest | To offer him a permanent job | To ask him to judge a competition | To order a water filter
+E: Ông được chọn vào vòng chung kết và mời đến dự ngày 12/4.
+V: Vì sao tiến sĩ Strand viết cho ông Okonjo? – Mời ông vào vòng tiếp theo của cuộc thi.
+@165
+Q: What is NOT provided for finalists?
+O: Travel expenses for a guest | A train ticket | A hotel stay | A screen
+E: "we are unable to cover that person's travel" ("that person" là khách đi cùng).
+V: Thí sinh chung kết KHÔNG được cung cấp gì? – Chi phí đi lại cho khách đi cùng.
+@166
+Q: What must Mr. Okonjo do by the end of February?
+O: Return a signed form | Request special equipment | Reserve a hotel room | Send a sample of his invention
+E: "please sign the enclosed form and return it by February 28". Hạn 15/3 là để xin thiết bị.
+V: Ông Okonjo phải làm gì trước cuối tháng 2? – Gửi lại mẫu đơn đã ký.
+@167
+Q: In which position would the following sentence fit best? "The judges may also ask to handle the device."
+O: [1] | [2] | [3] | [4]
+A: [2]
+E: "also" nối tiếp phần giám khảo đặt câu hỏi sau phần trình diễn, ngay trước vị trí [2].
+V: Câu "Giám khảo cũng có thể đề nghị cầm thử thiết bị" hợp nhất ở vị trí nào? – [2].
+
+@SET 168-171 chat
+P: Carla Mendes (9:03 A.M.) Morning, team. The author can't come to Thursday's book signing. She has lost her voice.
+P: Peter Nowak (9:05 A.M.) Oh, dear. We've sold eighty tickets. Should we cancel?
+P: Carla Mendes (9:06 A.M.) Her publisher suggested another idea. She could still sign books, and someone else would read aloud for her.
+P: Aisha Rahman (9:08 A.M.) My brother acts at the Corner Playhouse. He has recorded several audiobooks.
+P: Carla Mendes (9:09 A.M.) That sounds ideal. Would he be free at six?
+P: Aisha Rahman (9:15 A.M.) I just asked. He has a rehearsal until seven.
+P: Peter Nowak (9:17 A.M.) We could start at seven thirty. Our doors are open until ten on Thursdays anyway.
+P: Carla Mendes (9:18 A.M.) Let me check with the publisher. Peter, if they agree, can you write to everyone who bought a ticket?
+P: Peter Nowak (9:19 A.M.) Consider it done. I'll also offer refunds to anyone who can't make the new time.
+@168
+Q: Where do the writers most likely work?
+O: At a bookstore | At a theater | At a recording studio | At a publishing house
+E: Họ tổ chức buổi ký tặng sách, bán vé và "our doors are open until ten" → nhà sách. Nhà xuất bản là bên khác.
+V: Những người nhắn tin có lẽ làm việc ở đâu? – Nhà sách.
+@169
+Q: What does Ms. Rahman suggest about her brother?
+O: He is skilled at reading aloud. | He has written a book. | He works for the publisher. | He would like to buy a ticket.
+E: Anh là diễn viên và "has recorded several audiobooks" → đọc giỏi.
+V: Cô Rahman ngụ ý gì về anh trai mình? – Anh ấy đọc thành tiếng giỏi.
+@170
+Q: Why does Mr. Nowak suggest a later start?
+O: To fit a performer's schedule | To sell more tickets | To allow the author to rest | To give the staff time for dinner
+E: Người đọc bận tập đến 7 giờ nên anh đề nghị bắt đầu 7:30.
+V: Vì sao anh Nowak đề nghị bắt đầu muộn hơn? – Để hợp lịch của người đọc.
+@171
+Q: At 9:19 A.M., what does Mr. Nowak mean when he writes, "Consider it done"?
+O: He will contact ticket holders. | He has already spoken with a publisher. | He thinks the event should end earlier. | He has finished reading a book.
+E: Cô Mendes nhờ anh viết cho người mua vé; anh nhận lời.
+V: Lúc 9:19, anh Nowak có ý gì khi viết "Cứ coi như xong"? – Anh sẽ liên hệ người đã mua vé.
+
+@SET 172-175 article
+P: Company Profile: Marlowe Paper
+P: Few people outside the printing trade have heard of Marlowe Paper, but there is a good chance that you have touched its products today. The firm makes the thin sheets found inside tea bags, along with filters for coffee machines and paper for museum archives.
+P: When Harriet Marlowe became president in 2011, the mill was losing money on ordinary office paper. [1] "We could never be cheaper than the big mills," she said. "So we asked ourselves what they were not willing to make." The answer was special papers in small amounts.
+P: It took three years and a new laboratory to get the first tea-bag paper right. [2] Early samples fell apart in hot water or gave the tea a strange taste. Employees drank so much tea during the tests, Ms. Marlowe joked, that nobody slept.
+P: Today the mill employs 160 people, up from 90 a decade ago. [3] It also takes in water from the River Aln and returns it cleaner than before, thanks to a system of ponds and reeds built with a local college. [4] The company's next goal is a paper bottle for shampoo, which it hopes to show at a trade fair in the spring.
+@172
+Q: What is the article mainly about?
+O: How a company changed its business | How to choose the best tea | Why office paper is becoming expensive | Where a new mill will be built
+E: Công ty chuyển từ giấy văn phòng thua lỗ sang giấy chuyên dụng.
+V: Bài báo chủ yếu nói về điều gì? – Một công ty đã thay đổi việc kinh doanh ra sao.
+@173
+Q: What problem did Marlowe Paper have in 2011?
+O: It could not compete with larger companies on price. | It did not have enough employees. | Its laboratory was out of date. | Its water supply was not clean.
+E: "We could never be cheaper than the big mills" và nhà máy thua lỗ với giấy văn phòng.
+V: Năm 2011 Marlowe Paper gặp vấn đề gì? – Không cạnh tranh được về giá với công ty lớn.
+@174
+Q: What is indicated about the paper bottle?
+O: It is still being developed. | It is sold in museums. | It was designed by a college. | It is used for tea.
+E: "The company's next goal is a paper bottle", mong giới thiệu vào mùa xuân → chưa hoàn thiện.
+V: Bài báo cho biết gì về chai giấy? – Vẫn đang được phát triển.
+@175
+Q: In which position would the following sentence fit best? "Many of the new workers were trained at the mill itself."
+O: [1] | [2] | [3] | [4]
+A: [3]
+E: "the new workers" nối với số nhân viên tăng từ 90 lên 160 ở câu ngay trước vị trí [3].
+V: Câu "Nhiều công nhân mới được đào tạo ngay tại nhà máy" hợp nhất ở vị trí nào? – [3].
+
+@SET 176-180 email+email
+P: To: Reservations, Hotel Aurelia
+P: From: Dimitri Vasquez
+P: Date: September 3 · Subject: Group stay in October
+P: Hello,
+P: I am planning a trip for fourteen members of our photography club, October 17 to 20. We would need seven rooms with two beds each, preferably on the same floor. Could you tell me your group rate and whether breakfast is included?
+P: Because we go out to photograph the sunrise, we would be leaving the hotel at around 5:30 each morning. Is there any way we could have something to eat before then?
+P: Finally, some of our equipment is quite valuable. Do your rooms have safes?
+P: Dimitri Vasquez
+P: ---
+P: To: Dimitri Vasquez
+P: From: Colette Marin, Hotel Aurelia
+P: Date: September 4 · Subject: RE: Group stay in October
+P: Dear Mr. Vasquez,
+P: Thank you for thinking of the Hotel Aurelia. Groups of ten or more pay $105 per room per night, breakfast included. Our breakfast room opens at 7:00, but the kitchen can pack a box for each of you the night before. Just give us the number by 8:00 P.M.
+P: We have five suitable rooms on the fourth floor and two on the third. All of our rooms have a small safe that will hold a camera, though not larger items. You are welcome to leave those in the locked storage room behind the front desk, which is staffed day and night.
+P: I can hold the rooms until September 15 without payment. You may also like to know that the roof terrace, which has a fine view to the east, is open to guests from 5:00 A.M.
+P: Colette Marin
+@176
+Q: Why did Mr. Vasquez write to the hotel?
+O: To ask about a stay for a group | To complain about an early breakfast | To report a lost camera | To change the date of a reservation
+E: Ông hỏi giá và điều kiện cho mười bốn người của câu lạc bộ nhiếp ảnh.
+V: Vì sao ông Vasquez viết cho khách sạn? – Để hỏi về việc lưu trú của một nhóm.
+@177
+Q: What request is the hotel unable to meet?
+O: Placing the group on a single floor | Providing food before 5:30 | Offering a group rate | Keeping equipment safe
+E: Ông muốn các phòng cùng tầng; khách sạn chỉ có năm phòng ở tầng bốn và hai phòng ở tầng ba.
+V: Khách sạn không đáp ứng được yêu cầu nào? – Xếp cả nhóm trên một tầng.
+@178
+Q: What is suggested about the storage room?
+O: It is watched at all hours. | It is on the fourth floor. | It closes at 8:00 P.M. | It has a separate fee.
+E: Phòng kho nằm sau quầy lễ tân "which is staffed day and night".
+V: Có thể suy ra điều gì về phòng kho? – Lúc nào cũng có người trông.
+@179
+Q: In the second e-mail, the word "hold" in paragraph 3 is closest in meaning to
+O: reserve | contain | carry | support
+E: "hold the rooms until September 15" = giữ chỗ → reserve. contain là nghĩa của "hold a camera" ở đoạn trên.
+V: Trong e-mail thứ hai, từ "hold" ở đoạn 3 gần nghĩa nhất với – giữ chỗ (reserve).
+@180
+Q: Why does Ms. Marin most likely mention the roof terrace?
+O: It is a good place to photograph the sunrise. | It is where breakfast is served. | It has recently been rebuilt. | It can be rented for parties.
+E: Nhóm muốn chụp bình minh; sân thượng nhìn về phía đông và mở từ 5 giờ sáng.
+V: Vì sao cô Marin có lẽ nhắc đến sân thượng? – Vì đó là chỗ đẹp để chụp bình minh.
+
+@SET 181-185 survey+memo
+P: Tennant Pharmacy — Customer Survey (June)
+P: Name (optional): Rosalie Finnegan
+P: Which store do you visit? Haverhill Road
+P: Please rate us from 1 (poor) to 5 (excellent).
+P: Helpfulness of staff: 5 · Choice of products: 4 · Waiting time: 2 · Cleanliness: 5
+P: Comments: Your pharmacist, Mr. Dube, always takes time to explain my medicine, and I am grateful for that. The wait is another matter. On Saturdays there is often only one person at the counter, and last week I stood in line for twenty-five minutes. A text message to say that my order is ready would save me a lot of time.
+P: ---
+P: To: Store Managers
+P: From: Annette Kruger, Customer Relations
+P: Date: July 14 · Re: Survey results
+P: Thank you for encouraging your customers to fill out the June survey. We received 640 replies, and most were very positive. Staff members received the highest scores, with an average of 4.7.
+P: Waiting time received the lowest score at every store except Pell Avenue, where two people work at the counter all weekend. From August 1, all stores will follow that example. We are also testing a system that sends customers a message when their medicine is ready. The Haverhill Road store will use it first, and the others will follow in the fall if it works well.
+P: Finally, please thank your pharmacists. More than fifty of them were praised by name.
+P: Annette Kruger
+@181
+Q: What does Ms. Finnegan like about the pharmacy?
+O: The advice she receives | The low prices | The short lines | The weekend hours
+E: Dược sĩ Dube "always takes time to explain my medicine".
+V: Bà Finnegan thích điều gì ở hiệu thuốc? – Lời tư vấn bà nhận được.
+@182
+Q: What will change on August 1?
+O: More employees will work at the counter on weekends. | A new store will open on Pell Avenue. | Customers will complete another survey. | Pharmacists will receive a bonus.
+E: Các cửa hàng làm theo Pell Avenue: hai người ở quầy suốt cuối tuần.
+V: Điều gì thay đổi từ ngày 1/8? – Thêm nhân viên ở quầy vào cuối tuần.
+@183
+Q: What is suggested about Ms. Finnegan?
+O: She will be among the first to benefit from a new system. | She works at the Haverhill Road store. | She will be contacted by Ms. Kruger. | She visits several Tennant stores.
+E: Bà đi cửa hàng Haverhill Road; bản ghi nhớ nói cửa hàng này dùng hệ thống nhắn tin đầu tiên.
+V: Có thể suy ra điều gì về bà Finnegan? – Bà sẽ nằm trong số người đầu tiên hưởng lợi từ hệ thống mới.
+@184
+Q: According to the memo, what received the best score?
+O: The staff | The products | The cleanliness | The waiting time
+E: Thông tin nằm ở câu: "Staff members received the highest scores, with an average of 4.7".
+V: Theo bản ghi nhớ, hạng mục nào được điểm cao nhất? – Nhân viên.
+@185
+Q: What are store managers asked to do?
+O: Pass along a message of thanks | Hire fifty pharmacists | Choose a new computer system | Collect more survey forms
+E: Thông tin nằm ở câu: "please thank your pharmacists".
+V: Quản lý cửa hàng được yêu cầu làm gì? – Chuyển lời cảm ơn.
+
+@SET 186-190 announcement+email+schedule
+P: Call for Speakers — Small Business Week, Tarrant City, November 11–15
+P: Are you a business owner with a story to tell? We are looking for speakers for our lunchtime talks. Each talk should last twenty minutes and teach listeners one skill that they can use right away. Send a short description to the Tarrant City Business Office by September 30. Speakers will be chosen by October 10. We cannot pay speakers, but each one will receive a free table at Friday's evening trade show.
+P: ---
+P: To: Tarrant City Business Office
+P: From: Giulia Conti
+P: Date: September 21 · Subject: Talk proposal
+P: Hello,
+P: I own a small shop that repairs and sells old radios. Three years ago I almost closed it. What saved the business was a series of short videos showing how I fix things. They now bring me customers from thirty countries.
+P: I would like to show other owners how to make a useful video with nothing more than a telephone. I can be there on any day except Wednesday, when I teach at the community college. I would also be very glad to have a table at the trade show, as I could bring several radios from the 1930s.
+P: Giulia Conti, Contact Radio
+P: ---
+P: Small Business Week — Lunchtime Talks (12:15 P.M., City Library)
+P: Monday: Reading a Lease before You Sign — Howard Pratt, attorney
+P: Tuesday: Your Phone Is a Film Studio — Giulia Conti, shop owner
+P: Wednesday: Hiring Your First Employee — Mei-Ling Tan, café owner
+P: Thursday: Saying No to a Customer — Desmond Clarke, printer
+P: Friday: Pricing What You Make — Olga Reyes, jeweler
+P: Talks are free. Seats cannot be reserved. The library asks visitors not to bring food into the hall; tables are available in the courtyard.
+@186
+Q: What is a requirement for the talks?
+O: They must teach something practical. | They must last one hour. | They must be given by city employees. | They must include a video.
+E: "teach listeners one skill that they can use right away" → phải có tính thực hành.
+V: Yêu cầu đối với các bài nói là gì? – Phải dạy điều áp dụng được ngay.
+@187
+Q: What does Ms. Conti say about her shop?
+O: It attracts customers from other countries. | It closed three years ago. | It sells telephones. | It has thirty employees.
+E: "They now bring me customers from thirty countries". Ba năm trước cửa hàng suýt đóng cửa chứ chưa đóng.
+V: Cô Conti nói gì về cửa hàng của mình? – Thu hút khách từ nước khác.
+@188
+Q: On what day will Ms. Conti most likely display some old radios?
+O: Friday | Monday | Tuesday | Wednesday
+E: Diễn giả được bàn miễn phí ở hội chợ tối thứ Sáu, nơi cô định mang radio thập niên 1930. Thứ Ba là ngày cô nói chuyện.
+V: Cô Conti có lẽ sẽ trưng bày radio cổ vào ngày nào? – Thứ Sáu.
+@189
+Q: Who will give a talk about legal documents?
+O: Mr. Pratt | Ms. Tan | Mr. Clarke | Ms. Reyes
+E: Howard Pratt là luật sư, nói về cách đọc hợp đồng thuê (lease) trước khi ký.
+V: Ai sẽ nói về giấy tờ pháp lý? – Ông Pratt.
+@190
+Q: What does the schedule indicate about the talks?
+O: Listeners may not eat during them. | Seats should be booked early. | They take place in a courtyard. | They are held in the evening.
+E: Thư viện đề nghị không mang đồ ăn vào hội trường; bàn ăn có ngoài sân.
+V: Lịch cho biết gì về các bài nói? – Người nghe không được ăn trong lúc nghe.
+
+@SET 191-195 web-page+order-form+email
+P: Paper Lantern Stationery — Custom Wedding Invitations
+P: Prices per 50 invitations, envelopes included:
+P: Plain card, black ink: $70 · Plain card, colored ink: $85
+P: Cotton paper, black ink: $110 · Cotton paper, colored ink: $130
+P: We will e-mail you a sample page to approve within three working days of your order. Printing starts only after you approve it and takes one week. Orders of 150 or more receive free thank-you cards in the same style.
+P: ---
+P: Paper Lantern Stationery — Order Form
+P: Customer: Imogen Achebe · Order date: March 3
+P: Quantity: 150 · Paper: Cotton · Ink: Dark green
+P: Wording: Imogen Achebe and Luca Ferri invite you to celebrate their wedding · Saturday, June 14, 3:00 P.M. · Holloway House, Kingsmere
+P: Ship to: 7 Dove Lane, Kingsmere
+P: ---
+P: To: Imogen Achebe
+P: From: Sanjay Kapoor, Paper Lantern Stationery
+P: Date: March 5 · Subject: Sample page
+P: Dear Ms. Achebe,
+P: Your sample page is attached. I hope you like the shade of green; it looks slightly darker on cotton than on a screen. Before you approve the page, may I check one detail? My sister was married at Holloway House last year, and I remember that it is in Kingsford, not Kingsmere. If I am right, I will gladly change it at no cost.
+P: We are rather busy this month, so printing may take ten days rather than the usual time. I am sorry about that. Even so, if I hear from you before Saturday, everything will be with you before the end of March.
+P: Sanjay Kapoor
+@191
+Q: What happens before invitations are printed?
+O: Customers approve a sample. | Customers visit a shop. | Envelopes are ordered separately. | Thank-you cards are mailed.
+E: Thông tin nằm ở câu: "Printing starts only after you approve it".
+V: Trước khi in thiệp có bước gì? – Khách duyệt bản mẫu.
+@192
+Q: How much will Ms. Achebe most likely pay for the invitations?
+O: $130 | $255 | $330 | $390
+A: $390
+E: Giấy cotton, mực màu: 130 đô cho 50 thiệp; 150 thiệp = 3 × 130 = 390 đô.
+V: Cô Achebe có lẽ trả bao nhiêu cho số thiệp? – 390 đô.
+@193
+Q: What is suggested about Ms. Achebe's order?
+O: It will include free cards. | It will be delivered to Holloway House. | It was placed in June. | It will be printed on plain card.
+E: Đơn từ 150 thiệp trở lên được tặng thiệp cảm ơn; cô đặt đúng 150.
+V: Có thể suy ra điều gì về đơn của cô Achebe? – Có kèm thiệp tặng miễn phí.
+@194
+Q: What does Mr. Kapoor think may be wrong?
+O: The name of a town | The date of a wedding | The color of the ink | The spelling of a name
+E: Ông nhớ Holloway House ở Kingsford chứ không phải Kingsmere.
+V: Ông Kapoor nghĩ điều gì có thể sai? – Tên một thị trấn.
+@195
+Q: Why does Mr. Kapoor apologize?
+O: Work will take longer than usual. | A sample was sent late. | Some paper is no longer available. | A price has increased.
+E: Thông tin nằm ở câu: "printing may take ten days rather than the usual time. I am sorry about that".
+V: Vì sao ông Kapoor xin lỗi? – Vì công việc lâu hơn bình thường.
+
+@SET 196-200 article+letter+web-page
+P: A Theater for the Smallest Audiences
+P: The Button Theater in Larch Hill has forty-two seats, no curtain, and no actors on its stage. The performers are puppets, some of them only as tall as a teaspoon. The audience watches through small glasses that are handed out at the door.
+P: "People laugh when I give them the glasses," said owner Bohdan Melnyk, a former watch repairer who carves every puppet himself. "Then the lights go down, and nobody makes a sound." This season he is presenting three plays, including The Clockmaker's Daughter, which he wrote. Shows often sell out weeks ahead, so early booking is advised.
+P: ---
+P: Dear Mr. Melnyk,
+P: My class of nine-year-olds visited your theater on Tuesday, and they have talked of nothing else since. They especially loved the play that you wrote yourself. One boy has already made a puppet out of a cork and two matches.
+P: At the end of the show, you kindly said that you sometimes visit schools. We would be delighted to have you here in May, when our school holds its craft week. We can pay a small fee and provide lunch. Would you be able to teach the children to carve something simple from soap?
+P: Yours sincerely,
+P: Winifred Osborne, Larch Hill Primary School
+P: ---
+P: The Button Theater — Visits and Bookings
+P: Performances: Tuesday to Saturday at 4:00 P.M. and 7:00 P.M. Tickets: adults $14, children $8. For groups of twenty or more, every ticket is $7.
+P: School visits: Mr. Melnyk visits schools on Mondays only, when the theater is closed. He brings ten puppets and speaks for one hour. He can also lead a class in soap carving for up to twenty-five children. Please write at least one month ahead.
+@196
+Q: What is indicated about the audience at the Button Theater?
+O: They use special glasses. | They are allowed to touch the puppets. | They stand during performances. | They are mostly watch repairers.
+E: Thông tin nằm ở câu: "The audience watches through small glasses that are handed out at the door".
+V: Bài báo cho biết gì về khán giả ở nhà hát Button? – Họ dùng kính nhỏ để xem.
+@197
+Q: What did Ms. Osborne's class most likely see?
+O: The Clockmaker's Daughter | A play about a teacher | A show performed by children | A film about puppets
+E: Các em thích nhất vở do chính ông viết; theo bài báo, đó là The Clockmaker's Daughter.
+V: Lớp của cô Osborne có lẽ đã xem gì? – Vở The Clockmaker's Daughter.
+@198
+Q: Why did Ms. Osborne write the letter?
+O: To invite Mr. Melnyk to a school | To order tickets for a play | To ask for a puppet to be repaired | To apply for a job at a theater
+E: Thông tin nằm ở câu: "We would be delighted to have you here in May".
+V: Vì sao cô Osborne viết thư? – Để mời ông Melnyk đến trường.
+@199
+Q: What is suggested about Mr. Melnyk's visit to Larch Hill Primary School?
+O: It would take place on a Monday. | It would be free of charge. | It would last all week. | It would include a performance at 4:00 P.M.
+E: Trang web: ông chỉ đến trường học vào thứ Hai, ngày nhà hát nghỉ.
+V: Có thể suy ra điều gì về chuyến thăm trường của ông Melnyk? – Sẽ diễn ra vào thứ Hai.
+@200
+Q: According to the Web page, how can people pay less for tickets?
+O: By coming in a large group | By going to the later show | By booking one month ahead | By bringing a child
+E: Nhóm từ hai mươi người: mỗi vé 7 đô.
+V: Theo trang web, làm sao để mua vé rẻ hơn? – Đi theo nhóm đông.

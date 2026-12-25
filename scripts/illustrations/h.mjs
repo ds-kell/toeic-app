@@ -1,7 +1,7 @@
 import { A, B, C, F, G, I, K, M, N, O, P, R, S, T, V, W, Y, Z, arr, at, bagS, ball, bars, bill, bolt, book, box, bub, bug, bulb, burst, c, cake, cal, calc, car, check, clip, clock, cloud, coin, crate, cross, crowd, cup, desk, dice, door, dot, dots3, drop, e, easel, ex, eye, factory, flag, flask, flower, folder, gear, gift, globe, hammer, heart, house, idcard, l, lamp, laptop, leaf, lens, light, mail, mega, mount, no, note, office, open, openbox, p, palm, pen, phone, pin, printer, qm, r, rain, row, seal, ship, shirt, shoe, shop, snow, spark, speed, stage, star, steth, suit, sun, temp, thumb, torch, truck, tube, txt, umb, wall, warn, wave, wrench } from './kit.mjs';
 
 export default {
-  // Đề thật: danh từ
+  // Từ thường gặp: danh từ
   spread: [bug(64, 64, 0.85), laptop(22, 26, 0.55), laptop(106, 26, 0.55), laptop(22, 104, 0.55), laptop(106, 104, 0.55), arr(48, 50, 36, 40, R, 5), arr(80, 50, 92, 40, R, 5), arr(48, 80, 36, 90, R, 5), arr(80, 80, 92, 90, R, 5)],
   technician: [P(44, 58, 1.3, 'B cap happy'), wrench(92, 52, [1, 25]), printer(94, 98, 0.75)],
   organization: [office(64, 38, 0.85), l('M64 62 V76 M24 88 V76 H104 V88 M64 76 V88', N, 4), P(24, 96, 0.55, 'B'), P(64, 96, 0.55, 'O bun'), P(104, 96, 0.55, 'G dark')],
@@ -18,7 +18,7 @@ export default {
   critic: [P(44, 60, 1.25, 'V glasses beard flat'), book(96, 90, 0.8), row(4, 76, 26, 13, 0, (x, y, i) => star(x, y, 0.23, i < 3 ? Y : W)), pen(98, 54, [0.6, 30])],
   representative: [P(64, 60, 1.5, 'N tie happy'), idcard(86, 104, 0.45), office(18, 60, 0.7), phone(110, 60, 0.7)],
 
-  // Đề thật: động từ
+  // Từ thường gặp: động từ
   absorb: [rain(64, 14, 1.3), p('M20 62 Q20 54 28 54 H100 Q108 54 108 62 V92 Q108 100 100 100 H28 Q20 100 20 92 Z', Y), dot(38, 68, 4, O), dot(58, 78, 5, O), dot(82, 66, 4, O), dot(92, 84, 5, O), dot(40, 88, 3.5, O), arr(44, 34, 44, 52, B, 5), arr(84, 34, 84, 52, B, 5), drop(64, 84, 0.4)],
   commence: [light(28, 62, 1.3, 'G'), F(78, 72, 1.15, 'O run'), l('M50 112 H122', N, 4), arr(98, 24, 120, 24, G, 6)],
   familiarize: [P(44, 66, 1.3, 'G glasses happy'), open(56, 112, 0.95), bulb(98, 36, 0.8)],
@@ -32,7 +32,7 @@ export default {
   honor: [P(64, 82, 1.2, 'K long joy medal'), cup(28, 44, 0.75), star(64, 26, 0.6), cup(100, 44, 0.75)],
   anticipate: [P(34, 76, 1.1, 'V flat glasses'), cloud(90, 28, 0.85, A), rain(90, 44, 0.8), umb(74, 78, 0.75), clock(110, 88, 0.5)],
   refrain: [phone(46, 62, 1.35), no(92, 34, 0.9), at(92, 88, 1, p('M-18 24 V-4 Q-18 -10 -13 -10 Q-9 -10 -9 -4 V-20 Q-9 -25 -4.500 -25 Q0 -25 0 -20 V-24 Q0 -29 4.500 -29 Q9 -29 9 -24 V-18 Q9 -23 13.500 -23 Q18 -23 18 -18 V8 Q18 24 4 24 Z', '#F6C9A0') + r(-18, 22, 34, 12, B, 3))],
-  // Đề thật: tính từ
+  // Từ thường gặp: tính từ
   cooperative: [F(36, 78, 1, 'B push'), F(92, 78, -1, 'O push'), gear(64, 40, 0.95, G), l('M8 110 H120', N, 4)],
   relieved: [P(56, 66, 1.45, 'G sleep long'), cloud(104, 50, 0.5), l('M84 80 q8 -6 16 0 t16 0', S, 5), folder(104, 104, 0.45)],
   unforeseen: [openbox(64, 90, 1.2), burst(64, 34, 1.05), ex(64, 34, 0.9), P(24, 90, 0.7, 'O wow')],
@@ -54,7 +54,7 @@ export default {
   distinctive: [row(3, 24, 30, 40, 0, (x, y) => shoe(x, y, 0.5, A)), shoe(64, 74, 1.3, R), spark(64, 74, 46, 10, Y, 6, 4)],
   complicated: [r(16, 16, 96, 96, W, 4), l('M28 16 V84 H48 M48 32 V68 M48 32 H84 V52 H64 V84 M100 32 V68 H80 M80 68 V100 H32 M100 84 V112', N, 5), dot(22, 24, 4, G), dot(106, 104, 4, R), qm(112, 20, 0.7)],
 
-  // Đề thật: trạng từ
+  // Từ thường gặp: trạng từ
   actively: [F(44, 72, 1.15, 'O run joy'), mega(96, 40, 0.8), bub(98, 90, 40, 26, dots3(), 'l')],
   diligently: [P(56, 58, 1.2, 'G glasses flat'), desk(64, 104, 1.6), row(3, 100, 78, 0, -13, (x, y, i) => r(x - 18, y, 36, 12, [R, B, Y][i], 2)), lamp(20, 62, 0.75)],
   unseasonably: [sun(32, 32, 0.8), snow(94, 34, 0.75), P(62, 82, 1.1, 'S worry'), p('M36 104 Q62 94 88 104 V112 Q62 102 36 112 Z', R), temp(108, 92, 0.7, 0.15, B)],

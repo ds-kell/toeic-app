@@ -1,6 +1,6 @@
 // Câu hỏi ngữ pháp kiểu TOEIC Part 5.
 // - Câu soạn riêng: thêm object vào `questions` của chủ điểm. `answer` là chỉ số đáp án đúng (0–3).
-// - Câu từ đề thật: src/data/exam-part5.json (gộp vào chủ điểm theo `topicId`, có `source`).
+// - Câu trong 10 đề tự soạn: scripts/tests/*.txt → src/data/exam-part5.json (gộp vào chủ điểm theo `topicId`, có `source`).
 // - Từ dễ nhầm và câu bổ sung cho chủ điểm ít câu: scripts/part5/*.txt → src/data/part5-extra.json.
 // - Bản dịch tiếng Việt của câu soạn riêng: src/data/grammar-vi.json (khoá = câu tiếng Anh).
 import EXAM from './exam-part5.json';
@@ -13,7 +13,8 @@ export type Question = {
   answer: 0 | 1 | 2 | 3;
   explain: string;
   vi?: string; // bản dịch cả câu (đã điền đáp án đúng)
-  source?: string; // vd "ETS 2026 · Test 1 · câu 101"
+  source?: string; // vd "Đề tự soạn 1 · câu 101"
+  id?: string; // khoá riêng trong chủ điểm; không có thì dùng vị trí (xem src/lib/question-keys.ts)
 };
 
 type ExamQuestion = Question & { topicId: string };
@@ -199,7 +200,7 @@ export const GRAMMAR: GrammarTopic[] = [
     name: 'Hòa hợp chủ ngữ – động từ',
     tips: [
       'Xác định chủ ngữ chính, bỏ qua cụm giới từ chen giữa (The list of items IS...).',
-      'Each / every / one of + N số nhiều → động từ số ít.',
+      'Each / every + N số ít, one of + N số nhiều → động từ số ít.',
       'A number of + N → số nhiều; The number of + N → số ít.',
       'Danh từ không đếm được (equipment, information, furniture, luggage) → số ít.',
     ],
@@ -237,7 +238,7 @@ export const GRAMMAR: GrammarTopic[] = [
       'Giới từ đi kèm thường quyết định đáp án (eligible FOR, capable OF).',
     ],
     questions: [
-      { q: 'The team worked overtime to ------- the project deadline.', options: ['meet', 'make', 'reach out', 'take'], answer: 0, explain: 'Collocation: meet a deadline (kịp hạn chót).' },
+      { q: 'The team worked overtime to ------- the project deadline.', options: ['meet', 'do', 'reach out', 'take'], answer: 0, explain: 'Collocation: meet a deadline (kịp hạn chót).' },
       { q: 'Only full-time employees are ------- for the annual bonus.', options: ['capable', 'eligible', 'possible', 'able'], answer: 1, explain: 'eligible for = đủ điều kiện nhận.' },
       { q: 'The company will ------- a survey to measure customer satisfaction.', options: ['conduct', 'perform on', 'make up', 'hold up'], answer: 0, explain: 'Collocation: conduct a survey.' },
       { q: 'Management decided to ------- salaries by 5 percent.', options: ['rise', 'raise', 'arise', 'grow'], answer: 1, explain: 'raise (ngoại động, có tân ngữ salaries) = tăng cái gì. rise là nội động.' },
@@ -326,11 +327,11 @@ export const GRAMMAR: GrammarTopic[] = [
       'Trật tự trong mệnh đề danh từ: S + V (không đảo như câu hỏi).',
     ],
     questions: [
-      { q: 'The survey shows ------- most customers prefer online payment.', options: ['what', 'that', 'whether', 'which'], answer: 1, explain: 'Sau "shows" là mệnh đề đầy đủ (most customers prefer online payment) → that.', vi: 'Khảo sát cho thấy phần lớn khách hàng thích thanh toán trực tuyến hơn.' },
+      { q: 'The survey shows ------- most customers prefer online payment.', options: ['what', 'that', 'whose', 'which'], answer: 1, explain: 'Sau "shows" là mệnh đề đầy đủ (most customers prefer online payment) → that.', vi: 'Khảo sát cho thấy phần lớn khách hàng thích thanh toán trực tuyến hơn.' },
       { q: '------- the clients need most is reliable technical support.', options: ['That', 'What', 'Which', 'Whether'], answer: 1, explain: 'Mệnh đề làm chủ ngữ, thiếu tân ngữ của "need" → What.', vi: 'Điều khách hàng cần nhất là hỗ trợ kỹ thuật đáng tin cậy.' },
       { q: 'The committee has not decided ------- to extend the deadline.', options: ['if', 'that', 'whether', 'what'], answer: 2, explain: 'Trước to V chỉ dùng whether (không dùng if) → whether to extend.', vi: 'Ủy ban chưa quyết định có gia hạn thời hạn hay không.' },
       { q: 'We are concerned about ------- the new policy will affect sales.', options: ['that', 'how', 'if', 'what'], answer: 1, explain: 'Sau giới từ "about" không dùng that/if; mệnh đề đầy đủ, nghĩa "như thế nào" → how.', vi: 'Chúng tôi lo ngại về việc chính sách mới sẽ ảnh hưởng đến doanh số như thế nào.' },
-      { q: 'Could you tell me where ------- ?', options: ['is the conference room', 'the conference room is', 'does the conference room', 'the conference room does'], answer: 1, explain: 'Câu hỏi gián tiếp: trật tự S + V → where the conference room is.', vi: 'Bạn có thể cho tôi biết phòng hội nghị ở đâu không?' },
+      { q: 'Could you tell me where -------?', options: ['is the conference room', 'the conference room is', 'does the conference room', 'the conference room does'], answer: 1, explain: 'Câu hỏi gián tiếp: trật tự S + V → where the conference room is.', vi: 'Bạn có thể cho tôi biết phòng hội nghị ở đâu không?' },
       { q: 'The prize will be awarded to ------- submits the most creative design.', options: ['whoever', 'whomever', 'anyone', 'who'], answer: 0, explain: 'Làm chủ ngữ của "submits", nghĩa "bất kỳ ai" → whoever.', vi: 'Giải thưởng sẽ được trao cho bất kỳ ai nộp thiết kế sáng tạo nhất.' },
       { q: 'Ms. Chen asked ------- the shipment had been sent.', options: ['that', 'what', 'whether', 'which'], answer: 2, explain: 'Hỏi gián tiếp dạng có/không → whether.', vi: 'Cô Chen hỏi liệu lô hàng đã được gửi đi chưa.' },
       { q: 'It is clear ------- the project will require additional funding.', options: ['what', 'that', 'whether', 'which'], answer: 1, explain: 'It is + adj + that + mệnh đề đầy đủ → that.', vi: 'Rõ ràng là dự án sẽ cần thêm kinh phí.' },
@@ -369,7 +370,7 @@ export const GRAMMAR: GrammarTopic[] = [
       { q: 'The supervisor recommended that Mr. Park ------- the training course.', options: ['takes', 'take', 'took', 'taking'], answer: 1, explain: 'Giả định sau "recommended that": V nguyên mẫu cho mọi chủ ngữ → take.', vi: 'Người giám sát đề nghị ông Park tham gia khóa đào tạo.' },
       { q: 'It is essential that every employee ------- the safety guidelines.', options: ['follow', 'follows', 'followed', 'is following'], answer: 0, explain: 'It is essential that + S + V nguyên mẫu → follow.', vi: 'Điều thiết yếu là mọi nhân viên đều tuân thủ hướng dẫn an toàn.' },
       { q: 'The client requested that the meeting ------- to Thursday.', options: ['moves', 'is moved', 'be moved', 'moved'], answer: 2, explain: 'Giả định dạng bị động: that + S + be + V3 → be moved.', vi: 'Khách hàng yêu cầu dời cuộc họp sang thứ Năm.' },
-      { q: 'The manager insisted that the report ------- accurate figures.', options: ['include', 'includes', 'included', 'including'], answer: 0, explain: 'insist that + S + V nguyên mẫu → include.', vi: 'Quản lý kiên quyết rằng báo cáo phải có số liệu chính xác.' },
+      { q: 'The manager requested that the report ------- accurate figures.', options: ['include', 'includes', 'included', 'including'], answer: 0, explain: 'request that + S + V nguyên mẫu → include.', vi: 'Quản lý yêu cầu báo cáo phải có số liệu chính xác.' },
       { q: 'It is time we ------- our marketing strategy.', options: ['update', 'updated', 'updating', 'will update'], answer: 1, explain: 'It is time + S + V2 → updated.', vi: 'Đã đến lúc chúng ta cập nhật chiến lược tiếp thị.' },
       { q: 'It is imperative that the documents ------- before Friday.', options: ['are signed', 'be signed', 'signed', 'signing'], answer: 1, explain: 'Giả định bị động sau "It is imperative that" → be signed.', vi: 'Bắt buộc các tài liệu phải được ký trước thứ Sáu.' },
       { q: 'I would rather you ------- the files to me by e-mail.', options: ['send', 'sent', 'sending', 'will send'], answer: 1, explain: 'would rather + S + V2 (mong muốn ở hiện tại) → sent.', vi: 'Tôi muốn bạn gửi các tệp cho tôi qua e-mail hơn.' },
@@ -400,7 +401,7 @@ const EXTRA: Record<string, Question[]> = {
   ],
   prepositions: [
     { q: 'The museum is closed to the public ------- renovations.', options: ['while', 'during', 'among', 'since'], answer: 1, explain: 'Trước danh từ "renovations" → during (trong thời gian).' },
-    { q: 'The package was left ------- the front desk.', options: ['at', 'in', 'on', 'to'], answer: 0, explain: 'Vị trí tại một điểm cụ thể: at the front desk.' },
+    { q: 'The package was left ------- the front desk.', options: ['at', 'in', 'into', 'to'], answer: 0, explain: 'Vị trí tại một điểm cụ thể: at the front desk.' },
     { q: 'Ms. Lopez is in charge ------- the new training program.', options: ['for', 'with', 'of', 'on'], answer: 2, explain: 'Cụm cố định: in charge of (phụ trách).' },
     { q: 'Sales have risen steadily ------- the past three years.', options: ['over', 'at', 'by', 'from'], answer: 0, explain: 'over the past + khoảng thời gian = trong suốt (dùng với hiện tại hoàn thành).' },
   ],
@@ -417,7 +418,7 @@ const EXTRA: Record<string, Question[]> = {
     { q: 'Friday is the day ------- the weekly sales report is due.', options: ['which', 'when', 'where', 'what'], answer: 1, explain: 'Thay cho thời gian (the day), mệnh đề sau đủ thành phần → when.' },
   ],
   pronouns: [
-    { q: 'The team members congratulated ------- on the successful launch.', options: ['them', 'their', 'themselves', 'theirs'], answer: 2, explain: 'Chủ ngữ và tân ngữ là cùng một người → đại từ phản thân themselves.' },
+    { q: 'The team members congratulated ------- on the successful launch.', options: ['they', 'their', 'themselves', 'theirs'], answer: 2, explain: 'Chủ ngữ và tân ngữ là cùng một người → đại từ phản thân themselves.' },
     { q: 'Ms. Garcia completed the report by ------- because her assistant was sick.', options: ['her', 'hers', 'herself', 'she'], answer: 2, explain: 'by + oneself = tự mình làm → herself.' },
     { q: 'Our sales figures are higher than ------- of last year.', options: ['that', 'those', 'them', 'it'], answer: 1, explain: 'Thay cho danh từ số nhiều "figures" → those.' },
     { q: 'Please give ------- your feedback by the end of the day.', options: ['we', 'us', 'our', 'ours'], answer: 1, explain: 'Tân ngữ gián tiếp sau "give" → us.' },
@@ -444,12 +445,12 @@ const EXTRA: Record<string, Question[]> = {
     { q: 'There were ------- complaints about the new policy, so it was revised.', options: ['much', 'a great deal', 'several', 'every'], answer: 2, explain: '"complaints" đếm được số nhiều → several.' },
     { q: 'Each ------- must sign the visitor log.', options: ['guests', 'guest', 'of guest', 'the guests'], answer: 1, explain: 'Each + danh từ số ít → guest.' },
     { q: 'We received ------- feedback from customers about the redesign.', options: ['many', 'a number of', 'a lot of', 'few'], answer: 2, explain: '"feedback" không đếm được → a lot of (many/a number of/few dùng cho đếm được).' },
-    { q: 'One printer is on the second floor, and ------- is in the lobby.', options: ['other', 'another', 'the other', 'others'], answer: 2, explain: 'Có 2 cái, cái còn lại xác định → the other.' },
+    { q: 'The office has two printers; one is on the second floor, and ------- is in the lobby.', options: ['other', 'another', 'the other', 'others'], answer: 2, explain: 'Có 2 cái, cái còn lại xác định → the other.' },
   ],
   'vocab-in-context': [
     { q: 'Please ------- the attached file for details about the new benefits plan.', options: ['refer to', 'look', 'see at', 'watch'], answer: 0, explain: 'refer to = tham khảo; các phương án khác sai cấu trúc hoặc nghĩa.' },
     { q: 'The hotel offers a ------- shuttle service to and from the airport.', options: ['complimentary', 'complementary', 'compliment', 'complement'], answer: 0, explain: 'complimentary = miễn phí. complementary = bổ sung cho nhau.' },
-    { q: 'The CEO will ------- the opening speech at the conference.', options: ['make', 'deliver', 'tell', 'say'], answer: 1, explain: 'Collocation: deliver a speech (đọc diễn văn).' },
+    { q: 'The CEO will ------- the opening speech at the conference.', options: ['speak', 'deliver', 'tell', 'say'], answer: 1, explain: 'Collocation: deliver a speech (đọc diễn văn).' },
     { q: 'Our sales team ------- its quarterly target two weeks early.', options: ['achieved', 'arrived', 'reached out', 'got up'], answer: 0, explain: 'achieve a target = đạt chỉ tiêu.' },
   ],
 };
@@ -458,16 +459,17 @@ for (const { topicId, ...q } of EXAM as ExamQuestion[]) (EXAM_BY_TOPIC[topicId] 
 const PART5_BY_TOPIC = PART5.questions as unknown as Record<string, Question[]>;
 const VI_MAP = VI as Record<string, string>;
 
-// Nguồn mới luôn gộp sau cùng: thứ tự gộp giữ nguyên chỉ số câu cũ (khoá `${topic}#${i}` đang lưu trong danh sách câu sai)
+// Khoá `${topic}#…` được lưu trong danh sách câu sai. Câu ở file này và part5-extra dùng vị trí: chỉ thêm ở cuối, đừng chèn hay xoá.
 for (const t of GRAMMAR) {
-  t.questions.push(...(EXTRA[t.id] ?? []), ...(EXAM_BY_TOPIC[t.id] ?? []), ...(PART5_BY_TOPIC[t.id] ?? []));
+  t.questions.push(...(EXTRA[t.id] ?? []), ...(PART5_BY_TOPIC[t.id] ?? []).map((q, i) => ({ ...q, id: `x${i}` })), ...(EXAM_BY_TOPIC[t.id] ?? []));
   for (const q of t.questions) q.vi ??= VI_MAP[q.q];
 }
 
-export const ALL_QUESTIONS = GRAMMAR.flatMap((t) => t.questions.map((q, i) => ({ ...q, topicId: t.id, key: `${t.id}#${i}` })));
+export const ALL_QUESTIONS = GRAMMAR.flatMap((t) => t.questions.map((q, i) => ({ ...q, topicId: t.id, key: `${t.id}#${q.id ?? i}` })));
 
 export type QuestionWithKey = (typeof ALL_QUESTIONS)[number];
 export const QMAP: Record<string, QuestionWithKey> = Object.fromEntries(ALL_QUESTIONS.map((q) => [q.key, q]));
 export const TOPIC_NAME: Record<string, string> = Object.fromEntries(GRAMMAR.map((t) => [t.id, t.name]));
 export const LETTERS = ['A', 'B', 'C', 'D'];
-export const EXAM_COUNT = ALL_QUESTIONS.filter((q) => q.source).length;
+/** Số câu Part 5 trong 10 đề tự soạn */
+export const TEST_COUNT = ALL_QUESTIONS.filter((q) => q.source).length;

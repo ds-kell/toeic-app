@@ -1,0 +1,23 @@
+# Part 1 (Mô tả tranh). Tranh: scripts/illustrations/part1/*.mjs
+# @ id | khoá tranh     + câu đúng | dịch     - câu sai | dịch | lý do sai (3 dòng)     E: giải thích
+
+@ watering | watering-shop
++ She's watering some plants. | Cô ấy đang tưới cây.
+- She's sweeping a walkway. | Cô ấy đang quét lối đi. | Có cây chổi nhưng nó dựng ở tường.
+- She's hanging a sign on a door. | Cô ấy đang treo biển lên cửa. | Biển OPEN đã treo sẵn.
+- She's putting on an apron. | Cô ấy đang mặc tạp dề vào. | Cô ấy đã đeo tạp dề rồi: "wearing", không phải "putting on".
+E: Hành động chính là cầm bình tưới nước lên chậu hoa → "watering some plants".
+
+@ chart | meeting-chart
++ One of the women is pointing to a chart. | Một trong hai phụ nữ đang chỉ vào biểu đồ.
+- One of the men is passing out documents. | Một người đàn ông đang phát tài liệu. | Giấy nằm sẵn trên bàn, không ai phát.
+- A woman is erasing a whiteboard. | Một phụ nữ đang xoá bảng. | Cô ấy chỉ tay vào bảng, không xoá.
+- Some people are leaving a meeting room. | Vài người đang rời phòng họp. | Cửa đóng, mọi người vẫn ngồi.
+E: Người phụ nữ đứng cạnh bảng đang chỉ tay vào biểu đồ cột → "pointing to a chart".
+
+@ boats | boats-dock
++ Some boats have been tied to a dock. | Vài chiếc thuyền đã được buộc vào cầu cảng.
+- A boat is passing under a bridge. | Một chiếc thuyền đang đi qua gầm cầu. | Có cầu ở xa nhưng không có thuyền nào bên dưới.
+- Some people are resting on benches. | Vài người đang nghỉ trên ghế băng. | Ghế trống, trong tranh không có người.
+- A lamppost is being painted. | Một cột đèn đang được sơn. | "is being painted" cần có người đang sơn.
+E: Tranh không có người → loại mọi câu có người làm hoặc "is being + V3". Dây buộc từ thuyền vào cọc → "have been tied to a dock".

@@ -1,0 +1,151 @@
+#SOURCE Đề tự soạn 10
+@101 word-form
+Q: The new tea shop has been very ------- with students from the nearby college.
+O: popular | popularity | popularly | popularize
+E: Sau "has been very" cần tính từ → popular (được ưa chuộng).
+V: Tiệm trà mới rất được sinh viên trường cao đẳng gần đó ưa chuộng.
+@102 vocab-in-context
+Q: Many tourists ------- the island in September, after the hot weather has ended.
+O: visit | lend | wear | reply
+E: "visit the island" = đến thăm đảo. reply cần giới từ "to".
+V: Nhiều du khách đến thăm đảo vào tháng 9, sau khi hết nắng nóng.
+@103 pronouns
+Q: Mr. Ferrante asked us to send the invoices directly to -------.
+O: him | he | his | himself
+E: Sau giới từ "to" cần tân ngữ → him. Chủ ngữ của "send" là "us" nên không dùng himself.
+V: Ông Ferrante bảo chúng tôi gửi hoá đơn thẳng cho ông.
+@104 prepositions
+Q: All of the paintings in this room were made ------- 1880 and 1910.
+O: between | during | within | from
+E: "between A and B" = giữa A và B. from phải đi với to.
+V: Mọi bức tranh trong phòng này được vẽ trong khoảng từ năm 1880 đến 1910.
+@105 vocab-in-context
+Q: The elevator is out of -------, so please use the stairs.
+O: order | style | print | town
+E: "out of order" = bị hỏng.
+V: Thang máy bị hỏng, vui lòng đi thang bộ.
+@106 word-form
+Q: The guide spoke ------- so that the visitors could understand every word.
+O: clearly | clear | clarity | clearer
+E: Bổ nghĩa cho động từ "spoke" cần trạng từ → clearly.
+V: Hướng dẫn viên nói rõ ràng để khách hiểu từng chữ.
+@107 conjunctions
+Q: ------- the bridge was closed, the bus had to take a longer route.
+O: Since | Unless | Although | Whether
+E: Mệnh đề nêu lý do → Since (vì).
+V: Vì cầu bị đóng, xe buýt phải đi đường vòng xa hơn.
+@108 tenses
+Q: The two companies ------- together on several projects since 2015.
+O: have worked | work | worked | will work
+E: "since 2015" → hiện tại hoàn thành: have worked.
+V: Hai công ty đã hợp tác trong nhiều dự án từ năm 2015.
+@109 vocab-in-context
+Q: Ms. Arroyo's flight was -------, so the meeting has been moved to tomorrow.
+O: delayed | folded | poured | employed
+E: Chuyến bay "bị hoãn" → delayed, khớp với việc dời cuộc họp.
+V: Chuyến bay của cô Arroyo bị trễ nên cuộc họp dời sang ngày mai.
+@110 word-form
+Q: The mayor thanked the volunteers for their ------- during the flood.
+O: assistance | assist | assisted | assists
+E: Sau tính từ sở hữu "their" cần danh từ → assistance (sự giúp đỡ).
+V: Thị trưởng cảm ơn các tình nguyện viên đã giúp đỡ trong trận lụt.
+@111 verb-forms
+Q: Mr. Osterberg is considering ------- his bakery to a larger building.
+O: moving | to move | move | moved
+E: Cấu trúc "consider + V-ing" → moving.
+V: Ông Osterberg đang cân nhắc chuyển tiệm bánh sang một toà nhà lớn hơn.
+@112 vocab-in-context
+Q: The instructions are printed on the ------- of the box, under the picture.
+O: side | sight | size | site
+E: "on the side of the box" = ở cạnh hộp. Các từ còn lại chỉ gần giống âm.
+V: Hướng dẫn được in ở cạnh hộp, dưới bức hình.
+@113 prepositions
+Q: Employees may dress casually ------- Fridays unless they are meeting clients.
+O: on | in | at | by
+E: Trước thứ trong tuần dùng "on".
+V: Nhân viên được mặc thoải mái vào thứ Sáu trừ khi gặp khách hàng.
+@114 word-form
+Q: Everyone at the meeting praised the ------- of Ms. Tran's design.
+O: simplicity | simple | simply | simplify
+E: Giữa "the" và "of" cần danh từ → simplicity (sự đơn giản).
+V: Mọi người trong cuộc họp đều khen sự đơn giản trong thiết kế của cô Tran.
+@115 passive
+Q: The old wooden stairs ------- with stone ones next month.
+O: will be replaced | will replace | replaced | are replacing
+E: Cầu thang "được thay", "next month" → tương lai bị động.
+V: Cầu thang gỗ cũ sẽ được thay bằng cầu thang đá vào tháng tới.
+@116 vocab-in-context
+Q: The farm sells its vegetables ------- to restaurants, without using a wholesaler.
+O: directly | slightly | recently | rarely
+E: "without using a wholesaler" (không qua bán buôn) → directly (trực tiếp).
+V: Nông trại bán rau trực tiếp cho nhà hàng, không qua nhà bán buôn.
+@117 conjunctions
+Q: You can pay for your order online ------- in person at our service counter.
+O: or | but | so | yet
+E: Nêu hai cách để chọn → or.
+V: Bạn có thể thanh toán trên mạng hoặc trực tiếp tại quầy dịch vụ.
+@118 relative
+Q: We spoke with a designer ------- work has appeared in many magazines.
+O: whose | who | whom | which
+E: Trước danh từ "work", chỉ sở hữu → whose.
+V: Chúng tôi đã nói chuyện với một nhà thiết kế có tác phẩm xuất hiện trên nhiều tạp chí.
+@119 vocab-in-context
+Q: The hotel has an excellent ------- for friendly service and clean rooms.
+O: reputation | repetition | reservation | reduction
+E: "a reputation for" = nổi tiếng về.
+V: Khách sạn rất có tiếng về dịch vụ thân thiện và phòng sạch.
+@120 word-form
+Q: Mr. Whelan has become more ------- about speaking in public since he took the course.
+O: confident | confidently | confidence | confide
+E: Sau "has become more" cần tính từ → confident (tự tin).
+V: Ông Whelan tự tin hơn khi nói trước đám đông từ sau khoá học.
+@121 pronouns
+Q: The twins started the business by -------, with no money from their family.
+O: themselves | them | their | they
+E: "by themselves" = tự mình, không ai giúp.
+V: Hai anh em sinh đôi tự mình mở doanh nghiệp, không có tiền từ gia đình.
+@122 vocab-in-context
+Q: The cook used a small stone to ------- the kitchen knives.
+O: sharpen | flatten | widen | fasten
+E: Dùng đá để "mài" dao → sharpen.
+V: Đầu bếp dùng một viên đá nhỏ để mài dao bếp.
+@123 quantifiers
+Q: ------- employee at the factory receives two sets of work clothes a year.
+O: Every | All | Most | Some of
+E: Danh từ số ít "employee" + động từ "receives" → Every.
+V: Mỗi nhân viên nhà máy được nhận hai bộ đồ bảo hộ một năm.
+@124 word-form
+Q: The new packaging protects glass bottles more ------- than the old boxes did.
+O: effectively | effective | effect | effectiveness
+E: Bổ nghĩa cho động từ "protects" cần trạng từ → more effectively than.
+V: Bao bì mới bảo vệ chai thuỷ tinh hiệu quả hơn thùng cũ.
+@125 vocab-in-context
+Q: The architect made several small ------- to the plan after talking with the owners.
+O: changes | chances | charges | chains
+E: "make changes to a plan" = sửa bản vẽ.
+V: Kiến trúc sư sửa vài chỗ nhỏ trong bản vẽ sau khi nói chuyện với chủ nhà.
+@126 prepositions
+Q: The train to Kemi will depart from platform 6 ------- of platform 2.
+O: instead | because | ahead | regardless
+E: "instead of" = thay vì.
+V: Tàu đi Kemi sẽ khởi hành từ sân ga số 6 thay vì sân ga số 2.
+@127 conjunctions
+Q: The concert was free, ------- hundreds of people came early to find good seats.
+O: so | or | nor | because
+E: Vế sau là kết quả → so.
+V: Buổi hoà nhạc miễn phí nên hàng trăm người đến sớm để tìm chỗ tốt.
+@128 vocab-in-context
+Q: Dr. Paredes is ------- for training all new laboratory assistants.
+O: responsible | possible | suitable | valuable
+E: "be responsible for + V-ing" = chịu trách nhiệm.
+V: Tiến sĩ Paredes chịu trách nhiệm đào tạo mọi trợ lý phòng thí nghiệm mới.
+@129 word-form
+Q: Before signing, please read the ------- of the agreement on the last page.
+O: summary | summarize | summarized | summarizing
+E: Giữa "the" và "of" cần danh từ → summary (bản tóm tắt).
+V: Trước khi ký, vui lòng đọc phần tóm tắt thoả thuận ở trang cuối.
+@130 vocab-in-context
+Q: Heavy snow ------- the workers from finishing the roof before the weekend.
+O: prevented | protected | predicted | presented
+E: "prevent someone from + V-ing" = ngăn không cho làm gì. protect ... from đi với điều nguy hại, không phải việc cần hoàn thành.
+V: Tuyết dày khiến thợ không thể làm xong mái nhà trước cuối tuần.

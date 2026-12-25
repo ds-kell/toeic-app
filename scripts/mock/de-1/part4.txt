@@ -1,0 +1,223 @@
+# Part 4 (Bài nói). Định dạng như part3.txt; thêm K: loại bài nói (tiếng Anh, giọng đọc nhắc tới)
+
+@ theater-welcome | Thông báo trước vở diễn
+K: announcement
+W: Good evening, and welcome to the Larkspur Theater. Tonight's performance of The Clockmaker's Daughter will begin in ten minutes. Please note that the role of the mayor, usually played by Hugo Bellamy, will be performed tonight by Simon Achebe.
+= Chào buổi tối và chào mừng quý vị tới nhà hát Larkspur. Vở The Clockmaker's Daughter tối nay sẽ bắt đầu sau mười phút nữa. Xin lưu ý vai thị trưởng, vốn do Hugo Bellamy đóng, tối nay sẽ do Simon Achebe thể hiện.
+W: We kindly ask you to switch off your phones and to refrain from taking pictures, as the flash can be dangerous for our dancers.
+= Xin quý vị vui lòng tắt điện thoại và không chụp ảnh, vì đèn flash có thể gây nguy hiểm cho các vũ công.
+W: During the twenty-minute intermission, drinks will be on sale in the upstairs lounge. The line there can get quite long, so you may order in advance now at the table beside the main entrance. Enjoy the show!
+= Trong hai mươi phút giải lao, đồ uống được bán ở sảnh trên lầu. Hàng chờ ở đó có thể khá dài, nên quý vị có thể đặt trước ngay bây giờ tại bàn cạnh lối vào chính. Chúc quý vị xem vui vẻ!
+Q: What does the speaker say about tonight's performance? | Người nói cho biết gì về buổi diễn tối nay?
++ A different actor will play a role.
+- It will start later than planned. | It is the final show of the season. | The writer will be in the audience.
+E: "the role of the mayor, usually played by Hugo Bellamy, will be performed tonight by Simon Achebe" → đổi diễn viên.
+Q: Why should listeners avoid taking pictures? | Vì sao người nghe không nên chụp ảnh?
++ To keep the performers safe
+- To protect some old paintings | To avoid blocking the view | To respect a copyright rule
+E: "the flash can be dangerous for our dancers".
+Q: What can listeners do near the main entrance? | Người nghe có thể làm gì gần lối vào chính?
++ Order drinks early
+- Leave their coats and bags | Buy a program | Meet the cast
+E: "you may order in advance now at the table beside the main entrance" (in advance = early).
+
+@ roofer-message | Lời nhắn của thợ sửa mái
+K: telephone message
+M: Hello, Ms. Tanaka. This is Greg from Summit Roofing. We were scheduled to replace the gutters on your house this Thursday, but strong winds are expected that day, and it wouldn't be safe for my crew to be up on ladders.
+= Chào cô Tanaka. Tôi là Greg của Summit Roofing. Theo lịch thì thứ Năm này chúng tôi thay máng nước cho nhà cô, nhưng dự báo hôm đó gió mạnh, thợ của tôi leo thang sẽ không an toàn.
+M: I could move you to Friday afternoon or to the following Monday morning. The job should take around three hours either way, and the price we agreed on won't change.
+= Tôi có thể dời sang chiều thứ Sáu hoặc sáng thứ Hai tuần sau. Cách nào thì cũng mất chừng ba tiếng, và giá đã thoả thuận không đổi.
+M: One more thing. There's a stack of firewood against the back wall. We'll need that space for our equipment, so please have it moved before we arrive. Call me back at this number and tell me which day you'd like. Thanks!
+= Còn một việc nữa. Có đống củi xếp sát tường phía sau. Chúng tôi cần chỗ đó để đặt thiết bị, nên cô cho dời đi trước khi chúng tôi tới nhé. Cô gọi lại số này và cho tôi biết muốn chọn ngày nào. Cảm ơn cô!
+Q: Why does the speaker want to reschedule? | Vì sao người nói muốn đổi lịch?
++ The weather will be unsafe.
+- A worker is ill. | Some materials are out of stock. | Another job is taking longer than expected.
+E: "strong winds are expected that day, and it wouldn't be safe for my crew".
+Q: What does the speaker say about the price? | Người nói cho biết gì về giá?
++ It will stay the same.
+- It must be paid in advance. | It includes a discount. | It depends on the number of hours.
+E: "the price we agreed on won't change".
+Q: What is Ms. Tanaka asked to do before the crew arrives? | Cô Tanaka được đề nghị làm gì trước khi thợ tới?
++ Clear an area
+- Choose a color | Rent a taller ladder | Unlock a gate
+E: Củi chiếm chỗ đặt thiết bị: "please have it moved before we arrive" → dọn trống khu vực đó.
+
+@ app-ratings | Đánh giá của các chi nhánh
+K: excerpt from a meeting
+T: Customer Ratings by Branch | table
+T= Branch | March | April
+T- Airport | 4.1 | 4.2
+T- Downtown | 4.4 | 4.3
+T- Harbor | 3.6 | 4.5
+T- University | 4.0 | 4.0
+W: Let's turn to the customer ratings for our four sandwich shops. Overall, April was a good month. I'd especially like to congratulate the branch that went up by almost a full point.
+= Ta chuyển sang phần đánh giá của khách về bốn tiệm bánh mì. Nhìn chung tháng Tư là một tháng tốt. Tôi đặc biệt muốn chúc mừng chi nhánh tăng gần trọn một điểm.
+W: So what did they do differently? In March, customers kept writing that they had waited too long at lunchtime. The manager, Teresa, started having two people make sandwiches between twelve and two instead of one, and the complaints stopped.
+= Vậy họ đã làm gì khác? Hồi tháng Ba, khách cứ viết rằng giờ trưa phải đợi quá lâu. Quản lý là Teresa bắt đầu xếp hai người làm bánh trong khoảng mười hai giờ tới hai giờ thay vì một, và không còn ai phàn nàn nữa.
+W: I'd like the rest of you to try the same thing in May. Teresa has kindly brought her staff schedule along, so let me pass around some copies.
+= Tôi muốn các chi nhánh còn lại thử cách đó trong tháng Năm. Teresa đã mang theo bảng phân ca của mình, để tôi phát cho mọi người.
+Q: Look at the graphic. Which branch does the speaker congratulate? | Nhìn bảng. Người nói chúc mừng chi nhánh nào?
++ Harbor
+- Airport | Downtown | University
+E: "the branch that went up by almost a full point": Harbor tăng từ 3.6 lên 4.5, tức 0.9 điểm. Airport chỉ tăng 0.1.
+Q: What did customers complain about in March? | Hồi tháng Ba khách phàn nàn về điều gì?
++ Slow service
+- High prices | A limited choice of drinks | Noisy seating areas
+E: "customers kept writing that they had waited too long at lunchtime".
+Q: What will the speaker do next? | Người nói sẽ làm gì tiếp theo?
++ Distribute some schedules
+- Introduce a new branch manager | Read some reviews aloud | Taste some sandwiches
+E: "Teresa has kindly brought her staff schedule along, so let me pass around some copies" (pass around = distribute).
+
+@ language-ad | Quảng cáo khoá học ngoại ngữ
+K: advertisement
+M: Have you been meaning to learn a language but can never find the time? At Tandem Tongues, our lessons last only fifteen minutes, and they happen over the phone, so you can study while you walk the dog or wash the dishes.
+= Bạn định học ngoại ngữ mà mãi không có thời gian? Ở Tandem Tongues, mỗi buổi học chỉ mười lăm phút và diễn ra qua điện thoại, nên bạn có thể học trong lúc dắt chó đi dạo hay rửa bát.
+M: What makes us special is our teachers. Every one of them lives in the country where the language is spoken, so you'll pick up expressions that aren't in any textbook.
+= Điều làm chúng tôi khác biệt là giáo viên. Ai cũng đang sống ở đất nước nói thứ tiếng đó, nên bạn sẽ học được những cách nói không có trong sách giáo khoa nào.
+M: Choose from nineteen languages. And if you join before the end of this month, you can bring a friend along for half price. Visit our website to hear a recorded lesson and see if our style suits you.
+= Bạn có thể chọn trong mười chín thứ tiếng. Nếu đăng ký trước cuối tháng này, bạn được rủ thêm một người bạn học với nửa giá. Hãy vào trang web nghe thử một buổi học ghi âm xem cách dạy của chúng tôi có hợp với bạn không.
+Q: What does the speaker emphasize about the lessons? | Người nói nhấn mạnh điều gì về các buổi học?
++ They are short.
+- They are held in small groups. | They come with a textbook. | They are designed for children.
+E: "our lessons last only fifteen minutes".
+Q: What does the speaker say about the teachers? | Người nói cho biết gì về giáo viên?
++ They live in different countries.
+- They have written textbooks. | They speak several languages. | They work only in the evening.
+E: "Every one of them lives in the country where the language is spoken" → mỗi thứ tiếng một nước, nên họ sống ở nhiều nước khác nhau.
+Q: What can listeners do on the website? | Người nghe có thể làm gì trên trang web?
++ Listen to a sample lesson
+- Take a short placement test | Read about the teachers | Download a dictionary
+E: "Visit our website to hear a recorded lesson".
+
+@ boat-tour | Tour thuyền trên sông
+K: tour information
+T: Riverside Boat Tour | map
+T= Stop | Location
+T- Stop 1 | Old Mill
+T- Stop 2 | Rose Garden
+T- Stop 3 | Glass Museum
+T- Stop 4 | Fish Market
+W: Welcome aboard, everybody. I'm Annika, and I'll be with you for the next two hours. Normally we go ashore at all four stops on your map, but the rose garden is closed today for a private wedding, so we'll sail straight past it and spend the extra time at the following stop.
+= Chào mừng mọi người lên thuyền. Tôi là Annika, tôi sẽ đi cùng quý vị trong hai tiếng tới. Bình thường ta lên bờ ở cả bốn điểm trên bản đồ, nhưng hôm nay vườn hồng đóng cửa vì có đám cưới riêng, nên thuyền sẽ chạy thẳng qua và ta dành thêm thời gian ở điểm kế tiếp.
+W: That works out nicely, because there's a demonstration there at eleven that most groups never have time to see.
+= Thế lại hay, vì ở đó lúc mười một giờ có một buổi trình diễn mà phần lớn các đoàn không bao giờ kịp xem.
+W: It's windy on the water this morning, so hold on to your hats. There are blankets in the wooden chest behind me. Please help yourselves.
+= Sáng nay trên sông có gió, quý vị nhớ giữ mũ. Trong rương gỗ sau lưng tôi có chăn. Mời quý vị cứ tự nhiên lấy.
+Q: Why has the tour been changed? | Vì sao tour thay đổi?
++ A private event is being held.
+- A boat needs repairs. | The river is too shallow. | A guide is unavailable.
+E: "the rose garden is closed today for a private wedding" (wedding = sự kiện riêng).
+Q: Look at the graphic. Where will the listeners spend extra time? | Nhìn bảng. Người nghe sẽ có thêm thời gian ở đâu?
++ At the Glass Museum
+- At the Old Mill | At the Rose Garden | At the Fish Market
+E: Bỏ qua vườn hồng (Stop 2) và "spend the extra time at the following stop" → điểm kế tiếp là Stop 3, Glass Museum.
+Q: What are the listeners invited to take? | Người nghe được mời lấy gì?
++ Blankets
+- Hats | Maps | Drinks
+E: "There are blankets in the wooden chest behind me. Please help yourselves". Mũ là đồ của khách, chỉ được nhắc giữ cho khỏi bay.
+
+@ bridge-news | Tin về cầu đi bộ
+K: news report
+M: In local news, the city's new footbridge over the Alder River will open to the public this Sunday, two months ahead of schedule. The bridge connects the Westfield neighborhood with the central train station, cutting a twenty-five-minute walk to just eight.
+= Tin địa phương: cầu đi bộ mới của thành phố bắc qua sông Alder sẽ mở cho người dân vào Chủ nhật này, sớm hơn kế hoạch hai tháng. Cầu nối khu Westfield với ga tàu trung tâm, rút quãng đi bộ hai mươi lăm phút xuống còn tám phút.
+M: Shop owners near the station are already celebrating. Bookseller Lena Fischer told us she has hired two more people because she expects many new customers.
+= Các chủ tiệm gần ga đã ăn mừng. Chủ hiệu sách Lena Fischer cho chúng tôi biết bà vừa thuê thêm hai người vì dự đoán sẽ có nhiều khách mới.
+M: To mark the occasion, a brass band will lead residents across the bridge at noon on Sunday. Parking nearby will be limited, so city officials recommend coming by train or on foot.
+= Để đánh dấu dịp này, trưa Chủ nhật một ban kèn đồng sẽ dẫn đầu người dân đi qua cầu. Chỗ đậu xe gần đó có hạn, nên thành phố khuyên người dân đi tàu hoặc đi bộ tới.
+Q: What is mentioned about the bridge? | Bài nói nhắc gì về cây cầu?
++ It was finished earlier than planned.
+- It is open to cars and buses. | It was paid for by shop owners. | It replaces an older bridge.
+E: "two months ahead of schedule" → sớm hơn kế hoạch.
+Q: What has Lena Fischer recently done? | Lena Fischer vừa làm gì?
++ She hired additional staff.
+- She opened a second store. | She moved to Westfield. | She published a book.
+E: "she has hired two more people because she expects many new customers".
+Q: What will take place on Sunday? | Chuyện gì sẽ diễn ra vào Chủ nhật?
++ A walk with musicians
+- A bicycle race | An outdoor food market | A speech by the mayor
+E: "a brass band will lead residents across the bridge at noon on Sunday".
+
+@ kitchen-safety | Hướng dẫn cho nhân viên bếp mới
+K: talk
+W: Before you begin your first shift, let me show you a few things about working in this kitchen. Always wear the closed shoes we gave you. The floor by the sinks gets wet, and last year someone slipped and hurt his wrist.
+= Trước khi các bạn vào ca đầu tiên, để tôi chỉ vài điều về việc làm trong căn bếp này. Lúc nào cũng phải đi đôi giày kín mà chúng tôi đã phát. Sàn cạnh bồn rửa hay ướt, năm ngoái có người trượt ngã đau cổ tay.
+W: Next, the big mixer. It looks simple, I know. But Carlos has been here for nine years, and he still reads the checklist every single time. It's on the wall, right above the switch.
+= Kế đến là chiếc máy trộn lớn. Tôi biết trông nó đơn giản. Nhưng Carlos làm ở đây chín năm rồi mà lần nào anh ấy cũng đọc bảng kiểm tra. Nó treo trên tường, ngay phía trên công tắc.
+W: All right, any questions so far? If not, follow me to the cold room, and I'll explain how we label the containers.
+= Nào, tới đây có ai hỏi gì không? Nếu không thì theo tôi sang phòng lạnh, tôi sẽ giải thích cách dán nhãn hộp đựng.
+Q: Who most likely are the listeners? | Người nghe nhiều khả năng là ai?
++ New kitchen employees
+- Safety inspectors | Cooking show viewers | Appliance salespeople
+E: "Before you begin your first shift" và "working in this kitchen".
+Q: Why does the speaker mention Carlos? | Vì sao người nói nhắc tới Carlos?
++ To stress the importance of a checklist
+- To praise his cooking skills | To announce his retirement | To explain who will train the listeners
+E: "he still reads the checklist every single time" → người chín năm kinh nghiệm còn đọc thì người mới càng phải đọc.
+Q: What will the listeners learn about next? | Tiếp theo người nghe sẽ được học về gì?
++ Labeling containers
+- Cleaning the sinks | Operating a mixer | Ordering supplies
+E: "I'll explain how we label the containers".
+
+@ retirement-speech | Phát biểu chia tay đồng nghiệp
+K: speech
+M: Thank you all for coming to say goodbye to Ruth Calloway. When Ruth joined our hospital, patient records were kept on paper in the basement, and finding one could take an hour.
+= Cảm ơn mọi người đã tới chia tay Ruth Calloway. Khi Ruth vào làm ở bệnh viện, hồ sơ bệnh nhân còn là giấy tờ cất dưới tầng hầm, tìm một bộ có khi mất cả tiếng.
+M: She led the team that moved everything onto computers, and she did it without losing a single file. Today other hospitals send people here to learn from her system.
+= Cô ấy dẫn dắt nhóm chuyển tất cả lên máy tính, mà không mất một hồ sơ nào. Ngày nay các bệnh viện khác cử người tới đây học hệ thống của cô.
+M: Ruth tells me she's planning to sail around Greece with her husband. Ruth, we wondered what to give you, and then we thought about all that sunshine. So before we cut the cake, please come up here and open this box.
+= Ruth kể với tôi là cô ấy định cùng chồng đi thuyền buồm quanh Hy Lạp. Ruth à, chúng tôi cứ băn khoăn nên tặng chị gì, rồi nghĩ tới bao nhiêu là nắng ở đó. Vậy nên trước khi cắt bánh, mời chị lên đây mở chiếc hộp này.
+Q: What is the purpose of the speech? | Mục đích của bài phát biểu là gì?
++ To honor a departing colleague
+- To welcome a new doctor | To thank a group of donors | To open a new hospital wing
+E: "Thank you all for coming to say goodbye to Ruth Calloway".
+Q: What did Ruth Calloway accomplish? | Ruth Calloway đã làm được điều gì?
++ She made records electronic.
+- She reduced waiting times for patients. | She trained volunteers overseas. | She raised money for equipment.
+E: "She led the team that moved everything onto computers", trong đó "everything" là hồ sơ bệnh nhân.
+Q: What will Ruth Calloway most likely do next? | Ruth Calloway nhiều khả năng sẽ làm gì tiếp theo?
++ Open a gift
+- Give a short speech | Cut a cake | Show some photographs
+E: "before we cut the cake, please come up here and open this box" → mở quà trước, cắt bánh sau.
+
+@ packaging-redesign | Đổi bao bì sữa chua
+K: excerpt from a meeting
+W: I have some feedback on the new packaging for our yogurt. We showed three designs to shoppers in six supermarkets, and the plain white cup was the clear favorite. People said it looked fresh and natural.
+= Tôi có phản hồi về bao bì mới của sữa chua. Chúng ta đưa ba mẫu cho người mua ở sáu siêu thị xem, và cốc trắng trơn được thích nhất, bỏ xa hai mẫu kia. Mọi người bảo trông nó tươi và tự nhiên.
+W: There was one problem, though. Older shoppers had trouble reading the ingredients because the letters were so small. We could use larger letters, but the cup is only seven centimeters tall.
+= Nhưng có một vấn đề. Người lớn tuổi khó đọc phần thành phần vì chữ quá nhỏ. Ta có thể dùng chữ to hơn, nhưng cốc chỉ cao có bảy xăng-ti-mét.
+W: So the design team is thinking of printing the ingredients on the lid instead. I've asked them to make a few samples, and they'll be here on Tuesday. I'd like everyone to stop by my office that day and take a look.
+= Vì vậy nhóm thiết kế đang tính in thành phần lên nắp. Tôi đã nhờ họ làm vài mẫu, thứ Ba sẽ có ở đây. Tôi muốn mọi người hôm đó ghé phòng tôi xem qua.
+Q: How did the company collect opinions? | Công ty thu thập ý kiến bằng cách nào?
++ By talking to shoppers in stores
+- By sending an online survey | By inviting people to a factory | By calling regular customers
+E: "We showed three designs to shoppers in six supermarkets".
+Q: What does the speaker imply when she says, "the cup is only seven centimeters tall"? | Người nói ngụ ý gì khi nói "the cup is only seven centimeters tall"?
++ There is not enough space for larger print.
+- The cup costs little to produce. | Customers want more yogurt. | A measurement was recorded incorrectly.
+E: Câu trước là "We could use larger letters, but" → cốc nhỏ nên không đủ chỗ cho chữ to.
+Q: What does the speaker ask the listeners to do on Tuesday? | Người nói đề nghị người nghe làm gì vào thứ Ba?
++ Look at some samples
+- Visit a supermarket | Submit new designs | Taste a product
+E: Các mẫu "they'll be here on Tuesday" và "stop by my office that day and take a look".
+
+@ garden-radio | Chương trình làm vườn trên đài
+K: broadcast
+M: You're listening to Green Thumbs, the show for people who love their gardens. I'm Patrick Nwosu. We've had hardly any rain this month, and many of you have written in to say your tomatoes are looking sad.
+= Quý vị đang nghe Green Thumbs, chương trình dành cho người yêu vườn. Tôi là Patrick Nwosu. Tháng này hầu như không mưa, và nhiều quý vị viết thư kể rằng cà chua nhà mình trông héo hon.
+M: Here's my advice. Don't water them every day. Water them deeply twice a week, early in the morning, and spread some straw around the roots to keep the soil cool.
+= Lời khuyên của tôi thế này. Đừng tưới mỗi ngày. Hãy tưới thật đẫm hai lần một tuần vào sáng sớm, và phủ ít rơm quanh gốc để giữ đất mát.
+M: Later in the program, I'll be joined by Dr. Yuki Arai, whose new book is about growing vegetables on city balconies. We're giving away five signed copies, and all you have to do is send us a photo of your own balcony. First, though, a word from our sponsor.
+= Lát nữa trong chương trình, tôi sẽ trò chuyện với tiến sĩ Yuki Arai, tác giả cuốn sách mới về trồng rau trên ban công thành phố. Chúng tôi tặng năm cuốn có chữ ký, quý vị chỉ cần gửi ảnh ban công nhà mình. Nhưng trước hết là đôi lời từ nhà tài trợ.
+Q: What problem have listeners written about? | Thính giả đã viết thư về vấn đề gì?
++ Unhealthy plants
+- Harmful garden insects | Heavy rainfall | Expensive seeds
+E: "many of you have written in to say your tomatoes are looking sad" → cây không khoẻ.
+Q: What does the speaker recommend? | Người nói khuyên điều gì?
++ Watering less frequently
+- Moving plants indoors | Replacing the soil | Planting later in the year
+E: "Don't water them every day. Water them deeply twice a week" → tưới thưa hơn.
+Q: How can listeners receive a book? | Thính giả làm thế nào để nhận sách?
++ By submitting a picture
+- By answering a question | By calling the studio | By visiting a bookstore
+E: "all you have to do is send us a photo of your own balcony".

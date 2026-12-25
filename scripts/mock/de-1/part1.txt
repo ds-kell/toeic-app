@@ -1,0 +1,44 @@
+# Part 1 (Mô tả tranh). Tranh: scripts/illustrations/part1/*.mjs
+# @ id | khoá tranh     + câu đúng | dịch     - câu sai | dịch | lý do sai (3 dòng)     E: giải thích
+
+@ cart | cart-boxes
++ He's pushing a cart loaded with boxes. | Anh ấy đang đẩy chiếc xe chất đầy thùng.
+- He's climbing a ladder. | Anh ấy đang trèo thang. | Có thang nhưng nó chỉ dựng ở tường.
+- He's closing the back of a truck. | Anh ấy đang đóng cửa sau xe tải. | Cửa thùng xe đang mở, anh ấy không chạm vào.
+- He's taping up a package. | Anh ấy đang dán băng keo một gói hàng. | Các thùng đã dán sẵn; tay anh ấy cầm tay đẩy.
+E: Hai tay nắm tay đẩy, trên xe là các thùng xếp chồng → "pushing a cart loaded with boxes".
+
+@ library | library-reach
++ She's reaching for a book on a shelf. | Cô ấy đang với lấy một cuốn sách trên kệ.
+- She's turning off a lamp on a table. | Cô ấy đang tắt đèn trên bàn. | Đèn ở trên bàn, xa cô ấy.
+- She's wheeling a cart across the room. | Cô ấy đang đẩy xe qua phòng. | Xe chở sách đứng yên bên cạnh.
+- She's folding up a step stool. | Cô ấy đang gập ghế bậc lại. | Cô ấy đang đứng trên ghế bậc.
+E: Cô ấy đứng trên ghế bậc, tay vươn lên cuốn sách ở kệ trên cùng → "reaching for a book".
+
+@ cafe | cafe-cup
++ A worker is handing a cup to a customer. | Một nhân viên đang đưa cốc cho khách.
+- A customer is sitting on a stool. | Một vị khách đang ngồi trên ghế quầy. | Hai ghế đều trống, khách đang đứng.
+- Some cups are being washed in a sink. | Vài chiếc cốc đang được rửa trong bồn. | Cốc nằm trên kệ, không có bồn rửa.
+- A worker is writing on a menu board. | Một nhân viên đang viết lên bảng thực đơn. | Bảng treo sau lưng, không ai viết.
+E: Người đeo tạp dề đứng sau quầy và khách cùng cầm chiếc cốc → đang đưa cốc cho khách.
+
+@ bikes | bikes-row
++ Some bicycles are lined up outside a building. | Vài chiếc xe đạp xếp thành hàng bên ngoài toà nhà.
+- Some flowers are being planted. | Vài bông hoa đang được trồng. | Hoa đã ở sẵn trong bồn; không có ai đang trồng.
+- A door has been left open. | Một cánh cửa đang để mở. | Cửa màu xanh đang đóng.
+- Some cyclists are riding along a busy street. | Vài người đi xe đạp đang chạy dọc con phố đông. | Trong tranh không có người.
+E: Tranh không có người, ba xe đạp dựng thành hàng trước tường nhà → "lined up outside a building".
+
+@ chef | chef-pot
++ He's stirring something in a pot. | Anh ấy đang khuấy thứ gì đó trong nồi.
+- He's slicing some vegetables. | Anh ấy đang thái rau củ. | Rau củ và dao nằm trên thớt, không ai dùng.
+- He's putting food into a refrigerator. | Anh ấy đang cho đồ ăn vào tủ lạnh. | Tủ lạnh đóng, ở phía sau bên phải.
+- He's hanging a pan on a rack. | Anh ấy đang treo chảo lên giá. | Chảo đã treo sẵn.
+E: Tay cầm muôi đặt trong nồi đang bốc hơi → "stirring something in a pot".
+
+@ airport | airport-line
++ Some travelers are standing in line at a counter. | Vài hành khách đang xếp hàng trước quầy.
+- Some passengers are boarding an airplane. | Vài hành khách đang lên máy bay. | Máy bay ở ngoài cửa kính, không ai lên.
+- Some people are unpacking their suitcases. | Vài người đang dỡ đồ trong vali. | Vali đều đóng, đặt cạnh chân.
+- A woman is lifting a bag onto a counter. | Một phụ nữ đang nhấc túi lên quầy. | Trên quầy chỉ có màn hình, không có túi.
+E: Ba người có vali đứng nối nhau trước quầy CHECK-IN → "standing in line at a counter".

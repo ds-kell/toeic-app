@@ -1,0 +1,101 @@
+# Part 6. @ id     P: đoạn văn (P: --- sang văn bản khác); chỗ trống viết {1}…{4} theo thứ tự câu
+# Mỗi câu:  V: bản dịch câu chứa chỗ trống    + đúng    - sai | sai | sai    E: giải thích
+
+@ warranty-letter
+P: June 3
+P: Mr. Colin Abara
+P: 27 Fernhill Lane
+P: Dear Mr. Abara,
+P: Thank you for returning your Brisa 200 desk fan to our service center. Our technician has examined it and found that the motor {1} by dust that collected inside the housing.
+P: Although this kind of damage is not normally covered by the warranty, we would like to repair the fan at no cost to you. {2} The work should take about a week, and we will send the fan back to you by courier.
+P: To prevent the problem from happening again, we recommend {3} the rear cover once a month and wiping the blades with a dry cloth. Full instructions are given on page 9 of your owner's manual.
+P: We value your business and hope you will {4} many more years of use from your fan.
+P: Sincerely,
+P: Marta Reyes, Brisa Customer Care
+V: Kỹ thuật viên đã kiểm tra và thấy động cơ bị hỏng do bụi tích tụ bên trong vỏ máy.
++ was damaged
+- damages | will damage | is damaging
+E: Có "by dust" phía sau và việc đã xảy ra → bị động quá khứ was damaged.
+V: Vui lòng cho chúng tôi biết quý khách có muốn chúng tôi tiến hành không.
++ Please let us know if you would like us to proceed.
+- The fan is available in three colors. | Your payment was received on May 28. | We no longer sell this type of motor.
+E: Câu trước đề nghị sửa miễn phí, câu sau nói thời gian sửa → ở giữa là hỏi khách có đồng ý không. "payment" mâu thuẫn với việc sửa miễn phí.
+V: Để sự cố không lặp lại, chúng tôi khuyên quý khách tháo nắp sau mỗi tháng một lần và lau cánh quạt bằng khăn khô.
++ removing
+- to remove | removal | removed
+E: recommend + V-ing → removing; song song với "wiping" ở vế sau.
+V: Chúng tôi trân trọng quý khách và mong quý khách sẽ dùng quạt tốt thêm nhiều năm nữa.
++ get
+- do | make | put
+E: "get ... use from/out of something" = dùng được lâu, tận dụng được. do, make, put không đi với cụm này.
+
+@ night-market-article
+P: PORT ELLERY (May 12)—The town's popular night market will return to Harbor Square on Friday, June 6. {1} last year's market was held only once a month, this summer visitors will be able to enjoy it every Friday evening until the end of August.
+P: More than fifty vendors have already signed up, offering everything from grilled seafood to secondhand books. {2} Local bands will also perform on a small stage beside the fountain.
+P: "We listened to what people told us," said Joanna Pike, who organizes the event. "They wanted more seating and {3} lines at the food stalls, so we have changed the layout completely."
+P: Admission is free. Because parking in the area is limited, visitors are {4} to use the bus, which will run until midnight on market days.
+V: Trong khi chợ năm ngoái chỉ họp mỗi tháng một lần, mùa hè này khách có thể tới vào mỗi tối thứ Sáu cho tới hết tháng Tám.
++ While
+- During | Until | Besides
+E: Đối chiếu năm ngoái với năm nay, theo sau là mệnh đề → While (trong khi). During và Besides đi với danh từ.
+V: Khoảng một phần ba trong số họ lần đầu tham gia.
++ About a third of them are taking part for the first time.
+- The square was named after a sea captain. | Tickets can be bought at the entrance. | The market has therefore been postponed.
+E: Câu trước nói về "More than fifty vendors" → "them" chỉ các gian hàng này. Câu về vé trái với "Admission is free".
+V: "Họ muốn có thêm chỗ ngồi và hàng chờ ngắn hơn ở các quầy đồ ăn, nên chúng tôi đã đổi hẳn cách bố trí."
++ shorter
+- shortly | shorten | shortage
+E: Trước danh từ "lines", song song với "more seating" → tính từ so sánh shorter.
+V: Vì khu vực này ít chỗ đậu xe, khách được khuyên đi xe buýt, chạy tới nửa đêm vào những ngày có chợ.
++ encouraged
+- forbidden | reminded of | accused
+E: Ít chỗ đậu xe → khách được khuyến khích đi xe buýt: be encouraged to V. "forbidden" trái nghĩa cả câu.
+
+@ expense-memo
+P: To: All sales representatives
+P: From: Finance Department
+P: Date: October 2
+P: Subject: Travel expenses
+P: Starting this month, travel expenses will be handled through an online system called PaperTrail. You will no longer need to keep paper receipts. {1}, you can simply take a picture of each one with your phone and upload it.
+P: Reports submitted by the twentieth of the month will be paid by the thirtieth. Those that arrive {2} will be processed the following month.
+P: A short training video is available on the company intranet. {3} If you still have questions after watching it, Theo Marsh in our department will be happy to help you.
+P: We are confident that the new system will save time for {4} involved.
+V: Thay vào đó, bạn chỉ cần dùng điện thoại chụp từng tờ rồi tải lên.
++ Instead
+- For example | Otherwise | Nevertheless
+E: Không phải giữ giấy nữa mà làm cách khác → Instead (thay vào đó).
+V: Báo cáo tới muộn hơn sẽ được xử lý vào tháng sau.
++ later
+- lateness | lately | latest
+E: So với hạn ngày hai mươi → later (muộn hơn). lately nghĩa là "dạo gần đây".
+V: Video chỉ dài sáu phút và đi qua từng bước.
++ It lasts only six minutes and covers every step.
+- Travel must be approved by your manager. | Our office has moved to the third floor. | Receipts should be stapled together.
+E: Câu trước nhắc video, câu sau có "after watching it" → câu ở giữa nói về video. Câu ghim hoá đơn trái với việc không giữ giấy nữa.
+V: Chúng tôi tin rằng hệ thống mới sẽ tiết kiệm thời gian cho tất cả những người liên quan.
++ everyone
+- each other | one another | every
+E: "everyone involved" = mọi người liên quan. "every" phải có danh từ theo sau.
+
+@ bookkeeper-ad
+P: Part-Time Bookkeeper Wanted
+P: Fenwick Family Dairy, a producer of award-winning cheeses, is looking for a {1} bookkeeper to join our small office team. You will keep track of orders, prepare invoices, and pay suppliers.
+P: Applicants should have at least two years of experience and be comfortable {2} with spreadsheets. Knowledge of the food industry is helpful but not required.
+P: The position is for twenty hours a week. {3} For instance, you may work five short days or three longer ones.
+P: To apply, send your résumé and the names of two former employers to jobs@fenwickdairy.example. Applications will be accepted {4} the position is filled.
+V: Fenwick Family Dairy, nhà sản xuất phô mai từng đoạt giải, đang tìm một nhân viên sổ sách đáng tin cậy cho nhóm văn phòng nhỏ của chúng tôi.
++ dependable
+- depend | dependably | depends
+E: Trước danh từ "bookkeeper" cần tính từ → dependable (đáng tin cậy).
+V: Ứng viên cần có ít nhất hai năm kinh nghiệm và quen làm việc với bảng tính.
++ working
+- worked | work | to be worked
+E: be comfortable + V-ing = thấy quen, thoải mái khi làm gì → working.
+V: Lịch làm việc linh hoạt.
++ The schedule is flexible.
+- The pay is reviewed every year. | Our cheeses are sold in twelve countries. | The office is a short walk from the station.
+E: Câu sau "For instance, you may work five short days or three longer ones" là ví dụ cho lịch linh hoạt.
+V: Chúng tôi nhận hồ sơ cho tới khi tuyển được người.
++ until
+- by | since | during
+E: Việc nhận hồ sơ kéo dài "cho tới khi" → until + mệnh đề. by và during đi với danh từ.

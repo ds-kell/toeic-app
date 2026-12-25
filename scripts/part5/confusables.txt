@@ -355,7 +355,7 @@ q | The museum ------- an outside firm to redesign its website. | hired | rented
 - percentage không đi ngay sau con số: a large percentage of …
 ex | Ten percent of the staff work from home. | Mười phần trăm nhân viên làm việc tại nhà.
 ex | A small percentage of parcels arrive late. | Một tỷ lệ nhỏ bưu kiện đến muộn.
-q | A large ------- of our subscribers renew every year. | percentage | percent | percents | percentile | Sau tính từ "large", không có con số → percentage. | Tỷ lệ lớn người đăng ký của chúng tôi gia hạn mỗi năm.
+q | A large ------- of our subscribers renew every year. | percentage | percent | percents | percentile | Sau tính từ "large", không có con số → percentage. | Một tỷ lệ lớn người đăng ký của chúng tôi gia hạn mỗi năm.
 q | About 40 ------- of the seats have already been reserved. | percent | percentage | percentages | percentile | Ngay sau con số 40 → percent. | Khoảng 40 phần trăm số ghế đã được đặt.
 q | The report shows the ------- of orders delivered on time. | percentage | percent | percents | percentile | Sau "the", không có con số → percentage. | Báo cáo cho thấy tỷ lệ đơn hàng được giao đúng hạn.
 

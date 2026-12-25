@@ -46,6 +46,8 @@ function RootStack() {
         <Stack.Screen name="learn/lesson" options={learn} />
         <Stack.Screen name="learn/sentences" options={learn} />
         <Stack.Screen name="learn/listening" options={learn} />
+        <Stack.Screen name="learn/exam" options={{ ...learn, gestureEnabled: false }} />
+        <Stack.Screen name="learn/exam-result" options={learn} />
         <Stack.Screen name="learn/test" options={{ ...learn, gestureEnabled: false }} />
       </Stack.Protected>
       <Stack.Protected guard={!state.onboarded}>

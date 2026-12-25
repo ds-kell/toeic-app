@@ -140,7 +140,7 @@ performance|n|/pəˈfɔːməns/|buổi biểu diễn; hiệu suất, thành tíc
 festival|n|/ˈfestɪvl/|lễ hội, liên hoan|a special event with music, food or shows|The food festival attracts people from many countries.|Lễ hội ẩm thực thu hút người từ nhiều nước.
 admission|n|/ədˈmɪʃn/|sự vào cửa, tiền vào cửa; sự nhận vào|permission to enter; the price of entering|Admission is free for children under six.|Trẻ em dưới sáu tuổi được vào cửa miễn phí.
 presenter|n|/prɪˈzentə(r)/|người thuyết trình, người dẫn chương trình|a person who gives a talk or introduces a show|The next presenter is a well-known writer.|Người thuyết trình tiếp theo là một nhà văn nổi tiếng.
-organizer|n|/ˈɔːɡənaɪzə(r)/|người tổ chức, ban tổ chức|a person who plans an event|The organizer thanked all the helpers.|Người tổ chức đã cảm ơn mọi người giúp việc.
+organizer|n|/ˈɔːɡənaɪzə(r)/|người tổ chức, ban tổ chức|a person who plans an event|The organizer thanked all the helpers.|Người tổ chức đã cảm ơn tất cả những người đã giúp đỡ.
 occasion|n|/əˈkeɪʒn/|dịp, sự kiện đặc biệt|a particular time or special event|This restaurant is perfect for a special occasion.|Nhà hàng này rất hợp cho một dịp đặc biệt.
 nearby|adj, adv|/ˌnɪəˈbaɪ/|gần đó, ở gần|not far away|We had lunch at a nearby noodle shop.|Chúng tôi ăn trưa ở một quán mì gần đó.
 

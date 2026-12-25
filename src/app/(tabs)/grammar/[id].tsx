@@ -27,7 +27,7 @@ export default function GrammarTopic() {
         <SectionTitle>Luyện tập</SectionTitle>
         <Card style={{ gap: space.md }}>
           <T kind="sub">
-            {t.questions.length} câu{exam ? ` (${exam} từ đề thật)` : ''}
+            {t.questions.length} câu{exam ? ` (${exam} trong 10 đề tự soạn)` : ''}
             {g ? ` · đã làm ${g.answered} lượt · đúng ${Math.round((g.correct / g.answered) * 100)}%` : ''}
             {wrongHere ? ` · ${wrongHere} câu đang sai` : ''}
           </T>

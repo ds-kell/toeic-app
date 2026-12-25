@@ -1,0 +1,542 @@
+#SOURCE Đề tự soạn 1
+
+@SET 131-134 email
+P: To: All staff, Norbrook Publishing
+P: From: Helen Adeyemi, Facilities
+P: Date: March 3 · Subject: Kitchen renovation
+P: The third-floor kitchen will be closed for renovation from March 10 to March 21. During this time, the refrigerators [131] to the storage room beside the elevators, where you may continue to keep your lunches. [132] Anything left in the kitchen cabinets after that time will be thrown away.
+P: When the work is finished, the kitchen will have a larger sink, two new microwaves, and [133] seating for up to twenty people. We know that the noise may be [134] for those of you with nearby desks. If you would like to work in another part of the building, please contact me, and I will find you a space.
+@131
+O: will be moved | were moved | moving | have moved
+E: E-mail viết ngày 3/3, việc diễn ra 10–21/3 (tương lai), tủ lạnh "được chuyển" → tương lai bị động will be moved.
+V: Trong thời gian này, tủ lạnh sẽ được chuyển sang phòng kho cạnh thang máy.
+@132
+O: Please remove your personal dishes by 5:00 P.M. on March 7. | The cafeteria changes its menu every season. | The contractor has repaired the elevators twice. | Several new editors will join us in April.
+E: Câu sau có "after that time" (sau thời điểm đó) và "anything left in the kitchen cabinets" → câu trước phải nêu hạn chót dọn đồ.
+V: Vui lòng mang bát đĩa cá nhân đi trước 5 giờ chiều ngày 7 tháng 3.
+@133
+O: informal | informality | informally | informalities
+E: Trước danh từ "seating" cần tính từ → informal seating (chỗ ngồi thoải mái, không trang trọng).
+V: Căn bếp sẽ có bồn rửa lớn hơn, hai lò vi sóng mới và chỗ ngồi thoải mái cho tối đa hai mươi người.
+@134
+O: distracting | instructive | affordable | optional
+E: Tiếng ồn với người ngồi gần → distracting (gây mất tập trung). Câu sau đề nghị đổi chỗ làm việc cũng khớp nghĩa này.
+V: Chúng tôi biết tiếng ồn có thể gây mất tập trung cho những ai ngồi gần đó.
+
+@SET 135-138 article
+P: Fenwick Valley Railway Extends Season
+P: FENWICK (September 12)—The Fenwick Valley Railway, which normally stops running its steam trains at the end of September, will [135] service through November this year. According to manager Tomas Reuter, the decision was made in [136] to strong demand for autumn rides. "Weekend trips have been full since August," he said. [137]
+P: The autumn trains will leave Fenwick Station at 10:00 A.M. and 2:00 P.M. on Saturdays and Sundays. Passengers can enjoy hot cider on board [138] views of the valley's changing leaves. Tickets are available at the station and on the railway's Web site.
+@135
+O: continue | recall | divide | excuse
+E: Bình thường dừng cuối tháng 9, năm nay chạy hết tháng 11 → continue service (tiếp tục hoạt động).
+V: Đường sắt Fenwick Valley sẽ tiếp tục phục vụ đến hết tháng 11 năm nay.
+@136
+O: response | respond | responsive | responsively
+E: Cụm "in response to" = để đáp lại; sau giới từ "in" cần danh từ.
+V: Quyết định được đưa ra để đáp ứng nhu cầu lớn về các chuyến đi mùa thu.
+@137
+O: "Adding more dates was the obvious solution." | "The valley is coldest in January." | "Our first station was built of wood." | "I used to work for an airline."
+E: Câu trước nêu vấn đề: chuyến cuối tuần kín chỗ từ tháng 8 → thêm ngày chạy là giải pháp, đúng chủ đề kéo dài mùa.
+V: "Thêm ngày chạy là giải pháp hiển nhiên."
+@138
+O: along with | in case | as soon as | even though
+E: Sau chỗ trống là cụm danh từ "views of..." → along with (cùng với). Ba lựa chọn còn lại cần mệnh đề.
+V: Hành khách có thể thưởng thức nước táo nóng trên tàu cùng với cảnh lá đổi màu của thung lũng.
+
+@SET 147-148 notice
+P: Larkspur Community Pool — Locker Room Notice
+P: The locker rooms will be repainted on Tuesday, April 8. The pool will remain open, but showers and lockers will not be available that day. Swimmers are advised to arrive already dressed for swimming and to leave valuables at home.
+P: Members who rent lockers by the month should empty them by 8:00 P.M. on Monday, April 7. To thank you for your patience, we will give everyone who swims on April 8 a pass for one free water-exercise class, good until May 31.
+@147
+Q: Why was the notice posted?
+O: To inform swimmers that some facilities will be unavailable | To announce an increase in membership fees | To advertise a job opening for painters | To explain why the pool will be closed
+E: Phòng thay đồ được sơn lại nên vòi sen và tủ khoá không dùng được trong ngày 8/4. Bẫy: hồ bơi vẫn mở ("The pool will remain open").
+V: Vì sao thông báo được dán? – Để báo cho người bơi biết một số tiện ích sẽ không dùng được.
+@148
+Q: What will people who swim on April 8 receive?
+O: A pass for an exercise class | A swimming cap | A reduced locker fee | A new membership card
+E: Đoạn hai viết "a pass for one free water-exercise class" cho mọi người đến bơi ngày 8/4 → vé tham gia một lớp thể dục.
+V: Người đến bơi ngày 8/4 sẽ nhận được gì? – Vé tham gia một lớp thể dục.
+
+@SET 164-167 chat
+P: Priya Nair (9:12 A.M.) Hi, team. I'm at the Corliss Hotel setting up for this afternoon's product demonstration. The projector they've given us has no cable that fits my laptop.
+P: Daniel Brandt (9:14 A.M.) Which laptop did you bring?
+P: Priya Nair (9:15 A.M.) The new silver one. It only has the small ports.
+P: Daniel Brandt (9:16 A.M.) The adapter for that one is in the top drawer of my desk. I'm at the dentist, though, so I can't bring it.
+P: Mei Sato (9:18 A.M.) I'm leaving for the hotel at ten with the sample blenders. I walk right past Daniel's desk.
+P: Priya Nair (9:19 A.M.) You're a lifesaver, Mei! Could you also bring about twenty more order forms? The hotel says we can have a bigger room.
+P: Mei Sato (9:21 A.M.) Sure. They're printing now. Does the bigger room mean more guests?
+P: Priya Nair (9:22 A.M.) Yes. Forty people signed up at first, but another fifteen registered last night.
+P: Daniel Brandt (9:24 A.M.) Great news. Don't forget to show the quiet-motor feature. That's what the store buyers asked about last time.
+@164
+Q: What problem does Ms. Nair report?
+O: She cannot connect a computer to a projector. | She cannot find the hotel. | She left her laptop at the office. | She received damaged samples.
+E: "The projector they've given us has no cable that fits my laptop" → không nối được máy tính với máy chiếu. Cô có mang laptop theo.
+V: Cô Nair báo vấn đề gì? – Cô không nối được máy tính với máy chiếu.
+@165
+Q: At 9:18 A.M., what does Ms. Sato most likely mean when she writes, "I walk right past Daniel's desk"?
+O: She can pick up an adapter. | She would like to move to another desk. | She has not seen Mr. Brandt today. | She will be late for a meeting.
+E: Daniel vừa nói đầu chuyển ở ngăn kéo bàn anh nhưng anh không mang đi được; Mei đi ngang bàn đó và sắp tới khách sạn → ngỏ ý lấy giúp. Priya cảm ơn ngay sau đó.
+V: Lúc 9:18, ý cô Sato là gì khi viết "Tôi đi ngang ngay bàn của Daniel"? – Cô có thể lấy giúp đầu chuyển.
+@166
+Q: What type of product will most likely be demonstrated?
+O: Kitchen appliances | Laptop computers | Office printers | Hotel furniture
+E: Mei mang "sample blenders" (máy xay mẫu) và Daniel nhắc giới thiệu tính năng động cơ êm → đồ gia dụng nhà bếp.
+V: Loại sản phẩm nào có lẽ sẽ được giới thiệu? – Thiết bị nhà bếp.
+@167
+Q: How many people have registered for the event?
+O: 15 | 20 | 40 | 55
+A: 55
+E: Ban đầu 40 người, tối qua thêm 15 → 55. Bẫy: 20 là số phiếu đặt hàng cần thêm.
+V: Có bao nhiêu người đã đăng ký dự sự kiện? – 55.
+
+@SET 168-171 article
+P: From Flour Mill to Workshop Space
+P: ASHMERE (May 6)—The old Dunmore flour mill on Canal Road, empty for nearly twenty years, will reopen next month as a shared workspace for craftspeople. [1] The building now holds eighteen studios, a photography room, and a shop where tenants can sell their work.
+P: Owner Lucia Ferrante bought the mill four years ago after a career in furniture making. "I rented a cold garage for years," she said. "I kept thinking that there must be other people who needed a proper place to work." [2]
+P: The renovation was not simple. Engineers found that the wooden floors could not bear the weight of heavy equipment, so steel beams had to be added on the lower level. [3] The city covered a third of that expense through its historic buildings fund.
+P: Fourteen studios have already been rented, mostly to potters and jewelers. Ms. Ferrante expects the rest to be taken by the end of the summer. [4] Visitors can tour the mill free of charge at an open house on June 1.
+@168
+Q: What is the article mainly about?
+O: The new use of an old building | The history of flour production | A competition for craftspeople | The relocation of a city office
+E: Nhà máy bột mì cũ bỏ trống gần hai mươi năm sắp mở lại thành không gian làm việc chung.
+V: Bài báo chủ yếu nói về điều gì? – Công năng mới của một toà nhà cũ.
+@169
+Q: What is indicated about Ms. Ferrante?
+O: She used to make furniture. | She studied engineering. | She works for the city. | She sells photography equipment.
+E: "after a career in furniture making" → trước đây bà làm nghề đóng đồ nội thất.
+V: Bài báo cho biết gì về bà Ferrante? – Trước đây bà làm đồ nội thất.
+@170
+Q: The word "bear" in paragraph 3 is closest in meaning to
+O: support | tolerate | produce | display
+E: "bear the weight" = chịu được sức nặng → support. tolerate cũng là một nghĩa của bear nhưng là "chịu đựng" về cảm xúc, không dùng cho sàn nhà.
+V: Từ "bear" ở đoạn 3 gần nghĩa nhất với – chịu, đỡ (support).
+@171
+Q: In which position would the following sentence fit best? "This unexpected work raised the cost of the project considerably."
+O: [1] | [2] | [3] | [4]
+A: [3]
+E: "This unexpected work" chỉ việc thêm dầm thép ở câu trước [3]; câu sau có "that expense" nhắc lại "the cost" → vị trí [3].
+V: Câu "Phần việc ngoài dự kiến này làm chi phí dự án tăng đáng kể" hợp nhất ở vị trí nào? – [3].
+
+@SET 186-190 web+email+email
+P: Tillerman Office Furniture — Delivery Services
+P: Standard: 7–10 business days. Furniture is left at the building entrance. $25, or free for orders over $400.
+P: Express: 3 business days. Furniture is carried to the room of your choice. $45.
+P: Complete: 5 business days. Furniture is carried to the room of your choice and assembled, and all packaging is taken away. $80.
+P: Orders of ten or more of the same item receive a 10 percent discount on that item. Orders may be changed by phone or e-mail until they leave our warehouse.
+P: ---
+P: To: Tillerman Office Furniture, Customer Service
+P: From: Joanna Reyes, Pinecrest Accounting
+P: Date: October 2 · Subject: Order 58213
+P: Hello,
+P: Yesterday I ordered eight Harlow desk chairs in gray and two bookcases for our new office in Weston. We have since hired four more people, so I would like to increase the number of chairs to twelve.
+P: Also, I selected Standard delivery, but our office is on the fourth floor, and none of us has time to put furniture together. Please switch us to the service that includes assembly. We open on October 14, so everything must be in place by then.
+P: Joanna Reyes
+P: ---
+P: To: Joanna Reyes
+P: From: Victor Lindqvist, Tillerman Office Furniture
+P: Date: October 2 · Subject: RE: Order 58213
+P: Dear Ms. Reyes,
+P: I have made both of the changes you asked for, and the new total is shown on the attached invoice. Your furniture will arrive on October 9.
+P: Please note that we have only eight Harlow chairs left in gray. The four additional chairs will be blue unless you tell me today that you would prefer a matching set, in which case I can send all twelve in green.
+P: Our crew will need to use the freight elevator, so kindly tell your building manager to expect them between 9:00 and 11:00 A.M.
+P: Victor Lindqvist
+@186
+Q: What does the Web page indicate about Standard delivery?
+O: It is free for some orders. | It takes three business days. | It includes the removal of packaging. | It is unavailable for large orders.
+E: "$25, or free for orders over $400" → miễn phí với một số đơn. Ba ngày là Express; dọn bao bì là Complete.
+V: Theo trang web, điều gì đúng về giao hàng Standard? – Miễn phí với một số đơn hàng.
+@187
+Q: Why did Ms. Reyes write to Tillerman Office Furniture?
+O: To revise an order | To report a late delivery | To request a refund | To ask about a job opening
+E: Bà muốn tăng số ghế từ tám lên mười hai và đổi dịch vụ giao hàng → sửa đơn hàng.
+V: Vì sao bà Reyes viết cho Tillerman Office Furniture? – Để sửa một đơn hàng.
+@188
+Q: How much will Pinecrest Accounting most likely pay for delivery?
+O: $0 | $25 | $45 | $80
+A: $80
+E: Nối hai văn bản: e-mail xin dịch vụ có lắp ráp ("includes assembly") → trên trang web đó là Complete, giá 80 đô. E-mail thứ hai xác nhận đã đổi.
+V: Pinecrest Accounting có lẽ sẽ trả bao nhiêu tiền giao hàng? – 80 đô.
+@189
+Q: What is suggested about the chairs in Order 58213?
+O: They qualify for a discount. | They will be left at the building entrance. | They will arrive after October 14. | They were returned by another customer.
+E: Nối hai văn bản: đơn mới có mười hai ghế Harlow, trang web giảm 10% khi mua từ mười món cùng loại.
+V: Có thể suy ra điều gì về số ghế trong đơn 58213? – Chúng đủ điều kiện được giảm giá.
+@190
+Q: In the second e-mail, what does Mr. Lindqvist ask Ms. Reyes to do?
+O: Speak with her building manager | Choose another delivery date | Sign and return an invoice | Measure an elevator
+E: "kindly tell your building manager to expect them between 9:00 and 11:00 A.M." Hoá đơn chỉ được đính kèm, không yêu cầu ký.
+V: Trong e-mail thứ hai, ông Lindqvist nhờ bà Reyes làm gì? – Báo với người quản lý toà nhà.
+
+@SET 139-142 letter
+P: Dear Mr. Castellanos,
+P: Thank you for applying for a small-business grant from the Harwick Development Fund. Our committee has now [139] your application, and we are pleased to tell you that your bicycle-repair shop has been chosen to receive $5,000. [140]
+P: The first half will be sent as soon as you return the enclosed agreement. The [141] half will be paid after you have submitted a short report on how the money was used. If anything in the agreement is unclear, please do not [142] to call our office.
+P: Congratulations, and we wish you every success.
+P: Odile Marchetti, Harwick Development Fund
+@139
+O: reviewed | reviewing | reviews | to review
+E: "has now + quá khứ phân từ" (hiện tại hoàn thành) → has now reviewed.
+V: Uỷ ban của chúng tôi hiện đã xem xét xong đơn của ông.
+@140
+O: The money will be provided in two payments. | Unfortunately, the fund closed last year. | Bicycles may not be brought into our office. | The committee is looking for new members.
+E: Đoạn sau nói "the first half" rồi nửa còn lại → câu này giới thiệu việc trả làm hai lần.
+V: Số tiền sẽ được cấp làm hai lần.
+@141
+O: remaining | similar | previous | entire
+E: Đã nói nửa đầu → nửa "còn lại" = the remaining half.
+V: Nửa còn lại sẽ được chi trả sau khi ông nộp một báo cáo ngắn về cách sử dụng số tiền.
+@142
+O: hesitate | hesitant | hesitation | hesitating
+E: "please do not + động từ nguyên mẫu" → do not hesitate to call.
+V: Nếu có điểm nào trong thoả thuận chưa rõ, xin ông đừng ngần ngại gọi cho văn phòng chúng tôi.
+
+@SET 143-146 instructions
+P: Caring for Your Ellory Wool Blanket
+P: Your blanket is made of pure wool from small farms in the Orrin Hills. With proper care, it will stay soft for decades. [143] most stains can be removed with a damp cloth, we recommend washing the whole blanket only once or twice a year. Use cold water and a mild soap, and never [144] the blanket, as this can damage the fibers. [145] Lay it flat on a towel instead, away from heaters.
+P: When warm weather arrives, store the blanket in the cotton bag [146]. The bag lets air pass through while keeping insects out.
+@143
+O: Since | Rather | Even | So that
+E: Mệnh đề đầu nêu lý do cho lời khuyên phía sau → Since (vì). Rather và Even là trạng từ; So that chỉ mục đích.
+V: Vì hầu hết vết bẩn có thể lau sạch bằng khăn ẩm, chúng tôi khuyên chỉ giặt cả chăn một hoặc hai lần mỗi năm.
+@144
+O: twist | borrow | measure | describe
+E: Hành động làm hỏng sợi len khi giặt → twist (vặn xoắn).
+V: Dùng nước lạnh và xà phòng dịu nhẹ, không bao giờ vặn xoắn chăn vì có thể làm hỏng sợi.
+@145
+O: Do not hang the blanket up to dry. | Blankets are sold in four colors. | The farms welcome visitors in spring. | Hot water removes stains quickly.
+E: Câu sau có "Lay it flat ... instead" (thay vào đó hãy trải phẳng) → câu trước nói việc không nên làm: phơi treo.
+V: Không treo chăn lên để phơi khô.
+@146
+O: provided | provides | providing | to provide
+E: Rút gọn "that is provided" (được kèm theo) → the cotton bag provided.
+V: Khi trời ấm lên, hãy cất chăn trong túi vải bông được kèm theo.
+
+@SET 149-150 text-message
+P: Omar Haddad (1:05 P.M.) Hello, Ms. Whitlock. This is Omar from Brightway Window Cleaning. I'm outside your building, but the side gate is locked.
+P: Karen Whitlock (1:07 P.M.) Sorry about that! I'm in a meeting across town. The gate code is posted inside the front lobby, next to the mailboxes.
+P: Omar Haddad (1:08 P.M.) Got it. Should I start with the ground floor?
+P: Karen Whitlock (1:10 P.M.) Actually, a client is visiting our third-floor conference room at 2:30. Could those windows be finished by then?
+P: Omar Haddad (1:11 P.M.) No problem. I'll head straight up there.
+@149
+Q: Why does Mr. Haddad contact Ms. Whitlock?
+O: He is unable to enter a property. | He will arrive later than planned. | He forgot some cleaning supplies. | He needs directions to an office.
+E: "I'm outside your building, but the side gate is locked" → anh không vào được bên trong.
+V: Vì sao anh Haddad liên lạc với cô Whitlock? – Anh không vào được toà nhà.
+@150
+Q: At 1:11 P.M., what does Mr. Haddad mean when he writes, "No problem"?
+O: He can clean certain windows first. | He can come back another day. | He does not mind paying a fee. | He has already met a client.
+E: Cô Whitlock hỏi có thể xong cửa sổ tầng ba trước 2:30 không; anh đồng ý và lên thẳng tầng đó.
+V: Lúc 1:11, anh Haddad có ý gì khi viết "Không vấn đề gì"? – Anh có thể lau một số cửa sổ trước.
+
+@SET 151-152 advertisement
+P: Sutter Lane Bakery Is Growing!
+P: We are looking for a morning baker to join our team at our second shop, opening this August in the Marlin Building. The baker will prepare breads and pastries from 4:00 A.M. to noon, Tuesday through Saturday.
+P: Applicants must have worked in a commercial kitchen for two years or more. Knowledge of gluten-free baking is helpful but not required. We offer paid training, health insurance, and a free loaf of bread every day.
+P: To apply, bring your résumé to our original shop at 40 Sutter Lane any weekday after 2:00 P.M. and ask for Benoit.
+@151
+Q: What is a requirement of the position?
+O: Previous work in a commercial kitchen | A certificate in gluten-free baking | The ability to work on Sundays | A valid driver's license
+E: "Applicants must have worked in a commercial kitchen for two years or more". Biết làm bánh không gluten chỉ là lợi thế ("helpful but not required").
+V: Yêu cầu của vị trí này là gì? – Từng làm việc trong bếp chuyên nghiệp.
+@152
+Q: How should interested people apply?
+O: By visiting a shop in person | By calling the Marlin Building | By completing an online form | By mailing a letter to Benoit
+E: "bring your résumé to our original shop ... and ask for Benoit" → đến tận nơi.
+V: Người quan tâm nên ứng tuyển bằng cách nào? – Đến trực tiếp cửa hàng.
+
+@SET 153-154 receipt
+P: Copperfield Garden Center
+P: Date: May 17 · Order for pickup: May 20
+P: 6 tomato plants — $18.00
+P: 2 bags of potting soil — $14.00
+P: 1 watering can (display item, sold as is) — $9.00
+P: Member discount — –$4.10
+P: Total paid — $36.90
+P: Plants may be exchanged within 14 days with this receipt. Items marked "sold as is" cannot be returned. Bring this receipt with you on your pickup date; staff will load your order into your vehicle.
+@153
+Q: What is suggested about the customer?
+O: The customer belongs to a membership program. | The customer paid for home delivery. | The customer works at a garden center. | The customer returned some plants.
+E: Dòng "Member discount" cho thấy khách là thành viên. Đơn được hẹn đến lấy (pickup), không phải giao tận nhà.
+V: Có thể suy ra điều gì về khách hàng? – Khách là thành viên của chương trình hội viên.
+@154
+Q: What is indicated about the watering can?
+O: It cannot be returned. | It was free of charge. | It will be delivered on May 20. | It is out of stock.
+E: Bình tưới ghi "sold as is", mà hàng "sold as is" không được trả lại.
+V: Hoá đơn cho biết gì về bình tưới? – Không thể trả lại.
+
+@SET 155-157 email
+P: To: Gallery Volunteers
+P: From: Simone Achterberg
+P: Date: November 6 · Subject: Holiday hours
+P: Dear volunteers,
+P: The Quill Street Gallery will stay open until 9:00 P.M. every Thursday in December. Last year's late evenings brought in nearly twice our usual number of visitors, so we will need extra help at the front desk and in the coat room.
+P: Each evening shift runs from 5:00 to 9:15 P.M., and a light dinner will be provided. If you are able to take one or more shifts, please write your name on the calendar in the staff room by November 20. Anyone who has not worked at the front desk before should come to a half-hour training session on November 27.
+P: As always, thank you for giving your time. We could not run the gallery without you.
+P: Simone Achterberg, Volunteer Coordinator
+@155
+Q: What is the purpose of the e-mail?
+O: To ask for help during extended hours | To introduce a new coordinator | To announce the closing of a gallery | To invite volunteers to a holiday party
+E: Phòng tranh mở muộn vào tối thứ Năm tháng 12 và "we will need extra help" → nhờ tình nguyện viên nhận ca.
+V: Mục đích của e-mail là gì? – Nhờ hỗ trợ trong thời gian mở cửa kéo dài.
+@156
+Q: What is indicated about last December?
+O: Evening openings attracted many visitors. | The coat room was closed for repairs. | Volunteers worked without a break. | The gallery was open every night.
+E: Thông tin nằm ở câu: "Last year's late evenings brought in nearly twice our usual number of visitors".
+V: E-mail cho biết gì về tháng 12 năm ngoái? – Các buổi mở cửa tối thu hút nhiều khách.
+@157
+Q: What are volunteers asked to do by November 20?
+O: Sign up on a calendar | Attend a training session | Return a uniform | Choose a dinner menu
+E: "please write your name on the calendar in the staff room by November 20". Buổi tập huấn là ngày 27/11.
+V: Tình nguyện viên được yêu cầu làm gì trước ngày 20/11? – Ghi tên vào lịch.
+
+@SET 158-160 article
+P: Harbor Shuttle Goes Electric
+P: PORT ELLISON (February 2)—Riders of the Port Ellison harbor shuttle will notice a quieter trip this spring. The city has purchased three electric buses to replace the diesel vehicles that have carried passengers between the ferry dock and the downtown market for sixteen years.
+P: "The old buses still run, but they need repairs almost every month," said transportation director Akira Boone. "The money we save on fuel and parts will pay for the new ones within eight years."
+P: The electric buses seat thirty-two passengers, six more than the current ones, and have racks for four bicycles. They will begin service on April 1. Fares will not change, and the schedule will stay the same until summer, when the city plans to add a late-evening trip.
+@158
+Q: Why is the city replacing its buses?
+O: They are expensive to maintain. | They are too large for the streets. | They no longer run. | They have too few bicycle racks.
+E: "they need repairs almost every month" và tiết kiệm "fuel and parts" → tốn kém khi duy trì. Bẫy: "The old buses still run".
+V: Vì sao thành phố thay xe buýt? – Vì chi phí duy trì chúng cao.
+@159
+Q: How many passengers can sit on one of the current buses?
+O: 16 | 26 | 32 | 38
+A: 26
+E: Xe mới có 32 chỗ, nhiều hơn xe hiện tại 6 chỗ → 32 – 6 = 26.
+V: Một chiếc xe buýt hiện tại chở được bao nhiêu khách ngồi? – 26.
+@160
+Q: What will happen in the summer?
+O: A trip will be added to the schedule. | The price of a ticket will go up. | A new ferry dock will open. | Mr. Boone will leave his job.
+E: Thông tin nằm ở câu: "until summer, when the city plans to add a late-evening trip".
+V: Điều gì sẽ xảy ra vào mùa hè? – Lịch chạy có thêm một chuyến.
+
+@SET 161-163 web-page
+P: Renting the Tolland Hall Meeting Rooms
+P: Tolland Hall offers three rooms for meetings, classes, and small celebrations. All rooms include tables, chairs, and wireless Internet. The Birch Room (up to 20 people) and the Cedar Room (up to 45 people) are on the ground floor. The Maple Room (up to 80 people) is upstairs and has a small stage and a sound system.
+P: Reservations may be made up to six months ahead. A deposit of $50 is due on the day you book, and the balance must be paid one week before your event. If you cancel at least 14 days ahead, the deposit will be returned.
+P: Food may be served in any room, but cooking is not permitted. A list of local caterers who know the building is available from the front office. Groups are responsible for putting furniture back where they found it.
+@161
+Q: What is NOT included with every room?
+O: A sound system | Tables | Chairs | Internet service
+E: "All rooms include tables, chairs, and wireless Internet"; hệ thống âm thanh chỉ có ở phòng Maple.
+V: Thứ gì KHÔNG có sẵn trong mọi phòng? – Hệ thống âm thanh.
+@162
+Q: What must renters do on the day they make a reservation?
+O: Pay a deposit | Submit a guest list | Choose a caterer | Tour the building
+E: Thông tin nằm ở câu: "A deposit of $50 is due on the day you book".
+V: Người thuê phải làm gì vào ngày đặt phòng? – Trả tiền cọc.
+@163
+Q: What is suggested about the caterers on the list?
+O: They have worked at Tolland Hall before. | They offer discounts to groups. | They cook in the building's kitchen. | They are employed by the front office.
+E: Danh sách gồm các đơn vị "who know the building" → có lẽ từng phục vụ ở đây. Nấu ăn tại chỗ bị cấm.
+V: Có thể suy ra điều gì về các đơn vị cung cấp đồ ăn trong danh sách? – Họ từng làm việc tại Tolland Hall.
+
+@SET 172-175 letter
+P: June 9
+P: Dear Ms. Abernathy,
+P: Thank you for your letter about the walnut dining table you bought from us in 1998. We were delighted to learn that it is still at the center of your family dinners. [1]
+P: You asked whether we could repair the scratches on the surface and make two matching chairs. The answer to both questions is yes. Our workshop still has the original drawings for the Kestrel line, although we stopped producing it eleven years ago. [2] Because each chair would be made by hand, please allow about ten weeks.
+P: As for the scratches, our craftsman Emil Novak would need to see the table before giving you a price. He will be in your area during the last week of June and could stop by your home. [3] If the damage is light, he may be able to finish the work the same day.
+P: Please call me at the number above to arrange a time. [4] I would also be grateful for a photograph of the table in your dining room. We are preparing a book for the company's fiftieth anniversary and would love to include it.
+P: Warm regards,
+P: Judith Farrow, Farrow & Daughters Furniture
+@172
+Q: Why did Ms. Farrow write the letter?
+O: To respond to a customer's request | To advertise a new line of furniture | To apologize for a damaged item | To confirm the delivery of a table
+E: "Thank you for your letter..." và "You asked whether we could repair..." → trả lời yêu cầu của khách.
+V: Vì sao bà Farrow viết thư? – Để trả lời yêu cầu của một khách hàng.
+@173
+Q: What is indicated about the Kestrel line?
+O: It is no longer regularly produced. | It was designed by Mr. Novak. | It includes only tables. | It will be sold again next year.
+E: Thông tin nằm ở câu: "we stopped producing it eleven years ago".
+V: Bức thư cho biết gì về dòng Kestrel? – Không còn được sản xuất thường xuyên.
+@174
+Q: What does Ms. Farrow ask Ms. Abernathy to provide?
+O: A picture of a table | A copy of a receipt | Some original drawings | A list of family members
+E: "I would also be grateful for a photograph of the table in your dining room". Bản vẽ gốc thì xưởng đang giữ.
+V: Bà Farrow nhờ bà Abernathy cung cấp thứ gì? – Một tấm ảnh chụp chiếc bàn.
+@175
+Q: In which position would the following sentence fit best? "There would be no charge for this visit."
+O: [1] | [2] | [3] | [4]
+A: [3]
+E: "this visit" nhắc lại việc ông Novak "could stop by your home" ở ngay trước vị trí [3].
+V: Câu "Lần ghé thăm này không tính phí" hợp nhất ở vị trí nào? – [3].
+
+@SET 176-180 notice+email
+P: Marrow Bay Public Library — Summer Workshop Series
+P: All workshops are free, but space is limited to fifteen people. Register at the main desk or at the library's Web site.
+P: June 12 — Repairing Old Books, with Celia Drummond
+P: June 26 — Writing Your Family History, with Paul Oyelaran
+P: July 10 — Drawing from Nature, with Hana Kovacs (held outdoors; bring your own paper and pencils)
+P: July 24 — Speaking in Public, with Marcus Thiele
+P: Workshops begin at 6:30 P.M. and last ninety minutes. If you register and cannot attend, please let us know so that we may offer your place to someone on the waiting list.
+P: ---
+P: To: Marrow Bay Public Library
+P: From: Theo Granger
+P: Date: June 14 · Subject: Workshops
+P: Hello,
+P: I attended this week's workshop and enjoyed every minute of it. The instructor stayed for half an hour afterward to look at a cookbook that belonged to my grandmother, and she showed me how to fix its loose cover. Please pass along my thanks.
+P: I am also signed up for the workshop on July 10. Unfortunately, I have just learned that I must travel for work that week. A friend of mine, Lena Ruiz, would be glad to go in my place, but I understand that other people may already be waiting. Could you tell me how you would like to handle this?
+P: Finally, I would gladly pay for a longer course on the same subject as the one I took this week. Will the library be offering one in the fall?
+P: Theo Granger
+@176
+Q: What is indicated about the workshops?
+O: Each one has a limited number of places. | They are held on weekend mornings. | They require a small fee. | Each one lasts two hours.
+E: "space is limited to fifteen people". Workshop miễn phí, bắt đầu 6:30 tối, kéo dài 90 phút.
+V: Thông báo cho biết gì về các buổi workshop? – Mỗi buổi có số chỗ giới hạn.
+@177
+Q: Who most likely helped Mr. Granger with his cookbook?
+O: Celia Drummond | Paul Oyelaran | Hana Kovacs | Marcus Thiele
+E: E-mail ngày 14/6 nói về buổi "this week" → buổi 12/6, sửa sách cũ, do Celia Drummond dạy.
+V: Ai có lẽ đã giúp anh Granger với cuốn sách nấu ăn? – Celia Drummond.
+@178
+Q: What workshop will Mr. Granger be unable to attend?
+O: Drawing from Nature | Repairing Old Books | Speaking in Public | Writing Your Family History
+E: Anh vướng lịch công tác tuần có buổi 10/7 → Drawing from Nature.
+V: Anh Granger sẽ không dự được buổi nào? – Vẽ từ thiên nhiên.
+@179
+Q: In the e-mail, the word "handle" in paragraph 3 is closest in meaning to
+O: deal with | hold on to | pick up | pay for
+E: "handle this" = giải quyết việc này → deal with. hold on to (giữ lấy) là nghĩa cầm nắm.
+V: Trong e-mail, từ "handle" gần nghĩa nhất với – giải quyết (deal with).
+@180
+Q: What does Mr. Granger say he would like to do?
+O: Take a paid course on book repair | Teach a workshop in the fall | Donate a cookbook to the library | Buy some drawing materials
+E: "I would gladly pay for a longer course on the same subject as the one I took this week" → chủ đề sửa sách.
+V: Anh Granger nói muốn làm gì? – Học một khoá sửa sách có thu phí.
+
+@SET 181-185 form+email
+P: Lodestar Luggage — Repair Request
+P: Name: Ingrid Solheim · Date: August 3
+P: Item: Voyager 28 suitcase, dark blue · Purchased: March of last year
+P: Problem: One wheel no longer turns, and the zipper on the front pocket is broken.
+P: Preferred return method: [ ] Pick up at store [X] Ship to home address
+P: Repairs caused by faulty materials are free for two years after purchase. Damage caused by airlines or accidents is not covered; in such cases, we will contact you with the cost before any work begins. Most repairs are completed within ten business days.
+P: ---
+P: To: Ingrid Solheim
+P: From: Ravi Menon, Lodestar Repairs
+P: Date: August 8 · Subject: Your Voyager 28
+P: Dear Ms. Solheim,
+P: Your suitcase reached us yesterday. The zipper failed because of a fault in the metal, and we have already replaced it. The wheel is a different matter. The housing around it is cracked in a way that we usually see when a bag has been dropped, most likely during baggage handling.
+P: Replacing the wheel would cost $22. To go ahead with this repair, simply reply to this message, and we will send a payment link. You may also want to ask your airline whether it will cover the amount; I have attached a photograph and a short statement that you can use for that purpose.
+P: You mentioned on the phone that you are leaving for Lisbon on August 19. If we hear from you by August 11, the suitcase will be back at your door in time.
+P: Ravi Menon
+@181
+Q: What does the form indicate about repairs?
+O: Customers are told of any cost in advance. | They are carried out only in stores. | They usually take two years. | Airline damage is repaired free of charge.
+E: "we will contact you with the cost before any work begins". Hai năm là thời hạn bảo hành, không phải thời gian sửa.
+V: Mẫu đơn cho biết gì về việc sửa chữa? – Khách được báo chi phí trước.
+@182
+Q: Why will Ms. Solheim NOT have to pay for the zipper?
+O: It was made from faulty material. | It was damaged by an airline. | She bought a service plan. | She repaired it herself.
+E: E-mail: khoá kéo hỏng do "a fault in the metal"; đơn: lỗi vật liệu được sửa miễn phí trong hai năm.
+V: Vì sao bà Solheim KHÔNG phải trả tiền khoá kéo? – Vì khoá làm từ vật liệu lỗi.
+@183
+Q: What does Mr. Menon suggest that Ms. Solheim do?
+O: Contact an airline | Purchase a new suitcase | Visit a repair shop | Change her travel dates
+E: Thông tin nằm ở câu: "You may also want to ask your airline whether it will cover the amount".
+V: Ông Menon gợi ý bà Solheim làm gì? – Liên hệ hãng hàng không.
+@184
+Q: What did Mr. Menon send with the e-mail?
+O: A photograph | A payment receipt | A shipping label | A product catalog
+E: "I have attached a photograph and a short statement". Đường dẫn thanh toán chỉ gửi khi bà trả lời.
+V: Ông Menon gửi kèm e-mail thứ gì? – Một tấm ảnh.
+@185
+Q: Where will the suitcase most likely be sent?
+O: To Ms. Solheim's home | To a store | To an airport | To a hotel in Lisbon
+E: Trong đơn, bà đánh dấu "Ship to home address"; e-mail cũng nói vali sẽ về "at your door".
+V: Vali có lẽ sẽ được gửi đến đâu? – Nhà bà Solheim.
+
+@SET 191-195 article+email+schedule
+P: Local Orchard Opens Its Gates
+P: Beginning this September, Quennell Orchard will welcome school groups for the first time. The 90-acre farm, run by the Quennell family since 1931, grows eleven kinds of apples as well as pears and plums.
+P: "Teachers have been asking us for years," said Rosalind Quennell, who manages the farm with her brother. "We finally have the staff to do it well." Children will see how fruit is picked, sorted, and pressed into juice. Visits are offered on weekday mornings and cost $6 per student; teachers and other adults enter free. Groups must have at least fifteen students.
+P: ---
+P: To: Rosalind Quennell
+P: From: Dominic Yeo, Alder Creek School
+P: Date: September 4 · Subject: Class visit
+P: Dear Ms. Quennell,
+P: I read about your school program in the Valley Courier and would like to bring my class on September 23. There will be 24 students and four adults. We can reach the farm by 9:15 A.M., but our bus must leave by noon.
+P: Two of my students use wheelchairs. Are all of the activities suitable for them? In addition, one child is allergic to bees, so we would prefer to stay away from the hives if you keep any.
+P: Dominic Yeo
+P: ---
+P: Quennell Orchard — Alder Creek School Visit, September 23
+P: 9:30 Welcome and short film (barn)
+P: 9:50 Tractor ride through the apple rows (wagon with ramp)
+P: 10:30 Apple picking, lower field (paved path)
+P: 11:10 Juice pressing and tasting (press house)
+P: 11:40 Picnic tables available; bring your own lunch
+P: Note: The usual stop at the honey shed has been removed at the group's request. Your guide will be Rosalind's brother, Hugh.
+@191
+Q: What does the article indicate about Quennell Orchard?
+O: It has not offered school visits before. | It was recently sold to a new owner. | It grows only apples. | It is open to schools on weekends.
+E: "will welcome school groups for the first time". Trang trại vẫn của gia đình Quennell, trồng cả lê và mận, đón khách sáng ngày thường.
+V: Bài báo cho biết gì về Quennell Orchard? – Trước đây chưa từng đón học sinh tham quan.
+@192
+Q: How much will Alder Creek School pay for the visit?
+O: $90 | $144 | $168 | $184
+A: $144
+E: 24 học sinh × 6 đô = 144 đô; bốn người lớn được miễn phí (thông tin ở bài báo và e-mail).
+V: Trường Alder Creek sẽ trả bao nhiêu cho chuyến tham quan? – 144 đô.
+@193
+Q: Why was one activity most likely removed from the schedule?
+O: A student has an allergy. | The bus must leave early. | A building is being repaired. | The weather will be too hot.
+E: Lịch bỏ điểm "honey shed" theo yêu cầu của đoàn; e-mail nói một em dị ứng ong.
+V: Vì sao một hoạt động có lẽ đã bị bỏ khỏi lịch? – Vì một học sinh bị dị ứng.
+@194
+Q: What is suggested about Hugh Quennell?
+O: He helps manage the farm. | He teaches at Alder Creek School. | He drives a school bus. | He writes for the Valley Courier.
+E: Bài báo: Rosalind quản lý trang trại "with her brother"; lịch: hướng dẫn viên là "Rosalind's brother, Hugh".
+V: Có thể suy ra điều gì về Hugh Quennell? – Anh cùng quản lý trang trại.
+@195
+Q: According to the schedule, what should visitors bring?
+O: Their own food | Walking shoes | Containers for fruit | A signed form
+E: Thông tin nằm ở câu: "Picnic tables available; bring your own lunch".
+V: Theo lịch, khách nên mang theo gì? – Đồ ăn của mình.
+
+@SET 196-200 memo+email+review
+P: To: All Employees, Calloway Architects
+P: Re: New expense system
+P: Starting on March 1, all travel expenses must be submitted through the ClearLedger app. Paper forms will no longer be accepted. Photograph each receipt with your phone, choose a project number, and press "Send." Requests approved by the 10th are paid on the 15th; those approved later will be paid two weeks later.
+P: A daily limit of $60 for meals remains in place. For anything above that amount, attach a note from your team leader.
+P: ---
+P: To: Accounts Department
+P: From: Bettina Kroll
+P: Date: March 6 · Subject: Problem with ClearLedger
+P: Hello,
+P: I returned yesterday from a three-day site visit for the Whitmore Library project, and I am trying to submit my expenses. The app accepted my train ticket and hotel bill, but it rejected my dinner receipt from March 4. The meal cost $85 because I was hosting the client. My team leader, Mr. Asante, knew about the dinner in advance.
+P: Also, project 4417 does not appear on the list of project numbers. I used "General" instead. Is that acceptable, or do I need to change it?
+P: Bettina Kroll
+P: ---
+P: ClearLedger — User reviews
+P: Four stars · Posted by B. Kroll, April 2
+P: My firm switched to this app a month ago. Taking a picture of a receipt is much quicker than filling out forms, and my first request was paid on March 15. The one weak point is that error messages do not tell you what went wrong. I had to write to our accounts department to find out that I only needed to add a note. After that, everything went smoothly.
+@196
+Q: What is the purpose of the memo?
+O: To explain a new procedure | To announce a change in meal limits | To describe a building project | To correct a payment error
+E: Bản ghi nhớ hướng dẫn cách nộp chi phí công tác mới qua ứng dụng. Mức 60 đô cho bữa ăn vẫn giữ nguyên.
+V: Mục đích của bản ghi nhớ là gì? – Giải thích một quy trình mới.
+@197
+Q: Why was Ms. Kroll's dinner receipt rejected?
+O: It was above the daily limit. | It was not photographed clearly. | It was sent after a deadline. | It listed the wrong date.
+E: Bữa tối 85 đô (e-mail) vượt mức 60 đô/ngày (bản ghi nhớ).
+V: Vì sao hoá đơn bữa tối của cô Kroll bị từ chối? – Vì vượt mức tối đa trong ngày.
+@198
+Q: What is most likely true about project 4417?
+O: It is the Whitmore Library project. | It was completed in March. | It is managed by the Accounts Department. | It was canceled by the client.
+E: Cô vừa đi công trường cho dự án Whitmore Library và tìm số dự án 4417 để nộp chi phí chuyến đó.
+V: Điều gì có lẽ đúng về dự án 4417? – Đó là dự án thư viện Whitmore.
+@199
+Q: When was Ms. Kroll's request most likely approved?
+O: By March 10 | On March 15 | At the end of March | On April 2
+A: By March 10
+E: Đánh giá nói cô được trả ngày 15/3; bản ghi nhớ: duyệt trước hoặc trong ngày 10 thì trả ngày 15.
+V: Yêu cầu của cô Kroll có lẽ được duyệt khi nào? – Muộn nhất là ngày 10/3.
+@200
+Q: What does Ms. Kroll criticize in her review?
+O: Unclear error messages | A high monthly price | Slow payments | A confusing layout
+E: Thông tin nằm ở câu: "The one weak point is that error messages do not tell you what went wrong".
+V: Trong bài đánh giá, cô Kroll chê điều gì? – Thông báo lỗi không rõ ràng.

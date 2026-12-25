@@ -1,0 +1,552 @@
+#SOURCE Đề tự soạn 8
+
+@SET 131-134 email
+P: To: Leonard Fisk
+P: From: Harborview Property Management
+P: Date: November 3 · Subject: Your parking space
+P: Dear Mr. Fisk,
+P: On your application, you asked for a covered parking space close to the elevator. I am pleased to say that space 18 has just become [131]. It is yours if you would like it, beginning on December 1.
+P: The charge is $70 a month, [132] will be added to your rent. [133] We must hear from you by November 10, since several other tenants are waiting for a space.
+P: If you no longer need covered parking, simply let us know, and we will offer it to the [134] person on the list.
+P: Harborview Property Management
+@131
+O: available | availably | availability | avail
+E: Sau "has become" cần tính từ → available (còn trống).
+V: Tôi vui mừng báo rằng chỗ số 18 vừa trống.
+@132
+O: which | it | what | that
+E: Mệnh đề quan hệ sau dấu phẩy, thay cho khoản phí → which.
+V: Phí là 70 đô một tháng, sẽ được cộng vào tiền thuê nhà.
+@133
+O: To accept, simply sign the attached form and send it back. | The elevator was repaired in October. | Your rent has not been received. | Visitors may park on the street.
+E: Câu sau: phải trả lời trước 10/11 → câu này nói cách nhận chỗ.
+V: Để nhận chỗ, vui lòng ký và gửi lại mẫu đơn đính kèm.
+@134
+O: next | close | later | early
+E: "the next person on the list" = người kế tiếp trong danh sách.
+V: Nếu ông không cần nữa, chúng tôi sẽ dành chỗ cho người kế tiếp trong danh sách.
+
+@SET 135-138 article
+P: Old Tram Finds New Life as a Library
+P: VELDEN (September 5)—A retired tram that carried passengers through Velden for forty years now carries books. The city's transport museum was about to sell it for scrap when librarian Tomas Hruby [135] another use for it.
+P: Volunteers removed half of the seats and built shelves in their place. [136] The tram stands in Linden Park, where families can sit and read for as long as they like.
+P: Visitors do not need a library card. They may take any book home as long as they [137] another one on the shelf. "We started with six hundred books," said Mr. Hruby. "Now we have nine hundred. People are more [138] than you might think."
+@135
+O: suggested | suggests | suggesting | to suggest
+E: "was about to ... when + quá khứ đơn" → suggested.
+V: Bảo tàng giao thông sắp bán sắt vụn chiếc tàu thì thủ thư Tomas Hruby đề xuất một công dụng khác.
+@136
+O: The driver's cabin was turned into a corner for children. | A new tram line will open next year. | Tickets can be bought from the driver. | Reading lamps are sold in most furniture shops.
+E: Đang kể cách cải tạo bên trong toa tàu → thêm chi tiết về buồng lái.
+V: Buồng lái được biến thành góc dành cho trẻ em.
+@137
+O: leave | write | sell | forget
+E: Lấy một cuốn về thì "để lại" cuốn khác trên kệ → leave.
+V: Họ có thể mang bất kỳ cuốn nào về nhà miễn là để lại một cuốn khác trên kệ.
+@138
+O: generous | generously | generosity | generousness
+E: Sau "are more" cần tính từ → more generous than.
+V: Mọi người hào phóng hơn bạn nghĩ.
+
+@SET 139-142 web-page
+P: How to Pack a Suitcase Like a Professional
+P: Flight attendants pack hundreds of times a year, so we asked twenty of them for their best advice. Nearly all of them [139] clothes instead of folding them. This saves space and prevents deep lines in the fabric.
+P: Put heavy items, [140] shoes and books, at the bottom of the case near the wheels. [141] Keep one set of clothes and anything you cannot do without in your hand luggage in case your suitcase [142] late.
+P: Finally, leave a little room. You will almost certainly bring something home.
+@139
+O: roll | rolling | rolls | to roll
+E: Chủ ngữ "all of them" số nhiều, cần động từ chính → roll.
+V: Gần như tất cả họ đều cuộn quần áo thay vì gấp.
+@140
+O: such as | as well | in fact | so far
+E: Nêu ví dụ cho "heavy items" → such as.
+V: Đặt đồ nặng, chẳng hạn giày và sách, ở đáy vali gần bánh xe.
+@141
+O: Your case will then stand up without falling over. | Books are often cheaper at the airport. | Most hotels provide an iron. | Wheels were first added to suitcases in the 1970s.
+E: "then" nối với việc đặt đồ nặng gần bánh xe → vali đứng vững.
+V: Như vậy vali sẽ đứng vững mà không bị đổ.
+@142
+O: arrives | will arrive | arrived | arriving
+E: "in case + hiện tại đơn" nói về tương lai → arrives.
+V: Giữ một bộ quần áo trong hành lý xách tay phòng khi vali đến trễ.
+
+@SET 143-146 notice
+P: To Our Customers
+P: After twenty-six years on Mercer Street, Goldfinch Fabrics is moving. Our last day at this address will be Saturday, May 24. We [143] on Tuesday, June 3, at 210 Dock Road, beside the farmers' market.
+P: The new shop is twice as large, so we will be able to offer a much [144] choice of wool and cotton. There will also be a sunny room for sewing classes. [145]
+P: To avoid moving more than we have to, we are selling many fabrics at half price [146] May 24. Come in and find a bargain!
+@143
+O: will reopen | reopened | have reopened | reopening
+E: Mốc 3/6 ở tương lai so với ngày đóng cửa 24/5 → will reopen.
+V: Chúng tôi sẽ mở lại vào thứ Ba, ngày 3 tháng 6, tại số 210 đường Dock.
+@144
+O: wider | widely | widest | width
+E: "a much + so sánh hơn + danh từ" → wider choice.
+V: Cửa hàng mới rộng gấp đôi nên có nhiều lựa chọn len và vải bông hơn hẳn.
+@145
+O: Ask at the counter for a list of dates. | Wool should be washed in cold water. | The market sells fresh vegetables. | Mercer Street is closed to traffic.
+E: Câu trước nói về phòng học may → hỏi lịch các lớp ở quầy.
+V: Hãy hỏi lịch học ở quầy.
+@146
+O: until | among | since | besides
+E: Giảm giá kéo dài "đến" ngày 24/5 → until.
+V: Để đỡ phải chuyển nhiều, chúng tôi bán nhiều loại vải nửa giá đến ngày 24 tháng 5.
+
+@SET 147-148 card
+P: Thank you for choosing a Pinecone lamp!
+P: Your lamp is made from recycled glass, so small bubbles and slight differences in color are normal. To clean it, unplug the lamp and wipe it with a dry cloth. Use only bulbs of 40 watts or less.
+P: Send us a picture of your lamp in its new home, and we will plant a tree in your name. Write to hello@pinecone.example.
+@147
+Q: What does the card say about the lamp?
+O: It may have small marks in the glass. | It must be washed with water. | It comes with a spare bulb. | It was designed by a customer.
+E: "small bubbles and slight differences in color are normal" → có thể có bọt nhỏ trong thuỷ tinh.
+V: Tấm thẻ nói gì về chiếc đèn? – Thuỷ tinh có thể có vết nhỏ.
+@148
+Q: What will the company do for customers who send a picture?
+O: Plant a tree | Mail them a gift | Offer them a discount | Publish it in a magazine
+E: Thông tin nằm ở câu: "we will plant a tree in your name".
+V: Công ty sẽ làm gì cho khách gửi ảnh? – Trồng một cây.
+
+@SET 149-150 text-message
+P: Ida Falk (2:47 P.M.) Hello, Mr. Osei. I'm at 88 Birchwood with your sofa, but nobody is answering the door.
+P: Kofi Osei (2:49 P.M.) I'm so sorry! My meeting ran late. I can be there in twenty minutes.
+P: Ida Falk (2:50 P.M.) I have another delivery at three on the other side of town. I could come back around five.
+P: Kofi Osei (2:52 P.M.) My neighbor at number 90 has a key and is always home. Let me give her a call.
+P: Ida Falk (2:53 P.M.) I can wait five minutes.
+P: Kofi Osei (2:55 P.M.) She's walking over now.
+P: Ida Falk (2:56 P.M.) I see her. We're in business!
+@149
+Q: What will Ms. Falk most likely do next?
+O: Bring a sofa into a home | Return at five o'clock | Call Mr. Osei's neighbor | Attend a meeting
+E: Người hàng xóm có chìa khoá đã tới → cô giao được ghế ngay.
+V: Cô Falk có lẽ sẽ làm gì tiếp theo? – Chuyển ghế sô pha vào nhà.
+@150
+Q: At 2:56 P.M., what does Ms. Falk mean when she writes, "We're in business"?
+O: The delivery can now be completed. | She owns a furniture company. | She would like to be paid now. | The neighbor wants to buy a sofa.
+E: Vấn đề không có người mở cửa đã được giải quyết.
+V: Lúc 2:56, cô Falk có ý gì khi viết "Ổn rồi, làm thôi"? – Giờ có thể giao hàng xong.
+
+@SET 151-152 announcement
+P: Greenfield Town Library: Book of the Month Club
+P: Our club is open to all adults and meets on the last Wednesday of each month at 7:00 P.M. in the reading room. You do not have to finish the book to join the conversation!
+P: March: The Salt Road · April: A House of Paper · May: Two Winters
+P: The library has fifteen copies of each title, which members may borrow for five weeks instead of the usual three. In April, the author of A House of Paper, Ewa Zielinska, will join us by video.
+@151
+Q: What advantage do club members have?
+O: They can keep certain books longer. | They receive free copies of books. | They can choose the monthly titles. | They may use the library after hours.
+E: Hội viên được mượn năm tuần "instead of the usual three".
+V: Hội viên câu lạc bộ có lợi gì? – Được giữ một số sách lâu hơn.
+@152
+Q: What is indicated about the April meeting?
+O: A writer will take part from another place. | It will be held on a different day. | Fifteen people may attend. | A film will be shown.
+E: Tác giả "will join us by video" → tham gia từ xa.
+V: Thông báo cho biết gì về buổi tháng 4? – Một nhà văn sẽ tham gia từ xa.
+
+@SET 153-154 email
+P: To: Front Desk Team
+P: From: Oksana Bilyk
+P: Date: August 5 · Subject: Room keys
+P: Hi, everyone,
+P: Last week, eleven guests came back to the desk because their key cards had stopped working. The cards are not broken. They lose their information when they are kept next to a mobile phone. When you hand a guest a new card, please mention this and give them one of the small paper sleeves that arrived this morning. The sleeves are in the second drawer.
+P: Thanks,
+P: Oksana
+@153
+Q: Why did some key cards stop working?
+O: They were too close to phones. | They were used in the wrong doors. | They became wet. | They were made of paper.
+E: Thông tin nằm ở câu: "They lose their information when they are kept next to a mobile phone".
+V: Vì sao một số thẻ phòng ngừng hoạt động? – Vì để quá gần điện thoại.
+@154
+Q: What are team members asked to give to guests?
+O: A cover for a card | A mobile phone | A second key | A drawer for valuables
+E: "give them one of the small paper sleeves" (bao giấy nhỏ đựng thẻ).
+V: Nhân viên được yêu cầu đưa gì cho khách? – Bao đựng thẻ.
+
+@SET 155-157 article
+P: Small Town, Big Screen
+P: When the only cinema in Orley closed, 82-year-old Vernon Pask did not complain. He bought a second-hand projector, hung a white sheet in his barn, and invited the town.
+P: That was three years ago. Today the Barn Cinema shows a film every Friday, and up to seventy people come, many of them carrying their own cushions. There is no ticket price. A glass jar stands by the door, and visitors put in whatever they can. The money pays for the films and for heating in the winter.
+P: "I worked as a projectionist when I was young," Mr. Pask said. "I missed the sound of people laughing in the dark." Last month, the town council offered him the use of the old school hall, which has real seats. He thanked them and said no. "People like the hay," he explained.
+@155
+Q: Why did Mr. Pask start the Barn Cinema?
+O: The town no longer had a cinema. | The school asked him to show films. | He wanted to sell a projector. | He needed money to repair his barn.
+E: Rạp phim duy nhất ở Orley đóng cửa, ông liền tự mở.
+V: Vì sao ông Pask mở Barn Cinema? – Vì thị trấn không còn rạp phim.
+@156
+Q: What is indicated about people who come to the Barn Cinema?
+O: They decide how much to pay. | They must reserve a seat. | They watch films twice a week. | They help choose the films.
+E: "visitors put in whatever they can" vào hũ thuỷ tinh → trả bao nhiêu tuỳ ý.
+V: Bài báo cho biết gì về người đến xem? – Họ tự quyết định trả bao nhiêu.
+@157
+Q: What did Mr. Pask do last month?
+O: He turned down an offer. | He moved to a school hall. | He bought new cushions. | He retired from his job.
+E: Hội đồng thị trấn mời dùng hội trường trường cũ; "He thanked them and said no".
+V: Tháng trước ông Pask đã làm gì? – Từ chối một lời đề nghị.
+
+@SET 158-160 web-page
+P: Sable Point Ceramics Studio — Studio Rules
+P: 1. Beginners must complete a two-hour introduction before using the wheels. It is offered every Sunday at 2:00 P.M. ($35).
+P: 2. Members may work at any time from 8:00 A.M. to 9:00 P.M. Clean your wheel and table before you leave.
+P: 3. We fire the kiln on Tuesdays and Fridays. Place your dry pieces on the blue shelf by noon the day before.
+P: 4. Finished work is kept for thirty days. After that, it may be sold at our spring sale, with all money going to our scholarship fund.
+P: 5. Use only clay that you have bought here. Other kinds can melt and damage the kiln.
+@158
+Q: When should members bring pieces for the Friday firing?
+O: By noon on Monday | By noon on Tuesday | By noon on Thursday | By noon on Friday
+A: By noon on Thursday
+E: "by noon the day before" → trước trưa thứ Năm cho đợt nung thứ Sáu.
+V: Hội viên nên mang đồ đến khi nào cho đợt nung thứ Sáu? – Trước trưa thứ Năm.
+@159
+Q: What may happen to finished pieces that are not collected?
+O: They may be sold to raise money. | They may be thrown away. | They may be used in classes. | They may be mailed to members.
+E: Sau ba mươi ngày có thể đem bán, tiền vào quỹ học bổng.
+V: Đồ hoàn thiện không có người lấy có thể ra sao? – Được bán để gây quỹ.
+@160
+Q: Why is clay from other places NOT allowed?
+O: It could harm the equipment. | It is too expensive. | It takes too long to dry. | It has an unpleasant color.
+E: Thông tin nằm ở câu: "Other kinds can melt and damage the kiln".
+V: Vì sao KHÔNG được dùng đất sét mua nơi khác? – Vì có thể làm hỏng thiết bị.
+
+@SET 161-163 letter
+P: Dear Members of the Selection Committee,
+P: I am happy to recommend Nadine Ferro for the Rowe Scholarship. Nadine has worked in my bicycle shop on Saturdays since she was fifteen, and I have rarely met a young person with so much curiosity.
+P: Two examples will show you what I mean. Last year, she noticed that we were throwing away about forty tires a month. She found a company that turns old rubber into playground floors and persuaded its manager to collect ours for nothing. More recently, she taught herself to use a design program and created a tool that holds a wheel in place while it is being repaired. All of my mechanics now use it.
+P: Nadine hopes to study engineering at Holt University. Her parents run a small farm and could not easily pay the fees. I cannot think of anyone who would make better use of your support.
+P: Yours faithfully,
+P: Ambrose Tully
+@161
+Q: What is the purpose of the letter?
+O: To support an application for financial aid | To offer a student a job | To advertise a new tool | To ask a company to collect tires
+E: Ông Tully giới thiệu Nadine cho học bổng Rowe.
+V: Mục đích của lá thư là gì? – Ủng hộ một đơn xin hỗ trợ tài chính.
+@162
+Q: What did Ms. Ferro create?
+O: A device for repairing wheels | A playground floor | A computer program | A recycling company
+E: "created a tool that holds a wheel in place while it is being repaired". Phần mềm thiết kế là thứ cô học dùng, không phải tạo ra.
+V: Cô Ferro đã tạo ra gì? – Dụng cụ hỗ trợ sửa bánh xe.
+@163
+Q: What is suggested about Mr. Tully?
+O: He owns a shop. | He teaches at a university. | He runs a farm. | He is a member of the committee.
+E: "in my bicycle shop" và "my mechanics" → ông là chủ tiệm xe đạp.
+V: Có thể suy ra điều gì về ông Tully? – Ông là chủ một cửa hàng.
+
+@SET 164-167 chat
+P: Priscilla Yeung (8:05 A.M.) Good morning. The weather service says that Thursday's storm will arrive a day early. We need to talk about the Fairmont roof.
+P: Lars Petersen (8:07 A.M.) About a third of the old tiles are already off. If it rains tomorrow, water will get into the top floor.
+P: Priscilla Yeung (8:08 A.M.) Can your crew cover the open part today?
+P: Lars Petersen (8:10 A.M.) We'd need three more large plastic sheets. The hardware store opens at nine.
+P: Rosa Delgado (8:11 A.M.) There are five in the van I'm driving. I'm at the Selby house, ten minutes from you.
+P: Lars Petersen (8:12 A.M.) You're a star, Rosa.
+P: Priscilla Yeung (8:14 A.M.) Rosa, can the Selby job wait an hour?
+P: Rosa Delgado (8:15 A.M.) It's only a leaking gutter. I'll let Mrs. Selby know and head over.
+P: Priscilla Yeung (8:17 A.M.) Good. I'll call the owner of the Fairmont and explain that we'll lose at least two days.
+@164
+Q: What type of business do the writers most likely work for?
+O: A roofing company | A weather service | A hardware store | A delivery service
+E: Họ thay ngói mái Fairmont và sửa máng nước ở nhà Selby.
+V: Những người nhắn tin có lẽ làm cho loại công ty nào? – Công ty làm mái nhà.
+@165
+Q: Why are the writers concerned?
+O: Bad weather will come sooner than expected. | Some tiles have been stolen. | A customer has refused to pay. | A van has broken down.
+E: Bão thứ Năm "will arrive a day early", trong khi mái đang dỡ dở.
+V: Vì sao họ lo lắng? – Thời tiết xấu đến sớm hơn dự kiến.
+@166
+Q: At 8:12 A.M., why does Mr. Petersen write, "You're a star, Rosa"?
+O: Ms. Delgado has the materials he needs. | Ms. Delgado has finished a job early. | Ms. Delgado has won an award. | Ms. Delgado offered to buy breakfast.
+E: Anh cần thêm ba tấm bạt; cô có năm tấm trong xe và ở gần đó.
+V: Lúc 8:12, vì sao anh Petersen viết "Cô tuyệt quá, Rosa"? – Vì cô Delgado có vật liệu anh cần.
+@167
+Q: What will Ms. Yeung tell the owner of the Fairmont?
+O: The work will take longer. | The price will go up. | The roof has been completed. | A gutter must be replaced.
+E: "explain that we'll lose at least two days" → công việc kéo dài thêm.
+V: Cô Yeung sẽ nói gì với chủ toà Fairmont? – Công việc sẽ lâu hơn.
+
+@SET 168-171 article
+P: Why the Best Meetings Happen on Foot
+P: By Delia Okonkwo
+P: On most mornings, you can find the managers of Lindqvist Software walking around Alder Lake, two by two, in deep conversation. The company replaced its small meetings with walks four years ago, and nobody wants to go back. [1]
+P: The idea came from the company's founder, Per Lindqvist, whose doctor had told him to exercise more. [2] He began taking his telephone calls outdoors and soon noticed that he was solving problems faster. When he invited colleagues to join him, they noticed the same thing.
+P: Researchers have found some support for his impression. In one study, people came up with more original ideas while walking than while sitting. Side-by-side talk may also make difficult subjects easier to raise. [3]
+P: Walking meetings do not suit every situation. They work best for two or three people, and nobody can take detailed notes. [4] Mr. Lindqvist solves that problem by stopping at a bench every fifteen minutes, where each person records one thing worth remembering. "If you can't remember it until the next bench," he says, "it probably wasn't important."
+@168
+Q: What is indicated about Lindqvist Software?
+O: It has used walking meetings for several years. | It is owned by a medical company. | It holds all of its meetings outdoors. | It conducted a study of its employees.
+E: "replaced its small meetings with walks four years ago". Chỉ họp nhỏ, không phải mọi cuộc họp.
+V: Bài báo cho biết gì về Lindqvist Software? – Đã họp đi bộ được vài năm.
+@169
+Q: Why did Mr. Lindqvist first begin to take calls outside?
+O: To improve his health | To avoid noise in the office | To meet his neighbors | To save time on his way to work
+E: Bác sĩ khuyên ông tập thể dục nhiều hơn.
+V: Vì sao ban đầu ông Lindqvist ra ngoài nghe điện thoại? – Để cải thiện sức khoẻ.
+@170
+Q: The word "raise" in paragraph 3 is closest in meaning to
+O: bring up | lift | increase | grow
+E: "raise a difficult subject" = nêu ra vấn đề khó → bring up. lift, increase, grow là các nghĩa khác của raise.
+V: Từ "raise" ở đoạn 3 gần nghĩa nhất với – nêu ra (bring up).
+@171
+Q: In which position would the following sentence fit best? "People who are not looking at each other often speak more freely."
+O: [1] | [2] | [3] | [4]
+A: [3]
+E: Câu này giải thích vì sao nói chuyện khi đi cạnh nhau dễ nêu vấn đề khó → vị trí [3].
+V: Câu "Người không nhìn vào mắt nhau thường nói thoải mái hơn" hợp nhất ở vị trí nào? – [3].
+
+@SET 172-175 letter
+P: October 21
+P: Dear Mr. and Mrs. Alvarez,
+P: Welcome to Hillcrest Heating! Your new heat pump was installed on October 17 by our technician Bruno Keita, who reports that everything is working well. [1] This letter contains some information that you may wish to keep.
+P: Your heat pump works differently from the gas heater you had before. It warms your home slowly and steadily, so it is best to leave it at the same temperature day and night. [2] Turning it down at night and up again in the morning will use more electricity, not less.
+P: Please clean the filter once a month. It slides out from the front, and warm water is all you need. [3] In addition, a technician should inspect the outdoor unit once a year. Your first inspection is included in the price you paid, and we will contact you next September to arrange it.
+P: Finally, you may be able to get back part of the cost. The regional energy office pays homeowners up to $800 for replacing a gas heater. The form is on its Web site and must be sent within ninety days of installation. [4]
+P: Sincerely,
+P: Marion Leclerc, Hillcrest Heating
+@172
+Q: What is suggested about the Alvarezes?
+O: They used to heat their home with gas. | They installed the heat pump themselves. | They live in an apartment building. | They have paid for ten years of inspections.
+E: Thông tin nằm ở câu: "the gas heater you had before".
+V: Có thể suy ra điều gì về gia đình Alvarez? – Trước đây họ sưởi bằng khí đốt.
+@173
+Q: What does Ms. Leclerc recommend?
+O: Keeping the temperature the same | Turning the heat down at night | Replacing the filter every month | Washing the outdoor unit
+E: "it is best to leave it at the same temperature day and night". Bộ lọc chỉ cần rửa mỗi tháng.
+V: Bà Leclerc khuyên điều gì? – Giữ nhiệt độ không đổi.
+@174
+Q: Why should the Alvarezes contact the energy office?
+O: To receive some money | To arrange an inspection | To report a problem | To lower their electric bill
+E: Văn phòng năng lượng trả đến 800 đô cho hộ thay máy sưởi khí đốt.
+V: Vì sao gia đình Alvarez nên liên hệ văn phòng năng lượng? – Để nhận một khoản tiền.
+@175
+Q: In which position would the following sentence fit best? "Let it dry completely before you put it back."
+O: [1] | [2] | [3] | [4]
+A: [3]
+E: "it" là bộ lọc vừa được rửa bằng nước ấm ở câu ngay trước vị trí [3].
+V: Câu "Để khô hẳn rồi mới lắp lại" hợp nhất ở vị trí nào? – [3].
+
+@SET 176-180 brochure+email
+P: Fernhill Country Hotel — Meetings and Retreats
+P: Leave the city behind! Fernhill is only seventy minutes by train from Carrington, and our van will meet your group at the station.
+P: Half-Day Package ($45 per person): meeting room, coffee, and lunch
+P: Full-Day Package ($70 per person): meeting room, coffee, lunch, and one outdoor activity
+P: Overnight Package ($160 per person): everything in the Full-Day Package, plus dinner, a single room, and breakfast
+P: Outdoor activities: canoeing, archery, or a guided forest walk. All packages require at least twelve people.
+P: ---
+P: To: Fernhill Country Hotel
+P: From: Theresa Okoye, Marlin Design
+P: Date: April 14 · Subject: Staff retreat
+P: Hello,
+P: I would like to bring our staff of sixteen to Fernhill on May 22 and 23. We would arrive on Thursday at about ten and leave after breakfast on Friday. For the activity, a few people have asked about canoeing, but two members of our team cannot swim, and a third has injured her shoulder. The walk seems the wisest choice.
+P: We would need a screen in the meeting room. Also, our director, Mr. Lam, will join us only for dinner on Thursday and will drive home the same evening. Could you tell me what his meal would cost?
+P: A friend at Bell & Rowe told me that her company received a tenth off because it was their first visit. If you still offer this, we would be delighted.
+P: Theresa Okoye
+@176
+Q: What is included in all of the packages?
+O: A midday meal | An outdoor activity | A single room | Transportation from Carrington
+E: Cả ba gói đều có "lunch". Xe của khách sạn chỉ đón ở ga, vé tàu không gồm.
+V: Mọi gói đều gồm gì? – Bữa trưa.
+@177
+Q: How much does the package that Ms. Okoye wants cost per person?
+O: $45 | $70 | $115 | $160
+A: $160
+E: Đoàn đến thứ Năm và về sau bữa sáng thứ Sáu → gói qua đêm 160 đô.
+V: Gói cô Okoye muốn có giá bao nhiêu mỗi người? – 160 đô.
+@178
+Q: Why does Ms. Okoye prefer the forest walk?
+O: Everyone will be able to take part. | It is less expensive than canoeing. | It takes less time than archery. | Her director suggested it.
+E: Hai người không biết bơi, một người đau vai → đi bộ là lựa chọn ai cũng tham gia được.
+V: Vì sao cô Okoye chọn đi bộ trong rừng? – Vì ai cũng tham gia được.
+@179
+Q: What is indicated about Mr. Lam?
+O: He will not stay overnight. | He will arrive by train. | He cannot swim. | He used to work at Bell & Rowe.
+E: Thông tin nằm ở câu: "will join us only for dinner on Thursday and will drive home the same evening".
+V: E-mail cho biết gì về ông Lam? – Ông không ở lại qua đêm.
+@180
+Q: What does Ms. Okoye hope to receive?
+O: A discount for new customers | A free dinner for her staff | A tour of the hotel | A list of local companies
+E: Công ty bạn cô được giảm một phần mười vì là lần đầu đến.
+V: Cô Okoye hy vọng nhận được gì? – Giảm giá cho khách mới.
+
+@SET 181-185 article+letter
+P: Bus or Boat? Passengers Decide
+P: PORT LINNEY (February 11)—For a six-month trial, people traveling between Port Linney's old town and the airport can choose between two ways of getting there.
+P: The number 9 bus takes 35 minutes, or up to an hour when traffic is heavy, and costs $4. The new water taxi, which leaves from Customs Pier every half hour, takes 25 minutes and costs $11. Both have space for luggage, but only the bus runs after 9:00 P.M.
+P: The city will use the results of the trial to decide whether the boats should become a permanent service.
+P: ---
+P: February 24
+P: Dear Editor,
+P: I was one of the first people to try the new water taxi. It is a beautiful way to arrive in our city, and the crew could not have been more helpful. Nevertheless, I doubt that I will use it often.
+P: The trouble is Customs Pier. There is no bus stop nearby, and the walk from the main square takes fifteen minutes over old stones. With two heavy cases, it took me nearly half an hour. By then, I could have been at the airport.
+P: May I suggest that the boats leave from Market Quay instead? It is in the center of town and has been empty since the fish market closed. I flew home on the 21st, late at night, and took the bus without a second thought.
+P: Valentina Moreau
+@181
+Q: What is the article mainly about?
+O: A choice of transportation services | The construction of an airport | A rise in bus fares | The closing of a pier
+E: Bài báo so sánh hai cách đi từ phố cổ ra sân bay: xe buýt và thuyền.
+V: Bài báo chủ yếu nói về điều gì? – Lựa chọn giữa các dịch vụ đi lại.
+@182
+Q: What is an advantage of the water taxi?
+O: Its travel time is shorter. | It costs less than the bus. | It runs all night. | It leaves every ten minutes.
+E: Thuyền 25 phút, xe buýt 35 phút đến một giờ. Thuyền đắt hơn và không chạy sau 9 giờ tối.
+V: Ưu điểm của thuyền là gì? – Thời gian đi ngắn hơn.
+@183
+Q: What does Ms. Moreau criticize about the water taxi?
+O: The place where people board it | The behavior of the crew | The price of a ticket | The space for luggage
+E: "The trouble is Customs Pier": xa trạm xe buýt, đi bộ khó.
+V: Bà Moreau chê điều gì? – Chỗ lên thuyền.
+@184
+Q: Why did Ms. Moreau most likely take the bus on February 21?
+O: The boats were not running at that hour. | The bus was cheaper. | She had no luggage. | The boat was full.
+E: Bà bay về "late at night"; bài báo nói chỉ xe buýt chạy sau 9 giờ tối.
+V: Vì sao ngày 21/2 bà Moreau có lẽ đi xe buýt? – Vì giờ đó thuyền không chạy.
+@185
+Q: What is suggested about Market Quay?
+O: It is not being used at present. | It is fifteen minutes from the airport. | It has a new fish market. | It was built for the trial.
+E: Thông tin nằm ở câu: "has been empty since the fish market closed".
+V: Có thể suy ra điều gì về Market Quay? – Hiện không được sử dụng.
+
+@SET 186-190 web-page+email+email
+P: Lens & Light — Camera Rentals
+P: Weekend rates (Friday noon to Monday noon):
+P: Compact camera — $40 · Professional camera — $95 · Video camera — $120
+P: Extras: tripod $10, extra battery $5, microphone $15
+P: Insurance: $12 per rental. Without insurance, customers must leave a deposit equal to half of the equipment's value.
+P: Late returns are charged at one-third of the weekend rate for each extra day. Students with a valid card receive 20 percent off cameras, but not extras.
+P: ---
+P: To: Lens & Light
+P: From: Pedro Almeida
+P: Date: October 6 · Subject: Rental for this weekend
+P: Hello,
+P: I would like to rent a professional camera and a tripod this weekend, with insurance. I am a second-year student at the College of Art and will bring my card. I plan to photograph the Lantern Festival in Easton on Saturday night, so I would be glad of any advice on taking pictures in the dark.
+P: Pedro Almeida
+P: ---
+P: To: Pedro Almeida
+P: From: Birgit Voss, Lens & Light
+P: Date: October 14 · Subject: Your rental
+P: Dear Pedro,
+P: Thank you for returning the camera yesterday. I know that the storm stopped the trains on Monday, so I have not charged you for the extra day.
+P: I hope that the notes I gave you were useful. The picture that you left on the memory card, with hundreds of lights reflected in the river, is one of the best I have seen this year. We hang customers' work on the wall of our shop and change it every month. Would you let us show yours in November? We would print it at our own cost and give it to you afterward.
+P: I have put the memory card in an envelope with your name on it. You can pick it up whenever you are passing.
+P: Birgit Voss
+@186
+Q: What must customers do if they do not buy insurance?
+O: Pay a deposit | Rent for a shorter time | Show a student card | Bring their own tripod
+E: Thông tin nằm ở câu: "Without insurance, customers must leave a deposit equal to half of the equipment's value".
+V: Khách không mua bảo hiểm phải làm gì? – Đặt cọc.
+@187
+Q: What discount did Mr. Almeida most likely receive?
+O: $2 | $12 | $19 | $21
+A: $19
+E: Sinh viên giảm 20% tiền máy ảnh, không giảm phụ kiện: 20% × 95 = 19 đô.
+V: Anh Almeida có lẽ được giảm bao nhiêu? – 19 đô.
+@188
+Q: Why did Mr. Almeida return the camera late?
+O: Trains were not running. | The camera had been damaged. | The festival was held on Monday. | The shop was closed.
+E: Thông tin nằm ở câu: "the storm stopped the trains on Monday".
+V: Vì sao anh Almeida trả máy trễ? – Vì tàu không chạy.
+@189
+Q: What does Ms. Voss ask Mr. Almeida for?
+O: Permission to display a photograph | Payment for an extra day | A new memory card | Advice about night photography
+E: Thông tin nằm ở câu: "Would you let us show yours in November?"
+V: Bà Voss xin anh Almeida điều gì? – Cho phép trưng bày một bức ảnh.
+@190
+Q: What did Mr. Almeida forget?
+O: A memory card | A student card | An envelope | A tripod
+E: Anh để quên thẻ nhớ; bà cất trong phong bì ghi tên anh.
+V: Anh Almeida để quên gì? – Thẻ nhớ.
+
+@SET 191-195 job-posting+letter+email
+P: Head Gardener — Ashcombe House
+P: Ashcombe House, a historic home open to the public, is looking for a head gardener to begin on February 1. You will lead a team of four gardeners and twenty volunteers, plan the flower displays, and give a short tour each Sunday from April to September.
+P: You should have at least five years of experience in a large garden and enjoy speaking to groups. A driver's license is necessary. A two-bedroom cottage on the grounds comes with the position.
+P: Write to Mr. Crispin Hale by November 30. Interviews will be held on December 9 and 10.
+P: ---
+P: November 18
+P: Dear Mr. Hale,
+P: I am writing about the position of head gardener. For the past eight years, I have worked at the Royal Park in Linwood, where I now look after the rose collection and supervise three gardeners. I also write a monthly column on roses for the Linwood Gazette.
+P: I should be honest and say that I have never led tours. I did, however, act in a theater group for many years, and an audience does not frighten me.
+P: I will be at a plant fair abroad from December 5 to December 9 but could come to Ashcombe at any other time.
+P: Yours sincerely,
+P: Flora Whitcombe
+P: ---
+P: To: Crispin Hale
+P: From: Flora Whitcombe
+P: Date: December 17 · Subject: Your offer
+P: Dear Mr. Hale,
+P: Thank you for your call this morning. I am delighted to accept. Seeing the walled garden under snow last week made me even more certain that Ashcombe is where I would like to be.
+P: You asked when I could start. My present employer needs me until the middle of February, so February 17 would be the earliest date. I hope that the two-week delay will not cause difficulties. In the meantime, I would like to order seeds for the spring. If one of the gardeners could send me a list of what was planted last year, I could begin at once.
+P: Flora Whitcombe
+@191
+Q: What is NOT mentioned as a duty of the head gardener?
+O: Selling plants to visitors | Leading a team | Planning displays of flowers | Giving tours
+E: Tin tuyển dụng nêu dẫn dắt nhóm, lên kế hoạch trưng bày hoa, dẫn tour Chủ nhật; không nói bán cây.
+V: Việc nào KHÔNG phải nhiệm vụ của trưởng nhóm làm vườn? – Bán cây cho khách.
+@192
+Q: Why does Ms. Whitcombe mention a theater group?
+O: To show that she is comfortable in front of people | To explain why she left a job | To suggest an event for the garden | To describe how she met Mr. Hale
+E: Cô chưa từng dẫn tour nhưng từng diễn kịch, "an audience does not frighten me".
+V: Vì sao cô Whitcombe nhắc đến nhóm kịch? – Để cho thấy cô tự tin trước đám đông.
+@193
+Q: When was Ms. Whitcombe most likely interviewed?
+O: November 30 | December 5 | December 9 | December 10
+A: December 10
+E: Phỏng vấn ngày 9 và 10/12; cô ở nước ngoài đến 9/12 → 10/12.
+V: Cô Whitcombe có lẽ được phỏng vấn ngày nào? – 10/12.
+@194
+Q: What will Ms. Whitcombe most likely do in February?
+O: Move to a cottage | Attend a plant fair | Begin writing a column | Return to Linwood
+E: Vị trí kèm nhà hai phòng ngủ trong khuôn viên; cô nhận việc từ 17/2.
+V: Tháng 2 cô Whitcombe có lẽ sẽ làm gì? – Chuyển đến một ngôi nhà nhỏ.
+@195
+Q: What does Ms. Whitcombe request in the e-mail?
+O: Information about last year's plants | A higher salary | A longer interview | Photographs of a walled garden
+E: Thông tin nằm ở câu: "If one of the gardeners could send me a list of what was planted last year".
+V: Trong e-mail cô Whitcombe xin gì? – Thông tin về cây trồng năm ngoái.
+
+@SET 196-200 memo+chart+email
+P: To: All Store Managers, Tumbleweed Outdoor
+P: From: Karina Holt, Marketing
+P: Date: June 30
+P: Re: Summer window contest
+P: This summer, we are holding a contest for the best shop window. Your display must include at least one tent and must use the colors of our new logo, orange and dark blue. Displays must be in place from July 10 to July 31.
+P: Customers will vote by scanning a code on the glass. The winning team will receive a dinner for all of its members. In addition, the store whose sales grow the most in July will receive new lighting.
+P: ---
+P: Tumbleweed Outdoor — July Results
+P: Store: Votes / Change in sales from June
+P: Ashford: 412 / +9%
+P: Brent: 655 / +6%
+P: Calder: 298 / +14%
+P: Dunmere: 520 / –2%
+P: Dunmere was closed from July 21 to July 26 because of flooding.
+P: ---
+P: To: Karina Holt
+P: From: Jerome Baptiste
+P: Date: August 4 · Subject: Thank you
+P: Hi, Karina,
+P: Thank you for the good news about the contest. My team can hardly believe it, especially as we are the smallest store in the group. We would like to hold our dinner on August 20, if that suits you. You must join us!
+P: The mountain made of sleeping bags was the idea of our newest employee, Lin. Children kept asking to climb it. If other stores would like to copy it next year, she would be glad to explain how it was built.
+P: I heard about the trouble at Dunmere. If they need extra hands to clean up, two of us could drive over next week.
+P: Jerome
+@196
+Q: What is a requirement for the window displays?
+O: They must use certain colors. | They must show sale prices. | They must be changed every week. | They must include a photograph of the staff.
+E: Phải dùng màu cam và xanh đậm của logo mới.
+V: Yêu cầu đối với tủ kính trưng bày là gì? – Phải dùng một số màu nhất định.
+@197
+Q: Which store will most likely receive new lighting?
+O: Ashford | Brent | Calder | Dunmere
+A: Calder
+E: Cửa hàng có doanh số tăng nhiều nhất: Calder +14%.
+V: Cửa hàng nào có lẽ được lắp đèn mới? – Calder.
+@198
+Q: Where does Mr. Baptiste work?
+O: Ashford | Brent | Calder | Dunmere
+A: Brent
+E: Đội ông thắng cuộc thi (được ăn tối) nhờ nhiều phiếu nhất: Brent, 655 phiếu.
+V: Ông Baptiste làm ở cửa hàng nào? – Brent.
+@199
+Q: What does Mr. Baptiste say about Lin?
+O: She had a creative idea. | She likes to climb mountains. | She manages another store. | She voted in the contest.
+E: Ngọn núi bằng túi ngủ là ý tưởng của nhân viên mới nhất, Lin.
+V: Ông Baptiste nói gì về Lin? – Cô có ý tưởng sáng tạo.
+@200
+Q: What does Mr. Baptiste offer to do?
+O: Help a store that was damaged | Pay for a dinner | Lend some tents | Train new employees
+E: Dunmere bị ngập; ông nói hai người có thể lái xe sang giúp dọn dẹp.
+V: Ông Baptiste ngỏ ý làm gì? – Giúp một cửa hàng bị hư hại.

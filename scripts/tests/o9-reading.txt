@@ -1,0 +1,559 @@
+#SOURCE Đề tự soạn 9
+
+@SET 131-134 article
+P: Repair Cafés Spread across the Region
+P: What do you do with a toaster that no longer works? In Tilbrook, you take it to the community hall on the first Sunday of the month. There, volunteers with a talent for [131] things will look at it for free while you enjoy a cup of tea.
+P: The repair café was started by Hanneke Visser, a retired engineer who could not stand to see useful objects thrown away. [132] Lamps, bicycles, and winter coats have all been given a second life.
+P: The idea is catching on. Six nearby towns have opened cafés of [133] own, and two more plan to do so [134] the end of the year.
+@131
+O: fixing | fix | fixed | fixes
+E: Sau giới từ "for" dùng V-ing → fixing things.
+V: Ở đó, các tình nguyện viên có tài sửa chữa sẽ xem giúp bạn miễn phí.
+@132
+O: So far, her team has repaired over eight hundred items. | The hall was painted by local students. | She worked in three different countries. | Tea is grown in many parts of the world.
+E: Câu sau liệt kê đèn, xe đạp, áo khoác được sửa → câu trước nêu tổng số đồ đã sửa.
+V: Đến nay, nhóm của bà đã sửa hơn tám trăm món đồ.
+@133
+O: their | them | theirs | they
+E: "of their own" = của riêng họ.
+V: Sáu thị trấn lân cận đã mở quán sửa đồ của riêng mình.
+@134
+O: before | into | while | along
+E: "before the end of the year" = trước cuối năm.
+V: Hai thị trấn nữa dự định mở trước cuối năm.
+
+@SET 135-138 letter
+P: Dear Dr. Whitmore,
+P: On behalf of the staff of the Lindale Animal Clinic, I would like to thank you for speaking at our training day. Your talk on caring for older dogs was both useful and [135]. Several of us have already changed the way we [136] our patients' diets.
+P: You kindly offered to share your slides. Could you send them to me by e-mail? [137] Two colleagues were unable to attend, and I would like them to benefit from your advice as well.
+P: We are planning another training day in the spring and would be honored if you [138] us again.
+P: Sincerely,
+P: Paloma Reyes
+@135
+O: enjoyable | enjoy | enjoyment | enjoyably
+E: "both useful and ___": cần tính từ song song → enjoyable (thú vị).
+V: Bài nói của ông về chăm sóc chó già vừa hữu ích vừa thú vị.
+@136
+O: plan | plant | plead | pour
+E: "plan patients' diets" = lên kế hoạch chế độ ăn cho bệnh nhân.
+V: Nhiều người trong chúng tôi đã thay đổi cách lên chế độ ăn cho thú bệnh.
+@137
+O: I will pass them on to those who missed your talk. | The slides in the playground are being repaired. | The clinic is closed on Sundays. | My own dog is fourteen years old.
+E: Câu sau nói hai đồng nghiệp không dự được → chuyển slide cho người vắng mặt.
+V: Tôi sẽ chuyển lại cho những người lỡ buổi nói chuyện của ông.
+@138
+O: joined | join | will join | joining
+E: "would be honored if + quá khứ đơn" (câu điều kiện loại 2) → joined.
+V: Chúng tôi sẽ rất vinh dự nếu ông lại đến với chúng tôi.
+
+@SET 139-142 email
+P: To: All Customers
+P: From: Meadow Fresh Groceries
+P: Date: April 2 · Subject: New delivery times
+P: Good news for early risers! From Monday, April 7, Meadow Fresh will deliver groceries from six o'clock in the morning, two hours earlier than [139]. You can choose the new times when you place your order on our Web site or in our app.
+P: [140] Our drivers have been asked to work quietly, and they will not ring the bell unless you [141] them to. Instead, you will get a text message when your bags are at the door.
+P: Early delivery costs $3. It is free for orders [142] $60 or more.
+@139
+O: before | ago | past | once
+E: "earlier than before" = sớm hơn trước đây.
+V: Từ thứ Hai 7/4, Meadow Fresh giao hàng từ sáu giờ sáng, sớm hơn trước hai tiếng.
+@140
+O: Do not worry about waking the family. | Our app has a new color. | Fresh bread is baked every day. | Many drivers live in the city center.
+E: Câu sau nói tài xế làm việc khẽ, không bấm chuông → trấn an việc đánh thức cả nhà.
+V: Đừng lo làm cả nhà thức giấc.
+@141
+O: ask | will ask | asked | asking
+E: "unless + hiện tại đơn" cho điều kiện tương lai → ask.
+V: Họ sẽ không bấm chuông trừ khi bạn yêu cầu.
+@142
+O: of | to | by | at
+E: "orders of $60 or more" = đơn hàng từ 60 đô trở lên.
+V: Miễn phí với đơn hàng từ 60 đô trở lên.
+
+@SET 143-146 instructions
+P: Setting Up Your Swift Desk
+P: Before you begin, check that the box contains two legs, one top, a control panel, and a bag of eight screws. If anything is [143], do not return the desk to the store. Call us, and we will send the part to you.
+P: Lay the top face down on a soft surface, such as a blanket, to [144] scratches. Attach the legs with the screws. [145] Then turn the desk over with the help of another person.
+P: Plug in the panel and press the arrow to raise or lower the desk. The [146] height is 120 centimeters.
+@143
+O: missing | missed | miss | misses
+E: Thiếu, không có trong hộp → tính từ missing.
+V: Nếu thiếu món gì, đừng mang bàn trả lại cửa hàng.
+@144
+O: avoid | allow | admire | afford
+E: Đặt trên bề mặt mềm để "tránh" trầy xước → avoid.
+V: Đặt mặt bàn úp xuống bề mặt mềm, chẳng hạn một tấm chăn, để tránh trầy xước.
+@145
+O: Do not tighten them fully until all eight are in place. | The desk is sold in white and in oak. | Blankets can be washed at home. | The store opens at nine each morning.
+E: "them", "all eight" chỉ tám con ốc vừa nhắc đến.
+V: Đừng siết chặt hẳn cho đến khi lắp đủ cả tám con ốc.
+@146
+O: maximum | maximize | maximally | maximizing
+E: Trước danh từ "height" cần tính từ → maximum (tối đa).
+V: Chiều cao tối đa là 120 xen-ti-mét.
+
+@SET 147-148 email
+P: To: Yelena Markova
+P: From: Bluebird Air
+P: Date: January 9 · Subject: Your bag
+P: Dear Ms. Markova,
+P: We have found your suitcase. It was placed on a flight to Madrid by mistake and will arrive in Lisbon tonight at 9:40. A driver will bring it to your hotel, the Casa do Rio, tomorrow between 8:00 and 11:00 A.M. If you will not be there, please ask the front desk to accept it for you.
+P: You may claim up to $100 for items that you had to buy in the meantime. Attach your receipts to the form on our Web site.
+P: We are truly sorry for the trouble.
+P: Bluebird Air Baggage Services
+@147
+Q: What happened to Ms. Markova's suitcase?
+O: It traveled to a different city. | It was damaged on a flight. | It was left at a hotel. | It was taken by another passenger.
+E: Thông tin nằm ở câu: "It was placed on a flight to Madrid by mistake".
+V: Chuyện gì xảy ra với vali của cô Markova? – Bị gửi nhầm thành phố.
+@148
+Q: What is Ms. Markova told she can do?
+O: Get money back for some purchases | Pick up her bag at the airport | Change her flight for free | Stay an extra night at a hotel
+E: Thông tin nằm ở câu: "You may claim up to $100 for items that you had to buy in the meantime".
+V: Cô Markova được cho biết có thể làm gì? – Lấy lại tiền một số món đã mua.
+
+@SET 149-150 poster
+P: Learn First Aid — It Takes Only a Day!
+P: Sunday, February 8, or Sunday, February 22, 9:00 A.M.–4:00 P.M.
+P: Crestview Fire Station, 12 Alder Road
+P: Learn how to treat burns, cuts, and broken bones. The course is taught by firefighters and is open to anyone over fourteen. Cost: $25, or free for teachers and coaches.
+P: Everyone who completes the day will receive a card that is valid for two years. Bring lunch and wear comfortable clothes. Sign up at the station or call 555-0136.
+@149
+Q: Who may attend the course at no cost?
+O: Teachers | Firefighters | Teenagers | Nurses
+E: Thông tin nằm ở câu: "free for teachers and coaches".
+V: Ai được học miễn phí? – Giáo viên.
+@150
+Q: What is indicated about the course?
+O: It is offered on two dates. | It lasts two days. | It includes a meal. | It is held at a school.
+E: Có hai ngày để chọn: 8/2 và 22/2; mỗi khoá chỉ một ngày.
+V: Áp phích cho biết gì về khoá học? – Được tổ chức vào hai ngày khác nhau.
+
+@SET 151-152 text-message
+P: Nadia Rahimi (5:35 P.M.) Hi, Joel. Are you still at the office? I think I left the lights on in the greenhouse.
+P: Joel Aldana (5:36 P.M.) I'm just getting on the bus. Dr. Finch might be there.
+P: Nadia Rahimi (5:37 P.M.) She left at four. If the lights stay on all night, the orchids will bloom too early, and three months of work will be ruined.
+P: Joel Aldana (5:38 P.M.) Hang on. I'm getting off at the next stop.
+P: Nadia Rahimi (5:39 P.M.) Are you sure? The next bus isn't for an hour.
+P: Joel Aldana (5:40 P.M.) It's a nice evening. I'll walk home afterward.
+@151
+Q: Why is Ms. Rahimi worried?
+O: Some plants may be affected by light. | A greenhouse door is unlocked. | Dr. Finch is late for an appointment. | Some flowers have not been watered.
+E: Đèn sáng cả đêm thì lan nở quá sớm, hỏng ba tháng công sức.
+V: Vì sao cô Rahimi lo lắng? – Một số cây có thể bị ảnh hưởng bởi ánh sáng.
+@152
+Q: At 5:40 P.M., what does Mr. Aldana imply when he writes, "It's a nice evening"?
+O: He does not mind missing his bus. | He would like to eat outdoors. | He wants to take photographs. | He is enjoying his bus ride.
+E: Cô Rahimi lo anh phải đợi xe thêm một tiếng; anh nói sẽ đi bộ về → không phiền.
+V: Lúc 5:40, anh Aldana ngụ ý gì khi viết "Tối nay trời đẹp mà"? – Anh không ngại lỡ chuyến xe.
+
+@SET 153-154 invoice
+P: Marigold Catering — Estimate
+P: Prepared for: Lakeshore Realty · Event: Client breakfast, May 8
+P: 40 fruit plates — $160
+P: 40 egg and cheese rolls — $180
+P: Coffee and tea service — $90
+P: Two servers, three hours — $150
+P: Total — $580
+P: This estimate is good until April 20. A payment of $145 is needed to hold the date. The final number of guests must be given to us at least five days before the event.
+@153
+Q: What is Lakeshore Realty planning?
+O: A morning event | A staff dinner | A cooking class | A fruit market
+E: "Client breakfast, May 8" → sự kiện buổi sáng.
+V: Lakeshore Realty dự định tổ chức gì? – Sự kiện buổi sáng.
+@154
+Q: By what date must Lakeshore Realty confirm how many people will attend?
+O: April 8 | April 20 | May 3 | May 8
+A: May 3
+E: Phải báo ít nhất năm ngày trước 8/5 → 3/5. Ngày 20/4 là hạn của báo giá.
+V: Lakeshore Realty phải báo số khách chậm nhất ngày nào? – 3/5.
+
+@SET 155-157 web-page
+P: The Granary Theater — Accessibility
+P: We want everyone to enjoy our shows. The main entrance has a ramp, and an elevator goes to all three levels. Six spaces for wheelchairs are available at each performance; please call the box office to reserve one, as they cannot be booked online.
+P: Headsets that make the actors' voices louder may be borrowed free of charge from the desk in the lobby. On the first Tuesday of each run, an interpreter stands beside the stage and presents the play in sign language.
+P: "Relaxed" performances are held once a month for people who find a dark, quiet hall difficult. The lights are left partly on, sudden noises are softened, and the audience may move around and talk.
+@155
+Q: How can a person reserve a wheelchair space?
+O: By telephone | By e-mail | On the theater's Web site | At a desk in the lobby
+E: Thông tin nằm ở câu: "please call the box office to reserve one, as they cannot be booked online".
+V: Đặt chỗ cho xe lăn bằng cách nào? – Gọi điện thoại.
+@156
+Q: What can visitors borrow?
+O: A listening device | A wheelchair | A copy of the play | A reading lamp
+E: Tai nghe giúp giọng diễn viên to hơn được cho mượn miễn phí.
+V: Khách có thể mượn gì? – Thiết bị nghe.
+@157
+Q: What is indicated about "relaxed" performances?
+O: The audience does not have to be silent. | They are held every Tuesday. | They are shorter than other shows. | They are presented in sign language.
+E: Thông tin nằm ở câu: "the audience may move around and talk".
+V: Trang web cho biết gì về các buổi diễn "thư giãn"? – Khán giả không cần giữ im lặng.
+
+@SET 158-160 letter
+P: Dear Ms. Abbott,
+P: Thank you for sending us your novel, The Lamplighter's Map. Three of our editors have read it, and all of us admired your description of the harbor at night.
+P: After much discussion, however, we have decided not to publish the book in its present form. The first hundred pages move slowly, and we felt that the story truly begins only when Clara finds the letter. If you were willing to shorten the opening, we would be very glad to read the novel again.
+P: Please understand that we do not say this often. We receive more than two thousand novels a year and invite fewer than twenty writers to send us a second version. If you would like to discuss our suggestions, my direct number is below.
+P: Sincerely,
+P: Gordon Achterberg, Pelican Lane Press
+@158
+Q: Why was the letter written?
+O: To request changes to a book | To announce a book's publication | To invite a writer to a meeting of editors | To order copies of a novel
+E: Nhà xuất bản chưa nhận bản hiện tại nhưng mời tác giả rút ngắn phần đầu và gửi lại.
+V: Vì sao có lá thư này? – Để đề nghị sửa một cuốn sách.
+@159
+Q: What did the editors like about the novel?
+O: The way a place is described | The length of the opening | The name of the main character | The drawings of a map
+E: Thông tin nằm ở câu: "all of us admired your description of the harbor at night".
+V: Ban biên tập thích điều gì ở cuốn tiểu thuyết? – Cách tả một địa điểm.
+@160
+Q: What does Mr. Achterberg suggest about the invitation to Ms. Abbott?
+O: It is unusual. | It must be answered within a year. | It was sent to two thousand writers. | It was made by mistake.
+E: "we do not say this often": hơn 2.000 bản thảo, chưa đến hai mươi người được mời gửi lại.
+V: Ông Achterberg ngụ ý gì về lời mời dành cho cô Abbott? – Hiếm khi có.
+
+@SET 161-163 article
+P: Bridge Lights to Dim for Birds
+P: SANDERLING (August 28)—The bright blue lights on the Sanderling Bridge will be turned off from 11:00 P.M. to 5:00 A.M. between September 1 and November 15, the city said on Wednesday.
+P: Millions of birds fly over the city each fall on their way south. Many travel at night and can become confused by strong lights, circling until they are too tired to continue. "On one cloudy night last October, we counted more than four hundred birds going around the bridge," said Ingrid Solano of the Sanderling Bird Society. "When the lights were switched off for twenty minutes, they all flew on."
+P: Lamps that help drivers and ships will not be affected. Owners of tall buildings have also been asked to turn off lights that are not needed, and eleven have agreed so far.
+@161
+Q: What is the article mainly about?
+O: A plan to protect wildlife | A new type of street lamp | An accident on a bridge | A rise in energy prices
+E: Tắt đèn trang trí trên cầu ban đêm để chim di cư không bị rối.
+V: Bài báo chủ yếu nói về điều gì? – Kế hoạch bảo vệ động vật hoang dã.
+@162
+Q: What did Ms. Solano's group observe last October?
+O: Birds left when the lights went out. | Birds built nests on a bridge. | Fewer birds flew over the city. | Ships were unable to see the bridge.
+E: Khi tắt đèn hai mươi phút, "they all flew on".
+V: Tháng 10 năm ngoái nhóm của bà Solano quan sát thấy gì? – Chim bay đi khi đèn tắt.
+@163
+Q: What is indicated about some building owners?
+O: They will turn off some of their lights. | They have complained about noise from birds. | They paid for the lights on the bridge. | They belong to the Sanderling Bird Society.
+E: Chủ các toà nhà cao được đề nghị tắt đèn không cần thiết, "eleven have agreed so far".
+V: Bài báo cho biết gì về một số chủ toà nhà? – Họ sẽ tắt bớt đèn.
+
+@SET 164-167 chat
+P: Winona Blake (3:10 P.M.) Hello, everyone. Our booth at the Garden Expo is confirmed: number 58, near the west entrance.
+P: Emil Santos (3:12 P.M.) Isn't that the corner one? We had it two years ago.
+P: Winona Blake (3:13 P.M.) That's the one.
+P: Emil Santos (3:14 P.M.) Great. People can walk up from two sides. We sold nearly everything that year.
+P: Hae-won Lim (3:16 P.M.) How many of the folding greenhouses should we bring? The truck will hold twenty-five.
+P: Winona Blake (3:18 P.M.) Let's take fifteen and use the rest of the space for seeds and small tools. Those sell quickly.
+P: Hae-won Lim (3:19 P.M.) All right. The price signs still show last year's prices, though.
+P: Emil Santos (3:21 P.M.) I can print new ones tomorrow. Send me the list, and I'll do the seed packets as well.
+P: Hae-won Lim (3:22 P.M.) You'll have it in five minutes.
+P: Winona Blake (3:24 P.M.) Thanks, both. Remember that we can start setting up at noon on Thursday, not in the morning as they first told us.
+@164
+Q: Why is Mr. Santos pleased about booth 58?
+O: Customers can reach it easily. | It costs less than other booths. | It is larger than last year's booth. | It is next to a parking lot.
+E: Thông tin nằm ở câu: "People can walk up from two sides. We sold nearly everything that year".
+V: Vì sao anh Santos hài lòng với gian hàng 58? – Vì khách dễ đến.
+@165
+Q: What does the company most likely sell?
+O: Gardening supplies | Trucks | Printing equipment | Fresh vegetables
+E: Nhà kính gấp, hạt giống, dụng cụ nhỏ, bán ở Garden Expo.
+V: Công ty có lẽ bán gì? – Đồ làm vườn.
+@166
+Q: At 3:22 P.M., what does Ms. Lim mean when she writes, "You'll have it in five minutes"?
+O: She will send a list of prices. | She will print some signs. | She will load a truck. | She will arrive at the expo soon.
+E: Anh Santos bảo "Send me the list" để in bảng giá mới.
+V: Lúc 3:22, cô Lim có ý gì khi viết "Năm phút nữa anh sẽ có"? – Cô sẽ gửi danh sách giá.
+@167
+Q: What does Ms. Blake remind the others about?
+O: A change in a setup time | The size of a booth | The cost of parking | A meeting with an organizer
+E: Được dựng gian hàng từ trưa thứ Năm, "not in the morning as they first told us".
+V: Cô Blake nhắc mọi người điều gì? – Giờ dựng gian hàng đã đổi.
+
+@SET 168-171 article
+P: The Clock That Would Not Stop
+P: For 112 years, the clock on Wexley's town hall kept nearly perfect time. Then, on the first morning of March, it stopped at 6:14. [1]
+P: Three companies looked at it. Two said that it could not be repaired and offered to replace it with an electric one. The third asked for $60,000. [2] That was when nineteen-year-old Hamza Farouk, who works at his family's bakery across the square, knocked on the mayor's door.
+P: Mr. Farouk had learned about clocks from videos and from his grandfather, who once repaired watches in Alexandria. He asked for one weekend in the tower and promised to touch nothing without permission. [3] By Sunday evening, he had found the problem: a bird had dropped a small key into the gears. He removed it with a pair of kitchen tongs.
+P: The clock has not missed a minute since. The town offered Mr. Farouk a reward, but he asked for something else: a key to the tower, so that he can clean and oil the clock every month. [4] And whose was the little key that caused all the trouble? Nobody knows. It now hangs on the wall of the bakery.
+@168
+Q: What did two of the companies recommend?
+O: Buying a different clock | Closing the town hall | Hiring Mr. Farouk | Waiting until the spring
+E: Hai công ty nói không sửa được và đề nghị thay bằng đồng hồ điện.
+V: Hai công ty khuyên điều gì? – Mua đồng hồ khác.
+@169
+Q: What is indicated about Mr. Farouk's grandfather?
+O: He knew how to repair watches. | He built the town hall clock. | He owned a bakery in Wexley. | He made videos about clocks.
+E: Thông tin nằm ở câu: "his grandfather, who once repaired watches in Alexandria".
+V: Bài báo cho biết gì về ông của Farouk? – Ông biết sửa đồng hồ.
+@170
+Q: What did Mr. Farouk ask the town for?
+O: Access to the clock tower | A reward of $60,000 | A new set of tools | A job at the town hall
+E: Anh xin chìa khoá tháp để hằng tháng lau và tra dầu đồng hồ.
+V: Anh Farouk xin thị trấn điều gì? – Được vào tháp đồng hồ.
+@171
+Q: In which position would the following sentence fit best? "The town council could not afford that amount."
+O: [1] | [2] | [3] | [4]
+A: [2]
+E: "that amount" chỉ 60.000 đô ở câu ngay trước vị trí [2].
+V: Câu "Hội đồng thị trấn không đủ khả năng trả số tiền đó" hợp nhất ở vị trí nào? – [2].
+
+@SET 172-175 email
+P: To: Volunteers, Harvest Kitchen
+P: From: Deborah Mwangi
+P: Date: December 1 · Subject: Busy weeks ahead
+P: Dear friends,
+P: December is always our busiest month, and this year will be no exception. We expect to serve about 340 meals a day, compared with 210 in a normal month. [1] Thanks to all of you, I am confident that we can do it.
+P: Several companies have asked whether their employees may help for a day. We are grateful, but new helpers need someone to guide them. [2] If you have been with us for at least a year and would be willing to lead a small group, please let me know which days suit you.
+P: We also have enough canned food, thanks to the schools' collection. What we lack is fresh fruit, cooking oil, and large containers with lids. [3] If you know a shop owner, please ask.
+P: Finally, our old delivery van will be in the garage until December 12. [4] Until it returns, we need three or four people with their own cars to take meals to those who cannot leave home. We will pay for your fuel.
+P: With thanks,
+P: Deborah Mwangi, Kitchen Manager
+@172
+Q: What is the purpose of the e-mail?
+O: To ask for several kinds of help | To announce a holiday party | To thank a school for a visit | To cancel a delivery service
+E: Bà nhờ người hướng dẫn nhóm mới, xin thực phẩm và cần người có xe.
+V: Mục đích của e-mail là gì? – Nhờ giúp đỡ nhiều việc.
+@173
+Q: Who does Ms. Mwangi want to lead groups?
+O: Experienced volunteers | Company employees | Shop owners | Schoolteachers
+E: Thông tin nằm ở câu: "If you have been with us for at least a year and would be willing to lead a small group".
+V: Bà Mwangi muốn ai dẫn các nhóm? – Tình nguyện viên có kinh nghiệm.
+@174
+Q: What does Harvest Kitchen NOT need at the moment?
+O: Canned food | Fresh fruit | Cooking oil | Containers
+E: "We also have enough canned food"; ba thứ còn lại đang thiếu.
+V: Hiện Harvest Kitchen KHÔNG cần gì? – Đồ hộp.
+@175
+Q: In which position would the following sentence fit best? "Its engine finally gave up last night."
+O: [1] | [2] | [3] | [4]
+A: [4]
+E: "Its engine" là động cơ của chiếc xe tải cũ vừa nhắc đến ngay trước vị trí [4].
+V: Câu "Tối qua động cơ của nó đã hỏng hẳn" hợp nhất ở vị trí nào? – [4].
+
+@SET 176-180 web-page+email
+P: The Paper Boat — Private Parties
+P: Celebrate on the water! Our restaurant boat is moored at Tanner's Wharf and sails up the river and back during your meal.
+P: Lunch cruise: 12:00–2:00 P.M., $48 per person, up to 40 guests
+P: Dinner cruise: 7:00–10:00 P.M., $75 per person, up to 40 guests
+P: Moored party: any three hours, $35 per person, up to 60 guests (the boat stays at the wharf)
+P: Prices include food and soft drinks. Decorations may be put up one hour before your party. Please, no candles or balloons. If the river is too high, we do not sail, and you will pay the moored price instead.
+P: ---
+P: To: The Paper Boat
+P: From: Gustav Lindahl
+P: Date: May 3 · Subject: Thank you
+P: Dear crew,
+P: My parents have not stopped talking about their anniversary dinner on April 26. The food was delicious, and your captain was kind enough to let my father steer for a minute or two. He was a sailor for thirty years, so you can imagine how much it meant to him.
+P: There is one small matter. When we arrived, we were told that the river was too high to sail. We did not mind at all, as the lights of the city were beautiful from the wharf. (My father steered a boat that was going nowhere!) However, the bill I received yesterday shows the price of the dinner cruise for all thirty guests. Could you please check it?
+P: I will certainly recommend you to my friends.
+P: Gustav Lindahl
+@176
+Q: What is NOT allowed at parties on the boat?
+O: Candles | Decorations | Soft drinks | Groups of 40 people
+E: Thông tin nằm ở câu: "Please, no candles or balloons".
+V: Thứ gì KHÔNG được phép ở tiệc trên thuyền? – Nến.
+@177
+Q: Why did Mr. Lindahl hold a party?
+O: To celebrate an anniversary | To welcome a new captain | To mark his father's retirement | To entertain business clients
+E: "their anniversary dinner on April 26" (của bố mẹ ông).
+V: Vì sao ông Lindahl tổ chức tiệc? – Để mừng một ngày kỷ niệm.
+@178
+Q: What is suggested about Mr. Lindahl's father?
+O: He has experience with boats. | He was unable to attend. | He prefers to eat lunch. | He owns a restaurant.
+E: Thông tin nằm ở câu: "He was a sailor for thirty years".
+V: Có thể suy ra điều gì về bố ông Lindahl? – Ông có kinh nghiệm với tàu thuyền.
+@179
+Q: How much should each guest's meal have cost?
+O: $30 | $35 | $48 | $75
+A: $35
+E: Nước sông cao, thuyền không chạy → tính theo giá neo tại bến, 35 đô.
+V: Đáng lẽ mỗi khách phải trả bao nhiêu? – 35 đô.
+@180
+Q: What does Mr. Lindahl ask the crew to do?
+O: Review a bill | Send some photographs | Plan another party | Return a lost item
+E: Thông tin nằm ở câu: "the bill I received yesterday shows the price of the dinner cruise ... Could you please check it?"
+V: Ông Lindahl nhờ nhân viên làm gì? – Xem lại hoá đơn.
+
+@SET 181-185 memo+email
+P: To: All Teachers, Kingsley Language Center
+P: From: Pierre Duval, Director
+P: Date: August 14 · Re: Fall classes
+P: Registration for the fall has gone very well. The Korean course filled up in two days, so we will open a second section, and we are looking for someone to teach it on Tuesday and Thursday evenings. By contrast, only three people have signed up for Advanced German. A class needs at least six students, so it will be canceled unless more register by August 29.
+P: Please send me a list of the textbooks you need by August 20. We can order up to two for each course. Our supplier gives us a lower price for orders sent before the end of the month.
+P: ---
+P: To: Pierre Duval
+P: From: Annelise Krug
+P: Date: August 18 · Subject: Fall classes
+P: Dear Pierre,
+P: I was sorry to hear about the low number in my class. I have written to my students from last spring, and four of them have told me that they will sign up this week. That should solve the problem.
+P: For the course, I would like to use Deutsch im Beruf and a small grammar book. I do not need a third title after all, since I have made my own exercises.
+P: About the second Korean section: have you thought of Min-jun Seo? He taught at the center in Holbrook until it closed in June, and his students loved him. I would be happy to give you his number.
+P: Finally, the projector in Room 3 makes a loud noise. Could someone look at it before classes begin?
+P: Annelise
+@181
+Q: What is indicated about the Korean course?
+O: It is very popular. | It has been canceled. | It is taught by Mr. Duval. | It is held in the morning.
+E: "The Korean course filled up in two days", phải mở thêm lớp thứ hai.
+V: Bản ghi nhớ cho biết gì về khoá tiếng Hàn? – Rất được ưa chuộng.
+@182
+Q: Why does Mr. Duval want book lists by August 20?
+O: To receive a better price | To choose a new supplier | To give them to students | To prepare for an inspection
+E: Nhà cung cấp giảm giá cho đơn gửi trước cuối tháng.
+V: Vì sao ông Duval muốn có danh sách sách trước 20/8? – Để được giá tốt hơn.
+@183
+Q: What does Ms. Krug most likely teach?
+O: Advanced German | Beginning German | Korean | French
+E: Bà nói "the low number in my class"; bản ghi nhớ: lớp ít người là Advanced German.
+V: Bà Krug có lẽ dạy lớp gì? – Tiếng Đức nâng cao.
+@184
+Q: How many students will be in Ms. Krug's class if all of the former students sign up?
+O: 3 | 4 | 6 | 7
+A: 7
+E: Đã có 3 người (bản ghi nhớ) + 4 học viên cũ (e-mail) = 7.
+V: Lớp của bà Krug sẽ có bao nhiêu học viên nếu các học viên cũ đều đăng ký? – 7.
+@185
+Q: Why does Ms. Krug mention Mr. Seo?
+O: She thinks that he should be hired. | She wants to order his book. | He can repair a projector. | He is one of her students.
+E: Trung tâm cần giáo viên tiếng Hàn; bà giới thiệu ông Seo và ngỏ ý đưa số điện thoại.
+V: Vì sao bà Krug nhắc đến ông Seo? – Bà nghĩ nên tuyển ông.
+
+@SET 186-190 flyer+review+email
+P: Cloudberry Farm — Pick Your Own Fruit!
+P: Strawberries: June 10–July 5 · Cherries: July 1–July 25 · Blueberries: July 20–August 30
+P: Open daily except Tuesday, 8:00 A.M.–5:00 P.M.
+P: Pay by weight when you leave. Baskets are provided. Children under five eat for free!
+P: Our farm kitchen serves pies and lemonade on weekends. Large groups should call one week ahead.
+P: ---
+P: Visitor review by Teodor Banik · Posted July 24
+P: We spent a lovely Wednesday morning at Cloudberry Farm. Two kinds of fruit were ripe, so we came home with a bucket of each. My three-year-old's face was purple by the time we left.
+P: A word of advice: go early. By eleven, there was no shade left, and the parking field was full. Also, bring your own drinks if you go during the week. We had read about the lemonade and were rather disappointed.
+P: ---
+P: To: Teodor Banik
+P: From: Svetlana Orlova, Cloudberry Farm
+P: Date: July 26 · Subject: Your review
+P: Dear Mr. Banik,
+P: Thank you for your friendly review. You are not the only visitor to miss our lemonade, so starting next week, the kitchen will be open every day that the farm is. The pies will still be baked only on weekends, I am afraid, as my mother makes them all herself!
+P: We have also put up two large tents near the blueberry fields, where families can rest out of the sun. I hope that you will come and try them before the season ends.
+P: A photographer from the regional newspaper took some pictures on the day of your visit, and I believe your daughter is in one of them. May I pass your address on to her so that she can ask for your permission to print it?
+P: Svetlana Orlova
+@186
+Q: What is true about Cloudberry Farm?
+O: It closes one day a week. | It charges an entrance fee. | It opens at noon on weekends. | It sells baskets to visitors.
+E: "Open daily except Tuesday"; khách trả theo cân nặng, giỏ có sẵn.
+V: Điều gì đúng về Cloudberry Farm? – Mỗi tuần đóng cửa một ngày.
+@187
+Q: What fruit did Mr. Banik most likely pick?
+O: Cherries and blueberries | Strawberries and cherries | Strawberries and blueberries | Strawberries only
+E: Bài đăng 24/7 kể về thứ Tư vừa rồi với hai loại quả chín; từ 20 đến 25/7 có anh đào và việt quất.
+V: Ông Banik có lẽ đã hái quả gì? – Anh đào và việt quất.
+@188
+Q: Why was Mr. Banik disappointed?
+O: A drink was not available. | The fruit was not ripe. | He could not find the farm. | The baskets were too small.
+E: Ông đến ngày thường, còn bếp chỉ bán nước chanh cuối tuần.
+V: Vì sao ông Banik thất vọng? – Vì không có một loại đồ uống.
+@189
+Q: What has the farm done since Mr. Banik's visit?
+O: It has added places with shade. | It has enlarged its parking field. | It has begun baking pies daily. | It has planted more trees.
+E: Thông tin nằm ở câu: "put up two large tents ... where families can rest out of the sun".
+V: Từ sau chuyến thăm của ông Banik trang trại đã làm gì? – Thêm chỗ có bóng mát.
+@190
+Q: What does Ms. Orlova ask Mr. Banik?
+O: Whether she may share his contact information | Whether he will write another review | Whether he took photographs at the farm | Whether his daughter enjoyed the pie
+E: "May I pass your address on to her ...?" (cho nhiếp ảnh gia).
+V: Bà Orlova hỏi ông Banik điều gì? – Có thể đưa thông tin liên hệ của ông cho người khác không.
+
+@SET 191-195 announcement+email+agenda
+P: Tannersville Business Awards — Send Us Your Nominations!
+P: Do you know a local business that deserves praise? Prizes will be given in four categories:
+P: Best New Business (opened within the past two years)
+P: Best Family Business (run by at least two generations)
+P: Green Award (for protecting the environment)
+P: Good Neighbor Award (for service to the community)
+P: Send the name of the business and a short explanation to awards@tannersville.example by September 12. Businesses may not nominate themselves.
+P: ---
+P: To: awards@tannersville.example
+P: From: Lucinda Farr
+P: Date: September 5 · Subject: My nomination
+P: Hello,
+P: I would like to nominate Novak's Shoe Repair on Mill Street. Josef Novak opened it in 1979, and today he works beside his daughter Petra and his grandson Leo. That alone would make them worthy of a prize, but I am writing for a different reason.
+P: Every August, the Novaks repair children's school shoes for nothing. Parents simply leave them at the door in a bag with a name on it. Last month, they mended 260 pairs. I am a school nurse, and I see what a difference it makes.
+P: Lucinda Farr
+P: ---
+P: Tannersville Business Awards — Evening Program, October 24
+P: 6:00 Reception and music by the Mill Street Trio
+P: 6:45 Welcome: Mayor Clive Danso
+P: 7:00 Best New Business: Ember Coffee Roasters
+P: 7:15 Green Award: Tannersville Cycle Couriers
+P: 7:30 Best Family Business: Rossi & Sons Nursery
+P: 7:45 Good Neighbor Award: Novak's Shoe Repair (presented by Lucinda Farr)
+P: 8:00 Dinner
+@191
+Q: What is indicated about the nominations?
+O: They must be sent by someone outside the business. | They must include a photograph. | They cost a small fee. | They are accepted until October 24.
+E: Thông tin nằm ở câu: "Businesses may not nominate themselves".
+V: Thông báo cho biết gì về việc đề cử? – Phải do người ngoài doanh nghiệp gửi.
+@192
+Q: What does Ms. Farr say about the Novaks?
+O: They provide a free service. | They opened a new shop in August. | They work at a school. | They sell children's shoes.
+E: Thông tin nằm ở câu: "Every August, the Novaks repair children's school shoes for nothing".
+V: Cô Farr nói gì về gia đình Novak? – Họ có một dịch vụ miễn phí.
+@193
+Q: In what other category could Novak's Shoe Repair have been nominated?
+O: Best Family Business | Best New Business | Green Award | Best Employer
+E: Ba thế hệ cùng làm (ông, con gái, cháu trai); hạng mục này cần ít nhất hai thế hệ.
+V: Novak's Shoe Repair còn có thể được đề cử ở hạng mục nào? – Doanh nghiệp gia đình xuất sắc.
+@194
+Q: What is suggested about Ember Coffee Roasters?
+O: It opened recently. | It is on Mill Street. | It is run by the mayor. | It provided coffee at the reception.
+E: Thắng giải Best New Business, chỉ dành cho nơi mở trong hai năm qua.
+V: Có thể suy ra điều gì về Ember Coffee Roasters? – Mới mở gần đây.
+@195
+Q: What will Ms. Farr most likely do on October 24?
+O: Give a prize to a local business | Play music at a reception | Receive an award | Serve dinner to guests
+E: Chương trình ghi "presented by Lucinda Farr" cho giải Good Neighbor.
+V: Ngày 24/10 cô Farr có lẽ sẽ làm gì? – Trao giải cho một doanh nghiệp.
+
+@SET 196-200 email+form+email
+P: To: Guest Services, Pinnacle Ski Resort
+P: From: Marcus Thorne
+P: Date: January 11 · Subject: Lost jacket
+P: Hello,
+P: My family stayed at your resort from January 6 to January 10. When we unpacked at home, my son's ski jacket was missing. It is green with a gray hood, and there is a yellow lift pass in the pocket. He last wore it on Friday, when we ate lunch at the Summit Café. He may also have left it at the ski school, where he had a lesson later that afternoon.
+P: Marcus Thorne
+P: ---
+P: Pinnacle Ski Resort — Lost Property Record
+P: Item 0417: Black gloves, one pair · Found: January 9, parking lot
+P: Item 0418: Green jacket, gray hood, child's size 10 · Found: January 9, ski school
+P: Item 0419: Blue scarf · Found: January 10, Summit Café
+P: Item 0420: Green jacket, black hood, adult size · Found: January 10, lift station
+P: Items are kept for sixty days. Mailing within the country: $12. Items worth more than $200 must be collected in person.
+P: ---
+P: To: Marcus Thorne
+P: From: Celeste Arnaud, Guest Services
+P: Date: January 13 · Subject: RE: Lost jacket
+P: Dear Mr. Thorne,
+P: Good news: we have the jacket. The lift pass was still in the pocket, and it has two unused days on it. As these passes are valid all season, you may want to come back and use them!
+P: I can mail the jacket to you tomorrow. There is normally a charge, but please do not worry about it. Our cleaning staff should have checked the ski school more carefully before you left. Is the address on your reservation, 9 Fell Lane in Hartwick, the right one?
+P: Celeste Arnaud
+@196
+Q: Why did Mr. Thorne write to the resort?
+O: To ask about a missing item | To book a ski lesson | To complain about a meal | To extend a stay
+E: Áo khoác trượt tuyết của con trai ông bị thất lạc.
+V: Vì sao ông Thorne viết cho khu nghỉ dưỡng? – Để hỏi về món đồ bị mất.
+@197
+Q: What is the number of the jacket that belongs to Mr. Thorne's son?
+O: 0417 | 0418 | 0419 | 0420
+A: 0418
+E: Áo xanh lá, mũ trùm xám, cỡ trẻ em, tìm thấy ở trường trượt tuyết → 0418. Số 0420 có mũ đen, cỡ người lớn.
+V: Áo của con trai ông Thorne có số nào? – 0418.
+@198
+Q: What is suggested about the jacket?
+O: It is worth $200 or less. | It was found in a café. | It will be kept until the summer. | It was bought at the resort.
+E: Đồ trên 200 đô phải đến lấy tận nơi, nhưng cô Arnaud sẽ gửi bưu điện → áo không quá 200 đô.
+V: Có thể suy ra điều gì về chiếc áo? – Trị giá không quá 200 đô.
+@199
+Q: How much will Mr. Thorne most likely pay for mailing?
+O: Nothing | $2 | $10 | $12
+A: Nothing
+E: Bình thường 12 đô, nhưng cô Arnaud viết "please do not worry about it".
+V: Ông Thorne có lẽ trả bao nhiêu tiền gửi? – Không phải trả.
+@200
+Q: What does Ms. Arnaud want Mr. Thorne to confirm?
+O: An address | A jacket size | A date of arrival | A telephone number
+E: Thông tin nằm ở câu: "Is the address on your reservation ... the right one?"
+V: Cô Arnaud muốn ông Thorne xác nhận điều gì? – Địa chỉ.

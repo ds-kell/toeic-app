@@ -12,7 +12,7 @@ export const NOTES_B: Record<string, WordNote> = {
   flexibly: { f: "Từ flexible (linh hoạt)", n: "flexible working hours = giờ làm linh hoạt" },
   negotiate: { n: "negotiate a contract / salary = đàm phán hợp đồng / lương; negotiation (n), negotiable = có thể thương lượng" },
   retire: { n: "retire from a company; retirement = sự nghỉ hưu; retiree = người về hưu" },
-  vested: { n: "vested interest = quyền lợi đã được đảm bảo; quyền hưởng lương hưu sau một số năm làm việc" },
+  vested: { n: "be fully vested = được hưởng trọn quyền lợi (lương hưu, cổ phần) sau một số năm làm việc; vested interest = lợi ích riêng gắn với việc gì" },
   wage: { n: "Lương theo giờ / tuần (công nhân); minimum wage = lương tối thiểu", t: "wage (theo giờ) ≠ salary (theo tháng / năm)" },
   "be aware of": { n: "be aware of + N / that … = biết, nhận thức được", f: "Danh từ: awareness" },
   raise: { n: "Danh từ: a (pay) raise = tăng lương. Động từ raise + tân ngữ: raise prices / funds", t: "raise (làm tăng cái gì, có tân ngữ) ≠ rise (tự tăng, không có tân ngữ)" },

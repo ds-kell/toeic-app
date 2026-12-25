@@ -1,0 +1,151 @@
+#SOURCE Đề tự soạn 1
+@101 word-form
+Q: The city council praised the architect for the ------- of her library design.
+O: simplicity | simple | simply | simplify
+E: Giữa mạo từ "the" và giới từ "of" cần danh từ → simplicity (sự đơn giản). simple là tính từ, simply là trạng từ, simplify là động từ.
+V: Hội đồng thành phố khen kiến trúc sư vì sự đơn giản trong thiết kế thư viện của cô.
+@102 vocab-in-context
+Q: Because the bridge is closed, delivery drivers should take an alternate ------- through Linden Street.
+O: route | reason | result | method
+E: "take an alternate route" = đi đường khác. Có "through Linden Street" (qua phố Linden) nên phải là tuyến đường; reason (lý do), result (kết quả), method (phương pháp) không đi với nghĩa này.
+V: Vì cây cầu đang bị đóng, tài xế giao hàng nên đi đường khác qua phố Linden.
+@103 pronouns
+Q: Employees who prefer to book ------- own flights should submit the receipts by Friday.
+O: their | them | they | themselves
+E: Trước "own + danh từ" cần tính từ sở hữu → their own flights.
+V: Nhân viên muốn tự đặt chuyến bay của mình nên nộp biên lai trước thứ Sáu.
+@104 word-form
+Q: Before signing, the tenants asked for a more ------- explanation of the parking rules.
+O: detailed | detail | details | detailing
+E: Sau "a more" và trước danh từ "explanation" cần tính từ → detailed (chi tiết). detail/details là danh từ hoặc động từ; detailing không dùng làm tính từ với nghĩa này.
+V: Trước khi ký, những người thuê nhà đề nghị được giải thích chi tiết hơn về quy định đỗ xe.
+@105 prepositions
+Q: The bakery's sourdough was so popular that the entire batch sold out ------- an hour of opening.
+O: within | since | among | toward
+E: "within an hour of + N/V-ing" = trong vòng một giờ kể từ khi. since cần mốc thời gian và thường đi với thì hoàn thành; among (giữa nhiều người/vật) và toward (về phía) không hợp nghĩa.
+V: Bánh mì men chua của tiệm được ưa chuộng đến mức cả mẻ bán hết trong vòng một giờ sau khi mở cửa.
+@106 vocab-in-context
+Q: Passengers must ------- their boarding passes at the gate before entering the ferry.
+O: present | attend | inquire | comply
+E: "present a boarding pass" = xuất trình thẻ lên tàu. attend = tham dự; inquire cần "about", comply cần "with" nên không đi thẳng với tân ngữ.
+V: Hành khách phải xuất trình thẻ lên tàu tại cổng trước khi lên phà.
+@107 word-form
+Q: Orders placed through the mobile app are processed ------- faster than those taken by phone.
+O: noticeably | noticeable | notice | noticed
+E: Bổ nghĩa cho dạng so sánh "faster" cần trạng từ → noticeably (đáng kể, thấy rõ).
+V: Đơn đặt qua ứng dụng di động được xử lý nhanh hơn thấy rõ so với đơn nhận qua điện thoại.
+@108 conjunctions
+Q: ------- the sculpture arrived two days late, the gallery still opened its exhibit on schedule.
+O: Although | Because | Unless | Despite
+E: Hai vế trái ngược (đến trễ – vẫn đúng lịch) và phía sau là mệnh đề → Although. Despite chỉ đi với danh từ/V-ing; Because và Unless sai nghĩa.
+V: Mặc dù tác phẩm điêu khắc đến trễ hai ngày, phòng trưng bày vẫn mở triển lãm đúng lịch.
+@109 tenses
+Q: By the time the inspectors arrived, the crew ------- all of the safety barriers.
+O: had installed | installs | will install | has installed
+E: "By the time + quá khứ đơn" → việc xảy ra trước dùng quá khứ hoàn thành: had installed.
+V: Lúc các thanh tra viên đến, đội thi công đã lắp xong tất cả rào chắn an toàn.
+@110 vocab-in-context
+Q: The warranty covers defective parts but not damage caused by ------- use of the blender.
+O: improper | vacant | punctual | fluent
+E: "improper use" = sử dụng sai cách, thường không được bảo hành. vacant (trống), punctual (đúng giờ), fluent (trôi chảy) không đi với "use".
+V: Bảo hành áp dụng cho linh kiện lỗi, không áp dụng cho hư hỏng do dùng máy xay sai cách.
+@111 word-form
+Q: Mr. Okafor hired a ------- to repair the antique clock in the hotel lobby.
+O: specialist | specialty | specialize | specially
+E: Sau "a" cần danh từ, và người được thuê (hired) phải là người → specialist (chuyên gia). specialty = chuyên môn, món đặc sản.
+V: Ông Okafor đã thuê một chuyên gia sửa chiếc đồng hồ cổ ở sảnh khách sạn.
+@112 relative
+Q: Ms. Varga, ------- novels have been translated into nine languages, will speak at the book fair.
+O: whose | who | which | whom
+E: Giữa người (Ms. Varga) và danh từ "novels" có quan hệ sở hữu → whose novels.
+V: Bà Varga, người có tiểu thuyết được dịch ra chín thứ tiếng, sẽ phát biểu tại hội chợ sách.
+@113 vocab-in-context
+Q: The two clinics are ------- located, so patients can walk from one to the other in five minutes.
+O: conveniently | eagerly | verbally | generously
+E: "conveniently located" = có vị trí thuận tiện. eagerly (háo hức), verbally (bằng lời), generously (hào phóng) không tả vị trí.
+V: Hai phòng khám có vị trí thuận tiện nên bệnh nhân có thể đi bộ từ nơi này sang nơi kia trong năm phút.
+@114 verb-forms
+Q: Visitors are asked to avoid ------- the glass panels in the aquarium.
+O: touching | to touch | touch | touched
+E: Sau "avoid" (tránh) dùng V-ing → avoid touching.
+V: Khách tham quan được đề nghị tránh chạm vào các tấm kính trong thuỷ cung.
+@115 prepositions
+Q: The workshop fee will be refunded ------- request up to three days before the event.
+O: upon | along | beneath | between
+E: "upon request" = khi có yêu cầu. Các giới từ còn lại không đi với "request".
+V: Phí hội thảo sẽ được hoàn lại khi có yêu cầu, chậm nhất ba ngày trước sự kiện.
+@116 vocab-in-context
+Q: After reviewing three bids, the museum ------- the roofing contract to Halden Brothers.
+O: awarded | persuaded | reminded | consisted
+E: "award a contract to + bên nhận" = trao hợp đồng cho. persuade và remind cần tân ngữ chỉ người; consist đi với "of".
+V: Sau khi xem xét ba hồ sơ dự thầu, bảo tàng đã trao hợp đồng lợp mái cho Halden Brothers.
+@117 quantifiers
+Q: ------- applicant for the night-shift position must complete a short medical form.
+O: Each | All | Several | Most
+E: "applicant" là danh từ đếm được số ít → Each. All, Several, Most cần danh từ số nhiều (applicants).
+V: Mỗi ứng viên cho vị trí ca đêm phải điền một mẫu đơn y tế ngắn.
+@118 word-form
+Q: New lighting along the footpath should ------- the park's appeal to evening visitors.
+O: broaden | broad | broadly | breadth
+E: Sau động từ khuyết thiếu "should" cần động từ nguyên mẫu → broaden (mở rộng, tăng thêm).
+V: Hệ thống đèn mới dọc lối đi bộ sẽ giúp công viên hấp dẫn thêm nhiều khách buổi tối.
+@119 conjunctions
+Q: Guests may check in early ------- a cleaned room is available.
+O: provided that | in spite of | as well as | rather than
+E: Sau chỗ trống là mệnh đề nêu điều kiện → provided that (miễn là). in spite of chỉ đi với danh từ/V-ing; as well as (cũng như) và rather than (thay vì) không nêu điều kiện.
+V: Khách có thể nhận phòng sớm miễn là có phòng đã dọn sẵn.
+@120 vocab-in-context
+Q: Volunteers will be given a brief ------- of the greenhouse before their first shift.
+O: tour | vacancy | permit | fare
+E: "give someone a tour of + nơi chốn" = dẫn ai đi tham quan. vacancy (chỗ trống), permit (giấy phép), fare (tiền vé) không hợp nghĩa.
+V: Tình nguyện viên sẽ được dẫn đi tham quan nhanh nhà kính trước ca làm đầu tiên.
+@121 vocab-in-context
+Q: The orchestra's final concert was so well ------- that a second date was added.
+O: attended | arrived | traveled | occurred
+E: "well attended" = có đông người dự. arrive, travel, occur là nội động từ, không dùng bị động như vậy.
+V: Buổi hoà nhạc cuối của dàn nhạc đông khán giả đến mức có thêm một đêm diễn thứ hai.
+@122 word-form
+Q: Ms. Lindholm spoke ------- about the years she spent restoring wooden boats.
+O: passionately | passion | passionate | passions
+E: Bổ nghĩa cho động từ "spoke" cần trạng từ → passionately (say sưa).
+V: Bà Lindholm say sưa kể về những năm bà phục chế thuyền gỗ.
+@123 conjunctions
+Q: The clinic will not schedule a follow-up visit ------- the test results have been received.
+O: until | during | whether | by
+E: "not ... until + mệnh đề" = chưa ... cho đến khi. during và by là giới từ, không đi với mệnh đề; whether (liệu) sai nghĩa.
+V: Phòng khám sẽ không xếp lịch tái khám cho đến khi nhận được kết quả xét nghiệm.
+@124 pronouns
+Q: The interns organized the entire charity auction by -------.
+O: themselves | their | they | them
+E: "by + đại từ phản thân" = tự mình làm → by themselves, chỉ "the interns".
+V: Các thực tập sinh đã tự mình tổ chức toàn bộ buổi đấu giá từ thiện.
+@125 vocab-in-context
+Q: Heavy snow caused a three-hour ------- in the delivery of the morning newspapers.
+O: delay | distance | absence | refusal
+E: "a delay in + N" = sự chậm trễ trong việc gì. distance (khoảng cách), absence (sự vắng mặt), refusal (sự từ chối) không hợp nghĩa.
+V: Tuyết rơi dày khiến việc giao báo buổi sáng chậm ba tiếng.
+@126 prepositions
+Q: Please store the paint cans in a dry place, away ------- direct sunlight.
+O: from | off | out | by
+E: "away from + N" = tránh xa.
+V: Vui lòng cất các thùng sơn ở nơi khô ráo, tránh ánh nắng trực tiếp.
+@127 passive
+Q: All kitchen equipment ------- by a licensed technician twice a year.
+O: is inspected | inspects | is inspecting | inspected
+E: Thiết bị "được kiểm tra" (có "by a licensed technician") → bị động is inspected. inspected đứng một mình thì câu thiếu động từ chính.
+V: Toàn bộ thiết bị bếp được kỹ thuật viên có giấy phép kiểm tra hai lần một năm.
+@128 vocab-in-context
+Q: Because parking near the stadium is -------, fans are encouraged to take the train.
+O: limited | fortunate | accurate | willing
+E: Chỗ đỗ xe "có hạn" nên khuyên đi tàu → limited. fortunate (may mắn), accurate (chính xác), willing (sẵn lòng) không tả chỗ đỗ xe.
+V: Vì chỗ đỗ xe gần sân vận động có hạn, người hâm mộ được khuyến khích đi tàu.
+@129 word-form
+Q: The new packaging is lighter and offers better ------- against moisture.
+O: protection | protect | protective | protectively
+E: Sau tính từ "better" và làm tân ngữ của "offers" cần danh từ → protection.
+V: Bao bì mới nhẹ hơn và chống ẩm tốt hơn.
+@130 vocab-in-context
+Q: The mayor will officially ------- the new ferry terminal at a ceremony on Saturday morning.
+O: open | interrupt | accompany | memorize
+E: "officially open" = khánh thành. interrupt (ngắt lời), accompany (đi cùng), memorize (ghi nhớ) không hợp với nhà ga phà.
+V: Thị trưởng sẽ chính thức khánh thành bến phà mới trong buổi lễ sáng thứ Bảy.

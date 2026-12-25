@@ -2,6 +2,8 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { type Word } from '@/data/vocab';
 import { DEFAULT_THEME, type ThemeName } from '@/theme/palettes';
+import { clearExam, type ExamResult } from './exam';
+import { upgradeWrongKeys } from './question-keys';
 import { type Card, type Grade, dayKey, newCard, review } from './srs';
 
 export type DayLog = { xp: number; reviews: number; learned: number; answered: number; correct: number };
@@ -25,7 +27,7 @@ export type Settings = {
 };
 
 export type State = {
-  version: 2;
+  version: 3;
   onboarded: boolean;
   cards: Record<string, Card>;
   customWords: Record<string, Word>;
@@ -33,6 +35,8 @@ export type State = {
   grammar: Record<string, { answered: number; correct: number }>;
   wrong: string[];
   tests: TestResult[];
+  /** Lịch sử thi thử Listening & Reading, cũ → mới */
+  exams: ExamResult[];
   /** Kết quả lần làm gần nhất của mỗi bài đọc Part 6/7 (id bài → số câu đúng/tổng) */
   reading: Record<string, { correct: number; total: number; at: number }>;
   vocabQuiz: { answered: number; correct: number };
@@ -48,7 +52,7 @@ export type State = {
 const KEY = 'toeic-app/state/v1';
 
 export const initialState: State = {
-  version: 2,
+  version: 3,
   onboarded: false,
   cards: {},
   customWords: {},
@@ -56,6 +60,7 @@ export const initialState: State = {
   grammar: {},
   wrong: [],
   tests: [],
+  exams: [],
   reading: {},
   vocabQuiz: { answered: 0, correct: 0 },
   sentences: {},
@@ -77,11 +82,15 @@ export const initialState: State = {
 
 /** Gộp dữ liệu cũ/nhập từ file với giá trị mặc định để không thiếu trường mới. */
 export function migrate(raw: unknown): State {
-  const r = (raw ?? {}) as Partial<State> & { settings?: Partial<Settings> };
+  const r = (raw ?? {}) as Omit<Partial<State>, 'version'> & { version?: number; settings?: Partial<Settings> };
+  // Trước v3, bài đọc và một phần câu Part 5 là nội dung đã gỡ: bỏ kết quả gắn với chúng. XP, chuỗi ngày, thống kê chủ điểm giữ nguyên.
+  const old = (r.version ?? 1) < 3;
   return {
     ...initialState,
     ...r,
-    version: 2,
+    version: 3,
+    wrong: old ? upgradeWrongKeys(r.wrong ?? []) : (r.wrong ?? []),
+    reading: old ? {} : (r.reading ?? {}),
     // Dữ liệu v1 đã có tiến độ thì không bắt làm onboarding lại
     onboarded: r.onboarded ?? Object.keys(r.cards ?? {}).length > 0,
     vocabQuiz: { ...initialState.vocabQuiz, ...r.vocabQuiz },
@@ -155,6 +164,7 @@ type Store = {
   answerVocab: (wordId: string, correct: boolean) => void;
   finishSentence: (sentenceId: string, ok: boolean) => void;
   saveTest: (r: TestResult) => void;
+  saveExam: (r: ExamResult) => void;
   answerReading: (correct: boolean) => void;
   finishReading: (setId: string, correct: number, total: number) => void;
   finishListening: (id: string, correct: number, total: number) => void;
@@ -244,6 +254,17 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     setState((s) => ({ ...s, tests: [...s.tests, r], daily: bumpDay(s, { xp: XP.testBonus }) }));
   }, []);
 
+  const saveExam = useCallback((r: ExamResult) => {
+    const [correct, total] = Object.values(r.parts).reduce(([a, b], [ok, n]) => [a + ok, b + n], [0, 0]);
+    const answered = Object.keys(r.answers).length;
+    setState((s) => ({
+      ...s,
+      exams: [...s.exams, r],
+      // Câu bỏ trống không được cộng XP
+      daily: bumpDay(s, { xp: correct * XP.correct + (answered - correct) * XP.wrong + (answered ? XP.testBonus : 0), answered: total, correct }),
+    }));
+  }, []);
+
   const answerReading = useCallback((correct: boolean) => {
     setState((s) => ({ ...s, daily: bumpDay(s, { xp: correct ? XP.correct : XP.wrong, answered: 1, correct: correct ? 1 : 0 }) }));
   }, []);
@@ -286,6 +307,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   const resetAll = useCallback(() => {
     setState(initialState);
     AsyncStorage.setItem(KEY, JSON.stringify(initialState)).catch(() => {});
+    clearExam();
   }, []);
 
   const value = useMemo(
@@ -297,6 +319,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       answerVocab,
       finishSentence,
       saveTest,
+      saveExam,
       answerReading,
       finishReading,
       finishListening,
@@ -307,7 +330,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       replaceAll,
       resetAll,
     }),
-    [state, ready, gradeCard, answerQuestion, answerVocab, finishSentence, saveTest, answerReading, finishReading, finishListening, addCustomWord, removeCustomWord, setSettings, completeOnboarding, replaceAll, resetAll],
+    [state, ready, gradeCard, answerQuestion, answerVocab, finishSentence, saveTest, saveExam, answerReading, finishReading, finishListening, addCustomWord, removeCustomWord, setSettings, completeOnboarding, replaceAll, resetAll],
   );
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }

@@ -1,0 +1,11 @@
+# Part 2 (Hỏi đáp). ## dạng câu hỏi (id nhóm trong scripts/listening/part2.txt)
+# câu hỏi | dịch | đáp án đúng | dịch đáp án đúng | đáp án sai | đáp án sai | giải thích
+
+## how
+How did the product demonstration go yesterday? | Buổi giới thiệu sản phẩm hôm qua thế nào? | We got several new orders. | Chúng tôi nhận được vài đơn hàng mới. | By taxi, I think. | Yes, it's a new product. | Hỏi kết quả thế nào → có đơn hàng mới, tức là tốt. "By taxi" trả lời cho cách đi lại; câu How không trả lời bằng Yes.
+
+## request
+Would you mind closing that window a little? | Bạn khép cửa sổ đó lại một chút giúp được không? | Not at all. I'm cold, too. | Được chứ. Tôi cũng thấy lạnh. | We close at nine tonight. | They were a little late. | "Would you mind...?" + "Not at all" = đồng ý giúp. "close" (đóng cửa hàng) và "a little" lặp lại để gây nhiễu.
+
+## statement
+The elevator on this side is out of order. | Thang máy bên này bị hỏng. | I'll take the stairs, then. | Vậy tôi đi thang bộ. | I'd like to order lunch. | Twelve floors in total. | Câu trần thuật báo sự cố → nói cách xử lý. "order" ở câu sai nghĩa là gọi món.

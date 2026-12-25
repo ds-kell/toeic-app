@@ -26,7 +26,7 @@ export const ACHIEVEMENTS: Achievement[] = [
   { id: 'streak7', title: 'Một tuần', desc: 'Chuỗi 7 ngày', icon: 'flame', value: (s) => bestStreakOf(s.daily), goal: 7 },
   { id: 'streak30', title: 'Kỷ luật thép', desc: 'Chuỗi 30 ngày', icon: 'flame', value: (s) => bestStreakOf(s.daily), goal: 30 },
   { id: 'grammar50', title: 'Ngữ pháp vững', desc: 'Trả lời đúng 50 câu Part 5', icon: 'pencil', value: grammarCorrect, goal: 50 },
-  { id: 'test1', title: 'Vào phòng thi', desc: 'Hoàn thành 1 đề thi thử', icon: 'timer', value: (s) => s.tests.length, goal: 1 },
+  { id: 'test1', title: 'Vào phòng thi', desc: 'Hoàn thành 1 đề thi thử', icon: 'timer', value: (s) => s.tests.length + s.exams.length, goal: 1 },
   { id: 'test80', title: 'Điểm cao', desc: 'Đạt ≥ 80% một đề thi thử', icon: 'star', value: bestTestPct, goal: 80 },
   { id: 'xp1000', title: '1000 XP', desc: 'Tích luỹ 1000 XP', icon: 'bolt', value: totalXpOf, goal: 1000 },
 ];

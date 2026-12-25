@@ -1,0 +1,151 @@
+#SOURCE Đề tự soạn 9
+@101 vocab-in-context
+Q: Please leave your wet umbrellas in the ------- beside the front door.
+O: stand | seat | shade | sum
+E: "umbrella stand" = giá để ô.
+V: Vui lòng để ô ướt ở giá cạnh cửa trước.
+@102 word-form
+Q: The new airport terminal was designed by a ------- architect from Finland.
+O: famous | famously | fame | fames
+E: Giữa "a" và danh từ "architect" cần tính từ → famous.
+V: Nhà ga sân bay mới do một kiến trúc sư nổi tiếng người Phần Lan thiết kế.
+@103 prepositions
+Q: The lost-and-found office is located ------- the ground floor of the station.
+O: on | at | into | to
+E: Trước "floor" dùng "on" → on the ground floor.
+V: Phòng đồ thất lạc nằm ở tầng trệt của nhà ga.
+@104 pronouns
+Q: Ms. Rosario is a friend of -------, so I will ask someone else to judge the contest.
+O: mine | me | my | myself
+E: Cấu trúc "a friend of + đại từ sở hữu" → a friend of mine.
+V: Cô Rosario là bạn tôi, nên tôi sẽ nhờ người khác chấm cuộc thi.
+@105 conjunctions
+Q: The hikers rested in the cabin ------- the fog cleared.
+O: until | during | nor | yet
+E: "rested ... until" = nghỉ cho đến khi. during là giới từ, không đi với mệnh đề.
+V: Nhóm đi bộ nghỉ trong căn nhà gỗ cho đến khi sương tan.
+@106 word-form
+Q: Our accountants handle all financial records with complete -------.
+O: accuracy | accurate | accurately | inaccurate
+E: Sau tính từ "complete" cần danh từ → accuracy (sự chính xác).
+V: Kế toán của chúng tôi xử lý mọi hồ sơ tài chính chính xác tuyệt đối.
+@107 vocab-in-context
+Q: The committee ------- of six teachers and three parents.
+O: consists | includes | contains | involves
+E: "consist of" = gồm có. Ba động từ còn lại đi thẳng với tân ngữ, không có "of".
+V: Uỷ ban gồm sáu giáo viên và ba phụ huynh.
+@108 passive
+Q: Please be aware that phone calls to this number may be -------.
+O: recorded | recording | record | records
+E: "may be + quá khứ phân từ" (bị động) → recorded.
+V: Xin lưu ý các cuộc gọi đến số này có thể được ghi âm.
+@109 vocab-in-context
+Q: The company offers ------- working hours, so employees may start at any time before ten.
+O: flexible | breakable | drinkable | washable
+E: "flexible working hours" = giờ làm linh hoạt.
+V: Công ty có giờ làm linh hoạt nên nhân viên có thể bắt đầu bất cứ lúc nào trước mười giờ.
+@110 word-form
+Q: The two reports are ------- different, although they are based on the same data.
+O: entirely | entire | entirety | entireness
+E: Bổ nghĩa cho tính từ "different" cần trạng từ → entirely (hoàn toàn).
+V: Hai báo cáo hoàn toàn khác nhau dù dựa trên cùng dữ liệu.
+@111 tenses
+Q: Mr. Whitfield ------- his keys at the restaurant last night and had to call a locksmith.
+O: left | leaves | has left | will leave
+E: "last night" và "had to" → quá khứ đơn: left.
+V: Tối qua ông Whitfield để quên chìa khoá ở nhà hàng và phải gọi thợ khoá.
+@112 vocab-in-context
+Q: To ------- a table for more than eight people, please call the restaurant directly.
+O: reserve | deserve | observe | preserve
+E: "reserve a table" = đặt bàn. deserve (xứng đáng), observe (quan sát), preserve (bảo quản) chỉ giống mặt chữ.
+V: Để đặt bàn cho hơn tám người, vui lòng gọi trực tiếp cho nhà hàng.
+@113 relative
+Q: The software ------- Ms. Adler recommended has saved us hours of work.
+O: that | who | whose | what
+E: Thay cho vật "the software", làm tân ngữ của "recommended" → that.
+V: Phần mềm cô Adler giới thiệu đã giúp chúng tôi tiết kiệm hàng giờ làm việc.
+@114 word-form
+Q: The council's ------- to plant four hundred trees was welcomed by residents.
+O: decision | decide | decisive | decisively
+E: Sau sở hữu cách "council's" cần danh từ → decision (quyết định).
+V: Quyết định trồng bốn trăm cây của hội đồng được người dân hoan nghênh.
+@115 prepositions
+Q: Visitors must show identification ------- entering the research building.
+O: upon | among | besides | until
+E: "upon + V-ing" = ngay khi làm gì. until + V-ing không hợp nghĩa ở đây.
+V: Khách phải xuất trình giấy tờ tuỳ thân khi vào toà nhà nghiên cứu.
+@116 vocab-in-context
+Q: Mr. Petrakis spoke ------- so that everyone in the large hall could hear him.
+O: loudly | hardly | newly | widely
+E: Để cả hội trường nghe được → nói to: loudly.
+V: Ông Petrakis nói to để mọi người trong hội trường lớn đều nghe được.
+@117 conjunctions
+Q: The new sofa is comfortable ------- easy to clean.
+O: as well as | in case | even if | so that
+E: Nối hai tính từ → as well as (cũng như, vừa ... vừa).
+V: Ghế sô pha mới vừa êm vừa dễ lau chùi.
+@118 vocab-in-context
+Q: The power failure caused only a minor ------- to the factory's production.
+O: interruption | introduction | invitation | invention
+E: "a minor interruption to production" = gián đoạn nhỏ trong sản xuất.
+V: Sự cố mất điện chỉ làm sản xuất của nhà máy gián đoạn chút ít.
+@119 word-form
+Q: Ms. Lindqvist is widely ------- as an expert on medieval bridges.
+O: regarded | regarding | regard | regards
+E: "be widely regarded as" (bị động) = được nhiều người xem là.
+V: Bà Lindqvist được nhiều người xem là chuyên gia về cầu thời Trung cổ.
+@120 comparison
+Q: This is by far the ------- report that our team has ever produced.
+O: longest | longer | long | length
+E: "by far the" + "ever" → so sánh nhất: longest.
+V: Đây là báo cáo dài nhất từ trước đến nay mà nhóm chúng tôi từng làm.
+@121 vocab-in-context
+Q: Each morning, the baker ------- fresh loaves on the shelves by the window.
+O: arranges | arrives | agrees | appears
+E: "arrange loaves on the shelves" = bày bánh lên kệ. Ba động từ còn lại không đi với tân ngữ.
+V: Mỗi sáng, thợ bánh bày những ổ bánh mới lên kệ cạnh cửa sổ.
+@122 verb-forms
+Q: The new law requires restaurants ------- the calories in each dish.
+O: to list | listing | list | listed
+E: "require + tân ngữ + to V" → to list.
+V: Luật mới yêu cầu nhà hàng ghi rõ lượng calo trong từng món.
+@123 pronouns
+Q: If ------- needs a ride to the airport, please contact Mr. Bui before noon.
+O: anyone | those | few | both
+E: Động từ "needs" số ít và câu có "If" → anyone (bất cứ ai). those, few, both đi với động từ số nhiều.
+V: Nếu ai cần xe ra sân bay, vui lòng liên hệ ông Bui trước trưa.
+@124 word-form
+Q: The hotel is ------- located between the beach and the old town.
+O: ideally | ideal | ideals | idealize
+E: Bổ nghĩa cho phân từ "located" cần trạng từ → ideally located (vị trí lý tưởng).
+V: Khách sạn có vị trí lý tưởng giữa bãi biển và phố cổ.
+@125 vocab-in-context
+Q: The gardeners worked in pairs to ------- the heavy stone bench.
+O: lift | speak | melt | spend
+E: "lift a heavy bench" = nhấc chiếc ghế nặng.
+V: Những người làm vườn chia cặp để nhấc chiếc ghế đá nặng.
+@126 prepositions
+Q: The book describes life in the village ------- the eyes of a young teacher.
+O: through | above | onto | against
+E: Cụm "through the eyes of" = qua góc nhìn của.
+V: Cuốn sách tả cuộc sống trong làng qua góc nhìn của một giáo viên trẻ.
+@127 conjunctions
+Q: ------- the weather is warm or cold, the outdoor market opens every Sunday.
+O: Whether | Either | If only | Despite
+E: "Whether ... or ..., + mệnh đề" = dù ... hay ....
+V: Dù trời ấm hay lạnh, khu chợ ngoài trời vẫn mở mỗi Chủ nhật.
+@128 vocab-in-context
+Q: The travel agency received a ------- of complaints after the tour was shortened.
+O: number | moment | deal | amount
+E: "a number of + danh từ đếm được số nhiều". deal và amount dùng cho danh từ không đếm được.
+V: Đại lý du lịch nhận được một số khiếu nại sau khi chuyến đi bị rút ngắn.
+@129 word-form
+Q: The museum is seeking a ------- person to welcome visitors at the main entrance.
+O: friendly | friend | friendship | friendliness
+E: Trước danh từ "person" cần tính từ → friendly (thân thiện; đuôi -ly nhưng là tính từ).
+V: Bảo tàng đang tìm một người thân thiện để đón khách ở lối vào chính.
+@130 vocab-in-context
+Q: The bank will ------- the fee if you keep at least $500 in your account.
+O: waive | wave | wait | wage
+E: "waive a fee" = miễn phí. wave (vẫy tay) đọc giống nhưng khác nghĩa.
+V: Ngân hàng sẽ miễn phí nếu bạn giữ ít nhất 500 đô trong tài khoản.

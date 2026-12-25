@@ -1,0 +1,536 @@
+#SOURCE Đề tự soạn 2
+
+@SET 131-134 notice
+P: Attention, Residents of Garnet Towers
+P: On October 14, a crew from Peakline Services will clean the outside of all windows in the building. Work will begin on the top floor at 8:00 A.M. and [131] downward throughout the day. Please keep your windows closed and locked [132] the crew is working. [133] Any plants, chairs, or decorations should be brought inside the night before.
+P: The crew will not need to enter your apartment. However, workers may be [134] outside your windows at any time, so you may wish to close your curtains. Thank you for your cooperation.
+@131
+O: proceed | proceeds | proceeding | proceeded
+E: "will begin ... and ___": hai động từ song song sau "will" → nguyên mẫu proceed.
+V: Công việc sẽ bắt đầu từ tầng trên cùng lúc 8 giờ sáng và tiếp tục xuống dưới trong suốt cả ngày.
+@132
+O: while | despite | than | along
+E: Nối mệnh đề "the crew is working" → while (trong khi). despite và along không đi với mệnh đề.
+V: Vui lòng đóng và khoá cửa sổ trong khi đội đang làm việc.
+@133
+O: Balconies must also be cleared. | The lobby was painted last year. | Rent may now be paid online. | Peakline Services is hiring new workers.
+E: Câu sau nói mang cây, ghế, đồ trang trí vào nhà → câu trước yêu cầu dọn trống ban công.
+V: Ban công cũng phải được dọn trống.
+@134
+O: visible | portable | flexible | edible
+E: Công nhân có thể "được nhìn thấy" ngoài cửa sổ nên khuyên kéo rèm → visible.
+V: Tuy nhiên, công nhân có thể xuất hiện ngoài cửa sổ của bạn bất cứ lúc nào.
+
+@SET 135-138 email
+P: To: Lorena Vidal
+P: From: Haruto Endo, Belmont Conference Center
+P: Date: April 22 · Subject: Your event on June 5
+P: Dear Ms. Vidal,
+P: Thank you for choosing the Belmont Conference Center for your annual sales meeting. I am writing [135] the details we discussed by phone. The Lakeside Room is reserved for you between 9:00 A.M. and 4:00 P.M., and lunch for sixty people will be served on the terrace. [136]
+P: You asked about parking. Our main lot is usually full on weekdays, but your guests are welcome to use the lot on Fern Street [137] no charge. I will send you parking passes in May. [138], please let me know by May 20 whether the number of guests has changed.
+P: Haruto Endo
+@135
+O: to confirm | confirms | confirmed | confirmation
+E: "I am writing to + V" = tôi viết thư để → to confirm.
+V: Tôi viết thư này để xác nhận những chi tiết chúng ta đã trao đổi qua điện thoại.
+@136
+O: If it rains, we will move the meal indoors. | The terrace was built by a local company. | Your hotel is only minutes from the lake. | We hope you enjoyed your lunch.
+E: Câu trước nói ăn trưa ngoài sân hiên → câu tiếp nêu phương án khi trời mưa. Sự kiện chưa diễn ra nên không thể "hope you enjoyed".
+V: Nếu trời mưa, chúng tôi sẽ chuyển bữa ăn vào trong nhà.
+@137
+O: at | on | with | from
+E: Cụm cố định "at no charge" = miễn phí.
+V: Khách của chị có thể dùng bãi đỗ ở phố Fern miễn phí.
+@138
+O: Meanwhile | Otherwise | For example | Instead
+E: Vé đỗ xe gửi vào tháng 5; "trong lúc đó" khách báo lại số người → Meanwhile.
+V: Trong thời gian đó, xin cho tôi biết trước ngày 20 tháng 5 nếu số khách có thay đổi.
+
+@SET 139-142 article
+P: Young Chef Wins National Prize
+P: DORRINGTON (March 18)—Local chef Amara Nwosu has won first prize in the National Seafood Challenge. Ms. Nwosu, 24, competed against thirty-one chefs, most of [139] have more than ten years of experience. The judges praised her grilled mackerel for its simple but [140] flavor.
+P: Ms. Nwosu learned to cook at her uncle's restaurant, where she started washing dishes at the age of fifteen. [141] Within three years, she was running the kitchen on weekends. She plans to use the prize money to open a small restaurant of her own. "I have already found the [142] location," she said, "right beside the fishing docks."
+@139
+O: whom | which | them | who
+E: "most of + đại từ quan hệ" chỉ người → most of whom. them sẽ tạo hai câu nối sai bằng dấu phẩy.
+V: Cô Nwosu, 24 tuổi, tranh tài với ba mươi mốt đầu bếp, phần lớn trong số họ có hơn mười năm kinh nghiệm.
+@140
+O: memorable | memory | memorize | memorably
+E: "simple but ___ flavor": cần tính từ song song với "simple" → memorable (đáng nhớ).
+V: Giám khảo khen món cá thu nướng của cô có hương vị đơn giản nhưng đáng nhớ.
+@141
+O: She soon moved on to preparing vegetables. | The restaurant is closed on Mondays. | Her uncle enjoys fishing on weekends. | Dishes from the event will be sold online.
+E: Rửa bát lúc 15 tuổi → chuyển sang sơ chế rau → ba năm sau điều hành bếp: mạch thăng tiến hợp lý.
+V: Chẳng bao lâu sau, cô chuyển sang sơ chế rau củ.
+@142
+O: perfect | absent | sudden | polite
+E: "the perfect location" = vị trí hoàn hảo, ngay cạnh bến cá.
+V: "Tôi đã tìm được vị trí hoàn hảo rồi," cô nói, "ngay cạnh bến cá."
+
+@SET 143-146 web-page
+P: Return Policy — Juniper Road Books
+P: We want you to be happy with every book you buy. If you are not, you may return it within thirty days for a full refund. Books must be in the same condition as when they were [143]. [144] If you do not have yours, we can offer store credit instead.
+P: Online orders may be returned by mail or at any of our shops. Customers are responsible for the cost of return shipping [145] the book arrived damaged or was sent by mistake. Refunds are [146] issued within five business days, although some banks may take longer to show them on your account.
+@143
+O: purchased | purchase | purchasing | purchases
+E: "were + quá khứ phân từ" (bị động) → were purchased.
+V: Sách phải còn nguyên tình trạng như lúc được mua.
+@144
+O: Please include the original receipt. | Our shops have comfortable reading chairs. | New titles arrive every Tuesday. | Gift wrapping costs two dollars.
+E: Câu sau "If you do not have yours" (nếu không có cái của bạn) → câu trước nhắc đến hoá đơn.
+V: Vui lòng kèm theo hoá đơn gốc.
+@145
+O: unless | because | so | as if
+E: Khách chịu phí gửi trả "trừ khi" sách hỏng hoặc gửi nhầm → unless.
+V: Khách hàng chịu phí gửi trả hàng trừ khi sách bị hỏng khi đến nơi hoặc bị gửi nhầm.
+@146
+O: typically | carelessly | loudly | formerly
+E: Vế sau "although some banks may take longer" → thông thường: typically.
+V: Tiền hoàn lại thường được chuyển trong vòng năm ngày làm việc.
+
+@SET 147-148 advertisement
+P: Fresh Start Carpet Care
+P: Is your office carpet looking tired? Our three-step process removes coffee, ink, and mud without strong chemicals, and most rooms are dry in under two hours. We work evenings and weekends so that your staff can stay focused during the day.
+P: Book before September 30 and we will clean one hallway free with any order of three rooms or more. Call 555-0142 for an estimate.
+@147
+Q: What is mentioned as an advantage of the service?
+O: Work can be done outside business hours. | Carpets are repaired at no cost. | The company sells its own cleaning products. | Estimates are given online.
+E: "We work evenings and weekends" → làm ngoài giờ hành chính.
+V: Ưu điểm nào của dịch vụ được nhắc đến? – Có thể làm ngoài giờ làm việc.
+@148
+Q: How can customers receive a free hallway cleaning?
+O: By ordering service for at least three rooms | By recommending the company to a friend | By calling on a weekend | By signing a one-year contract
+E: Thông tin nằm ở câu: "clean one hallway free with any order of three rooms or more".
+V: Khách nhận dịch vụ làm sạch hành lang miễn phí bằng cách nào? – Đặt từ ba phòng trở lên.
+
+@SET 149-150 schedule
+P: Tern Island Bird Walks — May
+P: Saturday walks leave from the north dock at 6:30 A.M.; Wednesday walks leave from the visitor center at 5:00 P.M.
+P: May 4 (Sat.) Shorebirds — guide: Lou Bertrand
+P: May 8 (Wed.) Owls — guide: Nadia Petrov
+P: May 11 (Sat.) Nesting terns — guide: Lou Bertrand
+P: May 15 (Wed.) Songs and calls — guide: Isaac Fenn
+P: Each walk covers about three kilometers of sandy trail. Binoculars can be borrowed at the visitor center. In case of heavy rain, a talk will be given indoors instead.
+@149
+Q: Where will participants meet to learn about owls?
+O: At the visitor center | At the north dock | At a sandy beach | At a lecture hall
+E: Buổi về cú là thứ Tư 8/5; các buổi thứ Tư khởi hành từ trung tâm du khách.
+V: Người tham gia sẽ gặp nhau ở đâu để tìm hiểu về cú? – Ở trung tâm du khách.
+@150
+Q: What will happen if the weather is bad?
+O: An indoor event will be held. | The walk will be moved to another day. | The route will be shortened. | A refund will be given.
+E: Thông tin nằm ở câu: "In case of heavy rain, a talk will be given indoors instead".
+V: Điều gì sẽ xảy ra nếu thời tiết xấu? – Sẽ có một buổi trong nhà.
+
+@SET 151-152 text-message
+P: Elena Moretti (10:41 A.M.) Sam, are you still at the print shop?
+P: Sam Whitaker (10:42 A.M.) Yes, just paying for the brochures now. They look great.
+P: Elena Moretti (10:43 A.M.) Wait, please! I just noticed that the phone number on page two is our old one.
+P: Sam Whitaker (10:45 A.M.) Oh no. The clerk says they can print small stickers with the right number for ten dollars. Reprinting everything would take until Friday.
+P: Elena Moretti (10:46 A.M.) The trade fair is tomorrow. Let's go with the first option.
+P: Sam Whitaker (10:47 A.M.) All right. I'll put them on this afternoon.
+@151
+Q: What problem does Ms. Moretti mention?
+O: Some printed information is out of date. | A print shop has closed early. | A payment was not accepted. | Some brochures are missing pages.
+E: "the phone number on page two is our old one" → thông tin in đã cũ.
+V: Cô Moretti nêu vấn đề gì? – Một thông tin in trên tờ quảng cáo đã cũ.
+@152
+Q: At 10:46 A.M., what does Ms. Moretti mean when she writes, "Let's go with the first option"?
+O: She wants to use stickers. | She would like to print new brochures. | She plans to miss a trade fair. | She prefers a different print shop.
+E: Lựa chọn đầu là in nhãn dán số đúng với giá 10 đô; in lại tất cả thì không kịp hội chợ ngày mai.
+V: Lúc 10:46, cô Moretti có ý gì khi viết "Chọn phương án đầu đi"? – Cô muốn dùng nhãn dán.
+
+@SET 153-154 label
+P: Hearthside Instant Oat Soup
+P: Empty one packet into a bowl. Add 250 milliliters of boiling water and stir well. Cover and wait three minutes. For a thicker soup, use less water. Do not prepare in a microwave oven, as the packet contains metal.
+P: Store in a cool, dry place. Use before the date shown under the box. This product is made in a facility that also handles nuts. Questions? Write to us at care@hearthside.example and include the code on the side of the packet.
+@153
+Q: How can the soup be made thicker?
+O: By adding a smaller amount of water | By cooking it longer | By using two packets | By stirring it more slowly
+E: Thông tin nằm ở câu: "For a thicker soup, use less water".
+V: Làm súp đặc hơn bằng cách nào? – Cho ít nước hơn.
+@154
+Q: What should people include when they contact the company?
+O: A product code | A receipt | A photograph | A home address
+E: Thông tin nằm ở câu: "include the code on the side of the packet".
+V: Khi liên hệ công ty nên gửi kèm gì? – Mã sản phẩm.
+
+@SET 155-157 letter
+P: Dear Mr. Pellegrino,
+P: For twelve years, your firm has printed the programs for our concert season, and we have always been pleased with the quality. This year, however, we are changing the way we share information with our audience.
+P: Starting in September, programs will be offered mainly through a free phone app. We will still need paper copies for guests who prefer them, but far fewer than before: about 150 for each concert instead of 900. Could you send me a new price for this quantity? I would also like to know whether you could print them on recycled paper.
+P: In addition, we will be publishing a book of photographs next spring to mark the orchestra's sixtieth year. If this is the kind of project your firm would consider, I would be happy to meet with you in August to talk about it.
+P: Sincerely,
+P: Greta Holm, Ashby Symphony Orchestra
+@155
+Q: Why is Ms. Holm writing to Mr. Pellegrino?
+O: To discuss a change in an order | To complain about poor printing | To invite him to a concert | To thank him for a photograph
+E: Dàn nhạc giảm số chương trình in từ 900 xuống khoảng 150 bản và xin báo giá mới.
+V: Vì sao bà Holm viết thư cho ông Pellegrino? – Để bàn về thay đổi trong đơn đặt hàng.
+@156
+Q: What will happen in September?
+O: Audiences will be able to use an app. | A book of photographs will be published. | Ms. Holm will visit a printing firm. | The orchestra will celebrate an anniversary.
+E: "Starting in September, programs will be offered mainly through a free phone app". Sách ảnh ra mùa xuân, buổi gặp vào tháng 8.
+V: Điều gì sẽ xảy ra vào tháng 9? – Khán giả có thể dùng một ứng dụng.
+@157
+Q: What does Ms. Holm offer Mr. Pellegrino?
+O: The chance to work on another project | A higher price for each program | Free tickets to the concert season | An advertisement in a book
+E: Bà nhắc đến cuốn sách ảnh và sẵn sàng gặp nếu hãng muốn nhận việc này.
+V: Bà Holm đề nghị gì với ông Pellegrino? – Cơ hội làm thêm một dự án khác.
+
+@SET 158-160 review
+P: Trailmate 40 Backpack — Customer Review
+P: Rating: 4 out of 5 · By Gideon Marsh
+P: I bought the Trailmate 40 for a ten-day walk along the Corran coast, and it served me well. The shoulder straps are wide and soft, and the pack stayed dry through two days of steady rain. I especially liked the side pockets, which can be reached without taking the pack off.
+P: My only complaint is about color. The gray one I ordered online looked almost green when it arrived. The store offered to exchange it, but I was leaving the next morning, so I kept it.
+P: A friend who joined me carried the larger Trailmate 60. It holds more, of course, but he found it heavy even when empty. For trips of two weeks or less, I would recommend the 40.
+@158
+Q: What did Mr. Marsh like about the backpack?
+O: Some pockets are easy to reach. | It comes in many colors. | It was less expensive online. | It has a large main compartment.
+E: Thông tin nằm ở câu: "I especially liked the side pockets, which can be reached without taking the pack off".
+V: Ông Marsh thích điều gì ở chiếc ba lô? – Một số ngăn dễ với tới.
+@159
+Q: Why did Mr. Marsh NOT exchange the backpack?
+O: He did not have enough time. | The store refused to accept it. | He lost the receipt. | He decided he preferred green.
+E: Cửa hàng có đề nghị đổi, nhưng "I was leaving the next morning".
+V: Vì sao ông Marsh KHÔNG đổi ba lô? – Vì không đủ thời gian.
+@160
+Q: What is indicated about the Trailmate 60?
+O: It weighs more than some users would like. | It is not made for rainy weather. | It has fewer pockets than the Trailmate 40. | It is designed for one-day trips.
+E: Thông tin nằm ở câu: "he found it heavy even when empty".
+V: Bài đánh giá cho biết gì về Trailmate 60? – Nặng hơn mức một số người mong muốn.
+
+@SET 161-163 email
+P: To: Marketing Team
+P: From: Yusuf Demir
+P: Date: January 12 · Subject: Tuesday's visitors
+P: Hi, everyone,
+P: As you know, three buyers from the Lindgren department stores will be here on Tuesday. They have already seen our spring catalog, so there is no need to go through it page by page. What they want is to handle the products themselves. Please make sure that the sample room is tidy and that every item has a price card.
+P: Fiona will meet the group in the lobby at 9:30 and give them a quick tour of the building. I will join them at 10:00 in the sample room. After lunch, Marco will explain our delivery schedule.
+P: One more thing: the Lindgren stores do not sell leather goods. Please put our wallets and belts away before Monday evening so that we can use those shelves for scarves.
+P: Yusuf
+@161
+Q: What is the e-mail mainly about?
+O: Preparations for a business visit | A new catalog design | A change in store hours | Problems with a delivery
+E: Cả e-mail nói việc chuẩn bị đón ba người mua hàng vào thứ Ba.
+V: E-mail chủ yếu nói về điều gì? – Việc chuẩn bị cho một chuyến thăm của đối tác.
+@162
+Q: Who will show the visitors around the building?
+O: Fiona | Marco | Mr. Demir | Ms. Lindgren
+E: Thông tin nằm ở câu: "Fiona will meet the group in the lobby at 9:30 and give them a quick tour of the building".
+V: Ai sẽ dẫn khách đi xem toà nhà? – Fiona.
+@163
+Q: What does Mr. Demir ask the team to do by Monday evening?
+O: Remove some products from the shelves | Print more price cards | Order additional scarves | Reserve a table for lunch
+E: Thông tin nằm ở câu: "Please put our wallets and belts away before Monday evening".
+V: Ông Demir yêu cầu nhóm làm gì trước tối thứ Hai? – Cất một số sản phẩm khỏi kệ.
+
+@SET 164-167 chat
+P: Marisol Quintero (2:02 P.M.) Hello, both. The caterer for Friday's retirement party just called. They can't get enough salmon and want to serve chicken instead.
+P: Oliver Stein (2:04 P.M.) Chicken is fine with me. Does that change the price?
+P: Marisol Quintero (2:05 P.M.) It drops by $4 a person. With fifty guests, that's a nice saving.
+P: Jin-ho Bae (2:06 P.M.) Could we use it for a bigger cake? The one we ordered serves only thirty-five.
+P: Marisol Quintero (2:07 P.M.) I was thinking the same thing. Jin-ho, you know the bakery's owner, don't you?
+P: Jin-ho Bae (2:08 P.M.) I'm on it.
+P: Oliver Stein (2:10 P.M.) What about the gift for Mr. Aldridge? I have collected money from everyone except the design team.
+P: Marisol Quintero (2:11 P.M.) They're at a client's office until four. Try them after that. Were you able to find the watch he wanted?
+P: Oliver Stein (2:13 P.M.) Yes, the shop is holding it for me until Thursday.
+@164
+Q: What did the caterer tell Ms. Quintero?
+O: A menu item must be changed. | The price of chicken has increased. | More guests can be served. | A party must be held on another day.
+E: Bên cung cấp không đủ cá hồi nên muốn đổi sang gà.
+V: Bên cung cấp đồ ăn nói gì với cô Quintero? – Phải đổi một món trong thực đơn.
+@165
+Q: At 2:08 P.M., what does Mr. Bae mean when he writes, "I'm on it"?
+O: He will contact a bakery. | He will attend the party. | He is traveling to a shop. | He has already paid for a cake.
+E: Cô Quintero vừa hỏi anh có quen chủ tiệm bánh không; anh nhận lo việc đặt bánh to hơn.
+V: Lúc 2:08, anh Bae có ý gì khi viết "Để tôi lo"? – Anh sẽ liên hệ tiệm bánh.
+@166
+Q: What is suggested about Mr. Aldridge?
+O: He is leaving his job. | He works on the design team. | He owns a watch shop. | He is planning a party.
+E: Đây là tiệc nghỉ hưu và món quà mua cho ông Aldridge → ông là người nghỉ hưu.
+V: Có thể suy ra điều gì về ông Aldridge? – Ông sắp nghỉ việc.
+@167
+Q: What should Mr. Stein do after four o'clock?
+O: Speak with some coworkers | Pick up a cake | Visit a client | Return a watch
+E: Nhóm thiết kế bận ở chỗ khách hàng đến 4 giờ; anh cần gặp họ sau đó để thu tiền quà.
+V: Anh Stein nên làm gì sau 4 giờ? – Nói chuyện với một số đồng nghiệp.
+
+@SET 168-171 article
+P: A Second Life for Old Uniforms
+P: By Tamsin Reeve
+P: When Kestrel Air changed the color of its uniforms last year, it was left with nearly nine tons of dark green cloth. Rather than throw it away, the airline called Pia Lundqvist. [1]
+P: Ms. Lundqvist runs a workshop in Orsa that turns used fabric into bags, aprons, and toys. Her eleven employees took the uniforms apart by hand, saving even the buttons and zippers. [2] In eight months, they made more than six thousand items, which are now sold at airports and on the airline's Web site.
+P: The project has changed the small company. Before the airline's call, most of Ms. Lundqvist's customers were tourists who happened to pass her door. [3] Since then, a hotel group and two railways have asked for her help, and she has rented a second building.
+P: Not every offer is accepted. "Some companies only want a nice story for their annual report," Ms. Lundqvist said. "I ask them how much cloth they threw away before they met me. If they can't answer, I know they aren't serious." [4]
+@168
+Q: Why did Kestrel Air contact Ms. Lundqvist?
+O: It had material it no longer needed. | It wanted her to design new uniforms. | It planned to open an airport shop. | It needed buttons and zippers.
+E: Hãng đổi màu đồng phục, còn thừa gần chín tấn vải xanh và không muốn vứt đi.
+V: Vì sao Kestrel Air liên hệ bà Lundqvist? – Vì có số vải không còn dùng đến.
+@169
+Q: What is indicated about Ms. Lundqvist's company?
+O: It has expanded. | It was started eight months ago. | It has moved to a railway station. | It no longer sells to tourists.
+E: "she has rented a second building" và có thêm khách lớn → công ty đã mở rộng. Tám tháng là thời gian làm sáu nghìn món.
+V: Bài báo cho biết gì về công ty của bà Lundqvist? – Công ty đã mở rộng.
+@170
+Q: What is suggested about some companies that approach Ms. Lundqvist?
+O: They do not truly care about reducing waste. | They offer too little money. | They want to buy her workshop. | They produce the same kinds of bags.
+E: Bà nói một số công ty "only want a nice story" và không "serious".
+V: Có thể suy ra điều gì về một số công ty tìm đến bà Lundqvist? – Họ không thực sự quan tâm đến việc giảm rác thải.
+@171
+Q: In which position would the following sentence fit best? "Nothing that could be used again was wasted."
+O: [1] | [2] | [3] | [4]
+A: [2]
+E: Câu này tổng kết ý "saving even the buttons and zippers" ngay trước vị trí [2].
+V: Câu "Không thứ gì còn dùng lại được bị bỏ phí" hợp nhất ở vị trí nào? – [2].
+
+@SET 172-175 web-page
+P: Frequently Asked Questions — Millbrook Community Garden
+P: How do I get a plot? Plots are given out each February to people who live in Millbrook. If there are more requests than plots, names are drawn at random. Last year, 90 people asked for our 64 plots. [1]
+P: What does it cost? A full plot is $40 a year and a half plot is $25. The fee covers water, compost, and the use of tools in the shed. [2] Seeds and plants are not included.
+P: What are my duties? Each gardener spends four hours a month on shared jobs such as mowing the paths. Plots left untended for three weeks may be given to someone else. [3]
+P: May I sell what I grow? No. Vegetables are for your own table, but you are welcome to leave extra produce in the green box by the gate. [4] A driver collects it every Friday for the Millbrook food bank.
+@172
+Q: What is indicated about the garden's plots?
+O: There are not enough for everyone who wants one. | They are all the same size. | They are given out twice a year. | They may be used by people from any town.
+E: Năm ngoái 90 người xin 64 lô và phải bốc thăm. Có lô đầy đủ và nửa lô; chỉ dành cho dân Millbrook.
+V: Trang web cho biết gì về các lô đất? – Không đủ cho tất cả người muốn thuê.
+@173
+Q: What is NOT covered by the annual fee?
+O: Seeds | Water | Compost | Use of tools
+E: "Seeds and plants are not included"; nước, phân ủ và dụng cụ đã gồm trong phí.
+V: Phí hằng năm KHÔNG gồm thứ gì? – Hạt giống.
+@174
+Q: What is the purpose of the green box?
+O: To collect food for donation | To store shared garden tools | To hold requests for plots | To sell vegetables to visitors
+E: Rau củ dư để trong hộp xanh được tài xế gom mỗi thứ Sáu cho ngân hàng thực phẩm.
+V: Hộp xanh dùng để làm gì? – Gom thực phẩm để quyên góp.
+@175
+Q: In which position would the following sentence fit best? "If you will be away for longer than that, ask a neighbor to help."
+O: [1] | [2] | [3] | [4]
+A: [3]
+E: "longer than that" chỉ khoảng ba tuần bỏ trống ở câu ngay trước vị trí [3].
+V: Câu "Nếu bạn vắng lâu hơn thế, hãy nhờ hàng xóm giúp" hợp nhất ở vị trí nào? – [3].
+
+@SET 176-180 advertisement+email
+P: Wrenfield Music School — Autumn Courses
+P: Beginner Guitar: Mondays, 6–7 P.M., $180 (instrument provided)
+P: Piano for Adults: Tuesdays, 7–8 P.M., $220
+P: Community Choir: Thursdays, 7–9 P.M., $90 (no experience necessary)
+P: Songwriting: Saturdays, 10 A.M.–noon, $240
+P: All courses run for ten weeks, beginning the week of September 9. Pay by August 25 to receive $20 off any course. Students performing in the December concert will be asked to attend two additional rehearsals.
+P: ---
+P: To: Wrenfield Music School
+P: From: Beatrix Novotny
+P: Date: August 22 · Subject: Course change
+P: Hello,
+P: Last week I signed up and paid for Piano for Adults. Since then, my work schedule has changed, and I will no longer be free on Tuesdays. I would like to switch to the Saturday course if there is still room. I play the guitar fairly well and have written a few songs, so I do not think the level will be a problem.
+P: I understand that the Saturday course costs more. Please let me know how I should pay the difference. Also, will I still receive the reduced price, given that I am changing courses before the deadline?
+P: Finally, I would love to play in the December concert, but I will be out of the country from December 1 to December 6. Could you tell me when the extra rehearsals will be held?
+P: Beatrix Novotny
+@176
+Q: What is indicated about the Community Choir?
+O: It is open to people who have never sung. | It meets twice a week. | It costs more than the guitar course. | It begins in December.
+E: "no experience necessary" → người chưa từng hát cũng tham gia được.
+V: Quảng cáo cho biết gì về dàn hợp xướng cộng đồng? – Nhận cả người chưa từng hát.
+@177
+Q: Why does Ms. Novotny want to change courses?
+O: She is busy on a certain evening. | She found the course too difficult. | She would like to pay less. | She does not own a piano.
+E: Lịch làm việc đổi, cô không còn rảnh tối thứ Ba.
+V: Vì sao cô Novotny muốn đổi khoá? – Vì cô bận vào một buổi tối nhất định.
+@178
+Q: What course does Ms. Novotny want to take?
+O: Songwriting | Beginner Guitar | Piano for Adults | Community Choir
+E: Cô muốn chuyển sang khoá thứ Bảy; theo quảng cáo, đó là Songwriting.
+V: Cô Novotny muốn học khoá nào? – Sáng tác ca khúc.
+@179
+Q: In the e-mail, the word "room" in paragraph 2 is closest in meaning to
+O: space | hall | time | reason
+E: "if there is still room" = nếu vẫn còn chỗ → space. hall là nghĩa "phòng", không hợp ngữ cảnh.
+V: Trong e-mail, từ "room" gần nghĩa nhất với – chỗ trống (space).
+@180
+Q: What does Ms. Novotny ask about the concert?
+O: The dates of some practices | The price of a ticket | The location of a hall | The songs to be performed
+E: Thông tin nằm ở câu: "Could you tell me when the extra rehearsals will be held?"
+V: Cô Novotny hỏi gì về buổi hoà nhạc? – Ngày của các buổi tập.
+
+@SET 181-185 article+letter
+P: Old Rail Line to Become Walking Path
+P: STANMOOR (August 7)—The Stanmoor Town Council voted on Monday to turn the unused railway line between Stanmoor and Pell into a path for walkers and cyclists. Work on the 14-kilometer route will start in October and is expected to take eleven months.
+P: The plan includes three rest areas with benches and drinking water. The largest will be at the former Hatch Lane station, where the council hopes to attract a café. The cost, estimated at $2.1 million, will be shared by the two towns.
+P: Some farmers worried that walkers would leave gates open. In response, the council agreed to build fences along two kilometers of the route.
+P: ---
+P: Letters to the Editor
+P: August 10
+P: Your article about the new walking path was welcome news, but it left out something important. The Hatch Lane station has stood empty since 1987, and its roof is falling in. According to the council's own report, repairing it would cost at least $300,000, and that amount is not part of the budget you mentioned.
+P: I am not against the path. I walk every day and will probably be one of the first to use it. But the council should tell residents now how it plans to pay for the station. I hope that others who feel the same way will come to the public meeting on August 21.
+P: Desmond Achebe, Pell
+@181
+Q: What did the town council do on Monday?
+O: It approved a project. | It opened a railway station. | It hired a café owner. | It raised local taxes.
+E: Hội đồng bỏ phiếu biến tuyến đường sắt bỏ không thành đường đi bộ.
+V: Hội đồng thị trấn đã làm gì hôm thứ Hai? – Thông qua một dự án.
+@182
+Q: Why will some fences be built?
+O: To address the concerns of farmers | To keep cyclists away from walkers | To protect an old station | To mark the border between two towns
+E: Nông dân lo khách để cổng mở → hội đồng đồng ý dựng hàng rào.
+V: Vì sao sẽ dựng một số hàng rào? – Để giải toả lo ngại của nông dân.
+@183
+Q: What does Mr. Achebe say about the article?
+O: It did not mention a certain cost. | It gave the wrong date for a meeting. | It was published too late. | It was unfair to farmers.
+E: Ông nói bài báo "left out something important": chi phí sửa nhà ga ít nhất 300.000 đô.
+V: Ông Achebe nói gì về bài báo? – Bài báo không nhắc đến một khoản chi phí.
+@184
+Q: What is suggested about the $2.1 million budget?
+O: It does not include repairs to a station roof. | It will be paid entirely by Stanmoor. | It was reduced after a public meeting. | It is lower than the cost of the fences.
+E: Nối hai văn bản: 2,1 triệu đô là ngân sách trong bài báo; thư nói tiền sửa nhà ga không nằm trong ngân sách đó.
+V: Có thể suy ra điều gì về ngân sách 2,1 triệu đô? – Chưa gồm tiền sửa mái nhà ga.
+@185
+Q: What does Mr. Achebe encourage residents to do?
+O: Attend a meeting | Sign a petition | Walk more often | Donate to a fund
+E: Thông tin nằm ở câu: "I hope that others who feel the same way will come to the public meeting on August 21".
+V: Ông Achebe khuyến khích người dân làm gì? – Dự một cuộc họp.
+
+@SET 186-190 web-page+form+email
+P: Sundial Tours — Day Trips from Port Alma
+P: Volcano Hike: 9 hours, difficult, $95. Lunch included.
+P: Glass-Bottom Boat: 3 hours, easy, $60. Children under 6 not permitted.
+P: Coffee Farm Visit: 5 hours, easy, $70. Tasting included.
+P: Old Town by Bicycle: 4 hours, moderate, $55. Helmets provided.
+P: Free hotel pickup is available for groups of five or more. Trips may be canceled up to 24 hours ahead for a full refund.
+P: ---
+P: Sundial Tours — Booking Form
+P: Name: Annika Bergstrom
+P: Trip: Glass-Bottom Boat · Date: March 14
+P: Number in group: 6 (4 adults, 2 children, ages 4 and 9)
+P: Staying at: Hotel Marisma
+P: Comments: We would like a guide who speaks Swedish, if possible.
+P: ---
+P: To: Annika Bergstrom
+P: From: Mateo Ruiz, Sundial Tours
+P: Date: March 10 · Subject: Your booking
+P: Dear Ms. Bergstrom,
+P: Thank you for booking with us. I am sorry to say that one member of your group will not be able to join the trip you selected. May I suggest the Coffee Farm Visit instead? It suits all ages, and my colleague Elsa, who grew up in Malmö, leads it on March 14. She would be delighted to show your family around in Swedish.
+P: If you would like to make this change, please reply by tomorrow evening. The van would collect you from your hotel at 8:45 A.M. You would be back in time for lunch in town, where I can recommend several restaurants.
+P: Mateo Ruiz
+@186
+Q: According to the Web page, what is included in the Volcano Hike?
+O: A meal | A helmet | A coffee tasting | A bicycle
+E: Dòng Volcano Hike ghi "Lunch included".
+V: Theo trang web, chuyến leo núi lửa gồm gì? – Một bữa ăn.
+@187
+Q: Why is one member of Ms. Bergstrom's group unable to take the boat trip?
+O: The person is too young. | The person cannot swim. | The boat is full. | The person arrives on a later date.
+E: Tàu đáy kính không nhận trẻ dưới 6 tuổi; đoàn có một bé 4 tuổi.
+V: Vì sao một người trong đoàn không đi tàu được? – Vì còn quá nhỏ tuổi.
+@188
+Q: What is suggested about the pickup from Hotel Marisma?
+O: It will be free of charge. | It must be booked separately. | It is offered only on weekends. | It will take place after lunch.
+E: Đoàn 6 người, trang web miễn phí đón tại khách sạn cho nhóm từ năm người.
+V: Có thể suy ra điều gì về việc đón tại Hotel Marisma? – Sẽ miễn phí.
+@189
+Q: Who most likely is Elsa?
+O: A tour guide | A hotel manager | A restaurant owner | A coffee farmer
+E: Elsa là đồng nghiệp của ông Ruiz và "leads" chuyến tham quan ngày 14/3.
+V: Elsa có lẽ là ai? – Hướng dẫn viên.
+@190
+Q: By when should Ms. Bergstrom respond to Mr. Ruiz?
+O: March 10 | March 11 | March 13 | March 14
+A: March 11
+E: E-mail viết ngày 10/3 và xin trả lời "by tomorrow evening" → 11/3.
+V: Bà Bergstrom nên trả lời ông Ruiz trước ngày nào? – 11/3.
+
+@SET 191-195 press-release+email+notice
+P: Verity Foods to Open Plant in Lowden
+P: Verity Foods announced today that it will build a frozen-vegetable plant in the town of Lowden. Construction begins in May, and the plant is expected to open in January. It will employ about 220 people, and hiring will start in October.
+P: "We looked at five towns," said chief executive Margit Olsen. "Lowden is close to the farms that supply us, and its technical college already trains the kind of workers we need." The company will also move its research laboratory to the site from Easton.
+P: ---
+P: To: Margit Olsen
+P: From: Calvin Adeleke, Lowden Technical College
+P: Date: April 11 · Subject: Working together
+P: Dear Ms. Olsen,
+P: We at the college were proud to be mentioned in your announcement. I would like to propose that we work together even before the plant opens. Our food-safety course is now taught once a year. If Verity Foods could lend us an instructor for a few evenings, we could offer the course twice, and more local people would be qualified by the time you begin hiring.
+P: I would be glad to come to your office or to show you our training kitchen, whichever is easier for you.
+P: Calvin Adeleke, Director
+P: ---
+P: Lowden Technical College — Extra Course This Summer
+P: Food Safety, Level 1 · July 8 to August 16 · Mondays and Wednesdays, 6–8 P.M.
+P: Because of high demand, we are offering this course a second time this year. The instructor, Dr. Ivo Hartmann, has directed a research laboratory in Easton for nine years. Students who pass the final test will be invited to an interview day in October. The fee is $150; Lowden residents pay $100.
+@191
+Q: What is the purpose of the press release?
+O: To announce plans for a new facility | To introduce a new chief executive | To advertise frozen vegetables | To report on a college's success
+E: Thông cáo công bố việc xây nhà máy rau đông lạnh ở Lowden.
+V: Mục đích của thông cáo báo chí là gì? – Công bố kế hoạch xây cơ sở mới.
+@192
+Q: What is mentioned as a reason for choosing Lowden?
+O: It is near the company's suppliers. | It has the lowest building costs. | It is the largest of five towns. | It already has a research laboratory.
+E: "Lowden is close to the farms that supply us". Phòng nghiên cứu hiện ở Easton, sẽ chuyển đến sau.
+V: Lý do nào khiến Lowden được chọn? – Ở gần các nhà cung cấp của công ty.
+@193
+Q: What does Mr. Adeleke ask Ms. Olsen for?
+O: A teacher | Kitchen equipment | A financial gift | A tour of a plant
+E: Thông tin nằm ở câu: "If Verity Foods could lend us an instructor for a few evenings".
+V: Ông Adeleke xin bà Olsen điều gì? – Một giảng viên.
+@194
+Q: What is most likely true about Dr. Hartmann?
+O: He works for Verity Foods. | He grew up in Lowden. | He is a student at the college. | He will retire in October.
+E: Ông điều hành phòng nghiên cứu ở Easton; thông cáo nói phòng nghiên cứu của Verity Foods nằm ở Easton → công ty đã cử người dạy.
+V: Điều gì có lẽ đúng về tiến sĩ Hartmann? – Ông làm việc cho Verity Foods.
+@195
+Q: What is suggested about the interview day?
+O: It is for jobs at a new plant. | It will take place in Easton. | It is open to all town residents. | It costs $100 to attend.
+E: Ngày phỏng vấn vào tháng 10, đúng lúc nhà máy bắt đầu tuyển người.
+V: Có thể suy ra điều gì về ngày phỏng vấn? – Dành cho việc làm ở nhà máy mới.
+
+@SET 196-200 email+invoice+email
+P: To: Hollis Event Rentals
+P: From: Naomi Castell
+P: Date: July 2 · Subject: Rental for July 20
+P: Hello,
+P: I am organizing an outdoor lunch for a client on Saturday, July 20, and would like to rent ten round tables, eighty white chairs, and two large tents. Please deliver everything to 14 Orchard Hill by 9:00 A.M. and collect it after 5:00 P.M.
+P: This is our fourth order this year, and a coworker told me that regular customers no longer pay for delivery. Is that correct?
+P: Naomi Castell, Bluebell Events
+P: ---
+P: Hollis Event Rentals — Invoice 3306
+P: Customer: Bluebell Events · Event date: July 20
+P: 10 round tables — $120
+P: 80 white chairs — $240
+P: 2 large tents — $500
+P: Delivery and collection — $0 (regular customer)
+P: Total — $860
+P: Half of the total is due by July 10. The balance is due on the day of the event. Changes to an order can be made up to five days before the event.
+P: ---
+P: To: Hollis Event Rentals
+P: From: Naomi Castell
+P: Date: July 12 · Subject: Invoice 3306
+P: Hello,
+P: Thank you for sending the receipt for our first payment. My client now expects one hundred guests rather than eighty. Could you add twenty chairs? I believe ten tables will still be enough, as each one seats ten.
+P: Also, the forecast for that weekend looks very hot. If you have any large fans that can be used outdoors, please tell me what they cost. Everything else can stay as it is.
+P: Naomi Castell
+@196
+Q: What most likely is Ms. Castell's job?
+O: Event planner | Furniture designer | Delivery driver | Restaurant server
+E: Cô "organizing an outdoor lunch for a client" và làm ở Bluebell Events.
+V: Nghề của cô Castell có lẽ là gì? – Người tổ chức sự kiện.
+@197
+Q: What does the invoice confirm?
+O: Bluebell Events is considered a regular customer. | The tents will be delivered on July 10. | The full amount has already been paid. | Chairs are available in several colors.
+E: Dòng giao hàng ghi "$0 (regular customer)", trả lời câu hỏi trong e-mail đầu.
+V: Hoá đơn xác nhận điều gì? – Bluebell Events được coi là khách quen.
+@198
+Q: How much was due by July 10?
+O: $120 | $240 | $430 | $860
+A: $430
+E: "Half of the total is due by July 10" → một nửa của 860 đô là 430 đô.
+V: Phải trả bao nhiêu trước ngày 10/7? – 430 đô.
+@199
+Q: What is suggested about Ms. Castell's request for more chairs?
+O: It was made early enough to be accepted. | It will require additional tables. | It will change the event date. | It was suggested by Hollis Event Rentals.
+E: Hoá đơn cho đổi đơn đến năm ngày trước sự kiện (15/7); e-mail viết ngày 12/7 nên còn kịp.
+V: Có thể suy ra điều gì về yêu cầu thêm ghế của cô Castell? – Được gửi đủ sớm để chấp nhận.
+@200
+Q: Why does Ms. Castell ask about fans?
+O: She is worried about high temperatures. | She found the tents too dark. | A client complained about noise. | The event has been moved indoors.
+E: Thông tin nằm ở câu: "the forecast for that weekend looks very hot".
+V: Vì sao cô Castell hỏi về quạt? – Vì cô lo trời nóng.

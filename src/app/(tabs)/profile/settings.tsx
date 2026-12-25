@@ -210,8 +210,7 @@ export default function Settings() {
         <Card style={{ gap: 6 }}>
           <T kind="sub">Từ vựng: toeic-600-words-dataset (nội dung của TFLAT) — chỉ dùng cá nhân.</T>
           <T kind="sub">Từ điển: english-vietnamese-dictionary (Skypedia, minhqnd, Wiktionary…), giấy phép CC BY-SA 4.0.</T>
-          <T kind="sub">Câu hỏi ngữ pháp: soạn riêng cho app, cùng câu Part 5 từ sách ETS 2026, Bộ đề TOEIC 2026 và đề luyện Ms Hoa TOEIC — chỉ dùng cá nhân.</T>
-          <T kind="sub">Bài đọc Part 6/7: trích từ cùng các đề trên — chỉ dùng cá nhân.</T>
+          <T kind="sub">Câu hỏi ngữ pháp và bài đọc Part 6/7: soạn riêng cho app theo cấu trúc đề TOEIC, không trích từ đề thi hay sách.</T>
           <T kind="sub">Giọng đọc từ vựng: sinh sẵn bằng mô hình Kokoro-82M (hexgrad), giấy phép Apache-2.0.</T>
         </Card>
       </Screen>

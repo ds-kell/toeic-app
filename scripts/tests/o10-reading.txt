@@ -1,0 +1,548 @@
+#SOURCE Đề tự soạn 10
+
+@SET 131-134 article
+P: Chocolate Maker Opens Its Doors
+P: LANGHOLM (October 9)—After ninety years behind closed doors, Brandl Chocolates will let the public see how its sweets [131]. Tours of the factory on Canal Street begin next Monday.
+P: Visitors will follow the cocoa beans from the roasting room to the packing hall. [132] Children can also pour their own chocolate bar and take it home.
+P: "Our neighbors have wanted this since I was a child," said owner Greta Brandl, [133] grandfather founded the company. "We finally built a walkway above the machines, so guests can watch [134] without getting in the way."
+@131
+O: are made | make | are making | have made
+E: Kẹo "được làm ra" → bị động: are made.
+V: Sau chín mươi năm đóng kín cửa, Brandl Chocolates sẽ cho công chúng xem kẹo được làm ra như thế nào.
+@132
+O: Along the way, they may taste six kinds of chocolate. | The company was founded by a sailor. | The street will be closed for repairs. | Cocoa prices have fallen this year.
+E: "Along the way" nối với hành trình qua nhà máy; "also" ở câu sau thêm một hoạt động nữa.
+V: Dọc đường, họ có thể nếm sáu loại sô-cô-la.
+@133
+O: whose | who | which | that
+E: Trước danh từ "grandfather", chỉ sở hữu → whose.
+V: Bà Greta Brandl, người có ông nội sáng lập công ty, nói.
+@134
+O: safely | safe | safety | safest
+E: Bổ nghĩa cho động từ "watch" cần trạng từ → safely.
+V: Chúng tôi đã xây một lối đi phía trên máy móc để khách xem an toàn mà không vướng.
+
+@SET 135-138 email
+P: To: Curtis Nakamura
+P: From: Roadrunner Car Rental
+P: Date: May 12 · Subject: Your reservation
+P: Dear Mr. Nakamura,
+P: Thank you for renting with Roadrunner. Your compact car will be waiting for you at the Galway Airport office on May 19 at 2:00 P.M. Please bring your driver's license and the credit card that you [135] to make the reservation.
+P: You asked whether your brother could share the driving. [136] He simply needs to show his license at the desk when you [137] the car.
+P: Remember to fill the tank before you return. If you do not, we will do it for you, but our price for fuel is [138] higher than at a gas station.
+P: Roadrunner Car Rental
+@135
+O: used | will use | using | uses
+E: Việc đặt xe đã xảy ra → quá khứ đơn: used.
+V: Vui lòng mang bằng lái và thẻ tín dụng mà ông đã dùng để đặt xe.
+@136
+O: We allow one extra driver at no cost. | The airport has two terminals. | Your brother has already paid. | Compact cars use less fuel.
+E: Trả lời câu hỏi anh/em trai có lái cùng được không; câu sau nói thủ tục.
+V: Chúng tôi cho phép thêm một người lái miễn phí.
+@137
+O: pick up | look into | turn down | give away
+E: "pick up the car" = đến nhận xe.
+V: Anh ấy chỉ cần trình bằng lái ở quầy khi ông đến nhận xe.
+@138
+O: considerably | considerable | consideration | consider
+E: Bổ nghĩa cho so sánh hơn "higher" cần trạng từ → considerably.
+V: Giá xăng của chúng tôi cao hơn đáng kể so với trạm xăng.
+
+@SET 139-142 notice
+P: Water Meter Replacement
+P: Between March 3 and March 14, Clearbrook Water will replace all of the meters on Juniper Avenue. The new meters send readings to our office by radio, so our workers will [139] need to enter your home.
+P: The work takes about thirty minutes. [140] You may wish to fill a jug or two beforehand. An adult must be at home to let the technician in.
+P: You will find your appointment time on the card [141] to this notice. If it does not suit you, call 555-0171 at least two days [142] to choose another.
+@139
+O: no longer | not only | as yet | any more
+E: Đồng hồ mới gửi số liệu bằng sóng → nhân viên "không còn" phải vào nhà: no longer need.
+V: Đồng hồ mới gửi chỉ số về văn phòng bằng sóng vô tuyến nên nhân viên không còn cần vào nhà bạn.
+@140
+O: You will have no running water during that time. | Our office is on Juniper Avenue. | Radios are sold in many stores. | The meters are made of metal.
+E: "that time" = ba mươi phút thi công; câu sau khuyên trữ sẵn nước → sẽ không có nước.
+V: Trong thời gian đó nhà bạn sẽ không có nước máy.
+@141
+O: attached | attach | attaching | attachment
+E: Rút gọn mệnh đề bị động "that is attached to" → attached.
+V: Giờ hẹn được ghi trên tấm thẻ đính kèm thông báo này.
+@142
+O: in advance | at once | by far | on time
+E: "two days in advance" = trước hai ngày.
+V: Nếu không tiện, hãy gọi 555-0171 trước ít nhất hai ngày để chọn giờ khác.
+
+@SET 143-146 advertisement
+P: Is Your Piano Out of Tune?
+P: Pianos do not like change. When the air in a room becomes warmer, cooler, or drier, the strings stretch and the sound suffers. [143] That is why we recommend a visit every spring and every fall.
+P: Bellweather Piano Care has been looking after instruments in homes, schools, and concert halls [144] more than thirty years. Our tuners are all trained musicians, and most visits take [145] than two hours.
+P: Book two visits today and receive a cleaning of the keys as our gift. We also buy and sell used pianos, each of [146] is fully checked in our workshop.
+@143
+O: Even a fine instrument needs regular attention. | Our workshop is closed in the winter. | Many people prefer the guitar. | Concert tickets are sold at the door.
+E: "That is why we recommend a visit every spring and every fall" → câu trước nói đàn cần chăm sóc đều đặn.
+V: Ngay cả một cây đàn tốt cũng cần được chăm sóc đều đặn.
+@144
+O: for | since | at | until
+E: "for + khoảng thời gian" → for more than thirty years.
+V: Bellweather Piano Care đã chăm sóc đàn cho gia đình, trường học và phòng hoà nhạc hơn ba mươi năm.
+@145
+O: less | fewer | least | little
+E: "less than two hours" chỉ một khoảng thời gian → less than.
+V: Hầu hết các lần đến nhà mất chưa đầy hai tiếng.
+@146
+O: which | them | whom | that
+E: "each of which" nối mệnh đề quan hệ, thay cho đàn piano. that không đứng sau giới từ.
+V: Chúng tôi cũng mua bán đàn cũ, mỗi cây đều được kiểm tra kỹ tại xưởng.
+
+@SET 147-148 coupon
+P: Riverbend Car Wash
+P: Buy four washes and get the fifth one free!
+P: Have this card stamped each time you visit. The free wash may be used on any day except Saturday. Vans and trucks: add $4 per visit. This card has no end date, but it cannot be replaced if it is lost.
+@147
+Q: How can a customer get a free wash?
+O: By paying for four washes | By visiting on a Saturday | By bringing a friend | By driving a truck
+E: Thông tin nằm ở câu: "Buy four washes and get the fifth one free".
+V: Làm sao để được rửa xe miễn phí? – Trả tiền bốn lần rửa.
+@148
+Q: What is indicated about the card?
+O: It does not expire. | It must be used within a year. | It can be replaced for $4. | It is only for vans.
+E: Thông tin nằm ở câu: "This card has no end date".
+V: Tấm thẻ có đặc điểm gì? – Không có hạn sử dụng.
+
+@SET 149-150 text-message
+P: Simone Achard (1:02 P.M.) Theo, I'm at the print shop. The menus look wonderful, but the soup is listed at $80 instead of $8.
+P: Theo Brandt (1:03 P.M.) Oh no. Is that their mistake or ours?
+P: Simone Achard (1:05 P.M.) Ours. I've just checked the file we sent.
+P: Theo Brandt (1:06 P.M.) How long would it take to print them again?
+P: Simone Achard (1:07 P.M.) They can do it by six, for half the usual price. We open at seven.
+P: Theo Brandt (1:08 P.M.) We don't have much choice. Nobody's going to order that soup!
+P: Simone Achard (1:09 P.M.) I'll tell them to start.
+@149
+Q: What problem does Ms. Achard report?
+O: A price is wrong. | A shop is closed. | A soup is not selling well. | A file has been lost.
+E: Món súp ghi 80 đô thay vì 8 đô.
+V: Cô Achard báo vấn đề gì? – Một mức giá bị sai.
+@150
+Q: At 1:08 P.M., what does Mr. Brandt most likely mean when he writes, "We don't have much choice"?
+O: The menus should be printed again. | The menu offers too few dishes. | The restaurant should open later. | They must find another print shop.
+E: Cô Achard cho biết in lại xong lúc sáu giờ, và cô đáp "I'll tell them to start" → anh đồng ý in lại.
+V: Lúc 1:08, anh Brandt có ý gì khi viết "Mình không có nhiều lựa chọn"? – Nên in lại thực đơn.
+
+@SET 151-152 notice
+P: Attention, Cyclists
+P: Bicycles may be left in this rack for up to three days. A yellow label will be placed on any bicycle that has not been moved in that time. One week later, labeled bicycles will be taken to the campus security office at 4 College Row, where owners can collect them for a fee of $15.
+P: Never lock a bicycle to the handrail beside the steps. People with limited mobility depend on it.
+P: Norwood College Campus Services
+@151
+Q: What does a yellow label show?
+O: A bicycle has been left too long. | A bicycle has been sold. | A bicycle belongs to the college. | A bicycle needs to be repaired.
+E: Nhãn vàng gắn vào xe để quá ba ngày không di chuyển.
+V: Nhãn vàng cho biết điều gì? – Xe đã để quá lâu.
+@152
+Q: Why should bicycles be kept away from the handrail?
+O: Some people need it to use the steps. | It is being painted. | It is too weak to hold a bicycle. | It is close to the security office.
+E: Thông tin nằm ở câu: "People with limited mobility depend on it".
+V: Vì sao không được khoá xe vào tay vịn? – Vì có người cần nó để đi bậc thang.
+
+@SET 153-154 schedule
+P: Harbor Radio 98.2 — Saturday
+P: 7:00 A.M. Early Tide: news, weather, and boat traffic
+P: 9:00 A.M. The Kitchen Table: this week, chef Bao Tran answers listeners' questions about cooking fish
+P: 11:00 A.M. Old Records, New Ears: teenagers hear songs from the 1960s for the first time
+P: 1:00 P.M. Live soccer: Harbor City against Westford (if the match is canceled, a concert recorded in May will be played)
+P: 4:00 P.M. Story Hour
+P: Call 555-0198 to speak to us on the air.
+@153
+Q: At what time can listeners get advice about preparing food?
+O: 7:00 A.M. | 9:00 A.M. | 11:00 A.M. | 4:00 P.M.
+A: 9:00 A.M.
+E: The Kitchen Table lúc 9 giờ: đầu bếp trả lời câu hỏi về nấu cá.
+V: Thính giả nghe tư vấn nấu ăn lúc mấy giờ? – 9 giờ sáng.
+@154
+Q: What will happen if the soccer match does not take place?
+O: Music will be played. | Story Hour will begin early. | News will be broadcast. | An older match will be repeated.
+E: Thông tin nằm ở câu: "if the match is canceled, a concert recorded in May will be played".
+V: Nếu trận bóng không diễn ra thì sao? – Đài sẽ phát nhạc.
+
+@SET 155-157 article
+P: Island Mail Takes to the Air
+P: Until last month, a letter to the island of Skerrin could take a week in the winter, when high waves keep the mail boat in the harbor. Now it arrives in fifteen minutes. A drone operated by the postal service flies from the mainland twice a day, carrying up to six kilograms.
+P: The island's 74 residents were doubtful at first. "I thought it would frighten my sheep," said farmer Una Garrick. "They don't even look up." What has pleased her most is the medicine. The island has no pharmacy, and in the past, she sometimes had to wait days for her husband's tablets.
+P: Heavy parcels still travel by boat, and the drone cannot fly in fog. The postal service will study the results for a year before deciding whether to offer flights to other islands.
+@155
+Q: What was the problem with mail delivery to Skerrin?
+O: It was often slowed by the weather. | It was too expensive for residents. | It frightened farm animals. | It was limited to small letters.
+E: Mùa đông sóng cao khiến tàu thư không ra khơi được.
+V: Trước đây việc chuyển thư đến Skerrin gặp vấn đề gì? – Thường chậm vì thời tiết.
+@156
+Q: Why does Ms. Garrick like the new service?
+O: It brings medicine quickly. | It carries heavy parcels. | It helps her to watch her sheep. | It has created jobs on the island.
+E: Bà hài lòng nhất là thuốc; trước đây có khi phải chờ mấy ngày.
+V: Vì sao bà Garrick thích dịch vụ mới? – Vì chuyển thuốc nhanh.
+@157
+Q: What will the postal service do after a year?
+O: Decide whether to expand the service | Stop using the mail boat | Open a pharmacy on the island | Buy a larger drone
+E: Thông tin nằm ở câu: "will study the results for a year before deciding whether to offer flights to other islands".
+V: Sau một năm bưu điện sẽ làm gì? – Quyết định có mở rộng dịch vụ không.
+
+@SET 158-160 letter
+P: Dear Mr. Castellanos,
+P: You have been a customer of Northgate Savings for more than ten years, and we are writing to tell you about a change at your local branch.
+P: From July 1, the branch on Pine Street will no longer open on Saturdays. Fewer than a dozen people now visit us on an average Saturday, compared with nearly two hundred ten years ago. On weekdays, however, we will stay open until 6:30 P.M. rather than 5:00.
+P: The cash machine outside the building will work day and night, as before. If you would like to learn how to use our telephone app, you are welcome to a free lesson. These are held every Wednesday at 5:30 P.M., and coffee is provided. Simply tell a member of our staff that you would like to come.
+P: Yours sincerely,
+P: Ines Whitcroft, Branch Manager
+@158
+Q: What is the letter mainly about?
+O: New opening hours | A new branch | A broken cash machine | A change of manager
+E: Chi nhánh thôi mở thứ Bảy, nhưng ngày thường mở đến 6:30 tối.
+V: Lá thư chủ yếu nói về điều gì? – Giờ mở cửa mới.
+@159
+Q: Why was the change made?
+O: Few customers come on Saturdays. | The branch has too few employees. | Customers asked for longer weekends. | The building is being repaired.
+E: Mỗi thứ Bảy chỉ chưa đến mười hai người, so với gần hai trăm trước đây.
+V: Vì sao có thay đổi này? – Ít khách đến vào thứ Bảy.
+@160
+Q: What can customers do on Wednesdays?
+O: Learn to use an app | Visit the bank until midnight | Meet the bank's president | Open an account by telephone
+E: Lớp học miễn phí về ứng dụng điện thoại mỗi thứ Tư lúc 5:30 chiều.
+V: Thứ Tư khách có thể làm gì? – Học dùng ứng dụng.
+
+@SET 161-163 web-page
+P: The Museum of Ordinary Things
+P: Most museums collect what is rare. We collect what everyone once had: lunch boxes, bus tickets, alarm clocks, shopping lists. Our 9,000 objects were all given to us by the people who used them, and each is shown with a short note in the owner's own words.
+P: Would you like to add something? We are especially looking for items from kitchens and schools between 1950 and 1990. Please do not mail anything to us. Instead, send a photograph and tell us the story behind the object. If we can use it, we will arrange a time for you to bring it in. We cannot accept furniture, as our building, a former shoe shop, is quite small.
+P: Open Thursday to Sunday, 11:00 A.M. to 5:00 P.M. Pay what you wish.
+@161
+Q: What is indicated about the objects in the museum?
+O: They were donated. | They are very rare. | They were bought from shops. | They are more than a century old.
+E: Thông tin nằm ở câu: "were all given to us by the people who used them".
+V: Trang web cho biết gì về hiện vật? – Được tặng cho bảo tàng.
+@162
+Q: What should people who want to contribute do first?
+O: Send a picture | Mail an object | Visit the museum | Pay a small fee
+E: Thông tin nằm ở câu: "Please do not mail anything to us. Instead, send a photograph and tell us the story".
+V: Người muốn đóng góp nên làm gì trước? – Gửi một bức ảnh.
+@163
+Q: Why does the museum NOT accept furniture?
+O: It does not have enough space. | It already has a large collection. | Furniture is hard to clean. | Furniture was not used in schools.
+E: Toà nhà, vốn là tiệm giày, "is quite small".
+V: Vì sao bảo tàng KHÔNG nhận đồ nội thất? – Vì không đủ chỗ.
+
+@SET 164-167 chat
+P: Gareth Pugh (10:02 A.M.) Morning, all. The wedding couple just called. They'd like to add twenty guests for Saturday. That makes 140.
+P: Noor Haddad (10:04 A.M.) Food isn't a problem if I know by noon today. The fish order hasn't gone out yet.
+P: Gareth Pugh (10:05 A.M.) And tables? The ballroom is set for 120.
+P: Mateus Rocha (10:07 A.M.) We could open the doors to the terrace and put two long tables there.
+P: Gareth Pugh (10:08 A.M.) What if it rains?
+P: Mateus Rocha (10:10 A.M.) The terrace has a glass roof now. It was finished in March, remember?
+P: Gareth Pugh (10:11 A.M.) I'd completely forgotten. That settles it, then.
+P: Noor Haddad (10:12 A.M.) Do any of the new guests have special meals?
+P: Gareth Pugh (10:13 A.M.) Good question. I'll call the bride back right now and let you know.
+P: Mateus Rocha (10:14 A.M.) I'll need two more servers. I'll see who is free on Saturday.
+@164
+Q: Where do the writers most likely work?
+O: At a hotel | At a fish market | At a flower shop | At a construction company
+E: Có phòng khiêu vũ, sân hiên, đồ ăn, người phục vụ cho tiệc cưới → khách sạn.
+V: Những người nhắn tin có lẽ làm ở đâu? – Khách sạn.
+@165
+Q: What does Ms. Haddad need to know by noon?
+O: How much food to order | Where to put the tables | What time the wedding begins | Who will serve the meals
+E: Thông tin nằm ở câu: "Food isn't a problem if I know by noon today. The fish order hasn't gone out yet".
+V: Cô Haddad cần biết gì trước trưa? – Cần đặt bao nhiêu thức ăn.
+@166
+Q: At 10:11 A.M., what does Mr. Pugh mean when he writes, "That settles it, then"?
+O: Some guests can be seated on the terrace. | The wedding will be held on another day. | The terrace roof must be repaired. | The number of guests cannot be changed.
+E: Ông lo mưa; biết sân hiên đã có mái kính nên đồng ý kê bàn ở đó.
+V: Lúc 10:11, ông Pugh có ý gì khi viết "Vậy là xong nhé"? – Có thể xếp một số khách ở sân hiên.
+@167
+Q: What will Mr. Pugh do next?
+O: Telephone a customer | Hire two servers | Open some doors | Order some fish
+E: Thông tin nằm ở câu: "I'll call the bride back right now".
+V: Ông Pugh sẽ làm gì tiếp theo? – Gọi điện cho khách hàng.
+
+@SET 168-171 email
+P: To: All Employees, Vantage Insurance
+P: From: Leila Marchetti, Human Resources
+P: Date: September 22 · Subject: Learn from a colleague
+P: Dear colleagues,
+P: In our spring survey, more than half of you said that you would like to know what other departments actually do. [1] We listened, and I am pleased to introduce Job Swap Week, which will take place from October 20 to October 24.
+P: The idea is simple. You choose a department that interests you and spend one day beside someone who works there. You will not be expected to do that person's job; you are there to watch, ask, and learn. [2] The following day, your partner will spend a day with you.
+P: We tried this with twelve people last year. One of them, an accountant named Ruben Holm, sat with our telephone team and discovered that customers were confused by a line on their bills. [3] He rewrote it, and calls about bills fell by a third.
+P: To take part, fill in the form on the staff site by October 3. [4] Please speak to your manager first, since at least half of each team must be at their own desks every day.
+P: Leila Marchetti
+@168
+Q: Why is Job Swap Week being held?
+O: Employees showed interest in other departments. | Several employees have left the company. | Customers complained about poor service. | Managers want to reduce the number of departments.
+E: Trong khảo sát mùa xuân, hơn một nửa muốn biết phòng khác làm gì.
+V: Vì sao có Tuần đổi việc? – Nhân viên quan tâm đến phòng khác.
+@169
+Q: What will participants do during the event?
+O: Observe a coworker | Answer customers' calls | Attend a series of lectures | Complete another person's tasks
+E: "you are there to watch, ask, and learn", không phải làm thay việc.
+V: Người tham gia sẽ làm gì? – Quan sát một đồng nghiệp.
+@170
+Q: The word "line" in paragraph 3 is closest in meaning to
+O: sentence | queue | rope | border
+E: "a line on their bills", sau đó "He rewrote it" → một dòng chữ, câu chữ: sentence.
+V: Từ "line" ở đoạn 3 gần nghĩa nhất với – câu chữ (sentence).
+@171
+Q: In which position would the following sentence fit best? "Places are limited, so do not wait too long."
+O: [1] | [2] | [3] | [4]
+A: [4]
+E: Câu này thúc giục đăng ký sớm → ngay sau câu về mẫu đơn và hạn 3/10, vị trí [4].
+V: Câu "Số chỗ có hạn, vì vậy đừng chờ quá lâu" hợp nhất ở vị trí nào? – [4].
+
+@SET 172-175 article
+P: Reading the Rings
+P: By Tobias Engel
+P: When a violin said to be three hundred years old is offered for sale, somebody at the auction house usually telephones Dr. Marit Solheim. She does not play the violin, and she knows little about music. What she knows is wood. [1]
+P: Each year, a tree adds a ring to its trunk. In a warm, wet year the ring is wide; in a cold one it is narrow. Because all of the trees in one region share the same weather, they share the same pattern. [2] By comparing the lines on the front of a violin with patterns from Alpine forests, Dr. Solheim can tell when the tree was growing, often to the exact year.
+P: Her findings are not always welcome. Last year, she examined an instrument that a family had treasured for five generations. The youngest ring dated from 1894, so it could not have been made in 1720, as the label inside claimed. [3]
+P: Dr. Solheim tries to break such news gently. "I tell people that the violin sounds exactly as beautiful as it did yesterday," she said. [4] The family, she added, decided to keep it. The great-granddaughter plays it in her school orchestra.
+@172
+Q: What is Dr. Solheim's special skill?
+O: Finding out the age of wood | Repairing old violins | Predicting the weather | Teaching music
+E: Bà so vân gỗ để biết cây sống vào thời gian nào.
+V: Kỹ năng đặc biệt của tiến sĩ Solheim là gì? – Xác định tuổi của gỗ.
+@173
+Q: According to the article, what causes a tree's ring to be narrow?
+O: Low temperatures | Heavy rain | Strong winds | Poor soil
+E: "in a cold one it is narrow" (năm lạnh thì vòng hẹp).
+V: Theo bài báo, điều gì làm vòng cây hẹp? – Nhiệt độ thấp.
+@174
+Q: What is suggested about the violin that was examined last year?
+O: It was newer than its label indicated. | It was sold at an auction. | It was damaged by the examination. | It was made from several kinds of wood.
+E: Vòng cây trẻ nhất là năm 1894, nên đàn không thể làm năm 1720 như nhãn ghi.
+V: Có thể suy ra điều gì về cây đàn được xem năm ngoái? – Mới hơn so với nhãn ghi.
+@175
+Q: In which position would the following sentence fit best? "It works almost like a fingerprint."
+O: [1] | [2] | [3] | [4]
+A: [2]
+E: "It" là "the same pattern" (kiểu vân chung) vừa nhắc ở câu ngay trước vị trí [2].
+V: Câu "Nó gần giống như dấu vân tay" hợp nhất ở vị trí nào? – [2].
+
+@SET 176-180 web-page+email
+P: Swanley Sports Hall — Court Reservations
+P: Badminton: $12 an hour · Table tennis: $8 an hour · Basketball (whole court): $40 an hour
+P: Before 4:00 P.M. on weekdays, all prices are reduced by half.
+P: Members can reserve up to fourteen days ahead; nonmembers, up to three days ahead.
+P: Cancel at least 24 hours before your time, and you will receive a full refund. After that, no money can be returned, but you may give your time to someone else.
+P: Shoes with black soles leave marks on our floor and are not permitted. Rackets may be rented for $3 each.
+P: ---
+P: To: Swanley Sports Hall
+P: From: Dominic Faure
+P: Date: Tuesday, March 11, 8:15 P.M. · Subject: Tomorrow's reservation
+P: Hello,
+P: I have reserved a badminton court for tomorrow, Wednesday, from 2:00 to 4:00 P.M. Unfortunately, my partner has hurt her knee, and I have not found anyone to take her place. I realize that I am too late to get my money back. However, my neighbors, the Kowalskis, would love to use the court. Is there anything they need to do besides give my name at the desk? They do not have rackets, so please keep two for them.
+P: I would also like to reserve the basketball court for my son's birthday on March 22, from 10:00 to 11:00 A.M. I am glad that I became a member last month, or I would have had to wait to do this!
+P: Dominic Faure
+@176
+Q: What are visitors to the sports hall NOT allowed to do?
+O: Wear certain shoes | Rent rackets | Play in the mornings | Give a reservation to another person
+E: Giày đế đen để lại vết trên sàn "and are not permitted".
+V: Khách đến nhà thi đấu KHÔNG được làm gì? – Đi một số loại giày.
+@177
+Q: How much did Mr. Faure most likely pay for Wednesday's reservation?
+O: $6 | $12 | $18 | $24
+A: $12
+E: Cầu lông 12 đô/giờ, trước 4 giờ chiều ngày thường giảm một nửa còn 6 đô; 2 giờ = 12 đô.
+V: Ông Faure có lẽ đã trả bao nhiêu cho buổi thứ Tư? – 12 đô.
+@178
+Q: Why can Mr. Faure NOT receive a refund?
+O: He is canceling less than a day ahead. | He has already used the court. | He paid a reduced price. | He is not a member.
+E: Ông viết lúc 8:15 tối thứ Ba cho buổi 2 giờ chiều thứ Tư, dưới 24 giờ.
+V: Vì sao ông Faure KHÔNG được hoàn tiền? – Vì huỷ trước chưa đầy một ngày.
+@179
+Q: What is suggested about the Kowalskis?
+O: They plan to play badminton on Wednesday. | They are members of the sports hall. | They have a son who plays basketball. | They will bring their own equipment.
+E: Họ muốn dùng sân thay ông Faure vào thứ Tư; họ không có vợt.
+V: Có thể suy ra điều gì về nhà Kowalski? – Họ định chơi cầu lông vào thứ Tư.
+@180
+Q: Why is Mr. Faure pleased to be a member?
+O: He can reserve a court earlier. | He can play for free on birthdays. | He can use the hall after hours. | He can rent equipment at no cost.
+E: Hội viên được đặt trước 14 ngày; người thường chỉ 3 ngày. Ông đặt sân cho 22/3 từ ngày 11/3.
+V: Vì sao ông Faure mừng vì là hội viên? – Vì được đặt sân sớm hơn.
+
+@SET 181-185 article+email
+P: From Fishing Nets to Handbags
+P: PORTHALLOW (June 4)—Every year, tons of old fishing nets are thrown away along our coast. Isla Trembath saw not garbage but material. Three years ago, she began to clean the nets, cut them into strips, and weave them into bright, strong bags.
+P: Her company, Second Tide, now employs nine people in a former boat shed. Fishers are paid $2 for every kilogram of net they bring in, and last year the company collected 11 tons. The bags are sold in forty shops and cost between $35 and $90.
+P: In September, Second Tide will introduce its first backpack. Ms. Trembath admits that it has not been easy. "The straps kept breaking," she said. "We are on our eighth design."
+P: ---
+P: To: Isla Trembath
+P: From: Conrad Weiss, Weiss Outdoor Stores
+P: Date: June 9 · Subject: Your products
+P: Dear Ms. Trembath,
+P: I read about Second Tide in last week's paper. My wife has carried one of your bags to work every day for two years, and it still looks new, so I was curious to learn how they are made.
+P: I own six shops that sell equipment for hikers and campers. Handbags would not suit our customers, but the product you are bringing out in September might. Could you send me one to try? I would take it on a week-long walk in the mountains in August and tell you honestly what I think of it.
+P: If all goes well, I would want about three hundred for the spring. Would a company of your size be able to make that many by February?
+P: Conrad Weiss
+@181
+Q: What are Second Tide's bags made from?
+O: Used fishing equipment | Old boats | Plastic bottles | Recycled clothing
+E: Túi được dệt từ lưới đánh cá cũ.
+V: Túi của Second Tide làm từ gì? – Đồ đánh cá đã qua sử dụng.
+@182
+Q: What is indicated about fishers in the article?
+O: They receive money for old nets. | They work in a boat shed. | They designed a new bag. | They sell bags to tourists.
+E: Thông tin nằm ở câu: "Fishers are paid $2 for every kilogram of net they bring in".
+V: Bài báo cho biết gì về ngư dân? – Họ được trả tiền cho lưới cũ.
+@183
+Q: What does Mr. Weiss say about his wife's bag?
+O: It has lasted well. | It was a gift from Ms. Trembath. | It is too small for hiking. | It was bought last week.
+E: Dùng hằng ngày hai năm "and it still looks new".
+V: Ông Weiss nói gì về túi của vợ? – Rất bền.
+@184
+Q: What does Mr. Weiss want to test?
+O: A backpack | A handbag | A tent | A fishing net
+E: Ông muốn thử "the product you are bringing out in September"; bài báo cho biết đó là chiếc ba lô đầu tiên.
+V: Ông Weiss muốn dùng thử gì? – Một chiếc ba lô.
+@185
+Q: What is Mr. Weiss unsure about?
+O: Whether a large order could be completed on time | Whether his customers go hiking in August | Whether his wife would like a new bag | Whether the shops have enough space
+E: Thông tin nằm ở câu: "Would a company of your size be able to make that many by February?"
+V: Ông Weiss chưa chắc điều gì? – Liệu đơn lớn có kịp hạn không.
+
+@SET 186-190 notice+form+email
+P: Alderton Public Library — Meeting Rooms
+P: Oak Room: up to 10 people · Birch Room: up to 25 people, with a screen · Cedar Hall: up to 80 people, with a screen and a kitchen
+P: Rooms are free for local clubs and charities. Businesses pay $20 an hour for Oak, $35 for Birch, and $60 for Cedar.
+P: Meetings must end fifteen minutes before the library closes. (We close at 8:00 P.M. from Monday to Thursday and at 5:00 P.M. on Friday and Saturday.) Food is permitted only in Cedar Hall.
+P: ---
+P: Room Request Form
+P: Name: Yolanda Prince
+P: Organization: Alderton Stamp Club
+P: Date and time: Friday, November 7, 3:00–5:00 P.M.
+P: Number of people: 18
+P: Purpose: Talk with pictures by a visiting collector, followed by tea and cake
+P: ---
+P: To: Yolanda Prince
+P: From: Edmund Shaw, Alderton Public Library
+P: Date: October 20 · Subject: Your request
+P: Dear Ms. Prince,
+P: Thank you for your form. Birch would be the natural choice for a group of your size, but since you intend to serve cake, I have put you in the larger room. You will find cups and plates in the cupboard above the sink; please wash them afterward.
+P: I must ask you to finish a little earlier than you planned. If you need the full two hours, you could begin at 2:45 instead. Just let me know.
+P: On a personal note, my late uncle left me three albums of stamps from the 1930s. I have no idea whether they are of any interest. Might your visitor be willing to glance at them after the talk?
+P: Edmund Shaw
+@186
+Q: What does the notice say about businesses?
+O: They must pay to use the rooms. | They may not use Cedar Hall. | They can meet only on weekdays. | They must bring their own screens.
+E: Thông tin nằm ở câu: "Businesses pay $20 an hour for Oak, $35 for Birch, and $60 for Cedar".
+V: Thông báo nói gì về doanh nghiệp? – Phải trả tiền thuê phòng.
+@187
+Q: Where will the Stamp Club meet?
+O: In Cedar Hall | In the Oak Room | In the Birch Room | In Mr. Shaw's office
+E: Có bánh trà → chỉ Cedar Hall được phép ăn uống; ông Shaw xếp vào "the larger room" có bồn rửa.
+V: Câu lạc bộ tem sẽ họp ở đâu? – Cedar Hall.
+@188
+Q: By what time must the club's meeting end?
+O: 4:30 P.M. | 4:45 P.M. | 5:00 P.M. | 7:45 P.M.
+A: 4:45 P.M.
+E: Thứ Sáu thư viện đóng cửa lúc 5 giờ; phải kết thúc trước 15 phút → 4:45.
+V: Buổi họp phải kết thúc trước mấy giờ? – 4:45 chiều.
+@189
+Q: What are members of the club asked to do?
+O: Clean some dishes | Bring their own cups | Move some tables | Pay for a room
+E: Thông tin nằm ở câu: "You will find cups and plates ...; please wash them afterward".
+V: Thành viên câu lạc bộ được yêu cầu làm gì? – Rửa cốc đĩa.
+@190
+Q: What does Mr. Shaw hope that the speaker will do?
+O: Look at his stamps | Sell him an album | Give a second talk | Write about the 1930s
+E: Ông có ba cuốn tem của người chú quá cố và mong khách xem qua.
+V: Ông Shaw mong diễn giả làm gì? – Xem bộ tem của ông.
+
+@SET 191-195 article+web-page+email
+P: Sleep on the Rails
+P: Night trains are back. After a break of eleven years, travelers will again be able to fall asleep in Castelmar and wake up in Brunnfeld. The Moonrise Express makes its first trip on April 30, leaving at 9:10 P.M. and arriving at 7:25 the next morning.
+P: "Young people are asking for a cleaner way to travel," said Freya Lindqvist, who leads the project. "Older people remember how much fun it was." The railway company has bought twenty used sleeping cars from Austria and fitted them with new beds, better windows, and quieter wheels.
+P: ---
+P: Moonrise Express — Ticket Types
+P: Seat: $49. A comfortable chair that leans back.
+P: Shared cabin: $89. A bed in a cabin for four. Sheets and a light breakfast included.
+P: Private cabin: $190 for one person or $240 for two. Washbasin, sheets, and a hot breakfast included.
+P: Bicycles: $15 (reserve early; there are only twelve spaces on each train).
+P: Tickets may be changed free of charge until seven days before departure. After that, the charge is $20.
+P: ---
+P: To: Moonrise Express Customer Service
+P: From: Anselm Pryce
+P: Date: May 2 · Subject: First journey
+P: Hello,
+P: My wife and I were on board for the very first trip on Wednesday night. What an evening! The staff handed out little cakes, and strangers were singing in the corridor. The cabin was spotless, and it was a pleasure to eat our eggs while the mountains went by.
+P: I have one suggestion. The light above the washbasin could not be turned off completely, and we ended up hanging a towel over it. A small switch would solve the problem.
+P: We had such a good time that we hope to come home the same way. Our return tickets are for May 6, by daytime train. Could we exchange them for the Moonrise Express on that date and pay the difference?
+P: Anselm Pryce
+@191
+Q: What is suggested about night trains between Castelmar and Brunnfeld?
+O: They existed in the past. | They are faster than daytime trains. | They are used mainly by older people. | They were built in Brunnfeld.
+E: "After a break of eleven years, travelers will again be able to..." → trước đây từng có.
+V: Có thể suy ra điều gì về tàu đêm giữa hai thành phố? – Trước đây từng có.
+@192
+Q: What is indicated about the sleeping cars?
+O: They have been improved. | They were designed by Ms. Lindqvist. | They hold twenty passengers each. | They will be sold to Austria.
+E: Toa cũ mua từ Áo được lắp giường mới, cửa sổ tốt hơn, bánh êm hơn.
+V: Bài báo cho biết gì về các toa ngủ? – Đã được nâng cấp.
+@193
+Q: How much did Mr. and Mrs. Pryce most likely pay for their cabin?
+O: $89 | $178 | $190 | $240
+A: $240
+E: Cabin có bồn rửa mặt và bữa sáng nóng (trứng) → cabin riêng cho hai người: 240 đô.
+V: Ông bà Pryce có lẽ trả bao nhiêu cho cabin? – 240 đô.
+@194
+Q: What problem did Mr. Pryce have on the train?
+O: The cabin was too bright. | The corridor was dirty. | The breakfast was cold. | The bed was too short.
+E: Đèn trên bồn rửa không tắt hẳn được, phải lấy khăn che.
+V: Ông Pryce gặp vấn đề gì trên tàu? – Cabin quá sáng.
+@195
+Q: What does Mr. Pryce ask to do?
+O: Travel home at night | Receive his money back | Stay longer in Brunnfeld | Bring a bicycle on board
+E: Ông muốn đổi vé về ngày 6/5 từ tàu ban ngày sang Moonrise Express.
+V: Ông Pryce xin làm gì? – Về nhà bằng chuyến tàu đêm.
+
+@SET 196-200 email+table+email
+P: To: Department Heads, Larkspur Hotel Group
+P: From: Imogen Vance
+P: Date: February 2 · Subject: Choosing a coffee supplier
+P: Dear all,
+P: Our contract with Dawson Coffee ends on March 31. Many guests have told us that our coffee is weak, so it is time to look elsewhere. We have asked four companies for samples and prices. We want beans from farms that are paid fairly, a price below $14 per kilogram, and, above all, a taste that our guests enjoy. Forty guests at our Quay Street hotel tried the samples last week and gave each one a mark out of ten. The results are attached. Please tell me your opinion by Friday.
+P: Imogen Vance
+P: ---
+P: Coffee Supplier Comparison
+P: Supplier: Price per kilogram / Fair-pay certificate / Average guest mark
+P: Altura: $13.20 / Yes / 8.1
+P: Black Kettle: $11.50 / No / 8.4
+P: Cordero: $15.80 / Yes / 9.0
+P: Delmar: $12.00 / Yes / 6.3
+P: ---
+P: To: Imogen Vance
+P: From: Rashid Karimi, Food and Drinks
+P: Date: February 5 · Subject: RE: Choosing a coffee supplier
+P: Dear Imogen,
+P: Thank you for the table. Only one company satisfies all of our conditions while also pleasing our guests, so for me the decision is easy.
+P: Still, I would hate to lose Cordero altogether. Nothing else came close to it in the test. Could we serve it in the restaurant at the Grand, where guests already pay more for their meals, and use the other one everywhere else?
+P: One more thought: our machines are eight years old. Even the best beans will taste weak if the water is not hot enough. I would like to have all of the machines checked before the new contract begins, and I can arrange it for the second week of March.
+P: Rashid
+@196
+Q: Why is Ms. Vance looking for a new supplier?
+O: Guests are unhappy with the current coffee. | Dawson Coffee is closing. | The current coffee is too expensive. | A new hotel is being opened.
+E: Thông tin nằm ở câu: "Many guests have told us that our coffee is weak".
+V: Vì sao bà Vance tìm nhà cung cấp mới? – Khách không hài lòng với cà phê hiện tại.
+@197
+Q: What is most important to Ms. Vance?
+O: Flavor | Price | Fast delivery | Attractive packaging
+E: Thông tin nằm ở câu: "and, above all, a taste that our guests enjoy".
+V: Điều gì quan trọng nhất với bà Vance? – Hương vị.
+@198
+Q: Which supplier does Mr. Karimi most likely prefer for most of the hotels?
+O: Altura | Black Kettle | Cordero | Delmar
+A: Altura
+E: Altura có chứng nhận, giá 13,20 đô (dưới 14) và điểm 8,1. Black Kettle thiếu chứng nhận, Cordero quá giá, Delmar điểm thấp.
+V: Ông Karimi có lẽ chọn nhà cung cấp nào cho hầu hết khách sạn? – Altura.
+@199
+Q: What does Mr. Karimi suggest about the restaurant at the Grand?
+O: It could serve more expensive coffee. | It should lower its prices. | It needs new machines. | It should hold another taste test.
+E: Ông đề nghị dùng Cordero (15,80 đô) ở đó vì khách vốn trả nhiều hơn.
+V: Ông Karimi gợi ý gì về nhà hàng ở the Grand? – Có thể phục vụ loại cà phê đắt hơn.
+@200
+Q: What does Mr. Karimi offer to arrange in March?
+O: An inspection of equipment | A visit to a farm | A meeting with a supplier | A training course for staff
+E: Ông muốn kiểm tra toàn bộ máy pha cà phê vào tuần thứ hai của tháng 3.
+V: Ông Karimi ngỏ ý sắp xếp việc gì vào tháng 3? – Kiểm tra thiết bị.

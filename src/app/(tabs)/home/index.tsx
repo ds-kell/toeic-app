@@ -141,6 +141,15 @@ export default function Home() {
           ))}
         </View>
 
+        <Card onPress={() => router.push('/home/exam')} style={{ flexDirection: 'row', alignItems: 'center', gap: space.md }}>
+          <IconTile icon="timer" hue={4} color={c.fire} size={44} />
+          <View style={{ flex: 1 }}>
+            <T kind="h2">Thi thử TOEIC</T>
+            <T kind="sub">Nghe và đọc, đủ 7 phần, có ước lượng điểm</T>
+          </View>
+          <Icon name="chevron" size={14} color={c.sub} />
+        </Card>
+
         <SectionTitle>Luyện tập</SectionTitle>
         <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: space.md }}>
           {activities.map((a, i) => (

@@ -228,7 +228,7 @@ export const MEMORY_TIPS: Record<string, string> = {
   'as soon as + clause': 'Càng sớm càng tốt ngay khi … Mệnh đề sau as soon as dùng hiện tại, KHÔNG dùng will.',
   'as + adj + as': 'Hai chữ AS như hai đĩa cân ⚖️ cân bằng nhau → bằng nhau. Phủ định: not as/so … as.',
 
-  // ---------- Cụm động từ trong 600 từ & đề thật ----------
+  // ---------- Cụm động từ trong 600 từ & từ thường gặp ----------
   'be aware of': 'Aware = tỉnh táo, để ý (awake) → biết rõ OF điều gì. Danh từ: awareness.',
   'get out of': 'Đi ra (get out) khỏi (of) một việc → thoát khỏi, trốn khỏi nghĩa vụ: get out of a contract.',
   'lock into': 'Bị khoá (lock) chặt vào bên trong (into) → bị ràng buộc, không đổi được: locked into a contract.',
@@ -248,7 +248,7 @@ export const MEMORY_TIPS: Record<string, string> = {
   'call in': 'Gọi (call) ai vào (in) → mời chuyên gia tới; call in sick = gọi báo nghỉ ốm.',
   'follow up': 'Đi theo (follow) đến cùng (up) → theo dõi tiếp, liên hệ lại sau. Danh từ: a follow-up.',
   'move up': 'Di chuyển (move) lên trên (up) → thăng tiến / dời lịch lên sớm hơn.',
-  'open to': 'Mở (open) ra hướng về (to) cái gì → dễ bị ảnh hưởng, chịu tác động; cũng = sẵn lòng đón nhận.',
+  'open to': 'Mở (open) ra hướng về (to) cái gì → sẵn lòng đón nhận: open to suggestions; cũng = có thể phải chịu: open to criticism.',
   'be made of': 'Made OF = làm bằng chất liệu nhìn thấy được (wood, glass). Made FROM = chất liệu đã biến đổi.',
   'bring in': 'Mang (bring) vào (in) công ty → tuyển người mới / mang lại doanh thu.',
   'out of': 'Ra khỏi (out of) → hết sạch: out of paper, out of stock.',

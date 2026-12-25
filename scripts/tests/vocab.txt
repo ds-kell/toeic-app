@@ -1,0 +1,140 @@
+# Từ hay gặp trong đề TOEIC, câu ví dụ tự soạn. Mỗi dòng: từ | từ loại | IPA | nghĩa | câu ví dụ | bản dịch
+# id của từ là exam-<từ loại>:<từ>, đang lưu trong tiến độ học: đừng đổi từ loại hay chữ của dòng cũ.
+spread | n | /spred/ | sự lây lan, sự lan rộng | Farmers met to discuss how to slow the spread of the plant disease. | Các nông dân họp bàn cách làm chậm sự lây lan của bệnh cây.
+certainty | n | /ˈsɜːtənti/ | sự chắc chắn | No one can say with certainty when the snow will stop. | Không ai có thể nói chắc chắn khi nào tuyết sẽ ngừng rơi.
+guarantee | n | /ˌɡærənˈtiː/ | sự bảo đảm, cam kết | The watch is sold with a two-year guarantee. | Chiếc đồng hồ được bán kèm bảo hành hai năm.
+technician | n | /tekˈnɪʃn/ | kỹ thuật viên | A technician fixed our Internet connection in ten minutes. | Một kỹ thuật viên đã sửa kết nối Internet của chúng tôi trong mười phút.
+organization | n | /ˌɔːɡənaɪˈzeɪʃn/ | tổ chức | She volunteers for an organization that protects sea turtles. | Cô ấy làm tình nguyện cho một tổ chức bảo vệ rùa biển.
+response | n | /rɪˈspɒns/ | sự phản hồi; in response to: để đáp lại | In response to many requests, the café now opens at six. | Để đáp lại nhiều yêu cầu, quán cà phê giờ mở cửa lúc sáu giờ.
+harbor | n | /ˈhɑːbə(r)/ | bến cảng | Dozens of fishing boats leave the harbor before sunrise. | Hàng chục thuyền đánh cá rời bến cảng trước lúc mặt trời mọc.
+registration | n | /ˌredʒɪˈstreɪʃn/ | sự đăng ký | Registration for the swimming course closes on Friday. | Việc đăng ký khoá học bơi kết thúc vào thứ Sáu.
+lack | n | /læk/ | sự thiếu hụt | The picnic was canceled because of a lack of interest. | Buổi dã ngoại bị huỷ vì thiếu người quan tâm.
+maximum | n | /ˈmæksɪməm/ | mức tối đa | Each guest may bring a maximum of two bags. | Mỗi khách được mang tối đa hai túi.
+addition | n | /əˈdɪʃn/ | sự bổ sung, phần thêm vào | The new dessert is a welcome addition to the menu. | Món tráng miệng mới là phần bổ sung được chào đón trong thực đơn.
+proposal | n | /prəˈpəʊzl/ | đề xuất, đề nghị | The mayor liked our proposal for a new playground. | Thị trưởng thích đề xuất của chúng tôi về một sân chơi mới.
+knowledge | n | /ˈnɒlɪdʒ/ | kiến thức, hiểu biết | Her knowledge of local plants surprised everyone on the walk. | Hiểu biết của cô về cây cỏ địa phương khiến mọi người trong chuyến đi bộ ngạc nhiên.
+reminder | n | /rɪˈmaɪndə(r)/ | lời nhắc, thông báo nhắc | The dentist sends a reminder two days before each visit. | Phòng nha gửi lời nhắc hai ngày trước mỗi buổi khám.
+expansion | n | /ɪkˈspænʃn/ | sự mở rộng | The expansion of the airport created hundreds of jobs. | Việc mở rộng sân bay đã tạo ra hàng trăm việc làm.
+analysis | n | /əˈnæləsɪs/ | sự phân tích | A quick analysis of the water showed that it was safe. | Một phân tích nhanh mẫu nước cho thấy nước an toàn.
+advance | n | /ədˈvɑːns/ | sự tiến bộ | Recent advances in medicine help people live longer. | Những tiến bộ gần đây trong y học giúp con người sống lâu hơn.
+array | n | /əˈreɪ/ | một loạt, một dãy | The market offers a colorful array of fruit and flowers. | Khu chợ bày bán một loạt trái cây và hoa đủ màu sắc.
+trace | n | /treɪs/ | dấu vết | The cleaner removed every trace of paint from the carpet. | Người dọn dẹp đã tẩy sạch mọi dấu vết sơn trên thảm.
+productivity | n | /ˌprɒdʌkˈtɪvəti/ | năng suất | Short breaks can improve the productivity of a whole team. | Những lần nghỉ ngắn có thể nâng cao năng suất của cả nhóm.
+restriction | n | /rɪˈstrɪkʃn/ | sự hạn chế, quy định hạn chế | There are restrictions on parking near the hospital entrance. | Có quy định hạn chế đỗ xe gần lối vào bệnh viện.
+supplier | n | /səˈplaɪə(r)/ | nhà cung cấp | We changed our coffee supplier because the prices were too high. | Chúng tôi đổi nhà cung cấp cà phê vì giá quá cao.
+audition | n | /ɔːˈdɪʃn/ | buổi thử vai | More than sixty actors came to the audition on Sunday. | Hơn sáu mươi diễn viên đến buổi thử vai hôm Chủ nhật.
+inquiry | n | /ɪnˈkwaɪəri/ | câu hỏi, yêu cầu thông tin | Please send any inquiry about your bill to our office. | Vui lòng gửi mọi thắc mắc về hoá đơn đến văn phòng chúng tôi.
+affiliation | n | /əˌfɪliˈeɪʃn/ | sự liên kết, hợp tác | The clinic is proud of its affiliation with the university. | Phòng khám tự hào về sự liên kết với trường đại học.
+weakness | n | /ˈwiːknəs/ | sự yếu kém, điểm yếu | The only weakness of this phone is its small battery. | Điểm yếu duy nhất của chiếc điện thoại này là pin nhỏ.
+intention | n | /ɪnˈtenʃn/ | ý định | He has no intention of selling the family farm. | Ông ấy không có ý định bán nông trại của gia đình.
+entrance | n | /ˈentrəns/ | lối vào | A stone lion stands on each side of the entrance. | Mỗi bên lối vào có một con sư tử đá.
+acquisition | n | /ˌækwɪˈzɪʃn/ | sự mua lại, thâu tóm | The acquisition of a smaller airline gave the company ten new routes. | Việc mua lại một hãng hàng không nhỏ hơn mang đến cho công ty mười đường bay mới.
+partnership | n | /ˈpɑːtnəʃɪp/ | quan hệ đối tác | The two bakeries formed a partnership to share one kitchen. | Hai tiệm bánh lập quan hệ đối tác để dùng chung một gian bếp.
+imitation | n | /ˌɪmɪˈteɪʃn/ | hàng nhái, sự bắt chước | This bag looks expensive, but it is only an imitation. | Chiếc túi này trông đắt tiền, nhưng chỉ là hàng nhái.
+employment | n | /ɪmˈplɔɪmənt/ | việc làm | My brother found employment at a hotel near the beach. | Anh trai tôi tìm được việc làm ở một khách sạn gần biển.
+growth | n | /ɡrəʊθ/ | sự tăng trưởng | Tourism has been the main reason for the town’s growth. | Du lịch là lý do chính cho sự tăng trưởng của thị trấn.
+production | n | /prəˈdʌkʃn/ | sự sản xuất | Rain delayed the production of olive oil this year. | Mưa đã làm chậm việc sản xuất dầu ô liu năm nay.
+absorb | v | /əbˈsɔːb/ | hấp thụ | These towels absorb water very quickly. | Những chiếc khăn này hút nước rất nhanh.
+commence | v | /kəˈmens/ | bắt đầu | The ceremony will commence as soon as the president arrives. | Buổi lễ sẽ bắt đầu ngay khi chủ tịch đến.
+familiarize | v | /fəˈmɪljəraɪz/ | làm quen (familiarize oneself with) | Take an hour to familiarize yourself with the new camera. | Hãy dành một giờ để làm quen với chiếc máy ảnh mới.
+instruct | v | /ɪnˈstrʌkt/ | hướng dẫn, chỉ thị | The guard instructed the visitors to wait outside the gate. | Bảo vệ hướng dẫn khách đợi bên ngoài cổng.
+rank | v | /ræŋk/ | xếp hạng | Travelers rank this island among the most beautiful in Asia. | Du khách xếp hòn đảo này vào hàng đẹp nhất châu Á.
+soar | v | /sɔː(r)/ | tăng vọt | Ice cream sales soar whenever the weather is hot. | Doanh số kem tăng vọt mỗi khi trời nóng.
+neglect | v | /nɪˈɡlekt/ | sao nhãng, bỏ quên không làm | If you neglect the garden, weeds will soon cover it. | Nếu bạn bỏ bê khu vườn, cỏ dại sẽ sớm phủ kín.
+reschedule | v | /ˌriːˈskedʒuːl/ | dời lịch, sắp xếp lại lịch | I had to reschedule my haircut because of a late meeting. | Tôi phải dời lịch cắt tóc vì cuộc họp kết thúc muộn.
+breach | v | /briːtʃ/ | vi phạm (luật, hợp đồng) | A builder who breaches the contract must pay a large fine. | Nhà thầu nào vi phạm hợp đồng phải nộp khoản phạt lớn.
+pertain | v | /pəˈteɪn/ | liên quan (pertain to) | These rules pertain only to drivers of heavy trucks. | Những quy định này chỉ liên quan đến tài xế xe tải nặng.
+host | v | /həʊst/ | tổ chức (sự kiện), làm chủ nhà | Our school will host a chess competition in April. | Trường chúng tôi sẽ tổ chức một cuộc thi cờ vua vào tháng Tư.
+calculate | v | /ˈkælkjuleɪt/ | tính toán | The app calculates how much paint you need for a room. | Ứng dụng tính lượng sơn bạn cần cho một căn phòng.
+seek | v | /siːk/ | tìm kiếm | The museum is seeking volunteers who speak Japanese. | Bảo tàng đang tìm tình nguyện viên biết nói tiếng Nhật.
+cooperative | adj | /kəʊˈɒpərətɪv/ | hợp tác | The neighbors were very cooperative while we repaired the roof. | Hàng xóm rất hợp tác trong lúc chúng tôi sửa mái nhà.
+commercial | adj | /kəˈmɜːʃl/ | thương mại | This oven is too big for a home; it is for commercial use. | Chiếc lò này quá lớn cho gia đình; nó dành cho mục đích thương mại.
+relieved | adj | /rɪˈliːvd/ | nhẹ nhõm, yên tâm | We were relieved to find our passports under the seat. | Chúng tôi nhẹ nhõm khi tìm thấy hộ chiếu dưới ghế.
+unforeseen | adj | /ˌʌnfɔːˈsiːn/ | không lường trước, bất ngờ | Save some money each month for unforeseen expenses. | Hãy để dành một ít tiền mỗi tháng cho những khoản chi bất ngờ.
+profitable | adj | /ˈprɒfɪtəbl/ | có lãi, sinh lợi | The toy shop became profitable in its second year. | Cửa hàng đồ chơi bắt đầu có lãi vào năm thứ hai.
+primary | adj | /ˈpraɪməri/ | chính, chủ yếu | Rice is the primary crop in this part of the country. | Lúa là cây trồng chính ở vùng này của đất nước.
+impartial | adj | /ɪmˈpɑːʃl/ | khách quan, công bằng | A good judge must remain impartial at all times. | Một giám khảo giỏi phải luôn công bằng.
+exceptional | adj | /ɪkˈsepʃənl/ | xuất sắc, vượt trội | The waiter was thanked for his exceptional service. | Người phục vụ được cảm ơn vì dịch vụ xuất sắc.
+favorable | adj | /ˈfeɪvərəbl/ | thuận lợi, tích cực | The new restaurant received favorable reviews from food writers. | Nhà hàng mới nhận được đánh giá tích cực từ các cây bút ẩm thực.
+permanent | adj | /ˈpɜːmənənt/ | thường trực, lâu dài | After a year of short contracts, she was offered a permanent job. | Sau một năm làm hợp đồng ngắn hạn, cô được mời làm việc lâu dài.
+rigorous | adj | /ˈrɪɡərəs/ | nghiêm ngặt, kỹ lưỡng | Every car seat goes through rigorous safety tests. | Mọi ghế ô tô đều trải qua các thử nghiệm an toàn nghiêm ngặt.
+minor | adj | /ˈmaɪnə(r)/ | nhỏ, không đáng kể | The bus had a minor problem, but nobody was late. | Xe buýt gặp trục trặc nhỏ, nhưng không ai bị trễ.
+fashionable | adj | /ˈfæʃnəbl/ | hợp thời trang | Long wool coats are fashionable again this winter. | Áo khoác len dài lại hợp thời trang vào mùa đông này.
+convincing | adj | /kənˈvɪnsɪŋ/ | thuyết phục | He gave a convincing reason for changing the hotel. | Anh ấy đưa ra lý do thuyết phục để đổi khách sạn.
+unfavorable | adj | /ʌnˈfeɪvərəbl/ | không thuận lợi | The boat stayed on land because of unfavorable winds. | Chiếc thuyền ở lại trên bờ vì gió không thuận lợi.
+confident | adj | /ˈkɒnfɪdənt/ | tự tin, tin chắc | I am confident that the package will arrive tomorrow. | Tôi tin chắc gói hàng sẽ đến vào ngày mai.
+absolute | adj | /ˈæbsəluːt/ | tuyệt đối | The pilot asked for absolute silence during the landing. | Phi công yêu cầu im lặng tuyệt đối trong lúc hạ cánh.
+lively | adj | /ˈlaɪvli/ | sôi nổi, sinh động | There was a lively discussion about the color of the walls. | Đã có một cuộc thảo luận sôi nổi về màu tường.
+diagnostic | adj | /daɪəˈɡnɒstɪk/ | (thuộc) chẩn đoán, kiểm tra | The mechanic ran a diagnostic test on the engine. | Thợ máy chạy bài kiểm tra chẩn đoán động cơ.
+qualified | adj | /ˈkwɒlɪfaɪd/ | đủ trình độ, đủ năng lực | Only qualified electricians may open this box. | Chỉ thợ điện đủ trình độ mới được mở hộp này.
+acceptable | adj | /əkˈseptəbl/ | chấp nhận được | Jeans are acceptable at this restaurant, but shorts are not. | Quần jean chấp nhận được ở nhà hàng này, nhưng quần soóc thì không.
+former | adj | /ˈfɔːmə(r)/ | cũ, trước đây | The former owner left us a key to the wine cellar. | Người chủ cũ để lại cho chúng tôi chìa khoá hầm rượu.
+satisfactory | adj | /ˌsætɪsˈfæktəri/ | thỏa đáng, đạt yêu cầu | The hotel gave a satisfactory answer to our complaint. | Khách sạn đã trả lời thoả đáng khiếu nại của chúng tôi.
+sustainable | adj | /səˈsteɪnəbl/ | bền vững | The furniture is made of wood from sustainable forests. | Đồ nội thất được làm từ gỗ của những khu rừng bền vững.
+preferred | adj | /prɪˈfɜːd/ | được ưu tiên, ưa chuộng hơn | Tell us your preferred delivery time, morning or evening. | Hãy cho chúng tôi biết giờ giao hàng bạn ưa hơn, sáng hay tối.
+constructive | adj | /kənˈstrʌktɪv/ | mang tính xây dựng | The teacher’s constructive comments made my essay better. | Nhận xét mang tính xây dựng của giáo viên giúp bài luận của tôi hay hơn.
+reliable | adj | /rɪˈlaɪəbl/ | đáng tin cậy | You need a reliable car if you live in the mountains. | Bạn cần một chiếc xe đáng tin cậy nếu sống trên núi.
+diverse | adj | /daɪˈvɜːs/ | đa dạng | The city is famous for its diverse food and music. | Thành phố nổi tiếng nhờ ẩm thực và âm nhạc đa dạng.
+personable | adj | /ˈpɜːsənəbl/ | dễ mến, ưa nhìn | The receptionist is personable and remembers every guest’s name. | Nhân viên lễ tân dễ mến và nhớ tên từng vị khách.
+magnetic | adj | /mæɡˈnetɪk/ | có từ tính, nam châm | A magnetic strip on the wall holds the kitchen knives. | Một thanh nam châm trên tường giữ các con dao bếp.
+engaged | adj | /ɪnˈɡeɪdʒd/ | chú tâm, cuốn hút; bận | The puppet show kept the children engaged for an hour. | Vở múa rối khiến bọn trẻ chăm chú suốt một giờ.
+noticeable | adj | /ˈnəʊtɪsəbl/ | đáng kể, dễ nhận thấy | There is a noticeable difference between the two shades of blue. | Có sự khác biệt dễ nhận thấy giữa hai sắc xanh.
+coordinated | adj | /kəʊˈɔːdɪneɪtɪd/ | phối hợp nhịp nhàng | Thanks to a coordinated effort, the beach was clean by noon. | Nhờ nỗ lực phối hợp nhịp nhàng, bãi biển đã sạch trước buổi trưa.
+necessary | adj | /ˈnesəsəri/ | cần thiết | It is not necessary to print your ticket. | Không cần thiết phải in vé.
+precisely | adv | /prɪˈsaɪsli/ | chính xác | The train left at precisely 6:42. | Tàu rời ga vào đúng 6 giờ 42 phút.
+actively | adv | /ˈæktɪvli/ | tích cực, chủ động | The town actively supports young artists. | Thị trấn tích cực hỗ trợ các nghệ sĩ trẻ.
+diligently | adv | /ˈdɪlɪdʒəntli/ | chăm chỉ, cần mẫn | She practiced the piano diligently all summer. | Cô ấy chăm chỉ tập đàn piano suốt mùa hè.
+abruptly | adv | /əˈbrʌptli/ | đột ngột | The music stopped abruptly when the lights went out. | Nhạc đột ngột dừng khi đèn tắt.
+unseasonably | adv | /ʌnˈsiːznəbli/ | bất thường so với mùa | It was unseasonably cold for a day in June. | Trời lạnh bất thường so với một ngày tháng Sáu.
+consistently | adv | /kənˈsɪstəntli/ | liên tục, nhất quán | This bakery is consistently voted the best in town. | Tiệm bánh này liên tục được bình chọn ngon nhất thị trấn.
+hastily | adv | /ˈheɪstɪli/ | vội vàng | He hastily packed a bag and ran for the last train. | Anh ấy vội vàng xếp túi rồi chạy theo chuyến tàu cuối.
+previously | adv | /ˈpriːviəsli/ | trước đây | The office was previously a chocolate factory. | Văn phòng này trước đây là một nhà máy sô-cô-la.
+regrettably | adv | /rɪˈɡretəbli/ | đáng tiếc là | Regrettably, the castle is closed to visitors this month. | Đáng tiếc là lâu đài đóng cửa với khách tham quan tháng này.
+widely | adv | /ˈwaɪdli/ | rộng rãi | Mobile payments are now widely accepted in small shops. | Thanh toán di động giờ được chấp nhận rộng rãi ở các cửa hàng nhỏ.
+roughly | adv | /ˈrʌfli/ | khoảng chừng | The walk around the lake takes roughly forty minutes. | Đi bộ quanh hồ mất khoảng bốn mươi phút.
+elsewhere | adv | /ˌelsˈweə(r)/ | ở nơi khác | The shop had no bread left, so we looked elsewhere. | Cửa hàng hết bánh mì nên chúng tôi tìm ở nơi khác.
+favorably | adv | /ˈfeɪvərəbli/ | một cách tích cực, thuận lợi | Audiences responded favorably to the young violinist. | Khán giả phản hồi tích cực với nghệ sĩ violin trẻ.
+financially | adv | /faɪˈnænʃəli/ | về mặt tài chính | Living with his parents helps him financially. | Sống cùng bố mẹ giúp anh ấy về mặt tài chính.
+notably | adv | /ˈnəʊtəbli/ | đáng chú ý là | Several dishes, notably the fish soup, were excellent. | Một số món, đáng chú ý là súp cá, rất xuất sắc.
+specifically | adv | /spəˈsɪfɪkli/ | đặc biệt, cụ thể là | This chair is designed specifically for tall people. | Chiếc ghế này được thiết kế đặc biệt cho người cao.
+collaboratively | adv | /kəˈlæbərətɪvli/ | một cách hợp tác | The students worked collaboratively on a model of the bridge. | Các sinh viên cùng hợp tác làm mô hình cây cầu.
+shortly | adv | /ˈʃɔːtli/ | sớm, chẳng bao lâu nữa | Please take a seat; the doctor will see you shortly. | Mời ngồi; bác sĩ sẽ gặp bạn ngay thôi.
+objectively | adv | /əbˈdʒektɪvli/ | một cách khách quan | It is hard to judge your own cooking objectively. | Thật khó để tự đánh giá món mình nấu một cách khách quan.
+elaborately | adv | /ɪˈlæbərətli/ | công phu, tỉ mỉ | The wedding cake was elaborately decorated with sugar roses. | Bánh cưới được trang trí công phu bằng hoa hồng đường.
+enthusiastically | adv | /ɪnˌθjuːziˈæstɪkli/ | nhiệt tình, hào hứng | The crowd clapped enthusiastically after every song. | Đám đông vỗ tay nhiệt tình sau mỗi bài hát.
+effectively | adv | /ɪˈfektɪvli/ | coi như là; một cách hiệu quả | With both roads flooded, the village was effectively an island. | Khi cả hai con đường bị ngập, ngôi làng coi như là một hòn đảo.
+continuously | adv | /kənˈtɪnjuəsli/ | liên tục | The machine has run continuously for three days. | Chiếc máy đã chạy liên tục ba ngày.
+persistently | adv | /pəˈsɪstəntli/ | bền bỉ, kiên trì | She persistently called the airline until she got a refund. | Cô ấy kiên trì gọi cho hãng bay cho đến khi được hoàn tiền.
+centrally | adv | /ˈsentrəli/ | ở trung tâm (centrally located) | Our hotel was centrally located, so we walked everywhere. | Khách sạn của chúng tôi nằm ở trung tâm nên đi đâu cũng đi bộ được.
+suitably | adv | /ˈsuːtəbli/ | phù hợp, thích hợp | Everyone was suitably dressed for the rainy hike. | Mọi người đều ăn mặc phù hợp cho chuyến đi bộ dưới mưa.
+devoted | adj | /dɪˈvəʊtɪd/ | tận tâm, dồn sức (be devoted to) | The nurse is devoted to her patients and rarely takes a day off. | Cô y tá tận tâm với bệnh nhân và hiếm khi nghỉ ngày nào.
+stimulate | v | /ˈstɪmjuleɪt/ | thúc đẩy, kích thích | Lower taxes may stimulate the local economy. | Giảm thuế có thể thúc đẩy kinh tế địa phương.
+instantly | adv | /ˈɪnstəntli/ | ngay lập tức | The photo was so good that I shared it instantly. | Bức ảnh đẹp đến mức tôi chia sẻ ngay lập tức.
+refrain | v | /rɪˈfreɪn/ | kiềm chế, hạn chế (refrain from) | Please refrain from feeding the ducks. | Vui lòng không cho vịt ăn.
+elect | v | /ɪˈlekt/ | bầu (bằng bỏ phiếu) | The club members elected a new president last night. | Tối qua các hội viên câu lạc bộ đã bầu chủ tịch mới.
+strict | adj | /strɪkt/ | nghiêm ngặt | The laboratory has strict rules about food and drinks. | Phòng thí nghiệm có quy định nghiêm ngặt về đồ ăn thức uống.
+necessarily | adv | /ˌnesəˈserəli/ | nhất thiết (not necessarily: không hẳn) | An expensive wine is not necessarily a good one. | Rượu đắt tiền không hẳn là rượu ngon.
+uncertainty | n | /ʌnˈsɜːtənti/ | sự không chắc chắn, băn khoăn | There is some uncertainty about the date of the wedding. | Vẫn còn chút chưa chắc chắn về ngày cưới.
+qualify | v | /ˈkwɒlɪfaɪ/ | đủ điều kiện, đủ tiêu chuẩn | Students under eighteen qualify for a cheaper bus pass. | Học sinh dưới mười tám tuổi đủ điều kiện mua vé xe buýt rẻ hơn.
+activation | n | /ˌæktɪˈveɪʃn/ | sự kích hoạt | Activation of your new bank card takes only a minute. | Việc kích hoạt thẻ ngân hàng mới chỉ mất một phút.
+donate | v | /dəʊˈneɪt/ | quyên góp, tặng | The author donated two hundred books to our school. | Tác giả đã tặng trường chúng tôi hai trăm cuốn sách.
+honor | v | /ˈɒnə(r)/ | vinh danh, tôn vinh | A concert was held to honor the retired conductor. | Một buổi hoà nhạc được tổ chức để vinh danh vị nhạc trưởng đã nghỉ hưu.
+expertly | adv | /ˈekspɜːtli/ | thành thạo, điêu luyện | The chef expertly cut the fish into thin slices. | Đầu bếp điêu luyện cắt cá thành từng lát mỏng.
+transferable | adj | /trænsˈfɜːrəbl/ | có thể chuyển nhượng | The ticket is transferable, so a friend may use it. | Vé có thể chuyển nhượng nên bạn của bạn dùng được.
+count on | v | /kaʊnt ɒn/ | trông cậy vào | You can always count on Maria to bring good snacks. | Bạn luôn có thể trông cậy Maria mang đồ ăn vặt ngon đến.
+attendance | n | /əˈtendəns/ | sự có mặt, chuyên cần | Regular attendance is important in a language class. | Đi học đều đặn rất quan trọng trong lớp ngoại ngữ.
+formerly | adv | /ˈfɔːməli/ | trước đây | The gallery, formerly a church, has wonderful light. | Phòng tranh, trước đây là nhà thờ, có ánh sáng tuyệt đẹp.
+anticipate | v | /ænˈtɪsɪpeɪt/ | dự đoán, lường trước | Drivers should anticipate long lines at the border this weekend. | Tài xế nên lường trước cảnh xếp hàng dài ở biên giới cuối tuần này.
+consequently | adv | /ˈkɒnsɪkwəntli/ | do đó, vì vậy | The oven broke; consequently, only cold food was served. | Lò bị hỏng; do đó chỉ có đồ ăn nguội được phục vụ.
+considerable | adj | /kənˈsɪdərəbl/ | đáng kể | Restoring the old piano took considerable time and money. | Phục chế cây đàn piano cũ tốn đáng kể thời gian và tiền bạc.
+internal | adj | /ɪnˈtɜːnl/ | nội bộ | The memo is for internal use only. | Bản ghi nhớ chỉ dùng trong nội bộ.
+apparent | adj | /əˈpærənt/ | rõ ràng, hiển nhiên | It soon became apparent that we were lost. | Chẳng mấy chốc đã rõ ràng là chúng tôi bị lạc.
+critic | n | /ˈkrɪtɪk/ | nhà phê bình | One critic called the film the best comedy of the year. | Một nhà phê bình gọi bộ phim là phim hài hay nhất năm.
+feedback | n | /ˈfiːdbæk/ | ý kiến phản hồi | The cook asks guests for feedback after every meal. | Người đầu bếp xin ý kiến phản hồi của khách sau mỗi bữa.
+distinctive | adj | /dɪˈstɪŋktɪv/ | đặc trưng, dễ nhận ra | The bird is easy to find because of its distinctive song. | Loài chim này dễ tìm nhờ tiếng hót đặc trưng.
+representative | n | /ˌreprɪˈzentətɪv/ | người đại diện, nhân viên (sales representative) | A sales representative showed us three kinds of windows. | Một nhân viên kinh doanh giới thiệu cho chúng tôi ba loại cửa sổ.
+complicated | adj | /ˈkɒmplɪkeɪtɪd/ | phức tạp | The rules of the game are too complicated for small children. | Luật trò chơi quá phức tạp với trẻ nhỏ.
+generously | adv | /ˈdʒenərəsli/ | hào phóng | The hotel owner generously let us stay an extra night. | Chủ khách sạn hào phóng cho chúng tôi ở thêm một đêm.
+comply | v | /kəmˈplaɪ/ | tuân thủ (comply with) | All toys must comply with safety standards. | Mọi đồ chơi phải tuân thủ tiêu chuẩn an toàn.
+certify | v | /ˈsɜːtɪfaɪ/ | chứng nhận, cấp chứng chỉ | The school is certified to teach first aid. | Trường được chứng nhận đủ điều kiện dạy sơ cứu.
+significantly | adv | /sɪɡˈnɪfɪkəntli/ | đáng kể | The new windows have significantly reduced the noise. | Cửa sổ mới đã giảm đáng kể tiếng ồn.

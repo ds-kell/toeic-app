@@ -1,0 +1,151 @@
+#SOURCE Đề tự soạn 7
+@101 vocab-in-context
+Q: The ferry to Santorra leaves twice -------, at eight in the morning and at noon.
+O: daily | soon | already | lately
+E: "twice daily" = hai lần mỗi ngày.
+V: Phà đi Santorra chạy hai chuyến mỗi ngày, lúc tám giờ sáng và mười hai giờ trưa.
+@102 word-form
+Q: A ------- of the new kitchen tools will take place at noon in the main hall.
+O: demonstration | demonstrate | demonstrated | demonstrative
+E: Giữa "A" và "of" cần danh từ → demonstration (buổi giới thiệu cách dùng).
+V: Buổi giới thiệu các dụng cụ bếp mới sẽ diễn ra lúc 12 giờ trưa ở sảnh chính.
+@103 prepositions
+Q: Our favorite noodle shop is just ------- the street from the courthouse.
+O: across | between | among | during
+E: "across the street from" = bên kia đường, đối diện.
+V: Tiệm mì chúng tôi thích nằm ngay bên kia đường, đối diện toà án.
+@104 pronouns
+Q: Ms. Lombardi said that the final decision was -------, not the committee's.
+O: hers | her | she | herself
+E: Thay cho "her decision", đối chiếu với "the committee's" → hers.
+V: Bà Lombardi nói quyết định cuối cùng là của bà, không phải của uỷ ban.
+@105 word-form
+Q: The museum guide explained the history of the ship in an ------- way.
+O: interesting | interest | interested | interestingly
+E: Trước danh từ "way" cần tính từ; cách kể "gây hứng thú" → interesting.
+V: Hướng dẫn viên bảo tàng kể lịch sử con tàu một cách thú vị.
+@106 conjunctions
+Q: The hotel provides towels, ------- guests must bring their own beach umbrellas.
+O: but | nor | so that | until
+E: Hai vế trái ngược (có khăn – phải tự mang ô) → but.
+V: Khách sạn có sẵn khăn, nhưng khách phải tự mang ô che nắng.
+@107 vocab-in-context
+Q: Please ------- that all windows are closed before you activate the alarm.
+O: ensure | adjust | invite | gather
+E: "ensure that + mệnh đề" = đảm bảo rằng.
+V: Vui lòng đảm bảo mọi cửa sổ đều đóng trước khi bật chuông báo động.
+@108 tenses
+Q: The chef ------- a new dessert when the food critic entered the kitchen.
+O: was preparing | prepares | has prepared | will prepare
+E: Hành động đang diễn ra thì hành động khác xen vào ("entered") → quá khứ tiếp diễn.
+V: Bếp trưởng đang chuẩn bị một món tráng miệng mới thì nhà phê bình ẩm thực bước vào bếp.
+@109 vocab-in-context
+Q: The store's return ------- allows customers to exchange items within sixty days.
+O: policy | journey | recipe | weather
+E: "return policy" = chính sách đổi trả.
+V: Chính sách đổi trả của cửa hàng cho phép khách đổi hàng trong vòng sáu mươi ngày.
+@110 word-form
+Q: Ms. Yeats was ------- chosen to represent the company at the signing ceremony.
+O: unanimously | unanimous | unanimity | more unanimous
+E: Bổ nghĩa cho "was chosen" cần trạng từ → unanimously (với sự nhất trí hoàn toàn).
+V: Cô Yeats được nhất trí chọn làm đại diện công ty tại lễ ký kết.
+@111 agreement
+Q: Everyone who ------- the workshop will receive a certificate by mail.
+O: completes | complete | completing | have completed
+E: "Everyone" số ít → động từ trong mệnh đề "who" chia số ít: completes.
+V: Mọi người hoàn thành khoá thực hành sẽ nhận chứng chỉ qua đường bưu điện.
+@112 vocab-in-context
+Q: Sunlight can ------- the colors of old photographs, so keep them in a dark place.
+O: fade | borrow | climb | promise
+E: Ánh nắng làm "phai" màu → fade.
+V: Ánh nắng có thể làm phai màu ảnh cũ, vì vậy hãy cất chúng ở nơi tối.
+@113 prepositions
+Q: The library will be renamed ------- honor of its first director, Edith Crane.
+O: in | for | on | with
+E: Cụm cố định "in honor of" = để vinh danh.
+V: Thư viện sẽ được đổi tên để vinh danh giám đốc đầu tiên, bà Edith Crane.
+@114 word-form
+Q: Mr. Amundsen's quick ------- to the emergency saved the company a great deal of money.
+O: reaction | react | reactive | reacted
+E: Sau tính từ "quick" cần danh từ → reaction (phản ứng).
+V: Phản ứng nhanh của ông Amundsen trước sự cố đã giúp công ty tránh tổn thất lớn.
+@115 vocab-in-context
+Q: Both candidates have excellent qualifications, but only one has ------- experience abroad.
+O: previous | delicious | numerous | cautious
+E: "previous experience" = kinh nghiệm trước đây. numerous cần danh từ đếm được số nhiều.
+V: Cả hai ứng viên đều có bằng cấp xuất sắc, nhưng chỉ một người từng có kinh nghiệm ở nước ngoài.
+@116 verb-forms
+Q: Customers who wish ------- their orders may do so on the store's Web site.
+O: to cancel | canceling | cancel | canceled
+E: Cấu trúc "wish + to V" → to cancel.
+V: Khách muốn huỷ đơn có thể làm việc đó trên trang web của cửa hàng.
+@117 conjunctions
+Q: The tour was canceled ------- too few people had signed up.
+O: because | despite | whether | so
+E: Mệnh đề sau nêu lý do → because.
+V: Chuyến tham quan bị huỷ vì có quá ít người đăng ký.
+@118 word-form
+Q: The instructions should be ------- enough for a child to follow.
+O: simple | simply | simplicity | simplify
+E: Sau "be" và trước "enough" cần tính từ → simple.
+V: Hướng dẫn nên đủ đơn giản để trẻ em làm theo được.
+@119 vocab-in-context
+Q: The technician was able to ------- the lost files from the damaged computer.
+O: recover | recommend | remind | retire
+E: "recover lost files" = khôi phục tệp bị mất.
+V: Kỹ thuật viên đã khôi phục được các tệp bị mất từ máy tính hỏng.
+@120 pronouns
+Q: Those who lost ------- badges should report to the information desk.
+O: their | they | them | theirs
+E: Trước danh từ "badges" cần tính từ sở hữu → their.
+V: Những người bị mất thẻ tên nên đến bàn thông tin.
+@121 relative
+Q: The Harlequin Hotel, ------- was built in 1902, has been restored to its original style.
+O: which | that | where | who
+E: Mệnh đề quan hệ có dấu phẩy, thay cho vật làm chủ ngữ → which. that không dùng sau dấu phẩy.
+V: Khách sạn Harlequin, xây năm 1902, đã được phục hồi theo phong cách ban đầu.
+@122 vocab-in-context
+Q: The new traffic lights have ------- reduced the number of accidents at the crossing.
+O: greatly | hungrily | formally | loudly
+E: "greatly reduced" = giảm nhiều.
+V: Đèn giao thông mới đã làm giảm đáng kể số vụ tai nạn ở ngã tư.
+@123 word-form
+Q: Several ------- investors have shown interest in the solar energy project.
+O: potential | potentially | potentiality | potentials
+E: Trước danh từ "investors" cần tính từ → potential (tiềm năng).
+V: Một số nhà đầu tư tiềm năng đã quan tâm đến dự án năng lượng mặt trời.
+@124 prepositions
+Q: Ms. Nakata will be out of the office ------- Tuesday through Thursday.
+O: from | since | at | until
+E: "from ... through ..." = từ ... đến hết.
+V: Cô Nakata sẽ vắng mặt ở văn phòng từ thứ Ba đến hết thứ Năm.
+@125 vocab-in-context
+Q: After a brief ------- for coffee, the workshop will continue with a group activity.
+O: break | crack | piece | view
+E: "a brief break" = giờ nghỉ ngắn.
+V: Sau giờ nghỉ uống cà phê ngắn, buổi thực hành sẽ tiếp tục với hoạt động nhóm.
+@126 conjunctions
+Q: ------- the shipment arrives by noon, we will be able to fill all of today's orders.
+O: Provided | Despite | Whereas | During
+E: "Provided (that) + mệnh đề" = miễn là. Despite và During là giới từ; Whereas (trong khi, ngược lại) sai nghĩa.
+V: Miễn là lô hàng đến trước trưa, chúng tôi sẽ giao được hết đơn hôm nay.
+@127 vocab-in-context
+Q: The report was praised for its ------- of a very complicated subject.
+O: treatment | equipment | apartment | shipment
+E: "treatment of a subject" = cách xử lý, trình bày một đề tài.
+V: Báo cáo được khen về cách trình bày một đề tài rất phức tạp.
+@128 word-form
+Q: The two teams worked ------- to finish the mural before the opening day.
+O: cooperatively | cooperate | cooperation | cooperative
+E: Bổ nghĩa cho động từ "worked" cần trạng từ → cooperatively.
+V: Hai đội phối hợp làm việc để hoàn thành bức tranh tường trước ngày khai trương.
+@129 quantifiers
+Q: ------- of the furniture in the waiting room was donated by local businesses.
+O: Much | Many | Few | Several
+E: "furniture" không đếm được, động từ "was" → Much.
+V: Phần lớn đồ nội thất trong phòng chờ do doanh nghiệp địa phương tặng.
+@130 vocab-in-context
+Q: The mayor's plan to widen the road has ------- strong opposition from shop owners.
+O: met with | put on | run out of | looked after
+E: "meet with opposition" = vấp phải sự phản đối.
+V: Kế hoạch mở rộng đường của thị trưởng vấp phải sự phản đối mạnh từ các chủ cửa hàng.

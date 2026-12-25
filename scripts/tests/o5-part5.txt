@@ -1,0 +1,151 @@
+#SOURCE Đề tự soạn 5
+@101 word-form
+Q: The new assistant quickly learned to use the filing system -------.
+O: correctly | correct | correction | corrected
+E: Bổ nghĩa cho động từ "use" cần trạng từ → correctly.
+V: Trợ lý mới nhanh chóng biết dùng đúng hệ thống lưu hồ sơ.
+@102 vocab-in-context
+Q: A small ------- will be charged if books are returned after the due date.
+O: fee | gift | line | tool
+E: "charge a fee" = thu phí.
+V: Một khoản phí nhỏ sẽ được thu nếu trả sách sau ngày đến hạn.
+@103 conjunctions
+Q: The restaurant is open for lunch on weekdays ------- closed on weekends.
+O: but | or | so | if
+E: Hai ý trái ngược (mở – đóng) → but.
+V: Nhà hàng mở cửa buổi trưa các ngày trong tuần nhưng đóng cửa cuối tuần.
+@104 prepositions
+Q: Ms. Ferreira was hired ------- her experience in managing large kitchens.
+O: because of | even if | in order to | as though
+E: Sau chỗ trống là cụm danh từ → because of. even if, as though đi với mệnh đề; in order to đi với động từ.
+V: Bà Ferreira được tuyển nhờ kinh nghiệm quản lý bếp lớn.
+@105 pronouns
+Q: The two brothers run the farm -------, with help from neighbors only at harvest time.
+O: themselves | theirs | they | their
+E: Nhấn mạnh "tự mình" cho "the two brothers" → đại từ phản thân themselves.
+V: Hai anh em tự mình điều hành trang trại, chỉ nhờ hàng xóm giúp vào mùa thu hoạch.
+@106 word-form
+Q: The hotel offers a wide ------- of activities for families with young children.
+O: variety | various | vary | variously
+E: Sau tính từ "wide" cần danh từ → a wide variety of (nhiều loại).
+V: Khách sạn có nhiều hoạt động đa dạng cho gia đình có con nhỏ.
+@107 vocab-in-context
+Q: Heavy traffic on the coast road ------- the tour bus from arriving on time.
+O: prevented | requested | consulted | completed
+E: "prevent + tân ngữ + from + V-ing" = ngăn không cho.
+V: Đường ven biển đông xe khiến xe buýt du lịch không đến đúng giờ.
+@108 passive
+Q: Applicants ------- by telephone if they are selected for an interview.
+O: will be contacted | will contact | are contacting | have contacted
+E: Ứng viên "được liên hệ", việc ở tương lai → will be contacted.
+V: Ứng viên sẽ được liên hệ qua điện thoại nếu được chọn phỏng vấn.
+@109 vocab-in-context
+Q: The gym has become so ------- that members must now reserve exercise bikes.
+O: crowded | silent | distant | narrowed
+E: Phải đặt trước xe đạp tập vì phòng tập quá đông → crowded.
+V: Phòng tập đông đến mức hội viên giờ phải đặt trước xe đạp tập.
+@110 word-form
+Q: Mr. Nakagawa is ------- for ordering office supplies.
+O: responsible | responsibility | responsibly | responsibilities
+E: Sau "is" và trước "for" cần tính từ → be responsible for (chịu trách nhiệm).
+V: Ông Nakagawa chịu trách nhiệm đặt văn phòng phẩm.
+@111 tenses
+Q: The bakery ------- its bread in paper bags ever since it opened.
+O: has sold | sells | will sell | is selling
+E: "ever since + quá khứ đơn" → hiện tại hoàn thành: has sold.
+V: Tiệm bánh bán bánh mì trong túi giấy từ khi mở cửa đến nay.
+@112 vocab-in-context
+Q: Please read the terms of the lease ------- before you sign it.
+O: carefully | rarely | nearly | equally
+E: "read carefully" = đọc kỹ.
+V: Vui lòng đọc kỹ các điều khoản hợp đồng thuê trước khi ký.
+@113 prepositions
+Q: The post office is located ------- the bank and the flower shop.
+O: between | among | during | through
+E: "between A and B" = giữa hai vật.
+V: Bưu điện nằm giữa ngân hàng và tiệm hoa.
+@114 relative
+Q: Employees ------- contracts end in June should meet with Human Resources.
+O: whose | who | whom | that
+E: Quan hệ sở hữu giữa "employees" và "contracts" → whose.
+V: Nhân viên có hợp đồng hết hạn vào tháng 6 nên gặp phòng Nhân sự.
+@115 word-form
+Q: The roofer gave us a written ------- of the cost before starting work.
+O: estimate | estimated | estimating | estimates
+E: Sau tính từ "written" và trước "of" cần danh từ → estimate (ước tính).
+V: Thợ lợp mái đưa cho chúng tôi bản ước tính chi phí trước khi bắt đầu làm.
+@116 vocab-in-context
+Q: The film festival has received financial ------- from three local banks.
+O: support | weather | distance | silence
+E: "financial support" = hỗ trợ tài chính.
+V: Liên hoan phim đã nhận hỗ trợ tài chính từ ba ngân hàng địa phương.
+@117 conjunctions
+Q: The painting will be returned to its owner ------- the exhibition ends.
+O: once | then | until now | also
+E: Nối mệnh đề thời gian → once (ngay khi). then, also là trạng từ.
+V: Bức tranh sẽ được trả cho chủ sở hữu ngay khi triển lãm kết thúc.
+@118 vocab-in-context
+Q: Ms. Petrov will ------- the team while the manager is on leave.
+O: supervise | subscribe | hesitate | participate
+E: "supervise the team" = giám sát, phụ trách nhóm. subscribe đi với to, participate với in; hesitate là nội động từ.
+V: Cô Petrov sẽ phụ trách nhóm trong lúc quản lý nghỉ phép.
+@119 quantifiers
+Q: There is very ------- space left in the storage room for new boxes.
+O: little | few | many | several
+E: "space" (chỗ trống) không đếm được, "very" → very little.
+V: Phòng kho còn rất ít chỗ cho hộp mới.
+@120 word-form
+Q: The city's water is tested ------- to make sure that it is safe to drink.
+O: regularly | regular | regularity | regulate
+E: Bổ nghĩa cho động từ "is tested" cần trạng từ → regularly.
+V: Nước của thành phố được kiểm tra thường xuyên để đảm bảo an toàn khi uống.
+@121 pronouns
+Q: If you have already chosen a dessert, please tell the server what ------- would like.
+O: you | your | yours | yourself
+E: Làm chủ ngữ của "would like" → you.
+V: Nếu đã chọn món tráng miệng, vui lòng nói với phục vụ món bạn muốn.
+@122 vocab-in-context
+Q: The store will remain open during the renovation, but the ------- to the parking lot will move.
+O: entrance | audience | purchase | sentence
+E: "the entrance to the parking lot" = lối vào bãi đỗ xe.
+V: Cửa hàng vẫn mở trong lúc sửa sang, nhưng lối vào bãi đỗ xe sẽ chuyển chỗ.
+@123 verb-forms
+Q: Because the oven was broken, the chef decided ------- a cold menu.
+O: to serve | serving | serve | served
+E: Cấu trúc "decide + to V" → to serve.
+V: Vì lò nướng hỏng, bếp trưởng quyết định phục vụ thực đơn món nguội.
+@124 word-form
+Q: Our customers are generally ------- with the speed of our delivery service.
+O: satisfied | satisfying | satisfaction | satisfy
+E: Chỉ cảm giác của người → phân từ quá khứ: be satisfied with (hài lòng với).
+V: Khách hàng nhìn chung hài lòng với tốc độ giao hàng của chúng tôi.
+@125 prepositions
+Q: The price of the tour includes admission ------- two museums.
+O: to | of | at | over
+E: "admission to + nơi" = vé vào cửa.
+V: Giá tour đã gồm vé vào cửa hai bảo tàng.
+@126 vocab-in-context
+Q: The company's new headquarters is ------- larger than its old one, with twice as many floors.
+O: significantly | accidentally | patiently | cheaply
+E: Gấp đôi số tầng → lớn hơn "đáng kể": significantly.
+V: Trụ sở mới của công ty lớn hơn trụ sở cũ đáng kể, với số tầng gấp đôi.
+@127 conjunctions
+Q: ------- arriving at the airport, travelers should go directly to desk 12.
+O: Upon | Although | So that | Unless
+E: "Upon + V-ing" = ngay khi. Ba lựa chọn còn lại nối mệnh đề có chủ ngữ.
+V: Ngay khi đến sân bay, hành khách nên đi thẳng tới quầy 12.
+@128 word-form
+Q: The magazine publishes ------- articles on health and nutrition.
+O: informative | inform | information | informatively
+E: Trước danh từ "articles" cần tính từ → informative (nhiều thông tin bổ ích).
+V: Tạp chí đăng các bài viết bổ ích về sức khoẻ và dinh dưỡng.
+@129 vocab-in-context
+Q: The two airlines have formed a ------- that allows passengers to use either company's lounges.
+O: partnership | furniture | signature | temperature
+E: "form a partnership" = lập quan hệ hợp tác.
+V: Hai hãng hàng không đã hợp tác để hành khách dùng được phòng chờ của cả hai hãng.
+@130 vocab-in-context
+Q: Mr. Quill ------- to work by bicycle unless it is snowing.
+O: commutes | delivers | exceeds | repeats
+E: "commute to work" = đi làm hằng ngày.
+V: Ông Quill đi làm bằng xe đạp trừ khi có tuyết.

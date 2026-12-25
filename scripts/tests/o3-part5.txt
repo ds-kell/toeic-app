@@ -1,0 +1,151 @@
+#SOURCE Đề tự soạn 3
+@101 vocab-in-context
+Q: Please ------- your seat belt before the shuttle leaves the terminal.
+O: fasten | climb | decide | reply
+E: "fasten your seat belt" = thắt dây an toàn.
+V: Vui lòng thắt dây an toàn trước khi xe đưa đón rời nhà ga.
+@102 word-form
+Q: The committee was impressed by the ------- of the student's robot design.
+O: creativity | creative | create | creatively
+E: Giữa "the" và "of" cần danh từ → creativity (tính sáng tạo).
+V: Ban giám khảo ấn tượng với tính sáng tạo trong thiết kế rô-bốt của sinh viên.
+@103 pronouns
+Q: Ms. Haverford asked the caterers to call ------- when they reach the loading dock.
+O: her | she | hers | herself
+E: Tân ngữ của "call" chỉ Ms. Haverford → her. Chủ ngữ của "call" là caterers nên không dùng herself.
+V: Bà Haverford đề nghị bên phục vụ tiệc gọi cho bà khi họ đến khu bốc dỡ hàng.
+@104 prepositions
+Q: Every pair of our hiking boots comes ------- an extra set of laces.
+O: with | of | about | over
+E: "come with" = được kèm theo.
+V: Mỗi đôi giày leo núi của chúng tôi đều kèm thêm một bộ dây giày.
+@105 conjunctions
+Q: Mr. Tremblay enjoys his job ------- the long drive to the office each morning.
+O: despite | although | even | because
+E: Sau chỗ trống là cụm danh từ "the long drive" → despite. although và because cần mệnh đề.
+V: Ông Tremblay thích công việc của mình dù phải lái xe xa đến văn phòng mỗi sáng.
+@106 word-form
+Q: Our technicians will respond ------- to any report of a power failure.
+O: promptly | prompt | promptness | prompted
+E: Bổ nghĩa cho động từ "respond" cần trạng từ → promptly (nhanh chóng).
+V: Kỹ thuật viên của chúng tôi sẽ phản hồi nhanh chóng mọi báo cáo mất điện.
+@107 vocab-in-context
+Q: The hikers were advised to carry ------- water for the entire six-hour trip.
+O: enough | early | exact | open
+E: "enough water" = đủ nước. exact (chính xác), early (sớm), open (mở) không đi với "water" trong nghĩa này.
+V: Người đi bộ đường dài được khuyên mang đủ nước cho cả chuyến đi sáu tiếng.
+@108 tenses
+Q: Next Thursday, the sales team ------- its new strategy to the board of directors.
+O: will present | presented | has presented | presenting
+E: "Next Thursday" là tương lai → will present.
+V: Thứ Năm tới, đội bán hàng sẽ trình bày chiến lược mới với hội đồng quản trị.
+@109 vocab-in-context
+Q: The architect revised the blueprint to meet the city's safety -------.
+O: standards | appetites | audiences | souvenirs
+E: "meet safety standards" = đáp ứng tiêu chuẩn an toàn.
+V: Kiến trúc sư đã sửa bản vẽ để đáp ứng tiêu chuẩn an toàn của thành phố.
+@110 word-form
+Q: Regular maintenance is ------- if the machines are to last more than ten years.
+O: essential | essentially | essence | essences
+E: Sau động từ "is" cần tính từ → essential (thiết yếu).
+V: Bảo trì định kỳ là điều thiết yếu nếu muốn máy dùng được hơn mười năm.
+@111 agreement
+Q: The list of approved suppliers ------- on the second page of the handbook.
+O: appears | appear | appearing | have appeared
+E: Chủ ngữ chính là "The list" (số ít), không phải "suppliers" → appears.
+V: Danh sách nhà cung cấp được duyệt nằm ở trang hai của sổ tay.
+@112 vocab-in-context
+Q: Passengers whose flights are canceled will be ------- a hotel room at the airline's expense.
+O: offered | arrived | explained | attended
+E: "be offered + N" = được mời, được cấp. explain không đi trực tiếp với hai tân ngữ; arrive là nội động từ.
+V: Hành khách bị huỷ chuyến sẽ được bố trí phòng khách sạn do hãng hàng không trả tiền.
+@113 conjunctions
+Q: You may pay for the course in full now ------- in three monthly installments.
+O: or | but | nor | yet
+E: Hai lựa chọn thanh toán → or.
+V: Bạn có thể trả toàn bộ học phí ngay hoặc trả góp ba tháng.
+@114 word-form
+Q: The novel was ------- translated from Portuguese by the author's daughter.
+O: skillfully | skill | skillful | skills
+E: Bổ nghĩa cho phân từ "translated" cần trạng từ → skillfully.
+V: Cuốn tiểu thuyết được con gái tác giả dịch khéo léo từ tiếng Bồ Đào Nha.
+@115 vocab-in-context
+Q: Sales of umbrellas rose ------- during the unusually wet spring.
+O: sharply | silently | kindly | tightly
+E: "rise sharply" = tăng mạnh.
+V: Doanh số bán ô tăng mạnh trong mùa xuân mưa nhiều bất thường.
+@116 prepositions
+Q: Employees must obtain permission ------- working overtime on weekends.
+O: before | between | upon | above
+E: "before + V-ing" = trước khi làm gì. Phải xin phép trước.
+V: Nhân viên phải xin phép trước khi làm thêm giờ vào cuối tuần.
+@117 vocab-in-context
+Q: The library's oldest maps are too ------- to be handled without gloves.
+O: fragile | fluent | generous | frequent
+E: Bản đồ cũ "quá mỏng manh" nên phải đeo găng → fragile.
+V: Những tấm bản đồ cổ nhất của thư viện quá mỏng manh, không thể cầm mà không đeo găng.
+@118 relative
+Q: The village ------- the film was made now receives thousands of visitors a year.
+O: where | which | whose | who
+E: Phía sau là mệnh đề đủ chủ ngữ và bị động ("the film was made") → trạng từ quan hệ chỉ nơi chốn: where.
+V: Ngôi làng nơi bộ phim được quay hiện đón hàng nghìn du khách mỗi năm.
+@119 word-form
+Q: Any ------- to the seating plan must be approved by the event manager.
+O: modification | modify | modified | modifies
+E: Sau "Any" và trước giới từ "to" cần danh từ → modification (sự thay đổi).
+V: Mọi thay đổi trong sơ đồ chỗ ngồi phải được quản lý sự kiện duyệt.
+@120 pronouns
+Q: Some of the chairs are plastic, and ------- are made of bamboo.
+O: others | another | other | each
+E: "Some ... others" = một số ... số khác. "are" cần chủ ngữ số nhiều; other phải đi kèm danh từ.
+V: Một số ghế bằng nhựa, số khác làm bằng tre.
+@121 vocab-in-context
+Q: The company will ------- employees for the cost of parking near the client's office.
+O: reimburse | reserve | reflect | resemble
+E: "reimburse + người + for" = hoàn tiền cho ai về khoản gì.
+V: Công ty sẽ hoàn lại cho nhân viên tiền đỗ xe gần văn phòng khách hàng.
+@122 verb-forms
+Q: The Web site makes it easy for customers ------- the status of their orders.
+O: to check | checked | checks | have checked
+E: "make it easy for + người + to V" → to check.
+V: Trang web giúp khách dễ dàng kiểm tra tình trạng đơn hàng.
+@123 vocab-in-context
+Q: There is a strong ------- for skilled welders in the shipbuilding industry.
+O: demand | request | question | command
+E: "demand for" = nhu cầu về. request for là lời đề nghị, không nói "strong request" cho nhu cầu nhân lực.
+V: Ngành đóng tàu đang có nhu cầu lớn về thợ hàn lành nghề.
+@124 comparison
+Q: The repair took much ------- than the mechanic had predicted.
+O: longer | long | longest | length
+E: Có "than" và "much" nhấn mạnh → so sánh hơn: longer.
+V: Việc sửa chữa mất nhiều thời gian hơn hẳn dự đoán của thợ máy.
+@125 prepositions
+Q: The seminar will focus ------- ways to reduce energy use in older buildings.
+O: on | to | for | by
+E: "focus on" = tập trung vào.
+V: Hội thảo sẽ tập trung vào cách giảm tiêu thụ năng lượng ở các toà nhà cũ.
+@126 word-form
+Q: Mr. Baptiste gave a ------- account of his journey across the desert.
+O: descriptive | description | describe | descriptively
+E: Giữa "a" và danh từ "account" cần tính từ → descriptive (giàu tính miêu tả).
+V: Ông Baptiste kể lại sinh động hành trình băng qua sa mạc của mình.
+@127 conjunctions
+Q: The bank has hired extra tellers ------- customers will not have to wait in long lines.
+O: so that | in case of | due to | as if
+E: "so that + mệnh đề" chỉ mục đích. in case of và due to đi với danh từ.
+V: Ngân hàng đã thuê thêm giao dịch viên để khách không phải xếp hàng dài.
+@128 vocab-in-context
+Q: Volunteers spent the morning ------- trash from the banks of the Ottery River.
+O: removing | informing | combining | attending
+E: "remove trash from" = dọn rác khỏi.
+V: Các tình nguyện viên dành cả buổi sáng dọn rác ở bờ sông Ottery.
+@129 word-form
+Q: The bakery owes its ------- to a family recipe that is a century old.
+O: reputation | reputable | reputably | reputed
+E: Sau tính từ sở hữu "its" cần danh từ → reputation (danh tiếng).
+V: Tiệm bánh có được danh tiếng nhờ một công thức gia truyền trăm năm tuổi.
+@130 vocab-in-context
+Q: Because the two reports contain ------- figures, the accountant will check them again.
+O: conflicting | refreshing | outgoing | surrounding
+E: Hai báo cáo có số liệu "mâu thuẫn" nên phải kiểm tra lại → conflicting.
+V: Vì hai báo cáo có số liệu mâu thuẫn nhau, kế toán sẽ kiểm tra lại.

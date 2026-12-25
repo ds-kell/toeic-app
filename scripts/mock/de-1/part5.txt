@@ -1,0 +1,92 @@
+# Part 5. ## id chủ điểm (src/data/grammar.ts)
+# câu có ------- | ĐÁP ÁN ĐÚNG | sai | sai | sai | giải thích | bản dịch
+
+## pronouns
+Mr. Haddad asked the interns to introduce ------- before the tour of the laboratory began. | themselves | they | their | theirs | Chủ thể và đối tượng của "introduce" cùng là các thực tập sinh → đại từ phản thân themselves. | Ông Haddad bảo các thực tập sinh tự giới thiệu trước khi chuyến tham quan phòng thí nghiệm bắt đầu.
+
+## word-form
+The museum's gift shop sells a wide ------- of handmade jewelry from the region. | variety | various | vary | variously | Sau mạo từ và tính từ "a wide" cần danh từ → variety. "a wide variety of" = rất nhiều loại. | Cửa hàng lưu niệm của bảo tàng bán rất nhiều loại trang sức thủ công của vùng.
+
+## prepositions
+All refund requests must be submitted ------- thirty days of the purchase date. | within | among | toward | between | Trước một khoảng thời gian, nghĩa "trong vòng" → within. between cần hai mốc. | Mọi yêu cầu hoàn tiền phải được nộp trong vòng ba mươi ngày kể từ ngày mua.
+
+## vocab-in-context
+The factory had to ------- production for two days while a damaged conveyor belt was repaired. | suspend | attend | intend | pretend | Dây chuyền hỏng nên phải "tạm ngừng" sản xuất → suspend. attend: tham dự; intend: dự định; pretend: giả vờ. | Nhà máy phải tạm ngừng sản xuất hai ngày trong lúc sửa băng chuyền bị hỏng.
+
+## tenses
+By the time the auditors arrive next Monday, the accounting team ------- all of last year's files. | will have organized | has organized | organized | was organizing | "By the time" + hiện tại đơn chỉ tương lai → mệnh đề chính dùng tương lai hoàn thành. | Tới lúc kiểm toán viên đến vào thứ Hai tuần sau, nhóm kế toán sẽ sắp xếp xong toàn bộ hồ sơ năm ngoái.
+
+## word-form
+Please read the safety instructions ------- before operating the paper-cutting machine. | carefully | careful | care | caring | Bổ nghĩa cho động từ "read" → trạng từ carefully. | Vui lòng đọc kỹ hướng dẫn an toàn trước khi vận hành máy cắt giấy.
+
+## conjunctions
+------- the rooftop restaurant is booked for a private party, guests may dine in the garden this evening. | Since | Despite | Instead | Therefore | Sau chỗ trống là một mệnh đề nêu lý do → Since (vì). Despite đi với danh từ; Instead và Therefore không nối hai mệnh đề. | Vì nhà hàng trên sân thượng đã được đặt cho một bữa tiệc riêng, tối nay khách có thể ăn trong vườn.
+
+## vocab-in-context
+Ms. Castellano has a ------- for finishing projects ahead of schedule, so clients often ask for her by name. | reputation | regulation | relocation | reservation | "nổi tiếng về việc gì" → a reputation for. regulation: quy định; relocation: việc dời chỗ; reservation: đặt chỗ. | Cô Castellano nổi tiếng là hoàn thành dự án sớm hẹn nên khách hàng thường đích danh yêu cầu cô.
+
+## passive
+The winning photographs will ------- in the lobby of City Hall throughout September. | be displayed | display | displaying | have displayed | Ảnh "được trưng bày", sau will → bị động be displayed. | Các bức ảnh đoạt giải sẽ được trưng bày ở sảnh Toà thị chính suốt tháng Chín.
+
+## relative
+Employees ------- work more than ten kilometers from home may apply for a travel allowance. | who | whose | whom | which | Thay cho "Employees" (người), làm chủ ngữ của "work" → who. whose cần danh từ theo sau; whom làm tân ngữ. | Nhân viên nào làm việc cách nhà hơn mười kilômét có thể xin phụ cấp đi lại.
+
+## comparison
+The new delivery vans are far more ------- than the ones they replaced, using about half as much fuel. | economical | economy | economically | economize | Sau "are far more" cần tính từ → economical (tiết kiệm). | Xe giao hàng mới tiết kiệm hơn hẳn những chiếc cũ, chỉ tốn khoảng một nửa nhiên liệu.
+
+## vocab-in-context
+Guests who arrive after midnight should ring the bell, as the front door is locked ------- at that hour. | automatically | formerly | mutually | eagerly | Cửa "tự động" khoá → automatically. formerly: trước đây; mutually: lẫn nhau; eagerly: háo hức. | Khách tới sau nửa đêm nên bấm chuông vì tới giờ đó cửa trước tự động khoá.
+
+## verb-forms
+The board of directors has agreed ------- a second warehouse near the port. | to build | building | build | built | agree + to V → to build. | Hội đồng quản trị đã đồng ý xây kho thứ hai gần cảng.
+
+## quantifiers
+------- of the applicants had managed a sales team before, so the company decided to offer training. | None | Nobody | Nothing | No | Trước "of the applicants" → None. Nobody và Nothing không đi với "of the + danh từ"; No đứng ngay trước danh từ. | Không ứng viên nào từng quản lý nhóm bán hàng nên công ty quyết định tổ chức đào tạo.
+
+## prepositions
+The shuttle bus runs ------- the airport and the exhibition center every twenty minutes. | between | through | during | along | Có hai điểm nối bằng "and" → between A and B. | Xe đưa đón chạy giữa sân bay và trung tâm triển lãm hai mươi phút một chuyến.
+
+## word-form
+Dr. Yamamoto's ------- to the research project was recognized at the annual dinner. | contribution | contribute | contributed | contributing | Sau sở hữu cách "Dr. Yamamoto's" cần danh từ làm chủ ngữ → contribution. | Đóng góp của tiến sĩ Yamamoto cho dự án nghiên cứu được ghi nhận tại buổi tiệc thường niên.
+
+## vocab-in-context
+Before signing the lease, the tenants asked the landlord to ------- who would pay for repairs. | clarify | classify | certify | satisfy | "làm rõ ai trả tiền" → clarify. classify: phân loại; certify: chứng nhận; satisfy: làm hài lòng. | Trước khi ký hợp đồng thuê, người thuê yêu cầu chủ nhà nói rõ ai sẽ trả tiền sửa chữa.
+
+## agreement
+The price of the concert tickets ------- a drink and a printed program. | includes | include | including | are included | Chủ ngữ chính là "The price" (số ít), vé trả tiền "bao gồm" → includes. | Giá vé hoà nhạc đã gồm một đồ uống và một cuốn chương trình in.
+
+## conjunctions
+Customers may pay for the furniture in full today ------- in six monthly installments. | or | but | so | yet | Hai cách trả tiền để chọn → or. | Khách có thể trả hết tiền đồ nội thất hôm nay hoặc trả góp trong sáu tháng.
+
+## vocab-in-context
+Because of its ------- location near two highways, the site is ideal for a distribution center. | convenient | confident | consecutive | content | Vị trí gần đường cao tốc → "thuận tiện" convenient. confident: tự tin; consecutive: liên tiếp; content: hài lòng. | Nhờ vị trí thuận tiện gần hai đường cao tốc, khu đất rất hợp để làm trung tâm phân phối.
+
+## participles
+The documents ------- to this e-mail explain the new vacation policy in detail. | attached | attach | attaching | attachment | Câu đã có động từ chính "explain"; tài liệu "được đính kèm" → quá khứ phân từ attached. | Tài liệu đính kèm e-mail này giải thích chi tiết chính sách nghỉ phép mới.
+
+## word-form
+Sales of the company's hiking boots rose ------- after they appeared in a popular film. | sharply | sharp | sharpen | sharpness | Bổ nghĩa cho động từ "rose" → trạng từ sharply (tăng mạnh). | Doanh số giày leo núi của công ty tăng vọt sau khi chúng xuất hiện trong một bộ phim ăn khách.
+
+## conjunctions
+The seminar will take place as planned ------- fewer than eight people register. | unless | whereas | in case of | so that | "trừ khi có dưới tám người đăng ký" → unless. in case of đi với danh từ; so that chỉ mục đích. | Hội thảo sẽ diễn ra theo kế hoạch trừ khi có dưới tám người đăng ký.
+
+## vocab-in-context
+The hotel offers complimentary breakfast, but guests are ------- for any items taken from the minibar. | charged | priced | earned | spent | Khách "bị tính tiền" → be charged for. priced: được định giá (nói về hàng); earned: kiếm được; spent: tiêu. | Khách sạn phục vụ bữa sáng miễn phí, nhưng khách phải trả tiền cho những món lấy từ tủ lạnh nhỏ.
+
+## pronouns
+The marketing department has finished its budget, but the sales department is still working on -------. | its own | itself | their | they | Nói tới ngân sách riêng của phòng kinh doanh → its own (budget). "their" cần danh từ theo sau; "they" làm chủ ngữ, không đứng sau giới từ. | Phòng tiếp thị đã làm xong ngân sách, còn phòng kinh doanh vẫn đang làm phần của mình.
+
+## tenses
+Ms. Oduya ------- the Nairobi office since it opened four years ago. | has managed | manages | is managing | will manage | "since it opened four years ago" → hiện tại hoàn thành has managed. | Cô Oduya quản lý văn phòng Nairobi từ khi nó mở cửa bốn năm trước.
+
+## vocab-in-context
+Volunteers will be ------- at each corner of the route to direct the runners. | stationed | resided | conducted | occurred | Tình nguyện viên "được bố trí đứng" ở mỗi góc → stationed. resided (cư trú) và occurred (xảy ra) là nội động từ, không dùng bị động. | Tình nguyện viên sẽ được bố trí ở mỗi góc đường chạy để chỉ hướng cho người chạy.
+
+## noun-clauses
+The survey asked residents ------- they would use a bicycle lane on Mercer Street. | whether | that | what | because | Hỏi "có... hay không" → whether. | Bản khảo sát hỏi cư dân xem họ có dùng làn xe đạp trên phố Mercer hay không.
+
+## prepositions
+------- its small size, the camera takes surprisingly clear pictures in low light. | Despite | Although | Because | However | Trước cụm danh từ "its small size", ý trái ngược → Despite. Although cần mệnh đề theo sau. | Dù nhỏ gọn, chiếc máy ảnh chụp thiếu sáng rõ nét đến bất ngờ.
+
+## vocab-in-context
+The caterer needs a final ------- of guests by Wednesday in order to buy enough food. | count | level | rate | degree | "số khách chốt" → a final count of guests. level: mức độ; rate: tỉ lệ; degree: mức, bằng cấp. | Bên tiệc cần con số khách cuối cùng trước thứ Tư để mua đủ thực phẩm.

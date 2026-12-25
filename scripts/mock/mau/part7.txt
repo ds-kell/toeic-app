@@ -1,0 +1,22 @@
+# Part 7. Như part6.txt, thêm Q: câu hỏi | dịch câu hỏi. Vị trí chèn câu viết [1]…[4], đáp án "[1]"…"[4]" giữ đúng thứ tự.
+
+@ coffee-move
+P: To: Café partners
+P: From: Paolo Brandt, Marlin Coffee Roasters
+P: Subject: News for this fall
+P: After eleven years on Dunmore Road, our roasting operation is moving. [1] On September 14, we will begin working out of a larger facility in the Eastgate Business Park, where we will be able to roast nearly twice as much coffee each day.
+P: To give our team time to set up the equipment, we will not ship any orders between September 9 and September 13. [2] We therefore recommend ordering enough beans in advance to cover that week. Orders received by September 6 will be delivered by September 8. [3]
+P: The new building also has a tasting room, and we would love for you to see it. We are holding an open house on September 21 between 2 and 5 P.M. [4] Space is limited, so let us know by September 17 if you are coming.
+P: Paolo Brandt, Wholesale Manager
+Q: Why was the e-mail sent? | Vì sao e-mail này được gửi?
++ To inform customers of a relocation
+- To introduce a new type of coffee | To announce a price increase | To advertise job openings
+E: Ngay câu đầu: "our roasting operation is moving" → báo việc chuyển địa điểm (relocation).
+Q: What are café partners advised to do? | Các quán đối tác được khuyên làm gì?
++ Place orders early
+- Visit the Dunmore Road location | Update their delivery addresses | Return unused equipment
+E: "We therefore recommend ordering enough beans in advance" (in advance = early).
+Q: In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "Our head roaster will be there to demonstrate the new machines." | Câu "Trưởng bộ phận rang sẽ có mặt để trình diễn các máy mới" hợp nhất với vị trí nào?
++ [4]
+- [1] | [2] | [3]
+E: "will be there" chỉ một sự kiện vừa nhắc tới → đứng ngay sau câu về buổi mở cửa: "We are holding an open house on September 21".

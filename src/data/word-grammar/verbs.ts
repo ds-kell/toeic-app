@@ -233,7 +233,7 @@ export const G_VERBS: Record<string, WordGrammar> = {
   rank: { g: "rank (as) + thứ hạng; rank among + N" },
   soar: { s: "rise sharply, skyrocket", a: "plummet, plunge" },
   neglect: { g: "neglect to V", s: "ignore, overlook" },
-  reschedule: { g: "reschedule sth for + thời gian mới", s: "postpone" },
+  reschedule: { g: "reschedule sth for + thời gian mới", s: "rearrange, move" },
   breach: { s: "break, violate", a: "comply with" },
   pertain: { g: "pertain to + N", s: "relate to, concern" },
   host: { s: "hold, organize" },

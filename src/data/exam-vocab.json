@@ -2,23 +2,23 @@
  "topics": [
   {
    "id": "exam-n",
-   "en": "Real tests 2026 · Nouns",
-   "vi": "Đề thật 2026 · Danh từ"
+   "en": "Common test words · Nouns",
+   "vi": "Từ thường gặp · Danh từ"
   },
   {
    "id": "exam-v",
-   "en": "Real tests 2026 · Verbs",
-   "vi": "Đề thật 2026 · Động từ"
+   "en": "Common test words · Verbs",
+   "vi": "Từ thường gặp · Động từ"
   },
   {
    "id": "exam-adj",
-   "en": "Real tests 2026 · Adjectives",
-   "vi": "Đề thật 2026 · Tính từ"
+   "en": "Common test words · Adjectives",
+   "vi": "Từ thường gặp · Tính từ"
   },
   {
    "id": "exam-adv",
-   "en": "Real tests 2026 · Adverbs",
-   "vi": "Đề thật 2026 · Trạng từ"
+   "en": "Common test words · Adverbs",
+   "vi": "Từ thường gặp · Trạng từ"
   }
  ],
  "words": [
@@ -28,8 +28,8 @@
    "pos": "n",
    "ipa": "/spred/",
    "vi": "sự lây lan, sự lan rộng",
-   "ex": "To stop the spread of computer viruses, do not open suspicious e-mails.",
-   "exVi": "Để ngăn vi-rút máy tính lây lan, đừng mở các e-mail đáng ngờ.",
+   "ex": "Farmers met to discuss how to slow the spread of the plant disease.",
+   "exVi": "Các nông dân họp bàn cách làm chậm sự lây lan của bệnh cây.",
    "topic": "exam-n"
   },
   {
@@ -38,8 +38,8 @@
    "pos": "n",
    "ipa": "/ˈsɜːtənti/",
    "vi": "sự chắc chắn",
-   "ex": "Analysts cannot say with any certainty what the regional demand for electric trucks will be.",
-   "exVi": "Các nhà phân tích không thể nói chắc chắn nhu cầu xe tải điện trong khu vực sẽ ra sao.",
+   "ex": "No one can say with certainty when the snow will stop.",
+   "exVi": "Không ai có thể nói chắc chắn khi nào tuyết sẽ ngừng rơi.",
    "topic": "exam-n"
   },
   {
@@ -48,8 +48,8 @@
    "pos": "n",
    "ipa": "/ˌɡærənˈtiː/",
    "vi": "sự bảo đảm, cam kết",
-   "ex": "According to our guarantee, your order will arrive in three days or we will refund 50 percent of the cost.",
-   "exVi": "Theo cam kết của chúng tôi, đơn hàng của bạn sẽ đến trong ba ngày, nếu không chúng tôi sẽ hoàn 50% chi phí.",
+   "ex": "The watch is sold with a two-year guarantee.",
+   "exVi": "Chiếc đồng hồ được bán kèm bảo hành hai năm.",
    "topic": "exam-n"
   },
   {
@@ -58,18 +58,18 @@
    "pos": "n",
    "ipa": "/tekˈnɪʃn/",
    "vi": "kỹ thuật viên",
-   "ex": "Customers of Twins Photocopiers are encouraged to contact a technician if their machines need repairs.",
-   "exVi": "Khách hàng của Twins Photocopiers nên liên hệ kỹ thuật viên nếu máy cần sửa chữa.",
+   "ex": "A technician fixed our Internet connection in ten minutes.",
+   "exVi": "Một kỹ thuật viên đã sửa kết nối Internet của chúng tôi trong mười phút.",
    "topic": "exam-n"
   },
   {
    "id": "exam-n:organization",
    "word": "organization",
    "pos": "n",
-   "ipa": "/ˌɔrɡənəˈzeɪʃən/",
+   "ipa": "/ˌɔːɡənaɪˈzeɪʃn/",
    "vi": "tổ chức",
-   "ex": "The Whitetail Institute is the only organization that tracks deer populations in rapidly expanding suburban areas.",
-   "exVi": "Viện Whitetail là tổ chức duy nhất theo dõi quần thể hươu ở các vùng ngoại ô đang mở rộng nhanh.",
+   "ex": "She volunteers for an organization that protects sea turtles.",
+   "exVi": "Cô ấy làm tình nguyện cho một tổ chức bảo vệ rùa biển.",
    "topic": "exam-n"
   },
   {
@@ -78,8 +78,8 @@
    "pos": "n",
    "ipa": "/rɪˈspɒns/",
    "vi": "sự phản hồi; in response to: để đáp lại",
-   "ex": "Each department has been asked to develop an action plan in response to the budget cuts announced last week.",
-   "exVi": "Mỗi phòng ban được yêu cầu xây dựng kế hoạch hành động để ứng phó với đợt cắt giảm ngân sách công bố tuần trước.",
+   "ex": "In response to many requests, the café now opens at six.",
+   "exVi": "Để đáp lại nhiều yêu cầu, quán cà phê giờ mở cửa lúc sáu giờ.",
    "topic": "exam-n"
   },
   {
@@ -88,8 +88,8 @@
    "pos": "n",
    "ipa": "/ˈhɑːbə(r)/",
    "vi": "bến cảng",
-   "ex": "A three-year project deepened the harbor, allowing it to accommodate the largest cargo ships.",
-   "exVi": "Một dự án kéo dài ba năm đã nạo sâu bến cảng, giúp nơi đây đón được những tàu hàng lớn nhất.",
+   "ex": "Dozens of fishing boats leave the harbor before sunrise.",
+   "exVi": "Hàng chục thuyền đánh cá rời bến cảng trước lúc mặt trời mọc.",
    "topic": "exam-n"
   },
   {
@@ -98,8 +98,8 @@
    "pos": "n",
    "ipa": "/ˌredʒɪˈstreɪʃn/",
    "vi": "sự đăng ký",
-   "ex": "The first-aid class usually fills up quickly, so prompt registration is recommended.",
-   "exVi": "Lớp sơ cứu thường nhanh kín chỗ, vì vậy nên đăng ký sớm.",
+   "ex": "Registration for the swimming course closes on Friday.",
+   "exVi": "Việc đăng ký khoá học bơi kết thúc vào thứ Sáu.",
    "topic": "exam-n"
   },
   {
@@ -108,8 +108,8 @@
    "pos": "n",
    "ipa": "/læk/",
    "vi": "sự thiếu hụt",
-   "ex": "A lack of clearly defined milestones was likely why the software development project failed.",
-   "exVi": "Việc thiếu các mốc tiến độ rõ ràng có lẽ là lý do dự án phát triển phần mềm thất bại.",
+   "ex": "The picnic was canceled because of a lack of interest.",
+   "exVi": "Buổi dã ngoại bị huỷ vì thiếu người quan tâm.",
    "topic": "exam-n"
   },
   {
@@ -118,8 +118,8 @@
    "pos": "n",
    "ipa": "/ˈmæksɪməm/",
    "vi": "mức tối đa",
-   "ex": "Even though the fuel container can hold up to a maximum of ten liters, the manufacturer recommends putting in only nine.",
-   "exVi": "Dù bình nhiên liệu chứa được tối đa 10 lít, nhà sản xuất khuyên chỉ đổ 9 lít.",
+   "ex": "Each guest may bring a maximum of two bags.",
+   "exVi": "Mỗi khách được mang tối đa hai túi.",
    "topic": "exam-n"
   },
   {
@@ -128,8 +128,8 @@
    "pos": "n",
    "ipa": "/əˈdɪʃn/",
    "vi": "sự bổ sung, phần thêm vào",
-   "ex": "The addition of electric buses to our current fleet has made commuting much more pleasant.",
-   "exVi": "Việc bổ sung xe buýt điện vào đội xe hiện tại đã khiến việc đi lại dễ chịu hơn nhiều.",
+   "ex": "The new dessert is a welcome addition to the menu.",
+   "exVi": "Món tráng miệng mới là phần bổ sung được chào đón trong thực đơn.",
    "topic": "exam-n"
   },
   {
@@ -138,8 +138,8 @@
    "pos": "n",
    "ipa": "/prəˈpəʊzl/",
    "vi": "đề xuất, đề nghị",
-   "ex": "Ms. Xuan's proposal for reducing the company's energy consumption is worth considering.",
-   "exVi": "Đề xuất giảm tiêu thụ năng lượng của công ty do bà Xuan đưa ra rất đáng cân nhắc.",
+   "ex": "The mayor liked our proposal for a new playground.",
+   "exVi": "Thị trưởng thích đề xuất của chúng tôi về một sân chơi mới.",
    "topic": "exam-n"
   },
   {
@@ -148,8 +148,8 @@
    "pos": "n",
    "ipa": "/ˈnɒlɪdʒ/",
    "vi": "kiến thức, hiểu biết",
-   "ex": "Our market research shows that buyers with limited knowledge of a product often look for information from expert sources.",
-   "exVi": "Nghiên cứu thị trường của chúng tôi cho thấy người mua ít hiểu biết về sản phẩm thường tìm thông tin từ chuyên gia.",
+   "ex": "Her knowledge of local plants surprised everyone on the walk.",
+   "exVi": "Hiểu biết của cô về cây cỏ địa phương khiến mọi người trong chuyến đi bộ ngạc nhiên.",
    "topic": "exam-n"
   },
   {
@@ -158,8 +158,8 @@
    "pos": "n",
    "ipa": "/rɪˈmaɪndə(r)/",
    "vi": "lời nhắc, thông báo nhắc",
-   "ex": "This message is a reminder to pick up your package at your local post office as soon as possible.",
-   "exVi": "Tin nhắn này nhắc bạn đến bưu điện địa phương nhận bưu kiện càng sớm càng tốt.",
+   "ex": "The dentist sends a reminder two days before each visit.",
+   "exVi": "Phòng nha gửi lời nhắc hai ngày trước mỗi buổi khám.",
    "topic": "exam-n"
   },
   {
@@ -168,8 +168,8 @@
    "pos": "n",
    "ipa": "/ɪkˈspænʃn/",
    "vi": "sự mở rộng",
-   "ex": "Its expansion into Brazil has given Darrow Textiles Ltd. an advantage over much of its competition.",
-   "exVi": "Việc mở rộng sang Brazil đã mang lại cho Darrow Textiles lợi thế trước phần lớn đối thủ.",
+   "ex": "The expansion of the airport created hundreds of jobs.",
+   "exVi": "Việc mở rộng sân bay đã tạo ra hàng trăm việc làm.",
    "topic": "exam-n"
   },
   {
@@ -178,8 +178,8 @@
    "pos": "n",
    "ipa": "/əˈnæləsɪs/",
    "vi": "sự phân tích",
-   "ex": "An accurate analysis of surveys is imperative to building a good understanding of customer needs.",
-   "exVi": "Phân tích chính xác các cuộc khảo sát là điều bắt buộc để hiểu rõ nhu cầu khách hàng.",
+   "ex": "A quick analysis of the water showed that it was safe.",
+   "exVi": "Một phân tích nhanh mẫu nước cho thấy nước an toàn.",
    "topic": "exam-n"
   },
   {
@@ -188,8 +188,8 @@
    "pos": "n",
    "ipa": "/ədˈvɑːns/",
    "vi": "sự tiến bộ",
-   "ex": "Fast Advances in computer technology have made it possible for the public to access a second-to-none amount of news and information.",
-   "exVi": "Những tiến bộ nhanh chóng của công nghệ máy tính đã giúp công chúng tiếp cận lượng tin tức và thông tin chưa từng có.",
+   "ex": "Recent advances in medicine help people live longer.",
+   "exVi": "Những tiến bộ gần đây trong y học giúp con người sống lâu hơn.",
    "topic": "exam-n"
   },
   {
@@ -198,8 +198,8 @@
    "pos": "n",
    "ipa": "/əˈreɪ/",
    "vi": "một loạt, một dãy",
-   "ex": "The marketers make an array of products that attract a wide variety of potential customers.",
-   "exVi": "Các nhà tiếp thị tạo ra một loạt sản phẩm thu hút nhiều khách hàng tiềm năng khác nhau.",
+   "ex": "The market offers a colorful array of fruit and flowers.",
+   "exVi": "Khu chợ bày bán một loạt trái cây và hoa đủ màu sắc.",
    "topic": "exam-n"
   },
   {
@@ -208,18 +208,18 @@
    "pos": "n",
    "ipa": "/treɪs/",
    "vi": "dấu vết",
-   "ex": "The letter from Ms. Win seems to have disappeared without a trace.",
-   "exVi": "Lá thư của bà Win dường như đã biến mất không dấu vết.",
+   "ex": "The cleaner removed every trace of paint from the carpet.",
+   "exVi": "Người dọn dẹp đã tẩy sạch mọi dấu vết sơn trên thảm.",
    "topic": "exam-n"
   },
   {
    "id": "exam-n:productivity",
    "word": "productivity",
    "pos": "n",
-   "ipa": "/ˌproʊdəkˈtɪvəti/",
+   "ipa": "/ˌprɒdʌkˈtɪvəti/",
    "vi": "năng suất",
-   "ex": "Theta Industries' training program aims to increase the productivity of its manufacturing systems.",
-   "exVi": "Chương trình đào tạo của Theta Industries nhằm tăng năng suất của các hệ thống sản xuất.",
+   "ex": "Short breaks can improve the productivity of a whole team.",
+   "exVi": "Những lần nghỉ ngắn có thể nâng cao năng suất của cả nhóm.",
    "topic": "exam-n"
   },
   {
@@ -228,8 +228,8 @@
    "pos": "n",
    "ipa": "/rɪˈstrɪkʃn/",
    "vi": "sự hạn chế, quy định hạn chế",
-   "ex": "The City of Doyle's new downtown parking restrictions have been met with opposition by residents and visitors.",
-   "exVi": "Các quy định hạn chế đỗ xe mới ở trung tâm thành phố Doyle đã vấp phải sự phản đối của cư dân và du khách.",
+   "ex": "There are restrictions on parking near the hospital entrance.",
+   "exVi": "Có quy định hạn chế đỗ xe gần lối vào bệnh viện.",
    "topic": "exam-n"
   },
   {
@@ -238,8 +238,8 @@
    "pos": "n",
    "ipa": "/səˈplaɪə(r)/",
    "vi": "nhà cung cấp",
-   "ex": "Because it submitted the lowest bid, Deb's Gifting has been chosen as the supplier of this year's holiday cards.",
-   "exVi": "Vì đưa ra giá thầu thấp nhất, Deb's Gifting được chọn làm nhà cung cấp thiệp mừng lễ năm nay.",
+   "ex": "We changed our coffee supplier because the prices were too high.",
+   "exVi": "Chúng tôi đổi nhà cung cấp cà phê vì giá quá cao.",
    "topic": "exam-n"
   },
   {
@@ -248,18 +248,18 @@
    "pos": "n",
    "ipa": "/ɔːˈdɪʃn/",
    "vi": "buổi thử vai",
-   "ex": "Opal City's Community Theater is holding auditions for its spring production during the first week of December.",
-   "exVi": "Nhà hát cộng đồng thành phố Opal tổ chức thử vai cho vở diễn mùa xuân trong tuần đầu tháng 12.",
+   "ex": "More than sixty actors came to the audition on Sunday.",
+   "exVi": "Hơn sáu mươi diễn viên đến buổi thử vai hôm Chủ nhật.",
    "topic": "exam-n"
   },
   {
    "id": "exam-n:inquiry",
    "word": "inquiry",
    "pos": "n",
-   "ipa": "/ɪnˈkwɑɪəri/",
+   "ipa": "/ɪnˈkwaɪəri/",
    "vi": "câu hỏi, yêu cầu thông tin",
-   "ex": "At Beautyvale Cosmetics, our representatives answer customers' inquiries within 24 hours of receipt.",
-   "exVi": "Tại Beautyvale Cosmetics, nhân viên của chúng tôi trả lời thắc mắc của khách hàng trong vòng 24 giờ kể từ khi nhận.",
+   "ex": "Please send any inquiry about your bill to our office.",
+   "exVi": "Vui lòng gửi mọi thắc mắc về hoá đơn đến văn phòng chúng tôi.",
    "topic": "exam-n"
   },
   {
@@ -268,8 +268,8 @@
    "pos": "n",
    "ipa": "/əˌfɪliˈeɪʃn/",
    "vi": "sự liên kết, hợp tác",
-   "ex": "Granta Hospital has added several pediatric nurses to its staff as part of its new affiliation with the Friel School of Nursing.",
-   "exVi": "Bệnh viện Granta đã tuyển thêm vài y tá nhi khoa trong khuôn khổ hợp tác mới với Trường Điều dưỡng Friel.",
+   "ex": "The clinic is proud of its affiliation with the university.",
+   "exVi": "Phòng khám tự hào về sự liên kết với trường đại học.",
    "topic": "exam-n"
   },
   {
@@ -278,8 +278,8 @@
    "pos": "n",
    "ipa": "/ˈwiːknəs/",
    "vi": "sự yếu kém, điểm yếu",
-   "ex": "Weakness in the housing market has continued to drag down real estate profits.",
-   "exVi": "Sự suy yếu của thị trường nhà ở tiếp tục kéo lợi nhuận bất động sản đi xuống.",
+   "ex": "The only weakness of this phone is its small battery.",
+   "exVi": "Điểm yếu duy nhất của chiếc điện thoại này là pin nhỏ.",
    "topic": "exam-n"
   },
   {
@@ -288,8 +288,8 @@
    "pos": "n",
    "ipa": "/ɪnˈtenʃn/",
    "vi": "ý định",
-   "ex": "When Ms. Liu was hired, the intention was to train her to work in the chemistry lab.",
-   "exVi": "Khi bà Liu được tuyển, dự định là đào tạo bà làm việc trong phòng thí nghiệm hóa học.",
+   "ex": "He has no intention of selling the family farm.",
+   "exVi": "Ông ấy không có ý định bán nông trại của gia đình.",
    "topic": "exam-n"
   },
   {
@@ -298,8 +298,8 @@
    "pos": "n",
    "ipa": "/ˈentrəns/",
    "vi": "lối vào",
-   "ex": "All visitors to the factory should use the entrance on the north side of the building.",
-   "exVi": "Tất cả khách đến nhà máy nên dùng lối vào ở phía bắc tòa nhà.",
+   "ex": "A stone lion stands on each side of the entrance.",
+   "exVi": "Mỗi bên lối vào có một con sư tử đá.",
    "topic": "exam-n"
   },
   {
@@ -308,8 +308,8 @@
    "pos": "n",
    "ipa": "/ˌækwɪˈzɪʃn/",
    "vi": "sự mua lại, thâu tóm",
-   "ex": "As head of the Poels Museum, Mr. Ahuja oversaw the acquisition of several significant works of art.",
-   "exVi": "Với vai trò giám đốc bảo tàng Poels, ông Ahuja đã giám sát việc mua lại một số tác phẩm nghệ thuật quan trọng.",
+   "ex": "The acquisition of a smaller airline gave the company ten new routes.",
+   "exVi": "Việc mua lại một hãng hàng không nhỏ hơn mang đến cho công ty mười đường bay mới.",
    "topic": "exam-n"
   },
   {
@@ -318,8 +318,8 @@
    "pos": "n",
    "ipa": "/ˈpɑːtnəʃɪp/",
    "vi": "quan hệ đối tác",
-   "ex": "Yuping University has formed partnerships with local businesses to create internship opportunities for its students.",
-   "exVi": "Đại học Yuping đã hợp tác với các doanh nghiệp địa phương để tạo cơ hội thực tập cho sinh viên.",
+   "ex": "The two bakeries formed a partnership to share one kitchen.",
+   "exVi": "Hai tiệm bánh lập quan hệ đối tác để dùng chung một gian bếp.",
    "topic": "exam-n"
   },
   {
@@ -328,8 +328,8 @@
    "pos": "n",
    "ipa": "/ˌɪmɪˈteɪʃn/",
    "vi": "hàng nhái, sự bắt chước",
-   "ex": "Glistonford Manufacturing cautions consumers not to buy inferior imitations of its adjustable desks.",
-   "exVi": "Glistonford Manufacturing cảnh báo người tiêu dùng không mua hàng nhái kém chất lượng của bàn điều chỉnh độ cao của hãng.",
+   "ex": "This bag looks expensive, but it is only an imitation.",
+   "exVi": "Chiếc túi này trông đắt tiền, nhưng chỉ là hàng nhái.",
    "topic": "exam-n"
   },
   {
@@ -338,8 +338,8 @@
    "pos": "n",
    "ipa": "/ɪmˈplɔɪmənt/",
    "vi": "việc làm",
-   "ex": "Nevada Jobfind Inc. is planning to host a career fair for college graduates seeking employment in the healthcare sector.",
-   "exVi": "Nevada Jobfind đang lên kế hoạch tổ chức hội chợ việc làm cho sinh viên mới tốt nghiệp tìm việc trong ngành y tế.",
+   "ex": "My brother found employment at a hotel near the beach.",
+   "exVi": "Anh trai tôi tìm được việc làm ở một khách sạn gần biển.",
    "topic": "exam-n"
   },
   {
@@ -348,8 +348,8 @@
    "pos": "n",
    "ipa": "/ɡrəʊθ/",
    "vi": "sự tăng trưởng",
-   "ex": "Mr. Tanaka decided to resign because a significant drop in customer satisfaction has had an adverse impact on sales growth.",
-   "exVi": "Ông Tanaka quyết định từ chức vì mức hài lòng của khách hàng giảm mạnh đã ảnh hưởng xấu đến tăng trưởng doanh số.",
+   "ex": "Tourism has been the main reason for the town’s growth.",
+   "exVi": "Du lịch là lý do chính cho sự tăng trưởng của thị trấn.",
    "topic": "exam-n"
   },
   {
@@ -358,8 +358,8 @@
    "pos": "n",
    "ipa": "/prəˈdʌkʃn/",
    "vi": "sự sản xuất",
-   "ex": "Production of the garments will begin two weeks after the contract is signed.",
-   "exVi": "Việc sản xuất hàng may mặc sẽ bắt đầu hai tuần sau khi ký hợp đồng.",
+   "ex": "Rain delayed the production of olive oil this year.",
+   "exVi": "Mưa đã làm chậm việc sản xuất dầu ô liu năm nay.",
    "topic": "exam-n"
   },
   {
@@ -368,8 +368,8 @@
    "pos": "v",
    "ipa": "/əbˈsɔːb/",
    "vi": "hấp thụ",
-   "ex": "Rain gardens are intended to absorb water to prevent flooding of local roads.",
-   "exVi": "Vườn mưa được thiết kế để hấp thụ nước, tránh ngập các con đường trong khu vực.",
+   "ex": "These towels absorb water very quickly.",
+   "exVi": "Những chiếc khăn này hút nước rất nhanh.",
    "topic": "exam-v"
   },
   {
@@ -378,18 +378,18 @@
    "pos": "v",
    "ipa": "/kəˈmens/",
    "vi": "bắt đầu",
-   "ex": "After months of planning, the Lanton Bookstore school reading program will finally commence in October.",
-   "exVi": "Sau nhiều tháng chuẩn bị, chương trình đọc sách cho trường học của hiệu sách Lanton cuối cùng sẽ bắt đầu vào tháng 10.",
+   "ex": "The ceremony will commence as soon as the president arrives.",
+   "exVi": "Buổi lễ sẽ bắt đầu ngay khi chủ tịch đến.",
    "topic": "exam-v"
   },
   {
    "id": "exam-v:familiarize",
    "word": "familiarize",
    "pos": "v",
-   "ipa": "/fəˈmɪljəˌrɑɪz/",
+   "ipa": "/fəˈmɪljəraɪz/",
    "vi": "làm quen (familiarize oneself with)",
-   "ex": "Please familiarize yourself with the company's tuition-reimbursement policy before enrolling in any classes.",
-   "exVi": "Vui lòng tìm hiểu kỹ chính sách hoàn học phí của công ty trước khi đăng ký bất kỳ lớp học nào.",
+   "ex": "Take an hour to familiarize yourself with the new camera.",
+   "exVi": "Hãy dành một giờ để làm quen với chiếc máy ảnh mới.",
    "topic": "exam-v"
   },
   {
@@ -398,8 +398,8 @@
    "pos": "v",
    "ipa": "/ɪnˈstrʌkt/",
    "vi": "hướng dẫn, chỉ thị",
-   "ex": "The security officer at the front gate will instruct delivery drivers as to where to drop off packages.",
-   "exVi": "Nhân viên bảo vệ ở cổng trước sẽ hướng dẫn tài xế giao hàng nơi để gói hàng.",
+   "ex": "The guard instructed the visitors to wait outside the gate.",
+   "exVi": "Bảo vệ hướng dẫn khách đợi bên ngoài cổng.",
    "topic": "exam-v"
   },
   {
@@ -408,8 +408,8 @@
    "pos": "v",
    "ipa": "/ræŋk/",
    "vi": "xếp hạng",
-   "ex": "A survey of new car buyers asked them to rank features in order from most to least important.",
-   "exVi": "Một khảo sát yêu cầu người mua ô tô mới xếp hạng các tính năng từ quan trọng nhất đến ít quan trọng nhất.",
+   "ex": "Travelers rank this island among the most beautiful in Asia.",
+   "exVi": "Du khách xếp hòn đảo này vào hàng đẹp nhất châu Á.",
    "topic": "exam-v"
   },
   {
@@ -418,8 +418,8 @@
    "pos": "v",
    "ipa": "/sɔː(r)/",
    "vi": "tăng vọt",
-   "ex": "The ongoing shortage of hardwood has caused the price of certain furniture items to soar.",
-   "exVi": "Tình trạng thiếu gỗ cứng kéo dài đã khiến giá một số mặt hàng nội thất tăng vọt.",
+   "ex": "Ice cream sales soar whenever the weather is hot.",
+   "exVi": "Doanh số kem tăng vọt mỗi khi trời nóng.",
    "topic": "exam-v"
   },
   {
@@ -428,8 +428,8 @@
    "pos": "v",
    "ipa": "/nɪˈɡlekt/",
    "vi": "sao nhãng, bỏ quên không làm",
-   "ex": "The customer neglected to buy an extended warranty on the dishwasher, so it is not eligible for a free repair.",
-   "exVi": "Khách hàng đã không mua gói bảo hành mở rộng cho máy rửa bát, nên không được sửa miễn phí.",
+   "ex": "If you neglect the garden, weeds will soon cover it.",
+   "exVi": "Nếu bạn bỏ bê khu vườn, cỏ dại sẽ sớm phủ kín.",
    "topic": "exam-v"
   },
   {
@@ -438,8 +438,8 @@
    "pos": "v",
    "ipa": "/ˌriːˈskedʒuːl/",
    "vi": "dời lịch, sắp xếp lại lịch",
-   "ex": "Owing to the weather, we need to reschedule your appointment for tree removal service.",
-   "exVi": "Do thời tiết, chúng tôi cần dời lịch hẹn dịch vụ chặt cây của bạn.",
+   "ex": "I had to reschedule my haircut because of a late meeting.",
+   "exVi": "Tôi phải dời lịch cắt tóc vì cuộc họp kết thúc muộn.",
    "topic": "exam-v"
   },
   {
@@ -448,8 +448,8 @@
    "pos": "v",
    "ipa": "/briːtʃ/",
    "vi": "vi phạm (luật, hợp đồng)",
-   "ex": "Any employers or contractors who are found to have breached safety laws will be subject to a heavy fine.",
-   "exVi": "Bất kỳ chủ lao động hay nhà thầu nào bị phát hiện vi phạm luật an toàn sẽ bị phạt nặng.",
+   "ex": "A builder who breaches the contract must pay a large fine.",
+   "exVi": "Nhà thầu nào vi phạm hợp đồng phải nộp khoản phạt lớn.",
    "topic": "exam-v"
   },
   {
@@ -458,8 +458,8 @@
    "pos": "v",
    "ipa": "/pəˈteɪn/",
    "vi": "liên quan (pertain to)",
-   "ex": "All documents pertaining to the company merger will become available to the public within one year.",
-   "exVi": "Mọi tài liệu liên quan đến vụ sáp nhập công ty sẽ được công khai trong vòng một năm.",
+   "ex": "These rules pertain only to drivers of heavy trucks.",
+   "exVi": "Những quy định này chỉ liên quan đến tài xế xe tải nặng.",
    "topic": "exam-v"
   },
   {
@@ -468,8 +468,8 @@
    "pos": "v",
    "ipa": "/həʊst/",
    "vi": "tổ chức (sự kiện), làm chủ nhà",
-   "ex": "Beachside Inn is the perfect place to host an event for your corporate clients.",
-   "exVi": "Beachside Inn là nơi lý tưởng để tổ chức sự kiện cho khách hàng doanh nghiệp của bạn.",
+   "ex": "Our school will host a chess competition in April.",
+   "exVi": "Trường chúng tôi sẽ tổ chức một cuộc thi cờ vua vào tháng Tư.",
    "topic": "exam-v"
   },
   {
@@ -478,8 +478,8 @@
    "pos": "v",
    "ipa": "/ˈkælkjuleɪt/",
    "vi": "tính toán",
-   "ex": "The cash registers at Pirkle Books automatically calculate the remaining inventory of books available.",
-   "exVi": "Máy tính tiền ở hiệu sách Pirkle tự động tính lượng sách còn tồn kho.",
+   "ex": "The app calculates how much paint you need for a room.",
+   "exVi": "Ứng dụng tính lượng sơn bạn cần cho một căn phòng.",
    "topic": "exam-v"
   },
   {
@@ -488,18 +488,18 @@
    "pos": "v",
    "ipa": "/siːk/",
    "vi": "tìm kiếm",
-   "ex": "The Lofstrom Shopping Center is seeking new tenants to rent vacant retail space.",
-   "exVi": "Trung tâm mua sắm Lofstrom đang tìm khách thuê mới cho các mặt bằng bán lẻ còn trống.",
+   "ex": "The museum is seeking volunteers who speak Japanese.",
+   "exVi": "Bảo tàng đang tìm tình nguyện viên biết nói tiếng Nhật.",
    "topic": "exam-v"
   },
   {
    "id": "exam-adj:cooperative",
    "word": "cooperative",
    "pos": "adj",
-   "ipa": "/koʊˈɑːpərətɪv/",
+   "ipa": "/kəʊˈɒpərətɪv/",
    "vi": "hợp tác",
-   "ex": "Maswa Bistro began a cooperative agreement with local farmers to purchase a set amount of produce each week.",
-   "exVi": "Nhà hàng Maswa Bistro đã bắt đầu thỏa thuận hợp tác với nông dân địa phương để mua một lượng nông sản cố định mỗi tuần.",
+   "ex": "The neighbors were very cooperative while we repaired the roof.",
+   "exVi": "Hàng xóm rất hợp tác trong lúc chúng tôi sửa mái nhà.",
    "topic": "exam-adj"
   },
   {
@@ -508,8 +508,8 @@
    "pos": "adj",
    "ipa": "/kəˈmɜːʃl/",
    "vi": "thương mại",
-   "ex": "The store's entire inventory of lumber comes from a nearby commercial supplier.",
-   "exVi": "Toàn bộ gỗ xẻ trong kho của cửa hàng đến từ một nhà cung cấp thương mại gần đó.",
+   "ex": "This oven is too big for a home; it is for commercial use.",
+   "exVi": "Chiếc lò này quá lớn cho gia đình; nó dành cho mục đích thương mại.",
    "topic": "exam-adj"
   },
   {
@@ -518,8 +518,8 @@
    "pos": "adj",
    "ipa": "/rɪˈliːvd/",
    "vi": "nhẹ nhõm, yên tâm",
-   "ex": "Ms. Clayton was relieved to find that none of her files had been lost during the power failure.",
-   "exVi": "Bà Clayton nhẹ nhõm khi thấy không tập tin nào bị mất trong lúc mất điện.",
+   "ex": "We were relieved to find our passports under the seat.",
+   "exVi": "Chúng tôi nhẹ nhõm khi tìm thấy hộ chiếu dưới ghế.",
    "topic": "exam-adj"
   },
   {
@@ -528,8 +528,8 @@
    "pos": "adj",
    "ipa": "/ˌʌnfɔːˈsiːn/",
    "vi": "không lường trước, bất ngờ",
-   "ex": "While we typically charge $25 for missed appointments, we understand that unforeseen circumstances may arise.",
-   "exVi": "Dù chúng tôi thường thu 25 đô la cho mỗi cuộc hẹn bị lỡ, chúng tôi hiểu rằng có thể xảy ra những tình huống bất ngờ.",
+   "ex": "Save some money each month for unforeseen expenses.",
+   "exVi": "Hãy để dành một ít tiền mỗi tháng cho những khoản chi bất ngờ.",
    "topic": "exam-adj"
   },
   {
@@ -538,18 +538,18 @@
    "pos": "adj",
    "ipa": "/ˈprɒfɪtəbl/",
    "vi": "có lãi, sinh lợi",
-   "ex": "Frankie's Boutique had a financially profitable quarter after taking measures to reduce costs.",
-   "exVi": "Frankie's Boutique đã có một quý có lãi sau khi áp dụng các biện pháp cắt giảm chi phí.",
+   "ex": "The toy shop became profitable in its second year.",
+   "exVi": "Cửa hàng đồ chơi bắt đầu có lãi vào năm thứ hai.",
    "topic": "exam-adj"
   },
   {
    "id": "exam-adj:primary",
    "word": "primary",
    "pos": "adj",
-   "ipa": "/ˈprɑɪˌmɛri/",
+   "ipa": "/ˈpraɪməri/",
    "vi": "chính, chủ yếu",
-   "ex": "Cayfair Global's primary mission is to transport and deliver client goods in a timely manner.",
-   "exVi": "Sứ mệnh chính của Cayfair Global là vận chuyển và giao hàng cho khách đúng hạn.",
+   "ex": "Rice is the primary crop in this part of the country.",
+   "exVi": "Lúa là cây trồng chính ở vùng này của đất nước.",
    "topic": "exam-adj"
   },
   {
@@ -558,8 +558,8 @@
    "pos": "adj",
    "ipa": "/ɪmˈpɑːʃl/",
    "vi": "khách quan, công bằng",
-   "ex": "Independent consultants can be a valuable source of impartial advice to new entrepreneurs.",
-   "exVi": "Các chuyên gia tư vấn độc lập có thể là nguồn lời khuyên khách quan quý giá cho những người mới khởi nghiệp.",
+   "ex": "A good judge must remain impartial at all times.",
+   "exVi": "Một giám khảo giỏi phải luôn công bằng.",
    "topic": "exam-adj"
   },
   {
@@ -568,8 +568,8 @@
    "pos": "adj",
    "ipa": "/ɪkˈsepʃənl/",
    "vi": "xuất sắc, vượt trội",
-   "ex": "The award-winning stationery created by the artists at Paperi Designs is of exceptional quality.",
-   "exVi": "Văn phòng phẩm từng đoạt giải do các nghệ sĩ của Paperi Designs tạo ra có chất lượng vượt trội.",
+   "ex": "The waiter was thanked for his exceptional service.",
+   "exVi": "Người phục vụ được cảm ơn vì dịch vụ xuất sắc.",
    "topic": "exam-adj"
   },
   {
@@ -578,8 +578,8 @@
    "pos": "adj",
    "ipa": "/ˈfeɪvərəbl/",
    "vi": "thuận lợi, tích cực",
-   "ex": "A favorable effect of increased tourism in our city has been rapid growth in the number of hospitality-related jobs.",
-   "exVi": "Một tác động tích cực của việc du lịch tăng trưởng ở thành phố chúng tôi là số việc làm ngành dịch vụ lưu trú tăng nhanh.",
+   "ex": "The new restaurant received favorable reviews from food writers.",
+   "exVi": "Nhà hàng mới nhận được đánh giá tích cực từ các cây bút ẩm thực.",
    "topic": "exam-adj"
   },
   {
@@ -588,8 +588,8 @@
    "pos": "adj",
    "ipa": "/ˈpɜːmənənt/",
    "vi": "thường trực, lâu dài",
-   "ex": "The Oak Hill Art Museum offers several permanent exhibits and a series of limited-time exhibits.",
-   "exVi": "Bảo tàng Nghệ thuật Oak Hill có nhiều khu trưng bày thường trực và một loạt triển lãm có thời hạn.",
+   "ex": "After a year of short contracts, she was offered a permanent job.",
+   "exVi": "Sau một năm làm hợp đồng ngắn hạn, cô được mời làm việc lâu dài.",
    "topic": "exam-adj"
   },
   {
@@ -598,8 +598,8 @@
    "pos": "adj",
    "ipa": "/ˈrɪɡərəs/",
    "vi": "nghiêm ngặt, kỹ lưỡng",
-   "ex": "All Baraantec Ltd. hand tools undergo rigorous inspections to ensure they are free of defects.",
-   "exVi": "Tất cả dụng cụ cầm tay của Baraantec đều trải qua kiểm tra nghiêm ngặt để đảm bảo không có lỗi.",
+   "ex": "Every car seat goes through rigorous safety tests.",
+   "exVi": "Mọi ghế ô tô đều trải qua các thử nghiệm an toàn nghiêm ngặt.",
    "topic": "exam-adj"
   },
   {
@@ -608,8 +608,8 @@
    "pos": "adj",
    "ipa": "/ˈmaɪnə(r)/",
    "vi": "nhỏ, không đáng kể",
-   "ex": "The minutes of last week's board meeting had only three minor errors.",
-   "exVi": "Biên bản cuộc họp hội đồng quản trị tuần trước chỉ có ba lỗi nhỏ.",
+   "ex": "The bus had a minor problem, but nobody was late.",
+   "exVi": "Xe buýt gặp trục trặc nhỏ, nhưng không ai bị trễ.",
    "topic": "exam-adj"
   },
   {
@@ -618,8 +618,8 @@
    "pos": "adj",
    "ipa": "/ˈfæʃnəbl/",
    "vi": "hợp thời trang",
-   "ex": "Using unique colors and styles, the decor experts at Mamie's Interiors bring a fashionable look to homes.",
-   "exVi": "Với màu sắc và phong cách độc đáo, các chuyên gia trang trí của Mamie's Interiors mang đến cho ngôi nhà vẻ ngoài hợp thời.",
+   "ex": "Long wool coats are fashionable again this winter.",
+   "exVi": "Áo khoác len dài lại hợp thời trang vào mùa đông này.",
    "topic": "exam-adj"
   },
   {
@@ -628,8 +628,8 @@
    "pos": "adj",
    "ipa": "/kənˈvɪnsɪŋ/",
    "vi": "thuyết phục",
-   "ex": "Citing energy efficiency and cost reductions, the presenter made several convincing arguments for installing solar panels.",
-   "exVi": "Viện dẫn hiệu quả năng lượng và việc giảm chi phí, diễn giả đã đưa ra nhiều lập luận thuyết phục cho việc lắp tấm pin mặt trời.",
+   "ex": "He gave a convincing reason for changing the hotel.",
+   "exVi": "Anh ấy đưa ra lý do thuyết phục để đổi khách sạn.",
    "topic": "exam-adj"
   },
   {
@@ -638,8 +638,8 @@
    "pos": "adj",
    "ipa": "/ʌnˈfeɪvərəbl/",
    "vi": "không thuận lợi",
-   "ex": "The president has just realized that the launch of our new product must be postponed owing to unfavorable conditions in the market.",
-   "exVi": "Chủ tịch vừa nhận ra rằng việc ra mắt sản phẩm mới phải hoãn lại do điều kiện thị trường không thuận lợi.",
+   "ex": "The boat stayed on land because of unfavorable winds.",
+   "exVi": "Chiếc thuyền ở lại trên bờ vì gió không thuận lợi.",
    "topic": "exam-adj"
   },
   {
@@ -648,8 +648,8 @@
    "pos": "adj",
    "ipa": "/ˈkɒnfɪdənt/",
    "vi": "tự tin, tin chắc",
-   "ex": "Considering her ability, dedication, and expertise, I am confident that Ms. Yoko will be the most suitable person for the position of marketing manager.",
-   "exVi": "Xét năng lực, sự tận tụy và chuyên môn của cô ấy, tôi tin chắc cô Yoko là người phù hợp nhất cho vị trí trưởng phòng tiếp thị.",
+   "ex": "I am confident that the package will arrive tomorrow.",
+   "exVi": "Tôi tin chắc gói hàng sẽ đến vào ngày mai.",
    "topic": "exam-adj"
   },
   {
@@ -658,18 +658,18 @@
    "pos": "adj",
    "ipa": "/ˈæbsəluːt/",
    "vi": "tuyệt đối",
-   "ex": "We have absolute confidence in the product's ability to provide unrivaled protection in an exposed blast environment.",
-   "exVi": "Chúng tôi tin tuyệt đối vào khả năng bảo vệ vô song của sản phẩm trong môi trường dễ cháy nổ.",
+   "ex": "The pilot asked for absolute silence during the landing.",
+   "exVi": "Phi công yêu cầu im lặng tuyệt đối trong lúc hạ cánh.",
    "topic": "exam-adj"
   },
   {
    "id": "exam-adj:lively",
    "word": "lively",
    "pos": "adj",
-   "ipa": "/ˈlɑɪvli/",
+   "ipa": "/ˈlaɪvli/",
    "vi": "sôi nổi, sinh động",
-   "ex": "Last weekend, Terriville Community Center held a lively game night for neighborhood children.",
-   "exVi": "Cuối tuần trước, trung tâm cộng đồng Terriville đã tổ chức một đêm trò chơi sôi nổi cho trẻ em trong khu phố.",
+   "ex": "There was a lively discussion about the color of the walls.",
+   "exVi": "Đã có một cuộc thảo luận sôi nổi về màu tường.",
    "topic": "exam-adj"
   },
   {
@@ -678,8 +678,8 @@
    "pos": "adj",
    "ipa": "/daɪəˈɡnɒstɪk/",
    "vi": "(thuộc) chẩn đoán, kiểm tra",
-   "ex": "For a $95 diagnostic fee, our mechanics will determine what repairs are needed.",
-   "exVi": "Với phí kiểm tra 95 đô la, thợ máy của chúng tôi sẽ xác định cần sửa chữa những gì.",
+   "ex": "The mechanic ran a diagnostic test on the engine.",
+   "exVi": "Thợ máy chạy bài kiểm tra chẩn đoán động cơ.",
    "topic": "exam-adj"
   },
   {
@@ -688,8 +688,8 @@
    "pos": "adj",
    "ipa": "/ˈkwɒlɪfaɪd/",
    "vi": "đủ trình độ, đủ năng lực",
-   "ex": "Because of an abundance of qualified candidates, Xaniper Industries may take longer than expected to name a new CEO.",
-   "exVi": "Vì có quá nhiều ứng viên đủ năng lực, Xaniper Industries có thể mất nhiều thời gian hơn dự kiến để chọn CEO mới.",
+   "ex": "Only qualified electricians may open this box.",
+   "exVi": "Chỉ thợ điện đủ trình độ mới được mở hộp này.",
    "topic": "exam-adj"
   },
   {
@@ -698,8 +698,8 @@
    "pos": "adj",
    "ipa": "/əkˈseptəbl/",
    "vi": "chấp nhận được",
-   "ex": "A majority of the city's residents rated its transportation app as acceptable.",
-   "exVi": "Đa số cư dân thành phố đánh giá ứng dụng giao thông của thành phố là chấp nhận được.",
+   "ex": "Jeans are acceptable at this restaurant, but shorts are not.",
+   "exVi": "Quần jean chấp nhận được ở nhà hàng này, nhưng quần soóc thì không.",
    "topic": "exam-adj"
   },
   {
@@ -708,8 +708,8 @@
    "pos": "adj",
    "ipa": "/ˈfɔːmə(r)/",
    "vi": "cũ, trước đây",
-   "ex": "Ms. Yamada, former director of the Midlands Chamber of Commerce, was recently appointed to the state trade commission.",
-   "exVi": "Bà Yamada, cựu giám đốc Phòng Thương mại Midlands, vừa được bổ nhiệm vào ủy ban thương mại của bang.",
+   "ex": "The former owner left us a key to the wine cellar.",
+   "exVi": "Người chủ cũ để lại cho chúng tôi chìa khoá hầm rượu.",
    "topic": "exam-adj"
   },
   {
@@ -718,8 +718,8 @@
    "pos": "adj",
    "ipa": "/ˌsætɪsˈfæktəri/",
    "vi": "thỏa đáng, đạt yêu cầu",
-   "ex": "We hope our customer service team has answered your questions in a satisfactory manner.",
-   "exVi": "Chúng tôi hy vọng đội ngũ chăm sóc khách hàng đã trả lời câu hỏi của bạn một cách thỏa đáng.",
+   "ex": "The hotel gave a satisfactory answer to our complaint.",
+   "exVi": "Khách sạn đã trả lời thoả đáng khiếu nại của chúng tôi.",
    "topic": "exam-adj"
   },
   {
@@ -728,8 +728,8 @@
    "pos": "adj",
    "ipa": "/səˈsteɪnəbl/",
    "vi": "bền vững",
-   "ex": "The Terry Hoig Prize for sustainable architecture was awarded to Ms. Helblon on Tuesday.",
-   "exVi": "Giải thưởng Terry Hoig về kiến trúc bền vững đã được trao cho bà Helblon vào thứ Ba.",
+   "ex": "The furniture is made of wood from sustainable forests.",
+   "exVi": "Đồ nội thất được làm từ gỗ của những khu rừng bền vững.",
    "topic": "exam-adj"
   },
   {
@@ -738,8 +738,8 @@
    "pos": "adj",
    "ipa": "/prɪˈfɜːd/",
    "vi": "được ưu tiên, ưa chuộng hơn",
-   "ex": "The accounting department's new policy outlines the preferred process for the procurement of office equipment.",
-   "exVi": "Chính sách mới của phòng kế toán nêu quy trình ưu tiên để mua sắm thiết bị văn phòng.",
+   "ex": "Tell us your preferred delivery time, morning or evening.",
+   "exVi": "Hãy cho chúng tôi biết giờ giao hàng bạn ưa hơn, sáng hay tối.",
    "topic": "exam-adj"
   },
   {
@@ -748,8 +748,8 @@
    "pos": "adj",
    "ipa": "/kənˈstrʌktɪv/",
    "vi": "mang tính xây dựng",
-   "ex": "Managers at Afton Accounting are urged to provide constructive feedback to employees on a regular basis.",
-   "exVi": "Các quản lý tại Afton Accounting được khuyến khích thường xuyên góp ý mang tính xây dựng cho nhân viên.",
+   "ex": "The teacher’s constructive comments made my essay better.",
+   "exVi": "Nhận xét mang tính xây dựng của giáo viên giúp bài luận của tôi hay hơn.",
    "topic": "exam-adj"
   },
   {
@@ -758,8 +758,8 @@
    "pos": "adj",
    "ipa": "/rɪˈlaɪəbl/",
    "vi": "đáng tin cậy",
-   "ex": "Mr. Suh has requested that a more reliable copy machine be purchased for the finance department.",
-   "exVi": "Ông Suh đã đề nghị mua một máy photocopy đáng tin cậy hơn cho phòng tài chính.",
+   "ex": "You need a reliable car if you live in the mountains.",
+   "exVi": "Bạn cần một chiếc xe đáng tin cậy nếu sống trên núi.",
    "topic": "exam-adj"
   },
   {
@@ -768,8 +768,8 @@
    "pos": "adj",
    "ipa": "/daɪˈvɜːs/",
    "vi": "đa dạng",
-   "ex": "Professor McNamara has published books on a diverse range of topics.",
-   "exVi": "Giáo sư McNamara đã xuất bản sách về nhiều chủ đề đa dạng.",
+   "ex": "The city is famous for its diverse food and music.",
+   "exVi": "Thành phố nổi tiếng nhờ ẩm thực và âm nhạc đa dạng.",
    "topic": "exam-adj"
   },
   {
@@ -778,8 +778,8 @@
    "pos": "adj",
    "ipa": "/ˈpɜːsənəbl/",
    "vi": "dễ mến, ưa nhìn",
-   "ex": "Rosemont Department Store employees are said to be very well-informed, personable and responsive.",
-   "exVi": "Nhân viên cửa hàng bách hóa Rosemont được cho là rất am hiểu, dễ mến và nhanh nhạy.",
+   "ex": "The receptionist is personable and remembers every guest’s name.",
+   "exVi": "Nhân viên lễ tân dễ mến và nhớ tên từng vị khách.",
    "topic": "exam-adj"
   },
   {
@@ -788,8 +788,8 @@
    "pos": "adj",
    "ipa": "/mæɡˈnetɪk/",
    "vi": "có từ tính, nam châm",
-   "ex": "Attach the magnetic tray to any flat steel surface for easy storage of and access to household or automotive tools.",
-   "exVi": "Gắn khay nam châm lên bất kỳ bề mặt thép phẳng nào để dễ cất và lấy dụng cụ gia đình hoặc dụng cụ sửa xe.",
+   "ex": "A magnetic strip on the wall holds the kitchen knives.",
+   "exVi": "Một thanh nam châm trên tường giữ các con dao bếp.",
    "topic": "exam-adj"
   },
   {
@@ -798,8 +798,8 @@
    "pos": "adj",
    "ipa": "/ɪnˈɡeɪdʒd/",
    "vi": "chú tâm, cuốn hút; bận",
-   "ex": "Although much of the material was technical in nature, the audience appeared to remain engaged throughout Ms. Sharma's presentation.",
-   "exVi": "Dù phần lớn nội dung mang tính kỹ thuật, khán giả vẫn có vẻ chăm chú suốt bài thuyết trình của bà Sharma.",
+   "ex": "The puppet show kept the children engaged for an hour.",
+   "exVi": "Vở múa rối khiến bọn trẻ chăm chú suốt một giờ.",
    "topic": "exam-adj"
   },
   {
@@ -808,18 +808,18 @@
    "pos": "adj",
    "ipa": "/ˈnəʊtɪsəbl/",
    "vi": "đáng kể, dễ nhận thấy",
-   "ex": "There has been a noticeable decrease in requests for customer support this quarter.",
-   "exVi": "Quý này số yêu cầu hỗ trợ khách hàng đã giảm đáng kể.",
+   "ex": "There is a noticeable difference between the two shades of blue.",
+   "exVi": "Có sự khác biệt dễ nhận thấy giữa hai sắc xanh.",
    "topic": "exam-adj"
   },
   {
    "id": "exam-adj:coordinated",
    "word": "coordinated",
    "pos": "adj",
-   "ipa": "/koʊˈɔːrdɪneɪtɪd/",
+   "ipa": "/kəʊˈɔːdɪneɪtɪd/",
    "vi": "phối hợp nhịp nhàng",
-   "ex": "It will require a coordinated effort between the two countries to complete the railway line.",
-   "exVi": "Cần có nỗ lực phối hợp giữa hai nước để hoàn thành tuyến đường sắt.",
+   "ex": "Thanks to a coordinated effort, the beach was clean by noon.",
+   "exVi": "Nhờ nỗ lực phối hợp nhịp nhàng, bãi biển đã sạch trước buổi trưa.",
    "topic": "exam-adj"
   },
   {
@@ -828,8 +828,8 @@
    "pos": "adj",
    "ipa": "/ˈnesəsəri/",
    "vi": "cần thiết",
-   "ex": "Whether it is necessary to register for a student discount card depends on the needs of the individual.",
-   "exVi": "Có cần đăng ký thẻ giảm giá sinh viên hay không tùy vào nhu cầu của từng người.",
+   "ex": "It is not necessary to print your ticket.",
+   "exVi": "Không cần thiết phải in vé.",
    "topic": "exam-adj"
   },
   {
@@ -838,8 +838,8 @@
    "pos": "adv",
    "ipa": "/prɪˈsaɪsli/",
    "vi": "chính xác",
-   "ex": "The product team is designing mapping software that can precisely locate underground minerals.",
-   "exVi": "Nhóm sản phẩm đang thiết kế phần mềm bản đồ có thể định vị chính xác khoáng sản dưới lòng đất.",
+   "ex": "The train left at precisely 6:42.",
+   "exVi": "Tàu rời ga vào đúng 6 giờ 42 phút.",
    "topic": "exam-adv"
   },
   {
@@ -848,28 +848,28 @@
    "pos": "adv",
    "ipa": "/ˈæktɪvli/",
    "vi": "tích cực, chủ động",
-   "ex": "As part of its marketing campaign, Elegancia Dishware is actively soliciting feedback from customers.",
-   "exVi": "Trong chiến dịch tiếp thị, Elegancia Dishware đang tích cực thu thập ý kiến khách hàng.",
+   "ex": "The town actively supports young artists.",
+   "exVi": "Thị trấn tích cực hỗ trợ các nghệ sĩ trẻ.",
    "topic": "exam-adv"
   },
   {
    "id": "exam-adv:diligently",
    "word": "diligently",
    "pos": "adv",
-   "ipa": "/ˈdɪlədʒəntli/",
+   "ipa": "/ˈdɪlɪdʒəntli/",
    "vi": "chăm chỉ, cần mẫn",
-   "ex": "The plumbing position requires extensive training, even for those who studied diligently in technical school.",
-   "exVi": "Vị trí thợ ống nước đòi hỏi đào tạo nhiều, kể cả với những người đã học chăm chỉ ở trường kỹ thuật.",
+   "ex": "She practiced the piano diligently all summer.",
+   "exVi": "Cô ấy chăm chỉ tập đàn piano suốt mùa hè.",
    "topic": "exam-adv"
   },
   {
    "id": "exam-adv:abruptly",
    "word": "abruptly",
    "pos": "adv",
-   "ipa": "/əˈbrəptli/",
+   "ipa": "/əˈbrʌptli/",
    "vi": "đột ngột",
-   "ex": "Conradia Computers abruptly changed the direction of its marketing strategy last week.",
-   "exVi": "Tuần trước, Conradia Computers đã đột ngột thay đổi hướng chiến lược tiếp thị.",
+   "ex": "The music stopped abruptly when the lights went out.",
+   "exVi": "Nhạc đột ngột dừng khi đèn tắt.",
    "topic": "exam-adv"
   },
   {
@@ -878,8 +878,8 @@
    "pos": "adv",
    "ipa": "/ʌnˈsiːznəbli/",
    "vi": "bất thường so với mùa",
-   "ex": "The employee picnic will be postponed until next Friday because of the unseasonably cold temperatures this week.",
-   "exVi": "Buổi dã ngoại của nhân viên sẽ hoãn đến thứ Sáu tới vì tuần này lạnh bất thường so với mùa.",
+   "ex": "It was unseasonably cold for a day in June.",
+   "exVi": "Trời lạnh bất thường so với một ngày tháng Sáu.",
    "topic": "exam-adv"
   },
   {
@@ -888,38 +888,38 @@
    "pos": "adv",
    "ipa": "/kənˈsɪstəntli/",
    "vi": "liên tục, nhất quán",
-   "ex": "Our popular online training materials have consistently been shown to improve job seekers' skills.",
-   "exVi": "Tài liệu đào tạo trực tuyến được ưa chuộng của chúng tôi đã liên tục được chứng minh là cải thiện kỹ năng của người tìm việc.",
+   "ex": "This bakery is consistently voted the best in town.",
+   "exVi": "Tiệm bánh này liên tục được bình chọn ngon nhất thị trấn.",
    "topic": "exam-adv"
   },
   {
    "id": "exam-adv:hastily",
    "word": "hastily",
    "pos": "adv",
-   "ipa": "/ˈheɪstəli/",
+   "ipa": "/ˈheɪstɪli/",
    "vi": "vội vàng",
-   "ex": "Mr. Kane said he packed so hastily this morning that he forgot to bring a suit and tie for tomorrow's dinner.",
-   "exVi": "Ông Kane nói sáng nay ông xếp đồ vội đến nỗi quên mang bộ vest và cà vạt cho bữa tối mai.",
+   "ex": "He hastily packed a bag and ran for the last train.",
+   "exVi": "Anh ấy vội vàng xếp túi rồi chạy theo chuyến tàu cuối.",
    "topic": "exam-adv"
   },
   {
    "id": "exam-adv:previously",
    "word": "previously",
    "pos": "adv",
-   "ipa": "/ˈpriviəsli/",
+   "ipa": "/ˈpriːviəsli/",
    "vi": "trước đây",
-   "ex": "Mr. Hanley expressed interest in the position previously held by Ms. Akello.",
-   "exVi": "Ông Hanley bày tỏ quan tâm đến vị trí trước đây do bà Akello đảm nhiệm.",
+   "ex": "The office was previously a chocolate factory.",
+   "exVi": "Văn phòng này trước đây là một nhà máy sô-cô-la.",
    "topic": "exam-adv"
   },
   {
    "id": "exam-adv:regrettably",
    "word": "regrettably",
    "pos": "adv",
-   "ipa": "/rɪˈɡretəbliː/",
+   "ipa": "/rɪˈɡretəbli/",
    "vi": "đáng tiếc là",
-   "ex": "We would like to attend the retreat, but regrettably we are unavailable on that date.",
-   "exVi": "Chúng tôi rất muốn tham dự buổi nghỉ dưỡng, nhưng tiếc là hôm đó chúng tôi bận.",
+   "ex": "Regrettably, the castle is closed to visitors this month.",
+   "exVi": "Đáng tiếc là lâu đài đóng cửa với khách tham quan tháng này.",
    "topic": "exam-adv"
   },
   {
@@ -928,18 +928,18 @@
    "pos": "adv",
    "ipa": "/ˈwaɪdli/",
    "vi": "rộng rãi",
-   "ex": "Ms. Lim's best-selling novel has been widely praised.",
-   "exVi": "Cuốn tiểu thuyết bán chạy của bà Lim đã được khen ngợi rộng rãi.",
+   "ex": "Mobile payments are now widely accepted in small shops.",
+   "exVi": "Thanh toán di động giờ được chấp nhận rộng rãi ở các cửa hàng nhỏ.",
    "topic": "exam-adv"
   },
   {
    "id": "exam-adv:roughly",
    "word": "roughly",
    "pos": "adv",
-   "ipa": "/ˈrəfli/",
+   "ipa": "/ˈrʌfli/",
    "vi": "khoảng chừng",
-   "ex": "The installation of new benches throughout Haverford Park will cost roughly €5,000.",
-   "exVi": "Việc lắp đặt ghế dài mới khắp công viên Haverford sẽ tốn khoảng 5.000 euro.",
+   "ex": "The walk around the lake takes roughly forty minutes.",
+   "exVi": "Đi bộ quanh hồ mất khoảng bốn mươi phút.",
    "topic": "exam-adv"
   },
   {
@@ -948,8 +948,8 @@
    "pos": "adv",
    "ipa": "/ˌelsˈweə(r)/",
    "vi": "ở nơi khác",
-   "ex": "GT International Foods sells unique products that are difficult to find elsewhere.",
-   "exVi": "GT International Foods bán những sản phẩm độc đáo khó tìm ở nơi khác.",
+   "ex": "The shop had no bread left, so we looked elsewhere.",
+   "exVi": "Cửa hàng hết bánh mì nên chúng tôi tìm ở nơi khác.",
    "topic": "exam-adv"
   },
   {
@@ -958,38 +958,38 @@
    "pos": "adv",
    "ipa": "/ˈfeɪvərəbli/",
    "vi": "một cách tích cực, thuận lợi",
-   "ex": "Critics reacted favorably to the new musical, praising the exciting design and impressive choreography.",
-   "exVi": "Giới phê bình phản hồi tích cực về vở nhạc kịch mới, khen thiết kế hấp dẫn và vũ đạo ấn tượng.",
+   "ex": "Audiences responded favorably to the young violinist.",
+   "exVi": "Khán giả phản hồi tích cực với nghệ sĩ violin trẻ.",
    "topic": "exam-adv"
   },
   {
    "id": "exam-adv:financially",
    "word": "financially",
    "pos": "adv",
-   "ipa": "/fəˈnæntʃəlli/",
+   "ipa": "/faɪˈnænʃəli/",
    "vi": "về mặt tài chính",
-   "ex": "According to CEO Mayu Yamada, it would not be financially responsible to expand the warehouse at this time.",
-   "exVi": "Theo CEO Mayu Yamada, mở rộng nhà kho vào lúc này là không hợp lý về mặt tài chính.",
+   "ex": "Living with his parents helps him financially.",
+   "exVi": "Sống cùng bố mẹ giúp anh ấy về mặt tài chính.",
    "topic": "exam-adv"
   },
   {
    "id": "exam-adv:notably",
    "word": "notably",
    "pos": "adv",
-   "ipa": "/ˈnoʊtəbli/",
+   "ipa": "/ˈnəʊtəbli/",
    "vi": "đáng chú ý là",
-   "ex": "Several Seoul-based companies have notably redesigned their workplaces to be more colorful and comfortable.",
-   "exVi": "Đáng chú ý, nhiều công ty ở Seoul đã thiết kế lại nơi làm việc cho nhiều màu sắc và thoải mái hơn.",
+   "ex": "Several dishes, notably the fish soup, were excellent.",
+   "exVi": "Một số món, đáng chú ý là súp cá, rất xuất sắc.",
    "topic": "exam-adv"
   },
   {
    "id": "exam-adv:specifically",
    "word": "specifically",
    "pos": "adv",
-   "ipa": "/spɪˈsɪfɪkəlli/",
+   "ipa": "/spəˈsɪfɪkli/",
    "vi": "đặc biệt, cụ thể là",
-   "ex": "Our new app is specifically designed to provide data-driven insights to investment professionals.",
-   "exVi": "Ứng dụng mới của chúng tôi được thiết kế riêng để cung cấp thông tin dựa trên dữ liệu cho giới chuyên gia đầu tư.",
+   "ex": "This chair is designed specifically for tall people.",
+   "exVi": "Chiếc ghế này được thiết kế đặc biệt cho người cao.",
    "topic": "exam-adv"
   },
   {
@@ -998,28 +998,28 @@
    "pos": "adv",
    "ipa": "/kəˈlæbərətɪvli/",
    "vi": "một cách hợp tác",
-   "ex": "Two students from Wrisley University worked collaboratively on the design of the new library in Lorth Park.",
-   "exVi": "Hai sinh viên Đại học Wrisley đã cùng hợp tác thiết kế thư viện mới ở công viên Lorth.",
+   "ex": "The students worked collaboratively on a model of the bridge.",
+   "exVi": "Các sinh viên cùng hợp tác làm mô hình cây cầu.",
    "topic": "exam-adv"
   },
   {
    "id": "exam-adv:shortly",
    "word": "shortly",
    "pos": "adv",
-   "ipa": "/ˈʃɔrtli/",
+   "ipa": "/ˈʃɔːtli/",
    "vi": "sớm, chẳng bao lâu nữa",
-   "ex": "Operating instructions for the printer will be e-mailed to employees shortly.",
-   "exVi": "Hướng dẫn sử dụng máy in sẽ sớm được gửi qua e-mail cho nhân viên.",
+   "ex": "Please take a seat; the doctor will see you shortly.",
+   "exVi": "Mời ngồi; bác sĩ sẽ gặp bạn ngay thôi.",
    "topic": "exam-adv"
   },
   {
    "id": "exam-adv:objectively",
    "word": "objectively",
    "pos": "adv",
-   "ipa": "/əbˈdʒɛktɪvli/",
+   "ipa": "/əbˈdʒektɪvli/",
    "vi": "một cách khách quan",
-   "ex": "Mr. Ogbu's editor appreciated his ability to approach the subject matter objectively.",
-   "exVi": "Biên tập viên của ông Ogbu đánh giá cao khả năng tiếp cận chủ đề một cách khách quan của ông.",
+   "ex": "It is hard to judge your own cooking objectively.",
+   "exVi": "Thật khó để tự đánh giá món mình nấu một cách khách quan.",
    "topic": "exam-adv"
   },
   {
@@ -1028,58 +1028,58 @@
    "pos": "adv",
    "ipa": "/ɪˈlæbərətli/",
    "vi": "công phu, tỉ mỉ",
-   "ex": "Garza's Restaurant is elaborately decorated with paintings and photographs of southern Mexico.",
-   "exVi": "Nhà hàng Garza được trang trí công phu bằng tranh và ảnh về miền nam Mexico.",
+   "ex": "The wedding cake was elaborately decorated with sugar roses.",
+   "exVi": "Bánh cưới được trang trí công phu bằng hoa hồng đường.",
    "topic": "exam-adv"
   },
   {
    "id": "exam-adv:enthusiastically",
    "word": "enthusiastically",
    "pos": "adv",
-   "ipa": "/ɪnˌθuːziˈæstɪkəlli/",
+   "ipa": "/ɪnˌθjuːziˈæstɪkli/",
    "vi": "nhiệt tình, hào hứng",
-   "ex": "Dr. Grayston enthusiastically accepted the position of school superintendent.",
-   "exVi": "Tiến sĩ Grayston đã hào hứng nhận chức giám đốc học khu.",
+   "ex": "The crowd clapped enthusiastically after every song.",
+   "exVi": "Đám đông vỗ tay nhiệt tình sau mỗi bài hát.",
    "topic": "exam-adv"
   },
   {
    "id": "exam-adv:effectively",
    "word": "effectively",
    "pos": "adv",
-   "ipa": "/ɪˈfɛktɪvli/",
+   "ipa": "/ɪˈfektɪvli/",
    "vi": "coi như là; một cách hiệu quả",
-   "ex": "While its credit card system is offline, the Lexler Department Store is effectively closed for business.",
-   "exVi": "Trong lúc hệ thống thẻ tín dụng ngừng hoạt động, cửa hàng bách hóa Lexler coi như đóng cửa.",
+   "ex": "With both roads flooded, the village was effectively an island.",
+   "exVi": "Khi cả hai con đường bị ngập, ngôi làng coi như là một hòn đảo.",
    "topic": "exam-adv"
   },
   {
    "id": "exam-adv:continuously",
    "word": "continuously",
    "pos": "adv",
-   "ipa": "/kənˈtɪnjuːəsli/",
+   "ipa": "/kənˈtɪnjuəsli/",
    "vi": "liên tục",
-   "ex": "Line 73 is the oldest continuously operating bus line in Raymo City's history.",
-   "exVi": "Tuyến 73 là tuyến xe buýt hoạt động liên tục lâu đời nhất trong lịch sử thành phố Raymo.",
+   "ex": "The machine has run continuously for three days.",
+   "exVi": "Chiếc máy đã chạy liên tục ba ngày.",
    "topic": "exam-adv"
   },
   {
    "id": "exam-adv:persistently",
    "word": "persistently",
    "pos": "adv",
-   "ipa": "/pɜːˈsɪstəntliː/",
+   "ipa": "/pəˈsɪstəntli/",
    "vi": "bền bỉ, kiên trì",
-   "ex": "QIB will work Persistently to maintain sustainable growth and expansion plans.",
-   "exVi": "QIB sẽ làm việc bền bỉ để duy trì tăng trưởng bền vững và các kế hoạch mở rộng.",
+   "ex": "She persistently called the airline until she got a refund.",
+   "exVi": "Cô ấy kiên trì gọi cho hãng bay cho đến khi được hoàn tiền.",
    "topic": "exam-adv"
   },
   {
    "id": "exam-adv:centrally",
    "word": "centrally",
    "pos": "adv",
-   "ipa": "/ˈsɛntrəlli/",
+   "ipa": "/ˈsentrəli/",
    "vi": "ở trung tâm (centrally located)",
-   "ex": "Because the store was centrally located, it had a huge advantage in exposing its goods to the public, which had an impact on its increase in sales.",
-   "exVi": "Vì cửa hàng nằm ở vị trí trung tâm, nó có lợi thế lớn trong việc giới thiệu hàng hóa đến công chúng, góp phần tăng doanh số.",
+   "ex": "Our hotel was centrally located, so we walked everywhere.",
+   "exVi": "Khách sạn của chúng tôi nằm ở trung tâm nên đi đâu cũng đi bộ được.",
    "topic": "exam-adv"
   },
   {
@@ -1088,8 +1088,8 @@
    "pos": "adv",
    "ipa": "/ˈsuːtəbli/",
    "vi": "phù hợp, thích hợp",
-   "ex": "The meteorological agency recommended that tourists to the region be suitably dressed for frigid conditions.",
-   "exVi": "Cơ quan khí tượng khuyến cáo du khách đến vùng này nên mặc đồ phù hợp với thời tiết giá rét.",
+   "ex": "Everyone was suitably dressed for the rainy hike.",
+   "exVi": "Mọi người đều ăn mặc phù hợp cho chuyến đi bộ dưới mưa.",
    "topic": "exam-adv"
   },
   {
@@ -1098,8 +1098,8 @@
    "pos": "adj",
    "ipa": "/dɪˈvəʊtɪd/",
    "vi": "tận tâm, dồn sức (be devoted to)",
-   "ex": "Ryder Tech has been devoted to developing innovative solutions for supply chain optimization.",
-   "exVi": "Ryder Tech luôn dồn sức phát triển các giải pháp sáng tạo để tối ưu chuỗi cung ứng.",
+   "ex": "The nurse is devoted to her patients and rarely takes a day off.",
+   "exVi": "Cô y tá tận tâm với bệnh nhân và hiếm khi nghỉ ngày nào.",
    "topic": "exam-adj"
   },
   {
@@ -1108,18 +1108,18 @@
    "pos": "v",
    "ipa": "/ˈstɪmjuleɪt/",
    "vi": "thúc đẩy, kích thích",
-   "ex": "Local business owners predict that the newly opened theme park will stimulate economic growth.",
-   "exVi": "Các chủ doanh nghiệp địa phương dự đoán công viên giải trí mới mở sẽ thúc đẩy tăng trưởng kinh tế.",
+   "ex": "Lower taxes may stimulate the local economy.",
+   "exVi": "Giảm thuế có thể thúc đẩy kinh tế địa phương.",
    "topic": "exam-v"
   },
   {
    "id": "exam-adv:instantly",
    "word": "instantly",
    "pos": "adv",
-   "ipa": "/ˈɪntstəntli/",
+   "ipa": "/ˈɪnstəntli/",
    "vi": "ngay lập tức",
-   "ex": "Designers hope that the new logo will help consumers instantly recognize the brand.",
-   "exVi": "Các nhà thiết kế hy vọng logo mới sẽ giúp người tiêu dùng nhận ra thương hiệu ngay lập tức.",
+   "ex": "The photo was so good that I shared it instantly.",
+   "exVi": "Bức ảnh đẹp đến mức tôi chia sẻ ngay lập tức.",
    "topic": "exam-adv"
   },
   {
@@ -1128,8 +1128,8 @@
    "pos": "v",
    "ipa": "/rɪˈfreɪn/",
    "vi": "kiềm chế, hạn chế (refrain from)",
-   "ex": "Wonderworld Theme Park visitors are reminded to refrain from using mobile phones while enjoying the park's rides.",
-   "exVi": "Khách đến công viên Wonderworld được nhắc không sử dụng điện thoại khi chơi các trò chơi trong công viên.",
+   "ex": "Please refrain from feeding the ducks.",
+   "exVi": "Vui lòng không cho vịt ăn.",
    "topic": "exam-v"
   },
   {
@@ -1138,8 +1138,8 @@
    "pos": "v",
    "ipa": "/ɪˈlekt/",
    "vi": "bầu (bằng bỏ phiếu)",
-   "ex": "Board members will elect a new chairperson by secret ballot at the annual meeting in June.",
-   "exVi": "Các thành viên hội đồng quản trị sẽ bầu chủ tịch mới bằng bỏ phiếu kín tại cuộc họp thường niên tháng 6.",
+   "ex": "The club members elected a new president last night.",
+   "exVi": "Tối qua các hội viên câu lạc bộ đã bầu chủ tịch mới.",
    "topic": "exam-v"
   },
   {
@@ -1148,18 +1148,18 @@
    "pos": "adj",
    "ipa": "/strɪkt/",
    "vi": "nghiêm ngặt",
-   "ex": "To avoid contamination from agricultural goods, the country has strict regulations regarding imports.",
-   "exVi": "Để tránh nhiễm bẩn từ hàng nông sản, nước này có quy định nghiêm ngặt về hàng nhập khẩu.",
+   "ex": "The laboratory has strict rules about food and drinks.",
+   "exVi": "Phòng thí nghiệm có quy định nghiêm ngặt về đồ ăn thức uống.",
    "topic": "exam-adj"
   },
   {
    "id": "exam-adv:necessarily",
    "word": "necessarily",
    "pos": "adv",
-   "ipa": "/ˌnɛsəˈsɛrəli/",
+   "ipa": "/ˌnesəˈserəli/",
    "vi": "nhất thiết (not necessarily: không hẳn)",
-   "ex": "Working long hours does not necessarily contribute to an increase in productivity overall.",
-   "exVi": "Làm việc nhiều giờ không hẳn sẽ giúp tăng năng suất tổng thể.",
+   "ex": "An expensive wine is not necessarily a good one.",
+   "exVi": "Rượu đắt tiền không hẳn là rượu ngon.",
    "topic": "exam-adv"
   },
   {
@@ -1168,8 +1168,8 @@
    "pos": "n",
    "ipa": "/ʌnˈsɜːtənti/",
    "vi": "sự không chắc chắn, băn khoăn",
-   "ex": "During the presentation, exhibiting confidence will help to reduce investors' uncertainties about the project.",
-   "exVi": "Trong buổi thuyết trình, thể hiện sự tự tin sẽ giúp giảm những băn khoăn của nhà đầu tư về dự án.",
+   "ex": "There is some uncertainty about the date of the wedding.",
+   "exVi": "Vẫn còn chút chưa chắc chắn về ngày cưới.",
    "topic": "exam-n"
   },
   {
@@ -1178,8 +1178,8 @@
    "pos": "v",
    "ipa": "/ˈkwɒlɪfaɪ/",
    "vi": "đủ điều kiện, đủ tiêu chuẩn",
-   "ex": "To qualify for the sales position, candidates must have at least three years of relevant experience.",
-   "exVi": "Để đủ điều kiện ứng tuyển vị trí bán hàng, ứng viên phải có ít nhất ba năm kinh nghiệm liên quan.",
+   "ex": "Students under eighteen qualify for a cheaper bus pass.",
+   "exVi": "Học sinh dưới mười tám tuổi đủ điều kiện mua vé xe buýt rẻ hơn.",
    "topic": "exam-v"
   },
   {
@@ -1188,8 +1188,8 @@
    "pos": "n",
    "ipa": "/ˌæktɪˈveɪʃn/",
    "vi": "sự kích hoạt",
-   "ex": "The activation of your online account will be completed within 24 hours after your details are verified.",
-   "exVi": "Việc kích hoạt tài khoản trực tuyến của bạn sẽ hoàn tất trong vòng 24 giờ sau khi thông tin được xác minh.",
+   "ex": "Activation of your new bank card takes only a minute.",
+   "exVi": "Việc kích hoạt thẻ ngân hàng mới chỉ mất một phút.",
    "topic": "exam-n"
   },
   {
@@ -1198,28 +1198,28 @@
    "pos": "v",
    "ipa": "/dəʊˈneɪt/",
    "vi": "quyên góp, tặng",
-   "ex": "Visitors to the cathedral can easily donate five euros by tapping their credit card on the payment terminal.",
-   "exVi": "Khách tham quan nhà thờ có thể dễ dàng quyên góp 5 euro bằng cách chạm thẻ tín dụng vào máy thanh toán.",
+   "ex": "The author donated two hundred books to our school.",
+   "exVi": "Tác giả đã tặng trường chúng tôi hai trăm cuốn sách.",
    "topic": "exam-v"
   },
   {
    "id": "exam-v:honor",
    "word": "honor",
    "pos": "v",
-   "ipa": "/ˈɒnə/",
+   "ipa": "/ˈɒnə(r)/",
    "vi": "vinh danh, tôn vinh",
-   "ex": "At the year-end party, Ms. Cohen was honored with the Employee of the Year award for her exceptional dedication and outstanding performance.",
-   "exVi": "Tại tiệc cuối năm, bà Cohen được vinh danh với giải Nhân viên của năm nhờ sự tận tụy và thành tích xuất sắc.",
+   "ex": "A concert was held to honor the retired conductor.",
+   "exVi": "Một buổi hoà nhạc được tổ chức để vinh danh vị nhạc trưởng đã nghỉ hưu.",
    "topic": "exam-v"
   },
   {
    "id": "exam-adv:expertly",
    "word": "expertly",
    "pos": "adv",
-   "ipa": "/ˈɛkˌspɜːtli/",
+   "ipa": "/ˈekspɜːtli/",
    "vi": "thành thạo, điêu luyện",
-   "ex": "The technician expertly diagnosed the issue with the packing machine, minimizing downtime for the factory.",
-   "exVi": "Kỹ thuật viên đã chẩn đoán thành thạo sự cố của máy đóng gói, giúp nhà máy giảm thời gian ngừng hoạt động.",
+   "ex": "The chef expertly cut the fish into thin slices.",
+   "exVi": "Đầu bếp điêu luyện cắt cá thành từng lát mỏng.",
    "topic": "exam-adv"
   },
   {
@@ -1228,8 +1228,8 @@
    "pos": "adj",
    "ipa": "/trænsˈfɜːrəbl/",
    "vi": "có thể chuyển nhượng",
-   "ex": "The event's policy clearly indicates that the tickets purchased are not transferable and must be used by the original buyer.",
-   "exVi": "Chính sách của sự kiện ghi rõ vé đã mua không được chuyển nhượng và phải do chính người mua sử dụng.",
+   "ex": "The ticket is transferable, so a friend may use it.",
+   "exVi": "Vé có thể chuyển nhượng nên bạn của bạn dùng được.",
    "topic": "exam-adj"
   },
   {
@@ -1238,8 +1238,8 @@
    "pos": "v",
    "ipa": "/kaʊnt ɒn/",
    "vi": "trông cậy vào",
-   "ex": "Evergreen Footwear is counting on the latest advertising campaign to boost its shoe sales.",
-   "exVi": "Evergreen Footwear đang trông cậy vào chiến dịch quảng cáo mới nhất để tăng doanh số giày.",
+   "ex": "You can always count on Maria to bring good snacks.",
+   "exVi": "Bạn luôn có thể trông cậy Maria mang đồ ăn vặt ngon đến.",
    "topic": "exam-v"
   },
   {
@@ -1248,18 +1248,18 @@
    "pos": "n",
    "ipa": "/əˈtendəns/",
    "vi": "sự có mặt, chuyên cần",
-   "ex": "The participants who had perfect class attendance for the entire fall session were recognized by the instructor.",
-   "exVi": "Những học viên đi học đầy đủ suốt khóa mùa thu đã được giảng viên tuyên dương.",
+   "ex": "Regular attendance is important in a language class.",
+   "exVi": "Đi học đều đặn rất quan trọng trong lớp ngoại ngữ.",
    "topic": "exam-n"
   },
   {
    "id": "exam-adv:formerly",
    "word": "formerly",
    "pos": "adv",
-   "ipa": "/ˈfɔrmərli/",
+   "ipa": "/ˈfɔːməli/",
    "vi": "trước đây",
-   "ex": "Formerly used as a ceramics factory, the Lunetta Building is now a modern office complex.",
-   "exVi": "Trước đây là xưởng gốm, tòa nhà Lunetta giờ là khu văn phòng hiện đại.",
+   "ex": "The gallery, formerly a church, has wonderful light.",
+   "exVi": "Phòng tranh, trước đây là nhà thờ, có ánh sáng tuyệt đẹp.",
    "topic": "exam-adv"
   },
   {
@@ -1268,18 +1268,18 @@
    "pos": "v",
    "ipa": "/ænˈtɪsɪpeɪt/",
    "vi": "dự đoán, lường trước",
-   "ex": "Tickets for Saturday's football game sold out on Thursday, much sooner than organizers had anticipated.",
-   "exVi": "Vé trận bóng đá thứ Bảy đã bán hết vào thứ Năm, sớm hơn nhiều so với ban tổ chức dự đoán.",
+   "ex": "Drivers should anticipate long lines at the border this weekend.",
+   "exVi": "Tài xế nên lường trước cảnh xếp hàng dài ở biên giới cuối tuần này.",
    "topic": "exam-v"
   },
   {
    "id": "exam-adv:consequently",
    "word": "consequently",
    "pos": "adv",
-   "ipa": "/ˈkɑːntsəˌkwɛntli/",
+   "ipa": "/ˈkɒnsɪkwəntli/",
    "vi": "do đó, vì vậy",
-   "ex": "The original plans for the festival went well over the budget and consequently required additional funding from sponsors to proceed.",
-   "exVi": "Kế hoạch ban đầu của lễ hội vượt xa ngân sách và do đó cần thêm tiền tài trợ để tiếp tục.",
+   "ex": "The oven broke; consequently, only cold food was served.",
+   "exVi": "Lò bị hỏng; do đó chỉ có đồ ăn nguội được phục vụ.",
    "topic": "exam-adv"
   },
   {
@@ -1288,8 +1288,8 @@
    "pos": "adj",
    "ipa": "/kənˈsɪdərəbl/",
    "vi": "đáng kể",
-   "ex": "Cheshire Inc.'s policy changes had considerable effects on the company's overall efficiency.",
-   "exVi": "Những thay đổi chính sách của Cheshire Inc. đã ảnh hưởng đáng kể đến hiệu quả chung của công ty.",
+   "ex": "Restoring the old piano took considerable time and money.",
+   "exVi": "Phục chế cây đàn piano cũ tốn đáng kể thời gian và tiền bạc.",
    "topic": "exam-adj"
   },
   {
@@ -1298,8 +1298,8 @@
    "pos": "adj",
    "ipa": "/ɪnˈtɜːnl/",
    "vi": "nội bộ",
-   "ex": "Team leaders at Hamilton Enterprises always communicate and cooperate with each other to prevent internal conflicts.",
-   "exVi": "Các trưởng nhóm ở Hamilton Enterprises luôn trao đổi và hợp tác với nhau để tránh mâu thuẫn nội bộ.",
+   "ex": "The memo is for internal use only.",
+   "exVi": "Bản ghi nhớ chỉ dùng trong nội bộ.",
    "topic": "exam-adj"
   },
   {
@@ -1308,8 +1308,8 @@
    "pos": "adj",
    "ipa": "/əˈpærənt/",
    "vi": "rõ ràng, hiển nhiên",
-   "ex": "According to the quarterly report, it became apparent that our employee productivity had improved since the equipment upgrades.",
-   "exVi": "Theo báo cáo quý, rõ ràng năng suất của nhân viên đã cải thiện kể từ khi nâng cấp thiết bị.",
+   "ex": "It soon became apparent that we were lost.",
+   "exVi": "Chẳng mấy chốc đã rõ ràng là chúng tôi bị lạc.",
    "topic": "exam-adj"
   },
   {
@@ -1318,8 +1318,8 @@
    "pos": "n",
    "ipa": "/ˈkrɪtɪk/",
    "vi": "nhà phê bình",
-   "ex": "Due to many positive reviews from critics, Ms. Howard purchased the first novel in the Bright Wonders series.",
-   "exVi": "Nhờ nhiều đánh giá tích cực từ giới phê bình, bà Howard đã mua cuốn tiểu thuyết đầu tiên của loạt Bright Wonders.",
+   "ex": "One critic called the film the best comedy of the year.",
+   "exVi": "Một nhà phê bình gọi bộ phim là phim hài hay nhất năm.",
    "topic": "exam-n"
   },
   {
@@ -1328,8 +1328,8 @@
    "pos": "n",
    "ipa": "/ˈfiːdbæk/",
    "vi": "ý kiến phản hồi",
-   "ex": "We should hold a meeting to invite the employees' feedback on the location of the future office expansion to ensure it meets the team's needs.",
-   "exVi": "Chúng ta nên tổ chức cuộc họp để lấy ý kiến nhân viên về địa điểm mở rộng văn phòng, đảm bảo đáp ứng nhu cầu của nhóm.",
+   "ex": "The cook asks guests for feedback after every meal.",
+   "exVi": "Người đầu bếp xin ý kiến phản hồi của khách sau mỗi bữa.",
    "topic": "exam-n"
   },
   {
@@ -1338,8 +1338,8 @@
    "pos": "adj",
    "ipa": "/dɪˈstɪŋktɪv/",
    "vi": "đặc trưng, dễ nhận ra",
-   "ex": "Pro-TX athletic shoes can be recognized almost instantly from a distance on account of their distinctive logo.",
-   "exVi": "Giày thể thao Pro-TX có thể được nhận ra gần như ngay lập tức từ xa nhờ logo đặc trưng.",
+   "ex": "The bird is easy to find because of its distinctive song.",
+   "exVi": "Loài chim này dễ tìm nhờ tiếng hót đặc trưng.",
    "topic": "exam-adj"
   },
   {
@@ -1348,8 +1348,8 @@
    "pos": "n",
    "ipa": "/ˌreprɪˈzentətɪv/",
    "vi": "người đại diện, nhân viên (sales representative)",
-   "ex": "Those interested in starting a free trial of our commercial video monitoring service are asked to contact our sales representative after this demonstration.",
-   "exVi": "Ai muốn dùng thử miễn phí dịch vụ giám sát video thương mại xin liên hệ nhân viên kinh doanh của chúng tôi sau buổi giới thiệu này.",
+   "ex": "A sales representative showed us three kinds of windows.",
+   "exVi": "Một nhân viên kinh doanh giới thiệu cho chúng tôi ba loại cửa sổ.",
    "topic": "exam-n"
   },
   {
@@ -1358,28 +1358,28 @@
    "pos": "adj",
    "ipa": "/ˈkɒmplɪkeɪtɪd/",
    "vi": "phức tạp",
-   "ex": "Now that we have streamlined the process, completing the project on time is not a complicated task.",
-   "exVi": "Vì chúng ta đã tinh gọn quy trình, hoàn thành dự án đúng hạn không còn là việc phức tạp.",
+   "ex": "The rules of the game are too complicated for small children.",
+   "exVi": "Luật trò chơi quá phức tạp với trẻ nhỏ.",
    "topic": "exam-adj"
   },
   {
    "id": "exam-adv:generously",
    "word": "generously",
    "pos": "adv",
-   "ipa": "/ˈdʒɛnrəsli/",
+   "ipa": "/ˈdʒenərəsli/",
    "vi": "hào phóng",
-   "ex": "The owner of Granville Stadium has generously agreed to let the Children's Baseball League use the site free of charge.",
-   "exVi": "Chủ sân vận động Granville đã hào phóng đồng ý cho giải bóng chày thiếu nhi sử dụng sân miễn phí.",
+   "ex": "The hotel owner generously let us stay an extra night.",
+   "exVi": "Chủ khách sạn hào phóng cho chúng tôi ở thêm một đêm.",
    "topic": "exam-adv"
   },
   {
    "id": "exam-v:comply",
    "word": "comply",
    "pos": "v",
-   "ipa": "/kəmˈplɑɪ/",
+   "ipa": "/kəmˈplaɪ/",
    "vi": "tuân thủ (comply with)",
-   "ex": "While preparing for the safety inspection, please ensure that all boxes are removed from the hallways to comply with fire regulations.",
-   "exVi": "Trong lúc chuẩn bị kiểm tra an toàn, vui lòng đảm bảo dọn hết thùng ra khỏi hành lang để tuân thủ quy định phòng cháy.",
+   "ex": "All toys must comply with safety standards.",
+   "exVi": "Mọi đồ chơi phải tuân thủ tiêu chuẩn an toàn.",
    "topic": "exam-v"
   },
   {
@@ -1388,8 +1388,8 @@
    "pos": "v",
    "ipa": "/ˈsɜːtɪfaɪ/",
    "vi": "chứng nhận, cấp chứng chỉ",
-   "ex": "As explained in the company's brochure, all of the tax accountants at Bennett Consulting are certified by the state.",
-   "exVi": "Như đã nêu trong tài liệu giới thiệu, tất cả kế toán thuế của Bennett Consulting đều được nhà nước cấp chứng nhận.",
+   "ex": "The school is certified to teach first aid.",
+   "exVi": "Trường được chứng nhận đủ điều kiện dạy sơ cứu.",
    "topic": "exam-v"
   },
   {
@@ -1398,8 +1398,8 @@
    "pos": "adv",
    "ipa": "/sɪɡˈnɪfɪkəntli/",
    "vi": "đáng kể",
-   "ex": "During Mr. Nagahori's tenure as CEO at Unten Properties, the company has grown significantly.",
-   "exVi": "Trong nhiệm kỳ CEO của ông Nagahori tại Unten Properties, công ty đã phát triển đáng kể.",
+   "ex": "The new windows have significantly reduced the noise.",
+   "exVi": "Cửa sổ mới đã giảm đáng kể tiếng ồn.",
    "topic": "exam-adv"
   }
  ]

@@ -1,0 +1,151 @@
+#SOURCE Đề tự soạn 6
+@101 pronouns
+Q: Mr. Alvarado has not decided whether ------- will attend the trade fair in Lyon.
+O: he | him | his | himself
+E: Làm chủ ngữ của "will attend" → he.
+V: Ông Alvarado chưa quyết định có dự hội chợ thương mại ở Lyon hay không.
+@102 vocab-in-context
+Q: The new printer is much quieter and uses less ------- than the old one.
+O: electricity | attendance | politeness | furniture
+E: Máy in "tốn ít điện hơn" → electricity.
+V: Máy in mới êm hơn nhiều và tốn ít điện hơn máy cũ.
+@103 word-form
+Q: The gallery is within walking ------- of the main train station.
+O: distance | distant | distantly | distances
+E: Cụm cố định "within walking distance" = trong khoảng đi bộ được.
+V: Phòng trưng bày nằm trong khoảng cách đi bộ từ ga chính.
+@104 prepositions
+Q: The results of the customer survey will be announced ------- Monday's meeting.
+O: during | among | between | onto
+E: "during + sự kiện" = trong lúc. among/between chỉ vị trí giữa nhiều/hai đối tượng.
+V: Kết quả khảo sát khách hàng sẽ được công bố trong cuộc họp thứ Hai.
+@105 word-form
+Q: The sofa can be ------- turned into a bed for overnight guests.
+O: easily | easy | ease | easier
+E: Bổ nghĩa cho động từ "be turned" cần trạng từ → easily.
+V: Ghế sô pha có thể dễ dàng biến thành giường cho khách ngủ lại.
+@106 conjunctions
+Q: Neither the front door ------- the garage was locked when the guard arrived.
+O: nor | or | and | but
+E: Cặp liên từ "neither ... nor".
+V: Khi bảo vệ đến, cả cửa trước lẫn ga-ra đều không khoá.
+@107 vocab-in-context
+Q: Our chef can ------- most dishes for guests who do not eat meat.
+O: adapt | depart | compete | rely
+E: "adapt a dish" = điều chỉnh món ăn. depart, compete, rely không đi trực tiếp với tân ngữ này.
+V: Bếp trưởng của chúng tôi có thể điều chỉnh hầu hết món ăn cho khách không ăn thịt.
+@108 tenses
+Q: The construction crew usually ------- work at seven in the morning.
+O: begins | beginning | have begun | to begin
+E: "usually" → hiện tại đơn; chủ ngữ "crew" số ít → begins.
+V: Đội xây dựng thường bắt đầu làm lúc bảy giờ sáng.
+@109 vocab-in-context
+Q: To receive a refund, you must return the product in its original -------.
+O: packaging | shopping | opinion | weather
+E: "original packaging" = bao bì gốc.
+V: Để được hoàn tiền, bạn phải trả sản phẩm còn nguyên bao bì gốc.
+@110 word-form
+Q: Dr. Sorensen's lecture on sleep was surprisingly -------.
+O: entertaining | entertain | entertained | entertainment
+E: Sau "was" và trạng từ cần tính từ; bài giảng "gây thích thú" → entertaining (chủ động), không phải entertained (cảm giác của người).
+V: Bài giảng về giấc ngủ của tiến sĩ Sorensen thú vị đến bất ngờ.
+@111 prepositions
+Q: Please keep your ticket with you ------- the end of the performance.
+O: until | by | within | since
+E: Hành động kéo dài đến một mốc → until. by dùng cho hạn chót hoàn thành một việc.
+V: Vui lòng giữ vé cho đến khi buổi diễn kết thúc.
+@112 vocab-in-context
+Q: The museum is closed on Mondays ------- for school groups with reservations.
+O: except | instead | apart | rather
+E: "except for" = ngoại trừ. instead đi với of, apart với from, rather với than.
+V: Bảo tàng đóng cửa thứ Hai, ngoại trừ các đoàn học sinh đã đặt trước.
+@113 relative
+Q: The customers to ------- we sent samples have all placed large orders.
+O: whom | who | which | whose
+E: Sau giới từ "to", chỉ người → whom.
+V: Những khách hàng được chúng tôi gửi mẫu đều đã đặt đơn lớn.
+@114 word-form
+Q: Workers wear bright yellow vests to increase their ------- at night.
+O: visibility | visible | visibly | vision
+E: Sau "their" cần danh từ; "khả năng được nhìn thấy" → visibility. vision là thị lực của chính người đó.
+V: Công nhân mặc áo gi-lê vàng sáng để dễ được nhìn thấy vào ban đêm.
+@115 vocab-in-context
+Q: The airline has added two daily flights in ------- to growing demand from tourists.
+O: response | contrast | addition | favor
+E: "in response to" = để đáp ứng. "in contrast to" (trái với) và "in addition to" (ngoài ra) sai nghĩa; favor đi với of.
+V: Hãng hàng không thêm hai chuyến mỗi ngày để đáp ứng nhu cầu tăng của khách du lịch.
+@116 comparison
+Q: The second interview was not ------- difficult as Ms. Appiah had expected.
+O: as | such | more | than
+E: Cấu trúc "not as + tính từ + as".
+V: Buổi phỏng vấn thứ hai không khó như cô Appiah nghĩ.
+@117 vocab-in-context
+Q: The city has hired a consultant to ------- ways of making the harbor safer.
+O: identify | apologize | resemble | persuade
+E: "identify ways" = tìm ra, xác định các cách.
+V: Thành phố đã thuê chuyên gia tư vấn để tìm ra cách giúp bến cảng an toàn hơn.
+@118 conjunctions
+Q: Mr. Rhee arrived early ------- he could review his notes before the speech.
+O: so that | in order to | because of | as soon as
+E: "so that + S + could" chỉ mục đích. in order to đi với động từ nguyên mẫu; because of đi với danh từ.
+V: Ông Rhee đến sớm để có thể xem lại ghi chú trước bài phát biểu.
+@119 word-form
+Q: The charity distributes meals to people who are ------- unable to leave their homes.
+O: physically | physical | physics | physician
+E: Bổ nghĩa cho tính từ "unable" cần trạng từ → physically.
+V: Tổ chức từ thiện phát bữa ăn cho người không thể ra khỏi nhà vì lý do thể chất.
+@120 vocab-in-context
+Q: Because the invoice was -------, the client asked us to send a corrected one.
+O: inaccurate | inexpensive | invisible | inactive
+E: Phải gửi bản sửa vì hoá đơn "không chính xác" → inaccurate.
+V: Vì hoá đơn không chính xác, khách hàng đề nghị chúng tôi gửi bản đã sửa.
+@121 pronouns
+Q: The two designs are so alike that customers often confuse one with -------.
+O: the other | other | others | each
+E: Có hai thiết kế: "one ... the other".
+V: Hai thiết kế giống nhau đến mức khách thường nhầm cái này với cái kia.
+@122 passive
+Q: The bridge has been ------- to traffic since the storm damaged its supports.
+O: closed | closing | close | closes
+E: "has been + quá khứ phân từ" (bị động) → closed.
+V: Cây cầu bị đóng, cấm xe qua lại từ khi cơn bão làm hỏng trụ cầu.
+@123 vocab-in-context
+Q: Ms. Dlamini speaks French -------, having lived in Paris for ten years.
+O: fluently | scarcely | thickly | narrowly
+E: "speak a language fluently" = nói trôi chảy.
+V: Bà Dlamini nói tiếng Pháp trôi chảy vì đã sống ở Paris mười năm.
+@124 word-form
+Q: The two firms signed a contract that is ------- to both sides.
+O: beneficial | benefit | benefits | beneficially
+E: Sau "is" và trước "to" cần tính từ → beneficial to (có lợi cho).
+V: Hai công ty ký một hợp đồng có lợi cho cả hai bên.
+@125 verb-forms
+Q: The landlord agreed ------- the windows before the new tenant moves in.
+O: to replace | replacing | replace | replaced
+E: Cấu trúc "agree + to V" → to replace.
+V: Chủ nhà đồng ý thay cửa sổ trước khi người thuê mới dọn vào.
+@126 conjunctions
+Q: We can meet at the café on Main Street ------- you would rather talk at the office.
+O: unless | despite | because of | whereas
+E: "trừ khi bạn muốn nói chuyện ở văn phòng" → unless.
+V: Chúng ta có thể gặp ở quán cà phê trên phố Main, trừ khi bạn muốn nói chuyện ở văn phòng.
+@127 vocab-in-context
+Q: Several streets were closed to ------- the crowds at the summer parade.
+O: accommodate | recommend | manufacture | translate
+E: "accommodate the crowds" = đủ chỗ cho đám đông.
+V: Vài con phố được đóng lại để có đủ chỗ cho đám đông dự diễu hành mùa hè.
+@128 word-form
+Q: The ------- of the old cinema took the workers less than two weeks.
+O: demolition | demolish | demolished | demolishing
+E: Giữa "The" và "of" cần danh từ → demolition (việc phá dỡ).
+V: Việc phá dỡ rạp phim cũ chỉ mất chưa đến hai tuần.
+@129 prepositions
+Q: Most of the hotel's staff members have been trained ------- first aid.
+O: in | of | to | at
+E: "be trained in + lĩnh vực" = được đào tạo về.
+V: Hầu hết nhân viên khách sạn đã được đào tạo về sơ cứu.
+@130 vocab-in-context
+Q: The ------- of the training program is six weeks, including one week of fieldwork.
+O: length | weight | height | taste
+E: "The length of the program" = thời lượng chương trình.
+V: Chương trình đào tạo kéo dài sáu tuần, gồm một tuần thực địa.

@@ -1,0 +1,22 @@
+# Part 4 (Bài nói). Định dạng như part3.txt; thêm K: loại bài nói (tiếng Anh, giọng đọc nhắc tới)
+
+@ pharmacy-delivery | Nhà thuốc giao hàng tận nơi
+K: excerpt from a meeting
+M: Thanks for coming in early, everyone. Starting Monday, our pharmacy will offer free home delivery to customers who live within five kilometers of the store.
+= Cảm ơn mọi người đã đến sớm. Từ thứ Hai, nhà thuốc sẽ giao hàng miễn phí tận nhà cho khách sống trong bán kính năm kilômét.
+M: Orders placed before noon will go out the same afternoon. Now, some of you have asked how this will affect your work. Well, nobody here will need a van. We've signed a contract with a local courier.
+= Đơn đặt trước buổi trưa sẽ được giao ngay chiều hôm đó. Vài bạn có hỏi việc này ảnh hưởng thế nào tới công việc của mình. Không ai ở đây cần tới xe tải đâu. Chúng ta đã ký hợp đồng với một đơn vị giao hàng địa phương.
+M: Your job is simply to check each customer's address and put a yellow label on the bag. I've left some labels by each register, so let's practice with a few sample orders before the doors open.
+= Việc của các bạn chỉ là kiểm tra địa chỉ khách và dán nhãn vàng lên túi. Tôi đã để sẵn nhãn cạnh mỗi quầy tính tiền, nên ta hãy tập với vài đơn mẫu trước khi mở cửa.
+Q: What is the speaker announcing? | Người nói thông báo điều gì?
++ A new delivery service
+- A change in store hours | A reduction in prices | The opening of a second location
+E: "Starting Monday, our pharmacy will offer free home delivery" → dịch vụ giao hàng mới.
+Q: What does the speaker imply when he says, "nobody here will need a van"? | Người nói ngụ ý gì khi nói "nobody here will need a van"?
++ Employees will not make the deliveries.
+- Some vehicles have been sold. | The store is easy to reach on foot. | A business trip has been canceled.
+E: Ngay sau đó: "We've signed a contract with a local courier" → bên ngoài lo việc giao, nhân viên không phải giao.
+Q: What will the listeners most likely do next? | Người nghe nhiều khả năng sẽ làm gì tiếp theo?
++ Practice a procedure
+- Unload some boxes | Meet with a courier | Clean the registers
+E: "let's practice with a few sample orders before the doors open".

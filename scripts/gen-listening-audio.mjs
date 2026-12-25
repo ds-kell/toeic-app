@@ -2,6 +2,7 @@
 //
 //   node scripts/gen-listening-audio.mjs <thư-mục-có-kokoro-js> [số-tiến-trình=5]
 //
+// Đọc cả phần nghe của đề thi thử (src/data/mock-tests.json): khoảng chờ chọn đáp án ghi luôn trong file.
 // Mỗi câu Part 2 / mỗi hội thoại / mỗi bài nói là một file. Nhiều người nói = nhiều giọng (Mỹ + Anh).
 // Ra:  assets/audio/listening/<hash>.m4a  +  src/data/listening-audio.ts (file + giây bắt đầu từng đoạn, để tô dòng / nghe lại)
 // Chạy lại thì chỉ sinh bài có lời thoại hoặc giọng thay đổi, xoá file không còn dùng.
@@ -19,6 +20,36 @@ const INDEX = join(ROOT, 'src/data/listening-audio.ts');
 const BITRATE = 40000;
 const RATE = 24000;
 
+const NARRATOR = 'am_michael';
+/** Giây chờ sau mỗi câu, theo nhịp đề thật: 5 giây ở Part 1–2, 8 giây ở Part 3–4, 12 giây cho câu có bảng */
+const WAIT = { short: 5, long: 8, graphic: 12 };
+
+/** Phần nghe của đề thi thử. Mốc thời gian: Part 1 bốn câu; Part 2 câu hỏi, A, B, C; Part 3–4 từng lời thoại rồi từng câu hỏi. */
+function mockClips() {
+  const { directions, tests } = JSON.parse(readFileSync(join(ROOT, 'src/data/mock-tests.json'), 'utf8'));
+  const say = (text, gap = 0) => ({ text, voice: NARRATOR, gap });
+  const wait = (gap) => ({ text: '', gap });
+  const clips = directions.map((d) => ({ id: `m-dir-${d.part}`, parts: [say(d.text, 0.4), wait(3)] }));
+  for (const x of tests.flatMap((t) => t.groups)) {
+    if (x.part > 4) continue;
+    const { num, q, options } = x.questions[0];
+    const letters = (voice) => options.flatMap((o, i) => [{ text: `${'ABCD'[i]}.`, voice, gap: i ? 0.9 : 1.1, mark: true }, { text: o, voice, gap: 0.3 }]);
+    let parts;
+    if (x.part === 1) parts = [say(`Number ${num}. Look at the picture for number ${num}.`, 0.3), ...letters(x.voices[0]), wait(WAIT.short)];
+    else if (x.part === 2) parts = [say(`Number ${num}.`, 0.3), { text: q, voice: x.voices[0], gap: 0.7, mark: true }, ...letters(x.voices[1]), wait(WAIT.short)];
+    else {
+      const what = `${x.part === 3 ? 'conversation' : x.kind}${x.graphic ? ` and ${x.graphic.kind}` : ''}`;
+      parts = [
+        say(`Questions ${num} through ${num + 2} refer to the following ${what}.`, 0.3),
+        ...x.lines.map((l, i) => ({ text: l.en, voice: x.voices[l.who], gap: i ? 0.45 : 1, mark: true })),
+        ...x.questions.flatMap((y, i) => [{ ...say(`Number ${y.num}. ${y.q}`, i ? 0.3 : 1.5), mark: true }, wait(/^Look at the graphic/.test(y.q) ? WAIT.graphic : WAIT.long)]),
+      ];
+    }
+    clips.push({ id: x.id, parts });
+  }
+  return clips;
+}
+
 /** Các đoạn đọc của một bài: { text, voice, gap: giây lặng đứng trước } */
 function collect() {
   const d = JSON.parse(readFileSync(join(ROOT, 'src/data/listening.json'), 'utf8'));
@@ -32,6 +63,7 @@ function collect() {
   }
   for (const x of [...d.part3, ...d.part4])
     clips.push({ id: x.id, parts: x.lines.map((l, i) => ({ text: l.en, voice: x.voices[l.who], gap: i ? 0.45 : 0, mark: true })) });
+  clips.push(...mockClips());
   return clips.map((c) => ({ ...c, hash: createHash('sha1').update(JSON.stringify(c.parts)).digest('hex').slice(0, 12) }));
 }
 
@@ -87,6 +119,7 @@ async function worker(gen, file) {
     for (const p of c.parts) {
       push(new Float32Array(Math.round(p.gap * RATE)));
       if (p.mark) starts.push(Math.round((len / RATE) * 100) / 100);
+      if (!p.text) continue;
       // Đọc từng câu một: đoạn dài đọc một lượt dễ bị nuốt chữ
       const sentences = p.text.split(/(?<=[.?!])\s+/);
       const joined = [];
@@ -142,7 +175,7 @@ async function main(gen, n) {
   });
   writeFileSync(
     INDEX,
-    `// TỰ SINH bởi scripts/gen-listening-audio.mjs, đừng sửa tay.\n// starts: giây bắt đầu của từng đoạn (Part 2: câu hỏi, A, B, C; Part 3–4: từng lời thoại).\nexport const LISTENING_AUDIO: Record<string, { src: number; dur: number; starts: number[] }> = {\n${lines.join('\n')}\n};\n`,
+    `// TỰ SINH bởi scripts/gen-listening-audio.mjs, đừng sửa tay.\n// starts: giây bắt đầu của từng đoạn (Part 1: A, B, C, D; Part 2: câu hỏi, A, B, C; Part 3–4: từng lời thoại, đề thi thử thêm từng câu hỏi).\nexport const LISTENING_AUDIO: Record<string, { src: number; dur: number; starts: number[] }> = {\n${lines.join('\n')}\n};\n`,
   );
   console.log(`\n✔ src/data/listening-audio.ts: ${clips.length} mục`);
 }

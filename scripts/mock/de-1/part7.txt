@@ -1,0 +1,429 @@
+# Part 7. Như part6.txt, thêm Q: câu hỏi | dịch câu hỏi. Vị trí chèn câu viết [1]…[4], đáp án "[1]"…"[4]" giữ đúng thứ tự.
+
+@ pool-notice
+P: NOTICE TO SWIMMERS
+P: Kestrel Leisure Center
+P: The heating system for the indoor pool stopped working on Tuesday night, and a replacement part has been ordered. Until it is installed, the water will be cooler than usual. The pool remains open, but children's swimming lessons will take place at the Oakley Road pool through Saturday.
+P: The sauna, the gym, and the changing rooms are not affected.
+P: Anyone who shows a membership card at reception this week will receive a free hot drink from the café. We expect everything to be back to normal by Monday.
+Q: What is the purpose of the notice? | Mục đích của thông báo là gì?
++ To explain a problem with some equipment
+- To announce new opening hours | To advertise swimming lessons | To describe the rules of a pool
+E: "The heating system for the indoor pool stopped working on Tuesday night" → báo thiết bị hỏng.
+Q: What can members receive this week? | Tuần này hội viên có thể nhận được gì?
++ A free beverage
+- A guest pass | A refund of a fee | A private lesson
+E: "will receive a free hot drink from the café" (drink = beverage).
+
+@ projector-texts
+P: Lucia Ferrand (8:12 A.M.): Morning, Dev. I'm at the Hotel Meridian setting up for the investor presentation. Did you pack the cable for the projector?
+P: Dev Anand (8:14 A.M.): It should be in the side pocket of the black case.
+P: Lucia Ferrand (8:15 A.M.): I've looked there twice.
+P: Dev Anand (8:17 A.M.): Oh no. I used it in the training room yesterday. I must have left it plugged in.
+P: Lucia Ferrand (8:18 A.M.): Our guests arrive at nine thirty.
+P: Dev Anand (8:19 A.M.): I'm ten minutes from the office. I'll pick it up and take a taxi to you. You'll have it by nine.
+P: Lucia Ferrand (8:20 A.M.): Great. In the meantime, I'll put the brochures on the seats.
+Q: At 8:15 A.M., what does Ms. Ferrand most likely mean when she writes, "I've looked there twice"? | Lúc 8:15, cô Ferrand nhiều khả năng có ý gì khi viết "I've looked there twice"?
++ She cannot find a cable.
+- She has already visited the office. | She thinks a case is too small. | She has checked a presentation for errors.
+E: Dev bảo dây nằm ở "the side pocket of the black case"; cô tìm hai lần rồi → không thấy dây ở đó.
+Q: What will Mr. Anand most likely do next? | Ông Anand nhiều khả năng sẽ làm gì tiếp theo?
++ Go to the office
+- Greet some investors | Buy a new projector | Print some brochures
+E: "I'm ten minutes from the office. I'll pick it up and take a taxi to you" → ghé văn phòng lấy dây trước.
+
+@ umbrella-share
+P: BORROW A BRELLA
+P: Caught in the rain without an umbrella? Look for our bright green stands at forty subway stations across the city.
+P: How it works:
+P: 1. Download the Borrow a Brella app and enter your payment details.
+P: 2. Scan the code on the stand to release an umbrella.
+P: 3. Return it to any of our stands when the sky clears.
+P: The first two hours are free. After that, you pay $1 for each additional day. If an umbrella is not returned within ten days, you will be charged $15, and it is yours to keep.
+P: Found a broken umbrella? Tie the red ribbon around its handle so that our staff can spot it.
+Q: What is indicated about the umbrellas? | Có thông tin gì về những chiếc ô?
++ They may be returned to a different location.
+- They are sold at forty shops. | They must be reserved by phone. | They are available in several colors.
+E: "Return it to any of our stands" → trả ở quầy nào cũng được.
+Q: According to the advertisement, why should a customer use a red ribbon? | Theo quảng cáo, vì sao khách nên dùng dải ruy băng đỏ?
++ To show that an item is damaged
+- To mark an umbrella as reserved | To get a free rental | To close an umbrella tightly
+E: "Found a broken umbrella? Tie the red ribbon around its handle" (broken = damaged).
+
+@ street-trees
+P: www.velmora.example/streettrees
+P: Free Trees for Velmora Streets
+P: The city of Velmora will plant a tree in front of your home at no cost. Choose from five types that do well in our climate, including maple and wild cherry. Planting takes place in October and November, when the soil is moist and the weather is mild.
+P: To qualify, you must own the property, and the strip of grass beside the street must be at least one and a half meters wide. A city worker will visit to measure it and to make sure that there are no gas or water pipes below.
+P: In return, we ask that you water your tree every week for its first two summers. Requests for this fall must be sent in by August 15 using the form below.
+Q: What is one requirement for receiving a tree? | Một điều kiện để nhận cây là gì?
++ Owning a home
+- Attending a workshop | Paying a small fee | Removing an old tree
+E: "you must own the property".
+Q: What are participants expected to do? | Người tham gia cần làm gì?
++ Take care of a tree regularly
+- Plant a tree themselves | Measure a strip of grass | Report on a tree's growth
+E: "we ask that you water your tree every week for its first two summers". Việc trồng và đo đất do thành phố làm.
+
+@ paper-mill-article
+P: Old Skill, New Customers
+P: TARNBROOK (March 9)—When Edda Solberg bought the paper mill on Quarry Street six years ago, friends told her she was making a mistake. Printers were ordering less paper every year, and the previous owner had let most of the workers go.
+P: Ms. Solberg, a former art teacher, had a different kind of customer in mind. She stopped producing office paper and began making thick, textured sheets by hand for painters and wedding planners. Today the mill employs twenty-two people and ships to thirty countries.
+P: The change was not easy. It took nearly a year to find anyone who still knew how to make paper in the traditional way. In the end, she persuaded two retired workers, both in their seventies, to come back and train her staff.
+P: Next month the mill will open its doors to the public for the first time. Visitors will be able to make a sheet of their own and take it home.
+Q: What is the article mainly about? | Bài báo chủ yếu nói về điều gì?
++ How a business found a new market
+- How paper is recycled | Why a factory had to close | Where artists sell their work
+E: "had a different kind of customer in mind" rồi chuyển từ giấy văn phòng sang giấy thủ công → tìm được thị trường mới.
+Q: What was difficult for Ms. Solberg? | Điều gì đã khó khăn với bà Solberg?
++ Finding people with certain skills
+- Borrowing enough money | Shipping goods overseas | Repairing old machines
+E: "It took nearly a year to find anyone who still knew how to make paper in the traditional way".
+Q: What will visitors be able to do next month? | Tháng tới khách tham quan có thể làm gì?
++ Try making paper
+- Meet a famous painter | Buy office supplies | Watch a film about the mill
+E: "Visitors will be able to make a sheet of their own and take it home" (a sheet = tờ giấy).
+
+@ booth-email
+P: To: Helena Varga
+P: From: Tomasz Wilk, Interior Expo
+P: Date: February 4
+P: Subject: Your booth at Interior Expo
+P: Dear Ms. Varga,
+P: Thank you for registering Varga Lighting for this year's Interior Expo, April 16 to 18. You asked for the same corner booth you had last year. [1] Unfortunately, that part of the hall is being turned into a seating area. I can offer you booth 34, which is slightly larger and faces the main entrance. [2] The rental fee would be the same.
+P: If you would like it, please confirm by February 11, as several other companies are waiting for a space. [3] Setup begins at noon on April 15. Because your displays need more electricity than most, I have already asked our technicians to install two extra outlets. [4]
+P: I look forward to seeing your new lamps.
+P: Tomasz Wilk, Exhibitor Services
+Q: Why is Ms. Varga unable to have the booth she requested? | Vì sao cô Varga không có được gian hàng mình yêu cầu?
++ The space will be used for something else.
+- It was reserved by another company. | It does not have enough electricity. | The registration deadline has passed.
+E: "that part of the hall is being turned into a seating area" → chỗ đó dùng vào việc khác.
+Q: What is suggested about booth 34? | Có thể suy ra gì về gian hàng số 34?
++ It costs as much as last year's booth.
+- It is far from the entrance. | It was used by Varga Lighting before. | It is the smallest booth available.
+E: "The rental fee would be the same" → giá bằng gian cũ. Gian này lớn hơn một chút và nằm đối diện lối vào chính.
+Q: In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "These will be ready before you arrive." | Câu "Chúng sẽ sẵn sàng trước khi cô tới" hợp nhất với vị trí nào?
++ [4]
+- [1] | [2] | [3]
+E: "These" cần một danh từ số nhiều ngay trước: "two extra outlets" → vị trí [4].
+
+@ observatory-volunteers
+P: Volunteer at the Pinecrest Observatory
+P: Every clear Friday night from May through September, the Pinecrest Observatory invites the public to look at the stars through its telescopes. We could not do this without our volunteers, who greet visitors, manage the parking area, and answer simple questions.
+P: You do not need to know anything about astronomy. We will teach you what you need at two evening sessions in April. What matters most is that you enjoy talking with people of all ages and do not mind staying up late. Shifts run from 8 P.M. to midnight.
+P: Volunteers are asked to work at least six Fridays during the season. In return, you may use the small telescope on the terrace for free on any weeknight, and you will be invited to our staff dinner in October.
+P: The road up the mountain is narrow and is not served by public transportation, so you will need your own way of getting here. To sign up, write to Imogen Tate at volunteers@pinecrest.example by March 20.
+Q: What is mentioned as a duty of volunteers? | Việc nào được nêu là nhiệm vụ của tình nguyện viên?
++ Directing cars
+- Repairing telescopes | Preparing meals | Teaching astronomy classes
+E: "greet visitors, manage the parking area, and answer simple questions" → trông coi bãi xe, hướng dẫn xe đậu.
+Q: What is offered to volunteers? | Tình nguyện viên được hưởng gì?
++ The use of some equipment
+- A monthly payment | Free transportation | Tickets for family members
+E: "you may use the small telescope on the terrace for free on any weeknight".
+Q: What is indicated about the observatory? | Có thông tin gì về đài thiên văn?
++ It cannot be reached by bus.
+- It is open every night of the year. | It is located in a city center. | It was built by volunteers.
+E: "is not served by public transportation" → không có xe buýt tới.
+
+@ window-chat
+P: Nadia Karim (1:03 P.M.): Hi, everyone. The window display for the spring collection has to be finished by Thursday evening. Where are we?
+P: Owen Pratt (1:05 P.M.): The painted background is done. It's drying in the workshop.
+P: Yui Sato (1:06 P.M.): I've dressed five of the six mannequins. The sixth one is supposed to wear the yellow raincoat, but the store only has it in large, and the mannequin is a small.
+P: Nadia Karim (1:08 P.M.): Can we get one from another branch?
+P: Yui Sato (1:09 P.M.): I called Riverside and Elm Street. They've both sold out.
+P: Owen Pratt (1:11 P.M.): We could fold the back and pin it. From the street, nobody sees the back.
+P: Yui Sato (1:12 P.M.): That's clever. I'll do that this afternoon.
+P: Nadia Karim (1:14 P.M.): Perfect. Owen, when can you bring the background over? It's three meters wide, so it won't fit in your car.
+P: Owen Pratt (1:16 P.M.): I've already reserved the company van for tomorrow at ten.
+P: Nadia Karim (1:17 P.M.): Then I'll come in early and take down the winter display before you get here.
+Q: Where do the writers most likely work? | Những người viết nhiều khả năng làm việc ở đâu?
++ At a clothing store
+- At a theater | At a car dealership | At a paint factory
+E: "The window display for the spring collection", ma-nơ-canh và áo mưa → cửa hàng quần áo.
+Q: What problem does Ms. Sato describe? | Cô Sato nêu vấn đề gì?
++ A coat is not the right size.
+- A mannequin is broken. | A background is still wet. | A delivery went to the wrong branch.
+E: "the store only has it in large, and the mannequin is a small".
+Q: At 1:11 P.M., what does Mr. Pratt imply when he writes, "From the street, nobody sees the back"? | Lúc 1:11, ông Pratt ngụ ý gì khi viết "From the street, nobody sees the back"?
++ A change to a coat will not be noticed.
+- A display should be turned around. | A window needs better lighting. | A sign should be moved closer to the street.
+E: Ngay trước đó: "We could fold the back and pin it" → gập ghim phía sau áo thì người ngoài phố không thấy.
+Q: What will Ms. Karim do tomorrow? | Ngày mai cô Karim sẽ làm gì?
++ Remove an old display
+- Drive a company van | Paint a background | Call another branch
+E: "Then I'll come in early and take down the winter display" (take down = remove). Lái xe tải là việc của Owen.
+
+@ quiet-cafe-article
+P: A Café Where Nobody Shouts Your Name
+P: By Rafael Duarte
+P: At Murmur, a small coffee shop on Linden Avenue, orders are placed by pointing at a picture menu or writing on a card. [1] Four of the six people behind the counter are deaf, and customers are encouraged to learn a few signs while they wait.
+P: Owner Bridget Falk got the idea while working as a sign language interpreter. [2] "I kept meeting talented people who were turned down for jobs because managers worried about communication," she said. "I wanted to show that it isn't a barrier."
+P: The first months were slow. Some people walked out, unsure of what to do. Then Ms. Falk put a small screen on the counter that plays a ten-second video of the sign for each drink. [3] Regular customers now greet the staff, order, and say thank you without a word.
+P: The idea is spreading. Two hotels have asked Ms. Falk to teach their reception teams basic signs, and she began offering a monthly evening class in January. [4] A second Murmur is due to open near the university this autumn.
+Q: What is unusual about Murmur? | Murmur có gì khác thường?
++ Customers can order without speaking.
+- Customers prepare their own drinks. | It is open only in the evening. | It is located inside a hotel.
+E: "orders are placed by pointing at a picture menu or writing on a card".
+Q: What did Ms. Falk do before she opened the café? | Trước khi mở quán, bà Falk làm gì?
++ She worked as an interpreter.
+- She managed a hotel. | She taught at a university. | She produced videos.
+E: "got the idea while working as a sign language interpreter".
+Q: The phrase "turned down" in paragraph 2 is closest in meaning to | Cụm "turned down" ở đoạn 2 gần nghĩa nhất với
++ rejected
+- lowered | recommended | quieted
+E: "turned down for jobs" = bị từ chối khi xin việc → rejected. Nghĩa "vặn nhỏ" (lowered, quieted) không hợp ở đây.
+Q: In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "That simple addition changed everything." | Câu "Sự bổ sung đơn giản đó đã thay đổi tất cả" hợp nhất với vị trí nào?
++ [3]
+- [1] | [2] | [4]
+E: "That simple addition" chỉ chiếc màn hình vừa đặt thêm: "put a small screen on the counter"; câu sau kể kết quả tốt → vị trí [3].
+
+@ studio-letter
+P: Hollis Property Management
+P: November 8
+P: Ms. Renata Kovacs
+P: Kovacs Dance Studio, 212 Foundry Lane
+P: Dear Ms. Kovacs,
+P: Your lease for the ground floor of 212 Foundry Lane ends on January 31. We have been very pleased to have your studio in the building, and we would like to offer you a new three-year lease.
+P: The monthly rent would rise by four percent, which reflects the higher cost of insurance and maintenance. All other terms would stay as they are. In addition, we plan to replace the front windows in March. The new ones will keep out much of the traffic noise, a matter you have raised with us several times. The work will take two days, and we will do our best to schedule it when you have no classes.
+P: If you accept, please sign both copies of the enclosed agreement and return one to us by December 10. Should you wish to discuss the terms first, I would be glad to meet with you at the studio. My direct number is 555-0142.
+P: Sincerely,
+P: Gordon Hollis
+Q: Why did Mr. Hollis write to Ms. Kovacs? | Vì sao ông Hollis viết thư cho cô Kovacs?
++ To propose that she stay in a building
+- To request payment of late rent | To sign up for a dance class | To complain about loud music
+E: Hợp đồng sắp hết và "we would like to offer you a new three-year lease" → đề nghị cô thuê tiếp.
+Q: What reason is given for the rent increase? | Lý do tăng tiền thuê là gì?
++ Rising operating costs
+- A larger floor space | The opening of new shops nearby | The addition of parking spaces
+E: "reflects the higher cost of insurance and maintenance".
+Q: The word "raised" in paragraph 2 is closest in meaning to | Từ "raised" ở đoạn 2 gần nghĩa nhất với
++ mentioned
+- lifted | increased | collected
+E: "a matter you have raised with us several times" = vấn đề cô đã nêu nhiều lần → mentioned.
+Q: What is indicated about Ms. Kovacs? | Có thông tin gì về cô Kovacs?
++ She has complained about noise.
+- She teaches classes every day. | She owns several studios. | She plans to move in January.
+E: Tiếng ồn xe cộ là "a matter you have raised with us several times" → cô từng than phiền về tiếng ồn.
+
+@ kayak-double
+P: Blue Heron Kayaks — Lake Tamsin
+P: Explore the lake at your own pace! All rentals include a life jacket, a waterproof bag, and a map.
+P: Single kayak: $18 for half a day, $30 for a full day
+P: Double kayak: $28 for half a day, $46 for a full day
+P: Guided sunset tour (Saturdays only, 6 P.M. to 8 P.M.): $35 per person
+P: Groups of eight or more receive 15 percent off all rentals. Tours are not included in this offer.
+P: Reservations are recommended in July and August. If you cancel at least 24 hours in advance, you will get all of your money back.
+P: ---
+P: To: info@blueheronkayaks.example
+P: From: Marcus Eide
+P: Date: July 14
+P: Subject: Reservation 5520
+P: Hello,
+P: I reserved five double kayaks for a full day this Saturday, July 19, for ten people from my office. Two of my colleagues have just been told that they must travel for work that day, so we now need only four. I hope we can still get the group price.
+P: Three of us would also like to stay for the sunset tour. Is there still space, and do we need to bring lights? One of the three is a beginner. She is a little nervous about being on the water in the dark, so please let me know how close the guide stays to the group.
+P: Thank you,
+P: Marcus Eide
+Q: What is included in the price of a rental? | Giá thuê đã gồm gì?
++ A map
+- A guide | A lunch | A light
+E: "All rentals include a life jacket, a waterproof bag, and a map".
+Q: What does the advertisement indicate about cancellations? | Quảng cáo cho biết gì về việc huỷ chỗ?
++ A full refund is given with one day's notice.
+- They must be made in writing. | They are not allowed in July. | A small fee is charged for them.
+E: "If you cancel at least 24 hours in advance, you will get all of your money back".
+Q: Why does Mr. Eide need to change his reservation? | Vì sao ông Eide cần đổi đặt chỗ?
++ Some coworkers have a business trip.
+- The weather is expected to be bad. | He selected the wrong date. | More people want to join.
+E: "Two of my colleagues have just been told that they must travel for work that day".
+Q: What is suggested about Mr. Eide's group? | Có thể suy ra gì về nhóm của ông Eide?
++ It still qualifies for a discount.
+- It has used Blue Heron Kayaks before. | It will be charged for five kayaks. | It should choose single kayaks.
+E: Mười người bớt hai còn tám; quảng cáo ghi "Groups of eight or more receive 15 percent off all rentals" → vẫn được giảm giá.
+Q: How much will each person pay for the evening activity? | Mỗi người sẽ trả bao nhiêu cho hoạt động buổi tối?
++ $35
+- $18 | $28 | $46
+E: Ba người muốn đi "the sunset tour"; quảng cáo ghi giá 35 đô một người, và "Tours are not included in this offer" nên không giảm.
+
+@ office-chairs-double
+P: Lindgren Office Furniture
+P: Order number: 77814
+P: Customer: Aster Publishing, 9 Canal Row
+P: Order date: September 2
+P: Delivery date: September 12
+P: 6 Alto desk chairs, gray — $1,140
+P: 2 Folio bookcases, oak — $420
+P: 1 Terra meeting table, oak — $680
+P: 4 Pico desk lamps, black — $160
+P: Assembly service — free with orders over $2,000
+P: Total: $2,400
+P: ---
+P: To: service@lindgrenoffice.example
+P: From: Amara Nwankwo, Aster Publishing
+P: Date: September 13
+P: Subject: Order 77814
+P: Hello,
+P: Our order arrived yesterday, and your team was friendly and quick. They put everything together in under two hours and even took the boxes away.
+P: After they left, however, I noticed that both bookcases are walnut, not the color listed on our order. They are well made, but they do not match the table, and visitors will see them side by side. Could you exchange them?
+P: We are hosting a reception for our authors on September 24, so it would be ideal to have the right ones before then. I am in the office every day except Wednesday.
+P: Also, we like the chairs so much that we would like four more. Would we get the same price per chair?
+P: Best regards,
+P: Amara Nwankwo
+Q: What is suggested about the assembly service for order 77814? | Có thể suy ra gì về dịch vụ lắp ráp của đơn 77814?
++ Aster Publishing did not pay for it.
+- It was done on September 2. | It took an entire day. | It was not available.
+E: Đơn 2.400 đô, mà dịch vụ lắp ráp "free with orders over $2,000" → miễn phí.
+Q: What is the main purpose of the e-mail? | Mục đích chính của e-mail là gì?
++ To report an error in an order
+- To cancel a delivery | To ask for an invoice | To invite a supplier to a reception
+E: "both bookcases are walnut, not the color listed on our order" → báo giao sai màu.
+Q: What color bookcases did Ms. Nwankwo expect to receive? | Cô Nwankwo đáng ra nhận tủ sách màu gì?
++ Oak
+- Walnut | Gray | Black
+E: Đơn hàng ghi "2 Folio bookcases, oak", còn hàng giao tới là walnut.
+Q: What will happen at Aster Publishing on September 24? | Ngày 24 tháng 9 ở Aster Publishing có chuyện gì?
++ An event for writers
+- An office move | A furniture delivery | A staff training session
+E: "We are hosting a reception for our authors on September 24" (authors = writers).
+Q: What does Ms. Nwankwo ask about? | Cô Nwankwo hỏi về điều gì?
++ The cost of additional chairs
+- The size of a table | The length of a warranty | The name of a delivery driver
+E: "we would like four more. Would we get the same price per chair?".
+
+@ cooking-school-triple
+P: Saffron Lane Cooking School — October Evening Classes
+P: Mondays: Fresh Pasta, with Chef Livia Conti
+P: Tuesdays: Breads of the World, with Chef Anders Holm
+P: Wednesdays: Thai Street Food, with Chef Malee Srisai
+P: Thursdays: Vegetarian Feasts, with Chef Jonah Beck
+P: All classes start at 6:30 P.M., finish at 9:00 P.M., and cost $60, ingredients included. Each class is limited to twelve students. Private classes for companies can be arranged on Fridays at a cost of $75 per person, with a minimum of ten people.
+P: ---
+P: To: Saffron Lane Cooking School
+P: From: Bettina Krause, Orbit Software
+P: Date: September 18
+P: Subject: Team evening
+P: Hello,
+P: I would like to book a private class for fourteen people from my department on October 17. Several of us took the Thai class last spring and loved it, so this time we would like to try making pasta. Would Chef Conti be available?
+P: Two people in the group cannot eat dairy products. Will that be a problem? Finally, we will be coming straight from our office by chartered bus. Is there somewhere nearby where the driver can wait?
+P: Bettina Krause
+P: ---
+P: To: Bettina Krause
+P: From: Saffron Lane Cooking School
+P: Date: September 19
+P: Subject: RE: Team evening
+P: Dear Ms. Krause,
+P: We would be delighted to welcome your team back. October 17 is free. The chef you asked for will be in Italy that week, but Chef Holm, who trained in Bologna, also teaches our pasta course and would be happy to lead your class.
+P: Dairy is no problem. The dough contains only flour and eggs, and we will prepare one of the sauces without cheese or cream.
+P: Buses may park behind the public library, two streets away. To hold the date, please send a deposit of $200 by September 30. The rest can be paid on the evening itself.
+P: Warm regards,
+P: Pilar Montes, Bookings Manager
+Q: What is indicated about the October evening classes? | Có thông tin gì về các lớp buổi tối tháng Mười?
++ They all last the same amount of time.
+- They are held on weekends. | They are taught by the same chef. | They require students to bring ingredients.
+E: "All classes start at 6:30 P.M., finish at 9:00 P.M." → thời lượng như nhau.
+Q: What day of the week is October 17? | Ngày 17 tháng 10 là thứ mấy?
++ Friday
+- Monday | Tuesday | Thursday
+E: Cô Krause muốn "book a private class" vào 17/10; tờ giới thiệu ghi "Private classes for companies can be arranged on Fridays" → thứ Sáu.
+Q: How much will Orbit Software most likely pay per person? | Orbit Software nhiều khả năng sẽ trả bao nhiêu một người?
++ $75
+- $14 | $60 | $200
+E: Lớp riêng cho công ty có giá "$75 per person". 60 đô là giá lớp thường, 200 đô là tiền đặt cọc.
+Q: What class does Chef Holm usually teach on Tuesdays? | Thứ Ba đầu bếp Holm thường dạy lớp nào?
++ Breads of the World
+- Fresh Pasta | Thai Street Food | Vegetarian Feasts
+E: "Tuesdays: Breads of the World, with Chef Anders Holm".
+Q: What does Ms. Montes ask Ms. Krause to do by the end of September? | Cô Montes đề nghị cô Krause làm gì trước cuối tháng Chín?
++ Make a partial payment
+- Choose a sauce | Send a list of names | Reserve a parking space
+E: "please send a deposit of $200 by September 30" (deposit = trả trước một phần).
+
+@ bike-lane-triple
+P: Harrow Street to Close for Bicycle Lane Work
+P: DUNMERE (April 2)—Harrow Street will be closed to cars between Mill Road and Station Road from April 21 to May 9 while the city builds a protected bicycle lane. Sidewalks will stay open, and shops along the street will do business as usual.
+P: "We chose these dates because the schools are on break for part of that time, so traffic is lighter," said city engineer Farida Rahimi. Business owners who have concerns may write to her office or attend an information evening at City Hall on April 10.
+P: ---
+P: To: Farida Rahimi
+P: From: Leon Achterberg, Achterberg Pianos
+P: Date: April 3
+P: Subject: Harrow Street
+P: Dear Ms. Rahimi,
+P: My family's shop has been at 58 Harrow Street for forty years, and I am all for the bicycle lane. My concern is deliveries. Two grand pianos are due to arrive by truck on April 24, and they cannot be carried from Mill Road by hand. The maker cannot change the date. Is there any way for one truck to reach us that morning?
+P: I would have come to the information evening, but I will be tuning the piano for a concert in Leeds that day.
+P: Leon Achterberg
+P: ---
+P: TEMPORARY ACCESS PERMIT
+P: City of Dunmere, Engineering Department
+P: Issued to: Achterberg Pianos
+P: Vehicle: one delivery truck, up to 7.5 tons
+P: Valid: April 24, 7:00 A.M. to 9:00 A.M. only
+P: Enter from: Station Road
+P: Conditions: Place this permit in the front window of the vehicle. Drive no faster than 10 kilometers per hour. A member of the construction crew will meet the vehicle and guide it to the shop.
+P: Approved by: F. Rahimi
+Q: According to the article, why were the dates of the project chosen? | Theo bài báo, vì sao chọn những ngày đó cho dự án?
++ Fewer vehicles will be on the road.
+- The weather will be warmer. | Shops will be closed for a holiday. | More workers will be available.
+E: "the schools are on break for part of that time, so traffic is lighter".
+Q: In the e-mail, the phrase "all for" in paragraph 1 is closest in meaning to | Trong e-mail, cụm "all for" ở đoạn 1 gần nghĩa nhất với
++ in favor of
+- responsible for | finished with | surprised by
+E: "I am all for the bicycle lane. My concern is deliveries" → ông ủng hộ làn xe đạp, chỉ lo việc giao hàng → in favor of.
+Q: When will Mr. Achterberg be in Leeds? | Ông Achterberg sẽ ở Leeds khi nào?
++ On April 10
+- On April 3 | On April 21 | On April 24
+E: Ông không dự được buổi thông tin vì "that day" phải ở Leeds; bài báo ghi "an information evening at City Hall on April 10".
+Q: What is suggested about the delivery to Achterberg Pianos? | Có thể suy ra gì về chuyến giao hàng tới Achterberg Pianos?
++ It can take place on the original date.
+- It will be made by several trucks. | It has been moved to May. | It must enter from Mill Road.
+E: Đàn sẽ tới "by truck on April 24", và giấy phép có hiệu lực đúng ngày 24 tháng 4 → giao đúng ngày cũ. Giấy ghi vào từ Station Road.
+Q: What does the permit require the driver to do? | Giấy phép yêu cầu tài xế làm gì?
++ Display a document
+- Pay a fee on arrival | Call the city engineer | Unload the truck by hand
+E: "Place this permit in the front window of the vehicle" → để giấy phép ở chỗ nhìn thấy được.
+
+@ lunch-survey-triple
+P: MEMO
+P: To: All employees, Corwin Instruments
+P: From: Sylvie Marchetti, Employee Services
+P: Date: January 12
+P: Our contract with the current cafeteria operator ends in March. Before we choose a new one, we want to know what matters to you. Please complete the short survey on the intranet by January 23. Everyone who takes part will be entered in a drawing for a $50 restaurant voucher.
+P: The three companies we are considering will each serve lunch here for one day in February, so you will be able to taste their food as well.
+P: ---
+P: Cafeteria Survey Results (412 responses)
+P: What is most important to you?
+P: Shorter waiting times: 46 percent
+P: Healthier choices: 27 percent
+P: Lower prices: 18 percent
+P: Longer opening hours: 9 percent
+P: Comment from an employee: "I only have thirty minutes for lunch, and half of that is spent standing in line. I would happily pay a little more to order ahead."
+P: ---
+P: To: Sylvie Marchetti
+P: From: Bruno Tessaro
+P: Date: February 20
+P: Subject: Cafeteria companies
+P: Hi, Sylvie,
+P: I have now eaten all three trial lunches, and here is what I think.
+P: Greenfork had the best salads, but its prices are the highest. Daily Plate is the cheapest, though the menu hardly changes. Tablewise was somewhere in the middle on price. What impressed me was its phone app. You choose your meal in the morning and pick it up from a shelf at noon. I was in and out in two minutes.
+P: Given what the survey showed, I think the decision is clear. I can join you when you meet with the company next week.
+P: By the way, thank you for the voucher! My wife and I used it on Saturday.
+P: Bruno
+Q: Why did Ms. Marchetti send the memo? | Vì sao cô Marchetti gửi thông báo nội bộ?
++ To ask employees for their opinions
+- To announce a price increase | To introduce a new chef | To change the lunch schedule
+E: "we want to know what matters to you. Please complete the short survey".
+Q: According to the survey, what do employees care about least? | Theo khảo sát, nhân viên ít quan tâm điều gì nhất?
++ When the cafeteria is open
+- How much the food costs | How long they have to wait | How healthy the food is
+E: "Longer opening hours: 9 percent" là tỉ lệ thấp nhất.
+Q: What does Mr. Tessaro say about Daily Plate? | Ông Tessaro nói gì về Daily Plate?
++ It offers little variety.
+- It has the best salads. | It is slow to serve customers. | It is more expensive than Tablewise.
+E: "the menu hardly changes" → ít món thay đổi.
+Q: Which company does Mr. Tessaro most likely recommend? | Ông Tessaro nhiều khả năng đề xuất công ty nào?
++ Tablewise
+- Greenfork | Daily Plate | Corwin Instruments
+E: Khảo sát cho thấy nhân viên cần nhất là "Shorter waiting times"; với Tablewise ông "was in and out in two minutes" → chọn Tablewise.
+Q: What is suggested about Mr. Tessaro? | Có thể suy ra gì về ông Tessaro?
++ He completed the survey.
+- He works for a cafeteria company. | He manages Employee Services. | He was unable to attend one of the trial lunches.
+E: Ông cảm ơn về phiếu ăn, mà "Everyone who takes part will be entered in a drawing for a $50 restaurant voucher" → ông đã làm khảo sát và trúng thưởng.

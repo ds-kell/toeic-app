@@ -1,0 +1,14 @@
+# Part 5. ## id chủ điểm (src/data/grammar.ts)
+# câu có ------- | ĐÁP ÁN ĐÚNG | sai | sai | sai | giải thích | bản dịch
+
+## word-form
+The hotel's new booking system responds ------- to changes in room availability. | instantly | instant | instance | instances | Bổ nghĩa cho động từ "responds" → cần trạng từ instantly. | Hệ thống đặt phòng mới của khách sạn phản hồi tức thì khi số phòng trống thay đổi.
+
+## conjunctions
+------- the shipment arrived two days late, every store received its holiday stock on time. | Although | Despite | Because of | Unless | Hai vế trái ngược và sau chỗ trống là mệnh đề → Although. Despite và Because of đi với danh từ. | Mặc dù lô hàng đến trễ hai ngày, mọi cửa hàng đều nhận hàng dịp lễ đúng hạn.
+
+## vocab-in-context
+Ms. Ibarra asked the printer to ------- the color on the brochure cover so that the logo would stand out. | adjust | accompany | anticipate | adjourn | "điều chỉnh màu" → adjust. accompany: đi cùng; anticipate: lường trước; adjourn: tạm hoãn (cuộc họp). | Cô Ibarra yêu cầu nhà in chỉnh màu bìa tờ rơi để logo nổi bật hơn.
+
+## passive
+Visitor badges ------- at the security desk at the end of each factory tour. | are collected | collect | collecting | have collected | Thẻ "được thu lại" → bị động are collected. | Thẻ khách được thu lại ở bàn bảo vệ khi kết thúc mỗi chuyến tham quan nhà máy.

@@ -2153,7 +2153,7 @@
     {
      "id": "set-logistics:f5c2914a",
      "en": "Workers cataloged the goods and stocked the shelves.",
-     "vi": "Công nhân đã phân loại hàng hóa và xếp đầy các kệ.",
+     "vi": "Công nhân đã lập danh mục hàng hóa và xếp đầy các kệ.",
      "words": [
       {
        "id": "shipping:catalog",

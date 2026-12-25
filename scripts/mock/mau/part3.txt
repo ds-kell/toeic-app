@@ -1,0 +1,33 @@
+# Part 3 (Hội thoại). Định dạng như scripts/listening/part3.txt; T: tên bảng | loại bảng (tiếng Anh, giọng đọc nhắc tới)
+
+@ training-room | Đặt phòng đào tạo
+T: Meeting Rooms | list
+T= Room | Seats | Projector
+T- Aspen Room | 18 | No
+T- Cedar Room | 16 | Yes
+T- Juniper Room | 30 | Yes
+T- Willow Room | 40 | No
+W: Hi, Victor. I'm trying to reserve a room for Thursday's sales training, but the one we normally use is being repainted.
+= Chào Victor. Tôi đang tìm phòng cho buổi đào tạo bán hàng thứ Năm, nhưng phòng mình hay dùng đang được sơn lại.
+M: Right, that'll take all week. How many people are you expecting?
+= Đúng rồi, việc đó mất cả tuần. Chị dự kiến có bao nhiêu người?
+W: Twenty-two, and we'll need a projector to show our slides.
+= Hai mươi hai người, và chúng tôi cần máy chiếu để chiếu slide.
+M: Well, only one room has a projector and enough seats for that group. It's free on Thursday.
+= À, chỉ có một phòng vừa có máy chiếu vừa đủ chỗ cho nhóm đó. Thứ Năm phòng ấy trống.
+W: Great, I'll take it. Oh, and could the cafeteria send up some coffee?
+= Tuyệt, tôi lấy phòng đó. À, căng tin mang cà phê lên được không?
+M: Sure, but they ask for two days' notice, so you should fill out the catering form this morning.
+= Được, nhưng họ cần báo trước hai ngày, nên chị nên điền phiếu đặt đồ ăn uống ngay sáng nay.
+Q: What problem does the woman mention? | Người phụ nữ nhắc tới vấn đề gì?
++ A room is being painted.
+- A projector is missing. | A trainer is unavailable. | A schedule was printed incorrectly.
+E: "the one we normally use is being repainted" → phòng hay dùng đang được sơn.
+Q: Look at the graphic. Which room will the woman most likely reserve? | Nhìn bảng. Người phụ nữ nhiều khả năng sẽ đặt phòng nào?
++ Juniper Room
+- Aspen Room | Cedar Room | Willow Room
+E: Cần 22 chỗ và máy chiếu: "only one room has a projector and enough seats". Cedar có máy chiếu nhưng chỉ 16 chỗ → Juniper (30 chỗ, có máy chiếu).
+Q: What does the man suggest the woman do this morning? | Người đàn ông gợi ý người phụ nữ làm gì sáng nay?
++ Complete a form
+- Visit the cafeteria | Move some furniture | Call a painter
+E: "you should fill out the catering form this morning" (fill out = complete).

@@ -1,4 +1,4 @@
-// Đợt 1: từ lấy từ đề thi thật (exam-n, exam-v, exam-adj, exam-adv)
+// Đợt 1: từ thường gặp trong đề (exam-n, exam-v, exam-adj, exam-adv)
 import type { WordNote } from './index';
 
 export const NOTES_A: Record<string, WordNote> = {

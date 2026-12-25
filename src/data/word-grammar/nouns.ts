@@ -261,7 +261,7 @@ export const G_NOUNS: Record<string, WordGrammar> = {
   response: { g: "in response to + N", s: "reply, answer" },
   harbor: { s: "port" },
   registration: { c: "u", s: "enrollment, sign-up" },
-  lack: { c: "u", g: "a lack of + N; lack + N (động từ, không có of)", s: "shortage, absence" },
+  lack: { c: "u", g: "a lack of + N (ngoại lệ: vẫn dùng a); lack + N (động từ, không có of)", s: "shortage, absence" },
   maximum: { a: "minimum" },
   addition: { g: "in addition to + N/V-ing", s: "extra" },
   proposal: { g: "a proposal to V / for + N", s: "plan, suggestion" },
