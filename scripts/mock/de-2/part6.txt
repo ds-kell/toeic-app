@@ -1,0 +1,105 @@
+# Part 6. @ id     P: đoạn văn (P: --- sang văn bản khác); chỗ trống viết {1}…{4} theo thứ tự câu
+# Mỗi câu:  V: bản dịch câu chứa chỗ trống    + đúng    - sai | sai | sai    E: giải thích
+
+@ water-meter-notice
+P: To: Residents of Larch Court
+P: From: Building Management
+P: Date: September 8
+P: Subject: New water meters
+P: On Wednesday, September 17, technicians from Dunmore Utilities will replace the water meter in every apartment. The work {1} about twenty minutes in each home, and an adult must be present to let the technician in.
+P: Please choose a time slot on the sign-up sheet in the lobby. {2} If none of the times suits you, contact the management office, and we will try to arrange a visit on another day.
+P: Water to the building will be turned off for a short period {3} the work is being done. We suggest that you fill a few bottles the night before.
+P: The new meters send readings automatically, so you will no longer have to report your water {4} every three months. Thank you for your cooperation.
+V: Việc thay sẽ mất khoảng hai mươi phút ở mỗi căn hộ, và cần có người lớn ở nhà để mở cửa cho kỹ thuật viên.
++ will take
+- took | has taken | taking
+E: Thông báo ngày 8/9 nói về việc diễn ra ngày 17/9 → tương lai will take. taking không làm động từ chính được.
+V: Các khung giờ được xếp theo thứ tự ai đăng ký trước được trước.
++ These are given on a first-come, first-served basis.
+- The lobby was repainted last summer. | Monthly rent includes the cost of heating. | The technicians enjoyed their visit.
+E: Câu trước bảo chọn khung giờ, câu sau nói nếu không giờ nào hợp → "These" = các khung giờ. Các câu kia lạc đề.
+V: Nước của toà nhà sẽ bị ngắt trong một thời gian ngắn khi công việc được tiến hành.
++ while
+- during | so that | in case of
+E: Sau chỗ trống là mệnh đề "the work is being done" → while. during và in case of đi với danh từ.
+V: Đồng hồ mới tự gửi chỉ số nên quý vị không còn phải báo lượng nước sử dụng ba tháng một lần.
++ usage
+- pressure | quality | shortage
+E: Đồng hồ nước đo lượng dùng → water usage. pressure: áp lực; quality: chất lượng; shortage: sự thiếu.
+
+@ library-director-article
+P: WESTON FALLS (April 2)—The Weston Falls Public Library has named Imogen Clarke as its new director. Ms. Clarke, who {1} the children's department for the past six years, will begin her new role on May 1.
+P: "Imogen knows this library and the people who use it," said board member Omar Siddiq. "She was the {2} choice for all of us."
+P: During her time in the children's department, Ms. Clarke started a popular reading program that now takes place in every school in the district. {3}
+P: Among her first tasks will be planning the renovation of the main reading room. Ms. Clarke says she hopes to add more study spaces {4} losing the room's historic character.
+V: Cô Clarke, người đã phụ trách khu thiếu nhi suốt sáu năm qua, sẽ nhận vai trò mới từ ngày 1 tháng 5.
++ has managed
+- will manage | managing | is managed
+E: "for the past six years" → hiện tại hoàn thành has managed.
+V: Cô ấy là lựa chọn hiển nhiên của tất cả chúng tôi.
++ obvious
+- obviously | more obvious | obviousness
+E: Đứng trước danh từ "choice" → tính từ obvious. Không so sánh với ai nên không dùng more obvious.
+V: Cô cũng từng xin được tiền tài trợ để mua một chiếc xe thư viện lưu động.
++ She also won a grant to buy a traveling book van.
+- The library is closed on public holidays. | Children must be accompanied by an adult. | The former director will return in the fall.
+E: Đoạn đang kể thành tích của cô Clarke, "also" nối thêm một thành tích → câu về khoản tài trợ.
+V: Cô Clarke hy vọng thêm nhiều chỗ học mà không làm mất nét lịch sử của căn phòng.
++ without
+- by | besides | unlike
+E: Muốn thêm chỗ nhưng "không làm mất" nét cổ → without + V-ing.
+
+@ delayed-order-email
+P: To: Marguerite Dufour
+P: From: Ansel Home Goods
+P: Date: November 12
+P: Subject: Your order #70418
+P: Dear Ms. Dufour,
+P: Thank you for ordering the Ansel walnut bookcase. We are writing to let you know that your order has been {1}. Our supplier recently informed us that the wood needed for this model will not reach our workshop until December 1.
+P: We now expect to deliver your bookcase during the week of December 15. {2}, you may choose a similar bookcase in oak, which is ready to ship today at the same price.
+P: {3} In either case, simply reply to this e-mail with your decision.
+P: As an apology for the wait, we have {4} a coupon for 15 percent off your next purchase.
+P: Sincerely,
+P: Ansel Customer Service
+V: Chúng tôi viết thư này để báo rằng đơn hàng của quý khách bị chậm.
++ delayed
+- delivered | duplicated | refunded
+E: Gỗ tới 1/12 mới về nên giao trễ → delayed. Hàng chưa giao và chưa hoàn tiền.
+V: Hoặc quý khách có thể chọn mẫu tủ sách tương tự bằng gỗ sồi, có thể gửi ngay hôm nay với giá như cũ.
++ Alternatively
+- Similarly | Consequently | Previously
+E: Đưa ra lựa chọn thứ hai → Alternatively (hoặc là). Consequently: do đó; Previously: trước đây.
+V: Nếu quý khách muốn huỷ đơn, chúng tôi sẽ hoàn lại toàn bộ số tiền.
++ If you would rather cancel, we will return your full payment.
+- Bookcases should be kept away from direct sunlight. | Our workshop has been open for thirty years. | Please leave a review of your new bookcase.
+E: Câu sau "In either case, simply reply ... with your decision" → trước đó phải là một lựa chọn khác để khách quyết định.
+V: Để xin lỗi vì đã để quý khách phải chờ, chúng tôi gửi kèm phiếu giảm 15 phần trăm cho lần mua sau.
++ enclosed
+- enclosing | enclosure | encloses
+E: "have + V3" → enclosed (đính kèm).
+
+@ cafeteria-memo
+P: MEMO
+P: To: All staff
+P: From: Priyanka Nair, Office Services
+P: Re: Reusable cups
+P: Last year, our offices threw away more than sixty thousand paper cups. To reduce this waste, we will stop {1} paper cups in the kitchens as of March 3.
+P: Every employee will receive a ceramic mug with the company logo. Mugs can be picked up from the mail room {2} next week. {3} If you already have a favorite cup at home, you are welcome to bring that instead.
+P: Paper cups will still be available for clients and other visitors. They will be kept at the reception desk {4} than in the kitchens.
+P: Thank you for helping us make our workplace greener.
+V: Để giảm lượng rác này, từ ngày 3 tháng 3 chúng tôi sẽ ngừng cung cấp cốc giấy trong bếp.
++ providing
+- to provide | provided | provision
+E: "stop + V-ing" = ngừng làm việc gì. "stop to V" là dừng lại để làm việc khác.
+V: Có thể nhận cốc ở phòng thư từ bất cứ lúc nào trong tuần tới.
++ anytime
+- somewhere | everything | anyone
+E: Nói về thời gian "next week" → anytime. somewhere chỉ nơi chốn.
+V: Ghi chữ cái đầu tên mình lên cốc sẽ giúp tránh nhầm lẫn.
++ Marking your mug with your initials will help prevent mix-ups.
+- The mail room is on the third floor. | Coffee prices have risen this year. | The logo was designed by an outside agency.
+E: Vừa nói ai cũng nhận cốc giống nhau → dặn ghi tên cho khỏi nhầm. Câu sau tiếp tục nói về cốc riêng.
+V: Chúng sẽ được để ở quầy lễ tân thay vì trong bếp.
++ rather
+- other | less | sooner
+E: "rather than" = thay vì.

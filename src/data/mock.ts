@@ -1,5 +1,5 @@
 import part5 from './exam-part5.json';
-import type { ListeningLine, ListeningTalk } from './listening';
+import { listeningAudio, type ListeningLine, type ListeningTalk } from './listening';
 import data from './mock-tests.json';
 import { PART1_PICTURES } from './part1-pictures';
 import { READING_SETS } from './reading';
@@ -47,6 +47,9 @@ const half = (t: MockTest, skill: Skill): MockTest => ({
   groups: t.groups.filter((g) => isListening(g) === (skill === 'listening')),
 });
 
+/** Đề đã có đủ giọng đọc cho phần nghe. Chưa đủ thì chỉ cho thi phần đọc. */
+export const hasVoices = (t: MockTest) => t.groups.every((g) => !isListening(g) || listeningAudio(g.id));
+
 /** 10 đề Reading đủ 100 câu, ghép từ câu Part 5 (o1-101…) và bài đọc Part 6–7 (o1-131…) cùng đề trong phần luyện tập. */
 export const READING_TESTS: MockTest[] = [...new Set(READING_SETS.map((s) => s.id.split('-')[0]))].map((pre, i) => ({
   id: `doc-${pre}`,
@@ -66,7 +69,7 @@ export const READING_TESTS: MockTest[] = [...new Set(READING_SETS.map((s) => s.i
   ],
 }));
 
-const BY_ID = new Map([...MOCK_TESTS.flatMap((t) => [t, half(t, 'listening'), half(t, 'reading')]), ...READING_TESTS].map((t) => [t.id, t]));
+const BY_ID = new Map([...MOCK_TESTS.flatMap((t) => (hasVoices(t) ? [t, half(t, 'listening'), half(t, 'reading')] : [half(t, 'reading')])), ...READING_TESTS].map((t) => [t.id, t]));
 export const mockTest = (id: string | undefined) => (id ? BY_ID.get(id) : undefined);
 export const pictureOf = (g: MockGroup) => (g.picture ? PART1_PICTURES[g.picture] : undefined);
 

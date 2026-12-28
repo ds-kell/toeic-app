@@ -1,0 +1,457 @@
+# Part 7. Như part6.txt, thêm Q: câu hỏi | dịch câu hỏi. Vị trí chèn câu viết [1]…[4], đáp án "[1]"…"[4]" giữ đúng thứ tự.
+
+@ laundry-sign
+P: SPARROW LAUNDRY
+P: Please note before you start:
+P: • Machines accept cards only. The change machine has been removed.
+P: • Washers 7 and 8 are for blankets, rugs, and other large items.
+P: • Do not leave clothes in a dryer after it stops. Staff will place them in a basket on the folding table so that others can use the machine.
+P: • The last wash must begin by 9:00 P.M. Doors lock at 10:00 P.M.
+P: Lost something? Ask at the shoe repair shop next door. Its owner keeps our lost-and-found box.
+Q: What is indicated about the machines? | Có thông tin gì về các máy giặt sấy?
++ They cannot be operated with cash.
+- They were installed only a few weeks ago. | They are cleaned every evening. | They are of equal size.
+E: "Machines accept cards only" → không dùng tiền mặt được.
+Q: Where should customers go to look for a missing item? | Khách nên tới đâu để tìm đồ thất lạc?
++ To a neighboring business
+- To the folding table | To the office of the building manager | To the front entrance
+E: "Ask at the shoe repair shop next door" → cửa tiệm bên cạnh (neighboring business).
+
+@ catering-texts
+P: Hollis Grant (10:41 A.M.): Mina, I'm at the Ashby wedding site. The tent is up, but there's no sign of the tables.
+P: Mina Sato (10:43 A.M.): The rental company said ten o'clock. Let me call them.
+P: Mina Sato (10:49 A.M.): They went to the wrong Ashby. There's an Ashby Farm on the other side of the valley. The driver is turning around now.
+P: Hollis Grant (10:50 A.M.): How long will that take?
+P: Mina Sato (10:51 A.M.): Forty minutes, he thinks.
+P: Hollis Grant (10:52 A.M.): We can live with that. The guests won't be here until two. I'll have the crew unpack the glasses and plates first.
+P: Mina Sato (10:53 A.M.): Good. I'll bring the flowers over at noon, so please keep a shady spot free for them.
+Q: Why are the tables late? | Vì sao bàn tới trễ?
++ A driver went to the wrong place.
+- A truck broke down. | An order was never confirmed by phone. | A road was closed.
+E: "They went to the wrong Ashby" → tài xế đi nhầm chỗ trùng tên.
+Q: At 10:52 A.M., what does Mr. Grant most likely mean when he writes, "We can live with that"? | Lúc 10:52, ông Grant nhiều khả năng có ý gì khi viết "We can live with that"?
++ A delay will not cause a serious problem.
+- He would like to stay at a farm. | The tent is large enough. | He agrees with Ms. Sato's choice of flowers.
+E: Bàn tới sau bốn mươi phút, nhưng "The guests won't be here until two" → vẫn kịp.
+
+@ running-shoe-coupon
+P: STRIDE & CO.
+P: Your old shoes still have miles to give!
+P: Bring a pair of used running shoes to any Stride & Co. store between June 1 and June 30, and receive $20 off a new pair costing $80 or more.
+P: Shoes in good condition will be cleaned and given to youth sports clubs. The rest will be ground up and turned into soft surfaces for playgrounds.
+P: One discount per customer. The offer cannot be used online or combined with the Stride Rewards discount. Shoes with metal spikes cannot be accepted.
+Q: What must customers do to receive a discount? | Khách phải làm gì để được giảm giá?
++ Visit a store in June
+- Join a rewards program | Buy two pairs of shoes | Place an order online
+E: "Bring a pair of used running shoes to any Stride & Co. store between June 1 and June 30".
+Q: What will happen to shoes that are in poor condition? | Giày đã hỏng sẽ được xử lý thế nào?
++ They will be made into another product.
+- They will be returned to customers. | They will be sold at a lower price. | They will be repaired by a sports club.
+E: "The rest will be ground up and turned into soft surfaces for playgrounds" → tái chế thành vật liệu khác.
+
+@ translator-letter
+P: Oriel Translation Services
+P: 14 Quayside, Bristol
+P: March 21
+P: Dear Ms. Vasquez,
+P: Thank you for visiting us last Friday. We were impressed by your sample translation of the medical leaflet, and I am delighted to offer you the position of Spanish translator, starting on April 14.
+P: As we discussed, you will work from home three days a week and join the team in our Bristol office on Tuesdays and Thursdays. Your first month will include training in the software we use to keep terms consistent across documents. A laptop will be mailed to you before your first day.
+P: Two copies of the contract are enclosed. Please sign both, keep one for your records, and return the other to us by April 1. If you have any questions about the terms, call me directly at 555-0177.
+P: We look forward to working with you.
+P: Yours sincerely,
+P: Gareth Pugh
+P: Head of Recruitment
+Q: What is suggested about Ms. Vasquez? | Có thể suy ra điều gì về cô Vasquez?
++ She recently completed a test of her skills.
+- She used to work with Mr. Pugh. | She has written a textbook for medical students. | She plans to move to Bristol in March.
+E: "We were impressed by your sample translation of the medical leaflet" → cô đã làm bài dịch thử.
+Q: What is Ms. Vasquez asked to do by April 1? | Cô Vasquez được yêu cầu làm gì trước ngày 1 tháng 4?
++ Send back a signed document
+- Mail a laptop | Submit a sample of her work | Call the training department
+E: "Please sign both, keep one for your records, and return the other to us by April 1".
+
+@ rooftop-farm-article
+P: Lettuce with a View
+P: ROSEMONT (July 9)—Shoppers at the Fairway supermarket on Hale Street may not realize that some of the vegetables they are buying were grown directly above their heads. Since April, the store's flat roof has been home to a 900-square-meter farm run by a local company, Skyline Greens.
+P: "The produce travels about forty steps," says co-founder Petra Vondrak. "We pick it in the morning, carry it down the stairs, and it is on the shelf before lunch."
+P: The arrangement is good for both sides. Skyline Greens pays no rent, and in return Fairway buys the harvest at a fixed price. The soil and plants also keep the building cool, and the store's electricity bill for June was 12 percent lower than in the previous year.
+P: The project was not without its difficulties. Before any planting could begin, engineers had to strengthen the roof, which took nearly five months. Strong winds destroyed the first tomato plants, so the farm now concentrates on low-growing crops such as lettuce, radishes, and herbs.
+P: Fairway has eleven other stores in the region. According to spokesperson Neil Okafor, the company is studying which of them have roofs that could support similar farms.
+Q: What is the article mainly about? | Bài báo chủ yếu nói về điều gì?
++ An unusual source of a store's vegetables
+- The opening of a new supermarket | A competition among farmers in the region | Rising prices of fresh produce
+E: Bài nói về nông trại trên mái siêu thị: "some of the vegetables they are buying were grown directly above their heads".
+Q: What benefit to Fairway is mentioned? | Fairway được lợi gì theo bài báo?
++ It uses less electricity.
+- It receives monthly rent. | It attracts more tourists. | It needs fewer employees.
+E: "the store's electricity bill for June was 12 percent lower". Tiền thuê thì ngược lại: "Skyline Greens pays no rent".
+Q: Why does the farm no longer grow tomatoes? | Vì sao nông trại không trồng cà chua nữa?
++ The plants were damaged by the weather.
+- Customers preferred other kinds of vegetables. | The soil was not deep enough. | They required too much water.
+E: "Strong winds destroyed the first tomato plants".
+
+@ conference-room-policy
+P: To: All Employees
+P: From: Dana Whitcombe, Facilities Manager
+P: Date: October 6
+P: Subject: Meeting rooms
+P: Several of you have told me that it has become difficult to find a free meeting room. — [1] —. When I checked, however, I found that nearly a third of the rooms that had been reserved last month were never used.
+P: Beginning on October 20, a small screen will be mounted beside the door of each room. — [2] —. When you arrive for your meeting, touch the screen to confirm that you are there. If nobody does so within ten minutes of the start time, the reservation will be canceled automatically, and the room will become available to others.
+P: Rooms may be reserved up to four weeks ahead. — [3] —. If you need a room for a longer series of meetings, such as a training course, please write to me directly.
+P: Finally, please remember that the two small rooms on the second floor cannot be reserved at all. — [4] —. They are meant for private phone calls and short conversations.
+Q: Why did Ms. Whitcombe write the e-mail? | Vì sao cô Whitcombe viết e-mail này?
++ To explain a new system
+- To announce a renovation | To invite staff to a training course | To request ideas for a meeting
+E: Từ 20/10 có màn hình xác nhận ở cửa, không ai xác nhận thì "the reservation will be canceled automatically" → giải thích cách làm mới.
+Q: What did Ms. Whitcombe discover? | Cô Whitcombe phát hiện ra điều gì?
++ Many reserved rooms remained empty.
+- Some screens were not working. | Employees were arriving late. | The company needs a larger building.
+E: "nearly a third of the rooms that had been reserved last month were never used".
+Q: In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "It will display the room's schedule for the day." | Câu "It will display the room's schedule for the day." hợp nhất ở vị trí nào?
++ [2]
+- [1] | [3] | [4]
+E: "It" = "a small screen" vừa nhắc ở câu trước → vị trí [2].
+
+@ pottery-studio-web
+P: https://www.claycornerstudio.example/memberships
+P: Clay Corner Studio
+P: Home | Classes | Memberships | Gallery | Contact
+P: Do you already know how to use a potter's wheel? Then a membership may be a better choice for you than a class. Members come and go as they please, seven days a week, and work on their own projects.
+P: Every membership includes:
+P: • Use of our twelve wheels and all hand tools
+P: • A personal shelf for storing work in progress
+P: • Two firings a month in our kiln
+P: • 10 percent off clay and glazes
+P: Prices: $95 per month, or $260 for three months. New members pay a one-time registration fee of $25, which is waived for anyone who has taken a class with us in the past year.
+P: Because the kiln can be dangerous, it is operated only by our staff. Please leave finished pieces on the green cart with your name and the date. They are normally ready within five days.
+P: We currently have space for six more members. To apply, come in for a short visit so that we can show you around and see you work at the wheel.
+Q: Who are the memberships intended for? | Gói hội viên dành cho ai?
++ People with some experience in pottery
+- People who want to sell their artwork | People who are looking for a private teacher | People who own a kiln
+E: "Do you already know how to use a potter's wheel? Then a membership may be a better choice" → người đã biết làm gốm.
+Q: What is NOT included in a membership? | Gói hội viên KHÔNG gồm gì?
++ Free clay
+- Storage space | The use of tools | The firing of finished work
+E: Đất sét chỉ được "10 percent off clay and glazes", không miễn phí. Ba mục kia đều có trong danh sách.
+Q: How can new members avoid paying a registration fee? | Hội viên mới làm sao để khỏi trả phí đăng ký?
++ By having taken a class recently
+- By paying for three months at once | By applying online | By bringing a friend
+E: Phí 25 đô "is waived for anyone who has taken a class with us in the past year" (waive = miễn).
+
+@ trade-fair-chat
+P: Ulrike Baum (1:15 P.M.): Hi, all. The trade fair in Lyon is three weeks away. Where do we stand?
+P: Dominic Shaw (1:17 P.M.): The booth is paid for, and I've booked our train tickets. We leave on the ninth at 7:40 in the morning.
+P: Aiko Tanabe (1:18 P.M.): The new catalogs come back from the printer on Friday. I ordered 800.
+P: Ulrike Baum (1:20 P.M.): Only 800? We ran out on the second day last year.
+P: Aiko Tanabe (1:21 P.M.): That was before we had the digital version. This time there will be a large poster with a code that visitors can scan. I think most people would rather not carry paper around.
+P: Ulrike Baum (1:23 P.M.): Fair point. What about the sample chairs?
+P: Dominic Shaw (1:25 P.M.): That's the one thing I'm worried about. The freight company needs them by Monday, but the workshop is still waiting for the green fabric.
+P: Ulrike Baum (1:26 P.M.): Do they have to be green?
+P: Dominic Shaw (1:28 P.M.): Not really. There's plenty of gray in stock. It would match the booth, too.
+P: Ulrike Baum (1:29 P.M.): Then let's go with that. Can you tell the workshop today?
+P: Dominic Shaw (1:30 P.M.): I'm on my way down there now.
+P: Aiko Tanabe (1:31 P.M.): I'll need to change the photo on the poster, then. I'll take a new one as soon as a chair is finished.
+Q: What kind of company do the writers most likely work for? | Những người viết nhiều khả năng làm cho công ty nào?
++ A furniture maker
+- A travel agency | A printing company | A clothing store
+E: Họ mang "sample chairs" tới hội chợ và có xưởng bọc vải → công ty nội thất.
+Q: Why does Ms. Tanabe believe 800 catalogs will be enough? | Vì sao cô Tanabe tin 800 cuốn catalog là đủ?
++ Visitors will be able to view a digital copy.
+- The fair is smaller this year. | Many catalogs are left over from last year's fair. | More can be printed in Lyon.
+E: "there will be a large poster with a code that visitors can scan" → khách xem bản số.
+Q: At 1:23 P.M., what does Ms. Baum mean when she writes, "Fair point"? | Lúc 1:23, cô Baum có ý gì khi viết "Fair point"?
++ She accepts Ms. Tanabe's reasoning.
+- She wants to discuss the fair later. | She has found a mistake in a catalog. | She thinks a price is reasonable.
+E: Cô vừa nghi 800 cuốn là ít, nghe giải thích xong thì đồng tình ("Fair point" = nói có lý).
+Q: What will Mr. Shaw most likely do next? | Ông Shaw nhiều khả năng sẽ làm gì tiếp theo?
++ Speak with staff in a workshop
+- Take a photograph | Order some green fabric | Call a freight company
+E: Được nhờ "tell the workshop today", anh đáp "I'm on my way down there now".
+
+@ lighthouse-hotel-article
+P: From Lighthouse to Guesthouse
+P: By Corinne Adeyemi
+P: For 131 years, the lighthouse on Skerry Point guided ships safely past the rocks. When it was switched off in 2014, many people in the village of Tarbeck assumed it would simply fall into ruin. — [1] —.
+P: Instead, it has become the most sought-after place to stay on the coast. Brothers Ewan and Callum Reid, whose grandfather was the last keeper of the light, bought the property in 2019 and spent three years turning it into a five-room guesthouse. — [2] —.
+P: The work was slow because everything had to be brought in by boat. The narrow road to the point had been washed away by a storm, and the council did not repair it until the project was nearly finished. The brothers did much of the building themselves, but they hired a specialist from Edinburgh to restore the great glass lens at the top of the tower. — [3] —. It no longer shines out to sea, but guests can climb the 142 steps to admire it.
+P: Rooms are booked months in advance, and the Reids are often asked whether they will add more. "No," says Ewan firmly. "People come here for the quiet. With ten rooms, it would be a different place." — [4] —.
+P: They do have other plans, however. Next spring, the old boathouse will open as a small café serving soup, bread, and locally smoked fish. Unlike the guesthouse, it will welcome anyone who happens to be walking by.
+Q: What is indicated about the Reid brothers? | Có thông tin gì về hai anh em nhà Reid?
++ A family member once worked at the lighthouse.
+- They grew up in Edinburgh. | They used to be ship captains. | They wrote a history of the village.
+E: "whose grandfather was the last keeper of the light".
+Q: Why did the project take a long time? | Vì sao công trình kéo dài?
++ The site was hard to reach.
+- The council rejected a plan. | The brothers ran out of money. | The tower was too tall.
+E: "The work was slow because everything had to be brought in by boat", đường bị bão cuốn trôi.
+Q: What do the Reids plan to do next year? | Anh em nhà Reid định làm gì vào năm sau?
++ Open a place to eat
+- Build more guest rooms | Offer boat trips | Repair a road
+E: "Next spring, the old boathouse will open as a small café". Thêm phòng thì Ewan nói "No".
+Q: In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "He spent four months cleaning and polishing it by hand." | Câu "He spent four months cleaning and polishing it by hand." hợp nhất ở vị trí nào?
++ [3]
+- [1] | [2] | [4]
+E: "He" = người thợ từ Edinburgh, "it" = "the great glass lens" → ngay sau câu nhắc tới hai thứ này, vị trí [3].
+
+@ fleet-report
+P: MEMORANDUM
+P: To: Regional Managers, Portico Parcel Service
+P: From: Lucien Moreau, Director of Operations
+P: Date: February 11
+P: Re: Electric van trial
+P: As you know, twenty of our delivery vans in the Hanley district were replaced with electric models last August. The six-month trial has now ended, and I would like to share the main findings.
+P: The drivers' response has been overwhelmingly positive. They describe the vans as quiet, comfortable, and easy to handle on narrow streets. Fuel and maintenance costs fell by 38 percent, which is better than the 30 percent we had hoped for.
+P: The trial also brought some weaknesses to light. In the coldest weeks of January, the distance the vans could cover on a single charge dropped by almost a quarter, and several drivers had to return to the depot in the middle of their routes. In addition, the depot has only eight charging points, so staff had to move vehicles around during the night.
+P: We have therefore decided to proceed in stages. This summer, electric vans will be introduced in Hanley's neighboring districts, Coldbrook and Penn Vale, where routes are short. Districts with longer routes will keep their present vehicles until vans with larger batteries come on the market. Before any new vans arrive, each depot will be fitted with one charging point per vehicle.
+P: Managers in Coldbrook and Penn Vale should send me a list of their current routes, with distances, by February 28.
+Q: What is the purpose of the memo? | Mục đích của bản ghi nhớ là gì?
++ To report the results of an experiment
+- To introduce a new director | To complain about the behavior of some drivers | To compare two delivery companies
+E: "The six-month trial has now ended, and I would like to share the main findings" (trial = thử nghiệm).
+Q: What was better than expected? | Điều gì tốt hơn mong đợi?
++ The amount of money saved
+- The speed of deliveries | The size of the vans | The number of new customers
+E: Chi phí giảm 38 phần trăm, "which is better than the 30 percent we had hoped for".
+Q: What problem occurred in January? | Tháng Một xảy ra vấn đề gì?
++ The vans could not travel as far as usual.
+- Several vans were involved in minor accidents. | A depot had to close. | Drivers complained about the noise.
+E: "the distance the vans could cover on a single charge dropped by almost a quarter".
+Q: The word "present" in paragraph 4 is closest in meaning to | Từ "present" ở đoạn 4 gần nghĩa nhất với từ nào?
++ current
+- gifted | attending | official
+E: "keep their present vehicles" = giữ những xe đang dùng → current (hiện tại).
+
+@ garden-design-double
+P: To: Beatrix Holloway
+P: From: Samir Haddad, Haddad Garden Design
+P: Date: March 4
+P: Subject: Your garden plan
+P: Dear Ms. Holloway,
+P: Thank you for showing me your garden last week. The attached drawing shows my proposal, and you will also find a price estimate. Here are the main ideas.
+P: The area beside the house gets sun for most of the day, so I suggest a stone terrace there, large enough for a table and six chairs. The lawn behind it will stay, but I would make it smaller and plant a border of lavender and roses along the fence. At the far end, where nothing seems to grow under the old beech tree, I recommend ferns and other plants that are happy without much sun.
+P: You also asked about a pond. I would advise against one, since you mentioned that your grandchildren visit often. A small wall fountain would give you the sound of water without the risk.
+P: If you approve the plan by March 15, my team could start on April 6 and finish in about three weeks.
+P: Kind regards,
+P: Samir Haddad
+P: ---
+P: HADDAD GARDEN DESIGN
+P: Price estimate for: Ms. B. Holloway, 8 Tannery Lane
+P: Item | Description | Price
+P: 1 | Stone terrace | $4,200
+P: 2 | Border plants, soil, and planting | $1,150
+P: 3 | Shade plants and planting | $480
+P: 4 | Wall fountain, including electrical work | $890
+P: Total | $6,720
+P: A deposit of 20 percent is due when the plan is approved. The balance is payable when the work is completed.
+P: Prices are guaranteed for 30 days. Plants that die within the first year will be replaced free of charge, provided that they have been watered as instructed.
+Q: Why does Mr. Haddad recommend against a pond? | Vì sao ông Haddad khuyên không nên làm ao?
++ It could be dangerous for children.
+- It would cost too much. | It would need too much sunlight. | It would attract insects.
+E: "I would advise against one, since you mentioned that your grandchildren visit often" và nhắc tới "the risk".
+Q: What does Mr. Haddad say about the lawn? | Ông Haddad nói gì về bãi cỏ?
++ It will be reduced in size.
+- It will be replaced with stone. | It needs more water. | It is in the shade.
+E: "The lawn behind it will stay, but I would make it smaller".
+Q: How much will it cost to improve the area under the beech tree? | Cải tạo khu vực dưới cây dẻ gai hết bao nhiêu?
++ $480
+- $890 | $1,150 | $4,200
+E: Dưới "the old beech tree" sẽ trồng cây ưa bóng (thư) → bảng giá: Shade plants and planting, $480.
+Q: According to the estimate, when should the final payment be made? | Theo bảng giá, khi nào phải trả phần còn lại?
++ When the work is finished
+- When the plan is approved | Within 30 days of the visit | After the first year
+E: "The balance is payable when the work is completed" (balance = phần còn lại).
+Q: What is Ms. Holloway expected to do to have dead plants replaced for free? | Cô Holloway phải làm gì để được thay cây chết miễn phí?
++ Follow watering directions
+- Pay an additional deposit | Send photographs | Plant them herself
+E: "provided that they have been watered as instructed" (as instructed = theo hướng dẫn).
+
+@ speaker-series-double
+P: The Alder Institute
+P: Spring Evening Lectures
+P: All lectures begin at 7:00 P.M. in Fenwick Hall and last about an hour. Admission is free for members of the institute. Nonmembers pay $12 at the door.
+P: April 9 | Dr. Hana Kobayashi | How Cities Sound: Designing Quieter Streets
+P: April 16 | Prof. Miles Obuya | The Secret Life of Bridges
+P: April 23 | Lotte Verhoeven | What Our Trash Says about Us
+P: April 30 | Dr. Rafael Pinto | Homes from Earth: Building with Clay
+P: Lectures are recorded and can be viewed on our Web site one week after each event. Seating is limited to 200. Members may reserve seats by writing to events@alderinstitute.example.
+P: ---
+P: To: events@alderinstitute.example
+P: From: Tessa Lindholm
+P: Date: April 17
+P: Subject: Thank you, and a question
+P: Hello,
+P: I attended last night's lecture with two colleagues from my engineering firm, and we all enjoyed it very much. The speaker had a gift for making a technical subject entertaining. We were still talking about it on the train home.
+P: As nonmembers, we paid at the door, but I have since looked into joining. I would like to register for an individual membership before the final lecture in the series, which deals with the very material our firm is planning to use for a new school. Could you tell me how long it takes to process an application?
+P: I also have a small suggestion. From the back rows, it was hard to read the text on the slides. Perhaps the speakers could be asked to use larger letters, or the slides could be shared in advance.
+P: Best regards,
+P: Tessa Lindholm
+Q: What is indicated about the lectures? | Có thông tin gì về các buổi nói chuyện?
++ They can be watched online later.
+- They take place every weekday. | They are held in different buildings. | They are for members only.
+E: "Lectures are recorded and can be viewed on our Web site one week after each event".
+Q: Whose lecture did Ms. Lindholm attend? | Cô Lindholm đã dự buổi nói chuyện của ai?
++ Professor Obuya's
+- Dr. Kobayashi's | Ms. Verhoeven's | Dr. Pinto's
+E: E-mail ngày 17/4 viết "last night's lecture" → ngày 16/4, theo lịch là Prof. Miles Obuya.
+Q: What did Ms. Lindholm most likely do on April 16? | Ngày 16 tháng 4, cô Lindholm nhiều khả năng đã làm gì?
++ She paid $12.
+- She reserved a seat by e-mail. | She gave a presentation. | She took photographs of some slides.
+E: "As nonmembers, we paid at the door"; tờ chương trình ghi "Nonmembers pay $12 at the door".
+Q: What is suggested about Ms. Lindholm's firm? | Có thể suy ra điều gì về công ty của cô Lindholm?
++ It plans to construct a building with clay.
+- It is moving to a new office in the city center. | It sponsors the lecture series. | It designs bridges for railways.
+E: Buổi cuối, 30/4, nói về "Building with Clay"; cô viết đó là "the very material our firm is planning to use for a new school".
+Q: What does Ms. Lindholm suggest? | Cô Lindholm góp ý điều gì?
++ Making some text easier to read
+- Starting the lectures earlier | Adding more seats | Lowering the price of admission
+E: "it was hard to read the text on the slides. Perhaps the speakers could be asked to use larger letters".
+
+@ appliance-triple
+P: BRIGHTWELL APPLIANCES
+P: Autumn Trade-In Event, October 3–19
+P: Hand over your old appliance and pay less for its replacement!
+P: Old refrigerator: $150 off
+P: Old washing machine: $100 off
+P: Old dishwasher: $80 off
+P: Old microwave oven: $20 off
+P: Your old appliance does not have to work, but it must be the same type as the one you are buying. We will collect it when we deliver your new one. Delivery is free within 40 kilometers of our store. Beyond that, a charge of $35 applies.
+P: ---
+P: To: service@brightwell.example
+P: From: Jonah Petrakis
+P: Date: October 21
+P: Subject: Order 5583
+P: Hello,
+P: On October 11, I bought a Lumo dishwasher at your store, and it was delivered to my home in Eastmere this morning. The two delivery workers were polite and quick, and they took my old dishwasher away as promised.
+P: However, when I looked at my receipt, I noticed that the trade-in discount had not been subtracted. I was charged the full price of $640 plus $35 for delivery. The salesperson, Glenda, had told me that the discount would be applied automatically.
+P: Could you please correct this? A photo of the receipt is attached.
+P: Thank you,
+P: Jonah Petrakis
+P: ---
+P: To: Jonah Petrakis
+P: From: Brightwell Customer Service
+P: Date: October 22
+P: Subject: RE: Order 5583
+P: Dear Mr. Petrakis,
+P: I am sorry about the mistake with your order. You are quite right. Our register was not updated until the second week of the event, and a few early orders were affected. The amount you are owed will be returned to your credit card within three business days.
+P: To apologize for the trouble, we would also like to extend the warranty on your dishwasher from two years to three. You do not need to do anything, as the new date has already been entered in our records.
+P: Your kind words about our delivery team made my day, and I have passed them on to their supervisor.
+P: Sincerely,
+P: Moira Kent
+Q: What is a requirement of the trade-in event? | Điều kiện của chương trình đổi cũ lấy mới là gì?
++ The old and new appliances must be of the same kind.
+- The old appliance must be in working order. | The old appliance must be brought to the store. | The new appliance must cost at least $150.
+E: "it must be the same type as the one you are buying". Máy cũ hỏng vẫn được nhận.
+Q: What is suggested about Mr. Petrakis's home? | Có thể suy ra điều gì về nhà ông Petrakis?
++ It is more than 40 kilometers from the store.
+- It has recently been renovated. | It is on the same street as the Brightwell store. | It is difficult to find.
+E: Ông bị tính "$35 for delivery"; quảng cáo ghi phí này áp dụng khi ngoài 40 km.
+Q: How much money will be returned to Mr. Petrakis? | Ông Petrakis sẽ được hoàn lại bao nhiêu tiền?
++ $80
+- $35 | $100 | $150
+E: Ông đổi máy rửa bát, khoản giảm chưa trừ; quảng cáo ghi "Old dishwasher: $80 off".
+Q: According to Ms. Kent, what caused the problem? | Theo cô Kent, vì sao có sự cố?
++ A register had not been updated in time.
+- A salesperson wrote down the wrong date. | A receipt was lost. | A credit card had expired.
+E: "Our register was not updated until the second week of the event, and a few early orders were affected".
+Q: What did Ms. Kent do after reading the e-mail? | Đọc e-mail xong, cô Kent đã làm gì?
++ She shared some praise with a supervisor.
+- She sent a technician to a home. | She mailed a new receipt. | She changed a delivery route.
+E: Về lời khen nhóm giao hàng: "I have passed them on to their supervisor".
+
+@ film-festival-triple
+P: SHORT FILMS WANTED
+P: The Kelso Bay Film Festival is looking for short films by new directors. The festival will be held from August 21 to 24.
+P: Rules
+P: • Films may be no longer than 15 minutes.
+P: • The director must not have made a full-length film.
+P: • Films in languages other than English must have English subtitles.
+P: • Entries must reach us by May 31. The entry fee is $30, or $15 for students.
+P: Prizes
+P: Best Film: $5,000 | Best Camera Work: $2,000 | Best Sound: $1,500 | Audience Award: $1,000
+P: Selected directors will be notified by July 1 and will receive two free passes to the festival.
+P: ---
+P: To: Ines Carvalho
+P: From: Howard Tilley, Kelso Bay Film Festival
+P: Date: June 28
+P: Subject: "The Ferryman's Radio"
+P: Dear Ms. Carvalho,
+P: Congratulations! Our selection committee watched more than 400 entries this year, and yours is one of the 24 that will be shown at the festival. We were especially moved by the final scene, in which not a single word is spoken.
+P: Your film will be screened on Friday, August 22, at 4:00 P.M. at the Regent Theater. We hope you can be there, as each screening is followed by a short conversation with the director.
+P: There is one thing we need from you. The copy you sent us has subtitles only for the first nine minutes. Please send a corrected version by July 20.
+P: Warm regards,
+P: Howard Tilley
+P: ---
+P: Kelso Bay Festival Draws Record Crowds
+P: August 26—The Kelso Bay Film Festival ended on Sunday with an awards ceremony at the Regent Theater. Organizers say that nearly 7,000 tickets were sold, up from 5,200 last year.
+P: The award for Best Film went to Tobias Renner for "Snow Day," a comedy about two brothers stuck in an airport. Ines Carvalho, who is still a student at Lisbon Film School, took home two prizes: Best Sound and the Audience Award. "I recorded most of it on my uncle's boat," she told the crowd. "He will be very surprised."
+P: Festival director Howard Tilley announced that next year's event will be a day longer and will include a program of films for children.
+Q: What is stated about films entered in the festival? | Có thông tin gì về phim dự thi?
++ They must not be longer than 15 minutes.
+- They must be in English. | They must have been shown before. | They must be sent in by July 1.
+E: "Films may be no longer than 15 minutes". Phim tiếng khác vẫn được, miễn có phụ đề tiếng Anh.
+Q: In the e-mail, the word "moved" in paragraph 1 is closest in meaning to | Trong e-mail, từ "moved" ở đoạn 1 gần nghĩa nhất với từ nào?
++ touched
+- transferred | hurried | postponed
+E: "moved by the final scene" = xúc động vì cảnh cuối → touched.
+Q: What did Mr. Tilley ask Ms. Carvalho to do? | Ông Tilley nhờ cô Carvalho làm gì?
++ Complete the subtitles for a film
+- Shorten a final scene | Interview one of the other directors | Pay an entry fee
+E: "The copy you sent us has subtitles only for the first nine minutes. Please send a corrected version".
+Q: What is most likely true about Ms. Carvalho? | Điều gì nhiều khả năng đúng về cô Carvalho?
++ She paid $15 to enter the festival.
+- She lives in Kelso Bay. | She has made a full-length film. | She works at an airport.
+E: Bài báo ghi cô "is still a student at Lisbon Film School"; phí dự thi là "$15 for students".
+Q: How much prize money did Ms. Carvalho receive in total? | Cô Carvalho nhận tổng cộng bao nhiêu tiền thưởng?
++ $2,500
+- $1,500 | $2,000 | $3,000
+E: "Best Sound and the Audience Award" → theo thông báo: $1,500 + $1,000 = $2,500.
+
+@ warehouse-lease-triple
+P: FOR RENT: Commercial spaces in the Millrace district
+P: Unit A, 12 Canal Street: 300 square meters, ground floor, loading dock, no heating. $2,100 per month.
+P: Unit B, 40 Canal Street: 450 square meters, ground floor, loading dock, heating, small office. $3,400 per month.
+P: Unit C, 7 Foundry Road: 450 square meters, third floor, freight elevator, heating. $2,800 per month.
+P: Unit D, 19 Foundry Road: 700 square meters, ground floor, two loading docks, heating, parking for ten vehicles. $5,200 per month.
+P: Minimum lease of two years. For a viewing, contact Paulina Reyes at Millrace Properties, 555-0163.
+P: ---
+P: To: Paulina Reyes
+P: From: Edmund Achebe, Papertrail Books
+P: Date: January 14
+P: Subject: Storage space
+P: Dear Ms. Reyes,
+P: My company sells secondhand books online, and we have outgrown our present building. I saw your list of properties and would like to arrange a viewing.
+P: We need at least 400 square meters. Because paper is easily damaged by cold and damp, the space must be heated. Trucks deliver to us every day, so we also need to be on the ground floor. Our budget is $4,000 a month at most.
+P: I am free any morning next week except Wednesday. Our current lease ends on March 31, so we would hope to move in by the middle of March.
+P: Regards,
+P: Edmund Achebe
+P: ---
+P: To: Edmund Achebe
+P: From: Paulina Reyes
+P: Date: January 15
+P: Subject: RE: Storage space
+P: Dear Mr. Achebe,
+P: Thank you for your message. One of our units meets all of your requirements, and I would be glad to show it to you on Tuesday at 9:30 A.M. The present tenant, a bicycle importer, is moving out at the end of February, so your schedule should not be a problem.
+P: You should know that the owner plans to replace the loading dock doors during the first week of March. The work will be finished well before you move in.
+P: You may also like to hear that the owner is willing to lower the rent by $200 a month for tenants who sign a four-year lease. If that interests you, I can bring both versions of the contract on Tuesday.
+P: Best regards,
+P: Paulina Reyes
+Q: What is indicated about all of the units? | Có thông tin gì về tất cả các mặt bằng?
++ They cannot be rented for less than two years.
+- They have a loading dock. | They are on the same street. | They include parking spaces.
+E: "Minimum lease of two years" áp dụng cho cả danh sách. Unit C không có bến bốc hàng.
+Q: Why does Mr. Achebe want to move? | Vì sao ông Achebe muốn chuyển chỗ?
++ His business needs more space.
+- His rent has increased. | His building was damaged. | His customers want a store to visit.
+E: "we have outgrown our present building" (outgrow = lớn quá so với chỗ cũ).
+Q: Which unit will Ms. Reyes show Mr. Achebe? | Cô Reyes sẽ cho ông Achebe xem mặt bằng nào?
++ Unit B
+- Unit A | Unit C | Unit D
+E: Cần từ 400 m², có sưởi, tầng trệt, tối đa $4,000 → chỉ Unit B (450 m², $3,400). A thiếu sưởi, C ở tầng ba, D quá giá.
+Q: What does Ms. Reyes mention about the property? | Cô Reyes nhắc tới điều gì về mặt bằng?
++ Some doors will be replaced.
+- Its heating system is new. | It is currently empty. | It will be sold in March.
+E: "the owner plans to replace the loading dock doors". Hiện vẫn còn người thuê tới cuối tháng Hai.
+Q: How much would Papertrail Books pay each month under a four-year lease? | Nếu ký bốn năm, Papertrail Books trả bao nhiêu mỗi tháng?
++ $3,200
+- $2,600 | $3,400 | $3,800
+E: Unit B giá $3,400, ký bốn năm thì "lower the rent by $200 a month" → $3,200.

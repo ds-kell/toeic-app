@@ -4688,6 +4688,4702 @@
    ]
   },
   {
+   "id": "de-2",
+   "title": "Đề số 2",
+   "full": true,
+   "readingMinutes": 75,
+   "groups": [
+    {
+     "id": "m-de-2-1-window",
+     "part": 1,
+     "picture": "window-wipe",
+     "voices": [
+      "bf_emma"
+     ],
+     "questions": [
+      {
+       "num": 1,
+       "options": [
+        "He's putting on his gloves.",
+        "He's wiping a window with a cloth.",
+        "He's carrying a ladder across the street.",
+        "He's emptying a bucket."
+       ],
+       "optionsVi": [
+        "Anh ấy đang đeo găng tay vào. (Anh ấy đã đeo găng sẵn; \"putting on\" là đang trong lúc đeo.)",
+        "Anh ấy đang lau cửa sổ bằng khăn.",
+        "Anh ấy đang vác thang qua đường. (Thang đang dựng và anh ấy đứng trên đó.)",
+        "Anh ấy đang đổ xô nước. (Chiếc xô nằm dưới đất, không ai chạm vào.)"
+       ],
+       "answer": 1,
+       "explain": "Người đàn ông đứng trên thang, tay cầm khăn áp lên kính → \"wiping a window\". Bẫy hay gặp: \"putting on\" (đang đeo vào) khác \"wearing\" (đang đeo sẵn)."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-1-copier",
+     "part": 1,
+     "picture": "copier-woman",
+     "voices": [
+      "am_michael"
+     ],
+     "questions": [
+      {
+       "num": 2,
+       "options": [
+        "She's opening a desk drawer.",
+        "She's pinning a notice to a board.",
+        "She's watering a potted plant.",
+        "She's using a photocopier."
+       ],
+       "optionsVi": [
+        "Cô ấy đang mở ngăn bàn. (Trong hình không có bàn làm việc.)",
+        "Cô ấy đang ghim thông báo lên bảng. (Giấy đã ghim sẵn trên bảng sau lưng.)",
+        "Cô ấy đang tưới chậu cây. (Chậu cây ở góc phòng, cô ấy không chạm vào.)",
+        "Cô ấy đang dùng máy photocopy."
+       ],
+       "answer": 3,
+       "explain": "Một tay cô ấy đặt trên máy, giấy đang ra ở khay → \"using a photocopier\"."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-1-market",
+     "part": 1,
+     "picture": "fruit-stand",
+     "voices": [
+      "af_heart"
+     ],
+     "questions": [
+      {
+       "num": 3,
+       "options": [
+        "A customer is paying a cashier.",
+        "An awning is being taken down.",
+        "Some fruit is on display at an outdoor stand.",
+        "A basket is lying on the ground."
+       ],
+       "optionsVi": [
+        "Khách đang trả tiền cho thu ngân. (Không có quầy thu ngân hay người bán.)",
+        "Mái che đang được tháo xuống. (Mái che vẫn căng phía trên, không ai tháo.)",
+        "Trái cây được bày ở quầy ngoài trời.",
+        "Một chiếc giỏ nằm dưới đất. (Người phụ nữ đang cầm giỏ trên tay.)"
+       ],
+       "answer": 2,
+       "explain": "Các thùng trái cây xếp dưới mái che ngoài trời → \"on display\" (được trưng bày). Câu đúng có thể tả đồ vật dù trong tranh có người."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-1-bench",
+     "part": 1,
+     "picture": "bench-two",
+     "voices": [
+      "bm_george"
+     ],
+     "questions": [
+      {
+       "num": 4,
+       "options": [
+        "One of the people is reading a newspaper.",
+        "They're strolling along a path.",
+        "They're facing each other across a table.",
+        "One of the people is feeding some birds."
+       ],
+       "optionsVi": [
+        "Một trong hai người đang đọc báo.",
+        "Họ đang đi dạo dọc lối đi. (Cả hai đang ngồi trên ghế.)",
+        "Họ ngồi đối diện nhau qua bàn. (Họ ngồi cạnh nhau, không có bàn.)",
+        "Một người đang cho chim ăn. (Có chim trên bãi cỏ nhưng không ai cho ăn.)"
+       ],
+       "answer": 0,
+       "explain": "Hai người ngồi cạnh nhau trên ghế băng, một người mở tờ báo → \"reading a newspaper\"."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-1-patio",
+     "part": 1,
+     "picture": "patio-tables",
+     "voices": [
+      "bf_isabella"
+     ],
+     "questions": [
+      {
+       "num": 5,
+       "options": [
+        "Chairs surround several outdoor tables.",
+        "Diners are studying their menus.",
+        "Plates have been stacked on a counter.",
+        "The umbrellas are being folded."
+       ],
+       "optionsVi": [
+        "Ghế vây quanh mấy chiếc bàn ngoài trời.",
+        "Thực khách đang xem thực đơn. (Trong tranh không có người.)",
+        "Đĩa được xếp chồng trên quầy. (Mặt bàn trống, không có đĩa.)",
+        "Các cây dù đang được gập lại. (Dù đang mở và không có ai gập.)"
+       ],
+       "answer": 0,
+       "explain": "Sân quán không có người, ghế xếp quanh bàn dưới dù → loại ngay các câu có người hoặc \"being + V3\"."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-1-platform",
+     "part": 1,
+     "picture": "platform-train",
+     "voices": [
+      "am_fenrir"
+     ],
+     "questions": [
+      {
+       "num": 6,
+       "options": [
+        "Passengers are climbing some stairs.",
+        "A train has stopped beside a platform.",
+        "Some workers are repairing the tracks.",
+        "A man is loading a suitcase onto a train."
+       ],
+       "optionsVi": [
+        "Hành khách đang leo cầu thang. (Không có cầu thang trong tranh.)",
+        "Một con tàu đã dừng bên sân ga.",
+        "Vài công nhân đang sửa đường ray. (Không ai ở dưới đường ray.)",
+        "Một người đàn ông đang chất vali lên tàu. (Vali đứng dưới sân ga, cạnh anh ấy.)"
+       ],
+       "answer": 1,
+       "explain": "Tàu đứng yên cạnh sân ga, cửa đóng, người đang chờ → \"has stopped beside a platform\"."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-2-7c436659",
+     "part": 2,
+     "topic": "who",
+     "voices": [
+      "bf_emma",
+      "am_fenrir"
+     ],
+     "questions": [
+      {
+       "num": 7,
+       "q": "Who's keeping the supply cabinet key this week?",
+       "vi": "Tuần này ai giữ chìa khoá tủ văn phòng phẩm?",
+       "options": [
+        "Priya, at the front desk.",
+        "Mostly pens and folders.",
+        "It's beside the elevator."
+       ],
+       "optionsVi": [
+        "Priya, ở quầy lễ tân.",
+        "",
+        ""
+       ],
+       "answer": 0,
+       "explain": "Hỏi người → tên người. \"pens and folders\" liên tưởng tới tủ văn phòng phẩm."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-2-bf5dc28c",
+     "part": 2,
+     "topic": "when",
+     "voices": [
+      "bm_george",
+      "af_bella"
+     ],
+     "questions": [
+      {
+       "num": 8,
+       "q": "When does the pharmacy close?",
+       "vi": "Mấy giờ hiệu thuốc đóng cửa?",
+       "options": [
+        "It's quite close to here.",
+        "Two tablets a day.",
+        "Nine on weeknights."
+       ],
+       "optionsVi": [
+        "",
+        "",
+        "Chín giờ các tối trong tuần."
+       ],
+       "answer": 2,
+       "explain": "Hỏi giờ → \"Nine\". \"close\" ở đáp án sai là tính từ nghĩa là gần, đọc khác với động từ close."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-2-c1ec167d",
+     "part": 2,
+     "topic": "what",
+     "voices": [
+      "bf_isabella",
+      "am_puck"
+     ],
+     "questions": [
+      {
+       "num": 9,
+       "q": "What was your impression of the job candidate?",
+       "vi": "Bạn có ấn tượng gì về ứng viên đó?",
+       "options": [
+        "Yes, I applied last week.",
+        "She was very well prepared.",
+        "A candle would be nice."
+       ],
+       "optionsVi": [
+        "",
+        "Cô ấy chuẩn bị rất kỹ.",
+        ""
+       ],
+       "answer": 1,
+       "explain": "\"What was your impression\" hỏi ý kiến → lời nhận xét. \"candle\" nghe giống \"candidate\"."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-2-bdc33e30",
+     "part": 2,
+     "topic": "yesno",
+     "voices": [
+      "bm_fable",
+      "bf_emma"
+     ],
+     "questions": [
+      {
+       "num": 10,
+       "q": "Has the plumber looked at the sink yet?",
+       "vi": "Thợ ống nước đã xem bồn rửa chưa?",
+       "options": [
+        "He's under it right now.",
+        "No, a dozen plums.",
+        "I think it's stainless steel."
+       ],
+       "optionsVi": [
+        "Anh ấy đang ở dưới đó đấy.",
+        "",
+        ""
+       ],
+       "answer": 0,
+       "explain": "Không nói Yes nhưng cho biết đang sửa. \"plums\" nghe giống \"plumber\"."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-2-0281f984",
+     "part": 2,
+     "topic": "where",
+     "voices": [
+      "af_sarah",
+      "bm_george"
+     ],
+     "questions": [
+      {
+       "num": 11,
+       "q": "Where should I set up the coffee station?",
+       "vi": "Tôi nên bày bàn cà phê ở đâu?",
+       "options": [
+        "The train station is downtown.",
+        "With milk but no sugar.",
+        "Near the back door, please."
+       ],
+       "optionsVi": [
+        "",
+        "",
+        "Gần cửa sau giúp tôi."
+       ],
+       "answer": 2,
+       "explain": "Hỏi nơi chốn → vị trí. \"station\" lặp lại nhưng là nhà ga."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-2-7798d470",
+     "part": 2,
+     "topic": "request",
+     "voices": [
+      "am_michael",
+      "bf_isabella"
+     ],
+     "questions": [
+      {
+       "num": 12,
+       "q": "Could you proofread this press release for me?",
+       "vi": "Bạn soát lỗi thông cáo báo chí này giúp tôi được không?",
+       "options": [
+        "Press the green button.",
+        "Sure, but not before lunch.",
+        "It was released in theaters."
+       ],
+       "optionsVi": [
+        "",
+        "Được, nhưng phải sau bữa trưa.",
+        ""
+       ],
+       "answer": 1,
+       "explain": "Lời nhờ → đồng ý kèm điều kiện. \"Press\" và \"released\" lặp từ, khác nghĩa."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-2-8cc9a3a4",
+     "part": 2,
+     "topic": "why",
+     "voices": [
+      "af_heart",
+      "bm_fable"
+     ],
+     "questions": [
+      {
+       "num": 13,
+       "q": "Why is the parking garage so full today?",
+       "vi": "Sao hôm nay bãi xe đông thế?",
+       "options": [
+        "On the third level.",
+        "There's a trade fair next door.",
+        "No thanks, I've eaten enough."
+       ],
+       "optionsVi": [
+        "",
+        "Bên cạnh có hội chợ thương mại.",
+        ""
+       ],
+       "answer": 1,
+       "explain": "Hỏi lý do → nêu nguyên nhân. \"full\" bị hiểu sang nghĩa no bụng."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-2-47bbf3d2",
+     "part": 2,
+     "topic": "choice",
+     "voices": [
+      "am_fenrir",
+      "af_sarah"
+     ],
+     "questions": [
+      {
+       "num": 14,
+       "q": "Should we take the stairs or wait for the elevator?",
+       "vi": "Mình đi thang bộ hay đợi thang máy?",
+       "options": [
+        "I weigh about the same.",
+        "They were staring at the screen.",
+        "It's only one floor up."
+       ],
+       "optionsVi": [
+        "",
+        "",
+        "Chỉ lên có một tầng thôi mà."
+       ],
+       "answer": 2,
+       "explain": "Ngụ ý đi bộ cho nhanh vì chỉ có một tầng. \"weigh\" nghe giống \"wait\", \"staring\" giống \"stairs\"."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-2-a1031d78",
+     "part": 2,
+     "topic": "how",
+     "voices": [
+      "af_bella",
+      "am_michael"
+     ],
+     "questions": [
+      {
+       "num": 15,
+       "q": "How did your sales pitch go yesterday?",
+       "vi": "Buổi chào hàng hôm qua của bạn thế nào?",
+       "options": [
+        "We got three new orders.",
+        "By taxi, I believe.",
+        "The boat sails at half past noon."
+       ],
+       "optionsVi": [
+        "Chúng tôi có thêm ba đơn hàng.",
+        "",
+        ""
+       ],
+       "answer": 0,
+       "explain": "Hỏi diễn ra ra sao → kết quả tốt. \"By taxi\" trả lời cho câu hỏi đi bằng gì; \"sails\" nghe giống \"sales\"."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-2-cad11895",
+     "part": 2,
+     "topic": "statement",
+     "voices": [
+      "am_puck",
+      "af_heart"
+     ],
+     "questions": [
+      {
+       "num": 16,
+       "q": "The conference room projector keeps shutting off.",
+       "vi": "Máy chiếu phòng họp cứ tự tắt.",
+       "options": [
+        "I'll let the IT team know.",
+        "Please shut the door quietly.",
+        "He's working on several projects."
+       ],
+       "optionsVi": [
+        "Để tôi báo bên IT.",
+        "",
+        ""
+       ],
+       "answer": 0,
+       "explain": "Câu nêu sự cố → đề nghị xử lý. \"projects\" nghe giống \"projector\"."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-2-796b7dfb",
+     "part": 2,
+     "topic": "tag",
+     "voices": [
+      "bf_emma",
+      "am_fenrir"
+     ],
+     "questions": [
+      {
+       "num": 17,
+       "q": "This is the last shuttle to the airport, isn't it?",
+       "vi": "Đây là chuyến xe đưa đón ra sân bay cuối cùng phải không?",
+       "options": [
+        "It lasted for almost two hours.",
+        "A window seat, please.",
+        "No, there's one at eleven."
+       ],
+       "optionsVi": [
+        "",
+        "",
+        "Không, còn một chuyến lúc mười một giờ."
+       ],
+       "answer": 2,
+       "explain": "Trả lời \"No\" và cho biết còn chuyến khác. \"lasted\" lặp gốc từ \"last\"."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-2-08bbae3c",
+     "part": 2,
+     "topic": "when",
+     "voices": [
+      "bm_george",
+      "af_bella"
+     ],
+     "questions": [
+      {
+       "num": 18,
+       "q": "When are you going to train the new cashiers?",
+       "vi": "Khi nào bạn đào tạo thu ngân mới?",
+       "options": [
+        "The train arrived right on time.",
+        "Didn't you see the schedule?",
+        "Cash or credit card."
+       ],
+       "optionsVi": [
+        "",
+        "Bạn chưa xem lịch à?",
+        ""
+       ],
+       "answer": 1,
+       "explain": "Hỏi ngược lại, ý là lịch đã ghi rồi. \"train\" ở đáp án sai là tàu hoả."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-2-f847acbd",
+     "part": 2,
+     "topic": "who",
+     "voices": [
+      "bf_isabella",
+      "am_puck"
+     ],
+     "questions": [
+      {
+       "num": 19,
+       "q": "Who's going to replace Mr. Ferreira when he retires?",
+       "vi": "Ai sẽ thay ông Ferreira khi ông ấy nghỉ hưu?",
+       "options": [
+        "The board is still discussing it.",
+        "He's changing a flat tire.",
+        "At the end of October."
+       ],
+       "optionsVi": [
+        "Hội đồng vẫn đang bàn.",
+        "",
+        ""
+       ],
+       "answer": 0,
+       "explain": "Trả lời gián tiếp: chưa quyết định. \"tire\" nghe giống \"retires\"."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-2-d3185a27",
+     "part": 2,
+     "topic": "what",
+     "voices": [
+      "bm_fable",
+      "bf_emma"
+     ],
+     "questions": [
+      {
+       "num": 20,
+       "q": "Which caterer did you choose for the banquet?",
+       "vi": "Bạn chọn bên nấu tiệc nào?",
+       "options": [
+        "It was delicious, thank you.",
+        "About eighty guests.",
+        "The one Hannah recommended."
+       ],
+       "optionsVi": [
+        "",
+        "",
+        "Bên mà Hannah giới thiệu."
+       ],
+       "answer": 2,
+       "explain": "\"Which caterer\" → \"The one ...\" chỉ rõ bên nào. \"eighty guests\" trả lời cho How many."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-2-206bbda3",
+     "part": 2,
+     "topic": "request",
+     "voices": [
+      "af_sarah",
+      "bm_george"
+     ],
+     "questions": [
+      {
+       "num": 21,
+       "q": "Would you be interested in touring our workshop?",
+       "vi": "Anh có muốn tham quan xưởng của chúng tôi không?",
+       "options": [
+        "The shop sells hats.",
+        "I'd love to, if there's time.",
+        "She's worked here for years."
+       ],
+       "optionsVi": [
+        "",
+        "Rất muốn, nếu còn thời gian.",
+        ""
+       ],
+       "answer": 1,
+       "explain": "Lời mời → nhận lời. \"shop\" và \"worked\" lặp âm với \"workshop\"."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-2-e97d8859",
+     "part": 2,
+     "topic": "how",
+     "voices": [
+      "am_michael",
+      "bf_isabella"
+     ],
+     "questions": [
+      {
+       "num": 22,
+       "q": "How much paint will we need for the hallway?",
+       "vi": "Cần bao nhiêu sơn cho hành lang?",
+       "options": [
+        "It's down the hall to the left.",
+        "Pale yellow, I think.",
+        "I haven't measured it yet."
+       ],
+       "optionsVi": [
+        "",
+        "",
+        "Tôi chưa đo nữa."
+       ],
+       "answer": 2,
+       "explain": "Chưa biết được vì chưa đo → đáp án gián tiếp. \"Pale yellow\" trả lời cho câu hỏi màu gì."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-2-49115b17",
+     "part": 2,
+     "topic": "yesno",
+     "voices": [
+      "af_heart",
+      "bm_fable"
+     ],
+     "questions": [
+      {
+       "num": 23,
+       "q": "Do you know if the invoice has been paid?",
+       "vi": "Bạn có biết hoá đơn đã được thanh toán chưa?",
+       "options": [
+        "In a clear and rather loud voice.",
+        "Accounting would have a record.",
+        "Yes, he paid me a visit."
+       ],
+       "optionsVi": [
+        "",
+        "Bên kế toán chắc có ghi lại.",
+        ""
+       ],
+       "answer": 1,
+       "explain": "Không biết chắc nên chỉ chỗ hỏi. \"voice\" nghe giống \"invoice\"."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-2-8bb01b2a",
+     "part": 2,
+     "topic": "why",
+     "voices": [
+      "am_fenrir",
+      "af_sarah"
+     ],
+     "questions": [
+      {
+       "num": 24,
+       "q": "Why don't we move the meeting to Wednesday?",
+       "vi": "Hay mình dời họp sang thứ Tư nhé?",
+       "options": [
+        "That works better for me.",
+        "Because the movers were late.",
+        "About the annual budget."
+       ],
+       "optionsVi": [
+        "Vậy tiện cho tôi hơn.",
+        "",
+        ""
+       ],
+       "answer": 0,
+       "explain": "\"Why don't we\" là lời đề nghị, không hỏi lý do, nên không chọn câu có Because."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-2-9df44a5c",
+     "part": 2,
+     "topic": "where",
+     "voices": [
+      "af_bella",
+      "am_michael"
+     ],
+     "questions": [
+      {
+       "num": 25,
+       "q": "Where was this photograph taken?",
+       "vi": "Bức ảnh này chụp ở đâu?",
+       "options": [
+        "It takes about an hour.",
+        "No, the frame is included.",
+        "You'd have to ask Leonardo."
+       ],
+       "optionsVi": [
+        "",
+        "",
+        "Bạn phải hỏi Leonardo thôi."
+       ],
+       "answer": 2,
+       "explain": "Không biết nên chỉ người khác. \"takes\" lặp gốc từ \"taken\"."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-2-34e644c5",
+     "part": 2,
+     "topic": "choice",
+     "voices": [
+      "am_puck",
+      "af_heart"
+     ],
+     "questions": [
+      {
+       "num": 26,
+       "q": "Do you want the report printed or sent as a file?",
+       "vi": "Bạn muốn bản in hay gửi file báo cáo?",
+       "options": [
+        "Actually, I need both.",
+        "It's a ten-page report.",
+        "The printer is on the shelf."
+       ],
+       "optionsVi": [
+        "Thật ra tôi cần cả hai.",
+        "",
+        ""
+       ],
+       "answer": 0,
+       "explain": "Câu lựa chọn → chọn cả hai. Hai câu sai lặp \"printer\", \"report\" nhưng không chọn gì."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-2-9a165537",
+     "part": 2,
+     "topic": "statement",
+     "voices": [
+      "bf_emma",
+      "am_fenrir"
+     ],
+     "questions": [
+      {
+       "num": 27,
+       "q": "I heard our Lisbon office is expanding.",
+       "vi": "Nghe nói văn phòng Lisbon sắp mở rộng.",
+       "options": [
+        "It's an expensive restaurant.",
+        "Yes, they're hiring ten people.",
+        "I couldn't hear the announcement."
+       ],
+       "optionsVi": [
+        "",
+        "Đúng rồi, họ đang tuyển mười người.",
+        ""
+       ],
+       "answer": 1,
+       "explain": "Xác nhận và nói thêm chi tiết. \"expensive\" nghe giống \"expanding\"."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-2-cf6512df",
+     "part": 2,
+     "topic": "tag",
+     "voices": [
+      "bm_george",
+      "af_bella"
+     ],
+     "questions": [
+      {
+       "num": 28,
+       "q": "You've used this software before, haven't you?",
+       "vi": "Bạn từng dùng phần mềm này rồi phải không?",
+       "options": [
+        "Before the end of the day.",
+        "Only the older version.",
+        "It's much softer than that one."
+       ],
+       "optionsVi": [
+        "",
+        "Mới dùng bản cũ thôi.",
+        ""
+       ],
+       "answer": 1,
+       "explain": "Trả lời có, nhưng chỉ bản cũ. \"softer\" nghe giống \"software\"."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-2-a3bcbe0b",
+     "part": 2,
+     "topic": "how",
+     "voices": [
+      "bf_isabella",
+      "am_puck"
+     ],
+     "questions": [
+      {
+       "num": 29,
+       "q": "How often do the filters have to be changed?",
+       "vi": "Bao lâu phải thay bộ lọc một lần?",
+       "options": [
+        "Exact change only.",
+        "With a small screwdriver.",
+        "The manual says every six months."
+       ],
+       "optionsVi": [
+        "",
+        "",
+        "Sách hướng dẫn ghi sáu tháng một lần."
+       ],
+       "answer": 2,
+       "explain": "\"How often\" → tần suất. \"change\" ở đáp án sai là tiền lẻ."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-2-225bfcb9",
+     "part": 2,
+     "topic": "yesno",
+     "voices": [
+      "bm_fable",
+      "bf_emma"
+     ],
+     "questions": [
+      {
+       "num": 30,
+       "q": "Are you attending the awards dinner tonight?",
+       "vi": "Tối nay bạn dự tiệc trao giải chứ?",
+       "options": [
+        "My flight leaves at seven.",
+        "The chicken, please.",
+        "It's a beautiful trophy."
+       ],
+       "optionsVi": [
+        "Bảy giờ tôi bay rồi.",
+        "",
+        ""
+       ],
+       "answer": 0,
+       "explain": "Ngụ ý không dự được vì phải ra sân bay. \"trophy\" và \"chicken\" chỉ liên tưởng tới tiệc trao giải."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-2-8ce4b06c",
+     "part": 2,
+     "topic": "what",
+     "voices": [
+      "af_sarah",
+      "bm_george"
+     ],
+     "questions": [
+      {
+       "num": 31,
+       "q": "What's holding up the shipment from Oslo?",
+       "vi": "Lô hàng từ Oslo bị kẹt vì sao?",
+       "options": [
+        "Some customs forms were missing.",
+        "It weighs forty kilos.",
+        "Hold it with both hands."
+       ],
+       "optionsVi": [
+        "Thiếu mấy tờ khai hải quan.",
+        "",
+        ""
+       ],
+       "answer": 0,
+       "explain": "\"hold up\" là làm chậm trễ → nêu nguyên nhân. \"Hold\" ở đáp án sai là cầm."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-3-new-glasses",
+     "part": 3,
+     "title": "Kính mới bị chật",
+     "voices": {
+      "W": "bf_emma",
+      "M": "bm_george"
+     },
+     "lines": [
+      {
+       "who": "W",
+       "en": "Welcome back, Mr. Okoro. Are the new glasses working out for you?",
+       "vi": "Chào anh Okoro. Kính mới dùng ổn chứ ạ?"
+      },
+      {
+       "who": "M",
+       "en": "The lenses are great. I can finally read road signs at night. But the frame presses on the sides of my head, and it hurts by the end of the day.",
+       "vi": "Tròng kính rất tốt. Cuối cùng tôi cũng đọc được biển báo ban đêm. Nhưng gọng ép hai bên đầu, đến cuối ngày là đau."
+      },
+      {
+       "who": "W",
+       "en": "That's easy to fix. I'll warm the arms and bend them out a little. It takes about five minutes.",
+       "vi": "Cái đó dễ sửa. Tôi hơ nóng càng kính rồi nắn rộng ra một chút. Khoảng năm phút thôi."
+      },
+      {
+       "who": "M",
+       "en": "Great. Is there a charge for that?",
+       "vi": "Tốt quá. Có tính phí không?"
+      },
+      {
+       "who": "W",
+       "en": "No, adjustments are free for as long as you own the glasses. While you're waiting, take a look at our sunglasses. They're half price this week.",
+       "vi": "Không ạ, còn dùng kính thì anh được chỉnh miễn phí. Trong lúc chờ, anh xem thử kính râm nhé. Tuần này giảm nửa giá."
+      }
+     ],
+     "questions": [
+      {
+       "num": 32,
+       "q": "What does the man say about his new glasses?",
+       "vi": "Người đàn ông nói gì về cặp kính mới?",
+       "options": [
+        "They were delivered late.",
+        "They are uncomfortable.",
+        "They have scratched lenses.",
+        "They are the wrong color."
+       ],
+       "answer": 1,
+       "explain": "\"the frame presses on the sides of my head, and it hurts\" → đeo không thoải mái. Tròng kính thì anh khen tốt."
+      },
+      {
+       "num": 33,
+       "q": "What does the woman say is free of charge?",
+       "vi": "Người phụ nữ nói thứ gì được miễn phí?",
+       "options": [
+        "Making adjustments",
+        "Cleaning lenses",
+        "Testing eyesight",
+        "Shipping an order"
+       ],
+       "answer": 0,
+       "explain": "\"adjustments are free for as long as you own the glasses\"."
+      },
+      {
+       "num": 34,
+       "q": "What does the woman suggest the man do?",
+       "vi": "Người phụ nữ gợi ý người đàn ông làm gì?",
+       "options": [
+        "Read a brochure",
+        "Speak to a doctor",
+        "Look at some merchandise",
+        "Return in the evening"
+       ],
+       "answer": 2,
+       "explain": "\"take a look at our sunglasses\" → xem hàng đang bán (merchandise)."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-3-office-move",
+     "part": 3,
+     "title": "Dán nhãn thùng khi chuyển văn phòng",
+     "voices": {
+      "M": "am_fenrir",
+      "W": "af_heart"
+     },
+     "lines": [
+      {
+       "who": "M",
+       "en": "Ingrid, the movers will be here on Friday morning. How is the packing coming along?",
+       "vi": "Ingrid, sáng thứ Sáu bên chuyển đồ tới rồi. Đóng gói tới đâu rồi?"
+      },
+      {
+       "who": "W",
+       "en": "Our team is nearly done, but I'm worried about the design department. They haven't labeled any of their boxes.",
+       "vi": "Nhóm tôi gần xong, nhưng tôi lo phòng thiết kế. Họ chưa dán nhãn thùng nào cả."
+      },
+      {
+       "who": "M",
+       "en": "That's a problem. Without labels, the movers won't know which floor to take them to.",
+       "vi": "Vậy thì gay. Không có nhãn thì họ không biết đưa lên tầng nào."
+      },
+      {
+       "who": "W",
+       "en": "I ordered colored stickers for that. Blue is for the fourth floor and orange is for the fifth.",
+       "vi": "Tôi đã đặt nhãn dán màu cho việc đó. Màu xanh là tầng bốn, màu cam là tầng năm."
+      },
+      {
+       "who": "M",
+       "en": "Clever. Could you hand some out to the designers this afternoon?",
+       "vi": "Hay đấy. Chiều nay chị phát cho bên thiết kế được không?"
+      },
+      {
+       "who": "W",
+       "en": "I'm in interviews until five, but I'll leave a pack on each of their desks before I go home.",
+       "vi": "Tôi phỏng vấn tới năm giờ, nhưng trước khi về tôi sẽ để lên bàn mỗi người một xấp."
+      }
+     ],
+     "questions": [
+      {
+       "num": 35,
+       "q": "What are the speakers preparing for?",
+       "vi": "Những người nói đang chuẩn bị cho việc gì?",
+       "options": [
+        "A product launch",
+        "A training session",
+        "An inspection",
+        "A relocation"
+       ],
+       "answer": 3,
+       "explain": "\"the movers will be here on Friday morning\" → chuyển văn phòng (relocation)."
+      },
+      {
+       "num": 36,
+       "q": "What is the woman concerned about?",
+       "vi": "Người phụ nữ lo về điều gì?",
+       "options": [
+        "An elevator is out of service.",
+        "Some furniture is too heavy.",
+        "A delivery truck is late.",
+        "Some boxes have not been marked."
+       ],
+       "answer": 3,
+       "explain": "\"They haven't labeled any of their boxes\" (label = mark)."
+      },
+      {
+       "num": 37,
+       "q": "What will the woman do later today?",
+       "vi": "Lát nữa trong ngày người phụ nữ sẽ làm gì?",
+       "options": [
+        "Distribute some stickers",
+        "Clean out her desk",
+        "Meet with the movers",
+        "Order more boxes"
+       ],
+       "answer": 0,
+       "explain": "\"I'll leave a pack on each of their desks before I go home\" → phát nhãn dán."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-3-three-oven",
+     "part": 3,
+     "title": "Lò nướng mới của tiệm bánh (3 người)",
+     "voices": {
+      "W": "bf_isabella",
+      "M": "bm_fable",
+      "W2": "af_sarah"
+     },
+     "lines": [
+      {
+       "who": "W",
+       "en": "Mr. Costa, thanks for coming. This is my business partner, Beatriz. She does all the baking.",
+       "vi": "Cảm ơn anh Costa đã tới. Đây là Beatriz, người làm ăn chung với tôi. Cô ấy lo hết việc nướng bánh."
+      },
+      {
+       "who": "M",
+       "en": "Pleased to meet you both. So you're thinking of replacing your oven?",
+       "vi": "Rất vui được gặp hai chị. Vậy hai chị đang tính thay lò?"
+      },
+      {
+       "who": "W2",
+       "en": "Yes. A hotel chain has asked us to supply its breakfast rolls, and our old oven can't bake that many at once.",
+       "vi": "Vâng. Một chuỗi khách sạn nhờ chúng tôi cung cấp bánh mì ăn sáng, mà lò cũ không nướng được nhiều như vậy một lần."
+      },
+      {
+       "who": "M",
+       "en": "Then I'd suggest the Forno 60. It holds three times as much and uses less gas.",
+       "vi": "Vậy tôi đề xuất mẫu Forno 60. Nó chứa gấp ba lần mà lại tốn ít gas hơn."
+      },
+      {
+       "who": "W",
+       "en": "It sounds ideal, but will it fit through our back door?",
+       "vi": "Nghe hợp quá, nhưng có lọt cửa sau nhà tôi không?"
+      },
+      {
+       "who": "M",
+       "en": "Let me check. I have a tape measure in my van.",
+       "vi": "Để tôi xem. Tôi có thước dây trên xe."
+      },
+      {
+       "who": "W2",
+       "en": "I'll clear the hallway so you can get in.",
+       "vi": "Tôi dọn hành lang để anh vào nhé."
+      }
+     ],
+     "questions": [
+      {
+       "num": 38,
+       "q": "Why do the women need new equipment?",
+       "vi": "Vì sao hai người phụ nữ cần thiết bị mới?",
+       "options": [
+        "They failed a safety inspection.",
+        "They want to bake new products.",
+        "They have received a large order.",
+        "They are opening a second shop."
+       ],
+       "answer": 2,
+       "explain": "\"A hotel chain has asked us to supply its breakfast rolls, and our old oven can't bake that many at once\" → có đơn hàng lớn."
+      },
+      {
+       "num": 39,
+       "q": "What does the man say about the Forno 60?",
+       "vi": "Người đàn ông nói gì về mẫu Forno 60?",
+       "options": [
+        "It is currently on sale.",
+        "It is energy efficient.",
+        "It comes with a warranty.",
+        "It is easy to clean."
+       ],
+       "answer": 1,
+       "explain": "\"uses less gas\" → tiết kiệm năng lượng."
+      },
+      {
+       "num": 40,
+       "q": "What will the man do next?",
+       "vi": "Người đàn ông sẽ làm gì tiếp theo?",
+       "options": [
+        "Unlock a back door",
+        "Move some boxes",
+        "Call his supervisor",
+        "Get a tool from his vehicle"
+       ],
+       "answer": 3,
+       "explain": "\"I have a tape measure in my van\" → ra xe lấy thước dây."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-3-bus-pass",
+     "part": 3,
+     "title": "Thẻ xe buýt không quét được",
+     "voices": {
+      "M": "am_puck",
+      "W": "af_bella"
+     },
+     "lines": [
+      {
+       "who": "M",
+       "en": "Excuse me. My monthly pass won't scan at the gate, and I only bought it on Monday.",
+       "vi": "Xin lỗi. Thẻ tháng của tôi quét ở cổng không được, mà tôi mới mua hôm thứ Hai."
+      },
+      {
+       "who": "W",
+       "en": "Let me try it here. Hmm, the card itself is fine. It looks like it was never activated.",
+       "vi": "Để tôi thử ở đây. Ừm, thẻ thì không sao. Có vẻ nó chưa được kích hoạt."
+      },
+      {
+       "who": "M",
+       "en": "Nobody told me I had to do that.",
+       "vi": "Không ai bảo tôi phải làm việc đó cả."
+      },
+      {
+       "who": "W",
+       "en": "I'm sorry. The clerk should have done it when you paid. There, it's working now. And since you've lost four days, I'll extend it to the fourth of next month.",
+       "vi": "Tôi xin lỗi. Đáng ra nhân viên phải làm lúc anh trả tiền. Rồi, giờ dùng được rồi. Và vì anh mất bốn ngày nên tôi gia hạn tới mùng bốn tháng sau."
+      },
+      {
+       "who": "M",
+       "en": "That's kind of you. I had to buy single tickets this week, though. Can I get that money back?",
+       "vi": "Chị tử tế quá. Nhưng tuần này tôi phải mua vé lẻ. Tôi lấy lại số tiền đó được không?"
+      },
+      {
+       "who": "W",
+       "en": "If you kept them, yes. Just attach them to this form and mail it to our main office.",
+       "vi": "Nếu anh còn giữ vé thì được. Anh kẹp vé vào mẫu đơn này rồi gửi về văn phòng chính."
+      }
+     ],
+     "questions": [
+      {
+       "num": 41,
+       "q": "What problem does the man have?",
+       "vi": "Người đàn ông gặp vấn đề gì?",
+       "options": [
+        "A bus has been canceled.",
+        "A gate is locked.",
+        "A pass is not working.",
+        "A machine kept his card."
+       ],
+       "answer": 2,
+       "explain": "\"My monthly pass won't scan at the gate\"."
+      },
+      {
+       "num": 42,
+       "q": "What does the woman offer to do?",
+       "vi": "Người phụ nữ đề nghị làm gì?",
+       "options": [
+        "Extend a valid period",
+        "Print a timetable",
+        "Replace a damaged card",
+        "Contact a driver"
+       ],
+       "answer": 0,
+       "explain": "\"I'll extend it to the fourth of next month\" → kéo dài hạn dùng."
+      },
+      {
+       "num": 43,
+       "q": "What must the man send to the main office?",
+       "vi": "Người đàn ông phải gửi gì tới văn phòng chính?",
+       "options": [
+        "A bank statement",
+        "Used tickets",
+        "A photograph",
+        "An expired card"
+       ],
+       "answer": 1,
+       "explain": "Vé lẻ đã mua tuần này: \"attach them to this form and mail it to our main office\" → them = \"single tickets\"."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-3-speaker-badge",
+     "part": 3,
+     "title": "Thẻ diễn giả in sai tên công ty",
+     "voices": {
+      "W": "af_sarah",
+      "M": "am_michael"
+     },
+     "lines": [
+      {
+       "who": "W",
+       "en": "Good morning. I'm here to pick up my badge. The name is Yuki Sandoval.",
+       "vi": "Chào buổi sáng. Tôi tới nhận thẻ. Tên tôi là Yuki Sandoval."
+      },
+      {
+       "who": "M",
+       "en": "Welcome to the Packaging Expo, Ms. Sandoval. Here you are. You're speaking at two o'clock, right?",
+       "vi": "Chào mừng cô Sandoval tới Packaging Expo. Thẻ của cô đây. Cô phát biểu lúc hai giờ phải không?"
+      },
+      {
+       "who": "W",
+       "en": "Yes, about paper bottles. Oh, this says I'm with Corvale Plastics. I left there in March. I run my own firm now.",
+       "vi": "Vâng, về chai giấy. Ồ, thẻ này ghi tôi làm ở Corvale Plastics. Tôi nghỉ ở đó từ tháng Ba rồi. Giờ tôi mở công ty riêng."
+      },
+      {
+       "who": "M",
+       "en": "I'm so sorry. Our records must be out of date. I can print a new one, but the machine is warming up. Would you mind coming back in fifteen minutes?",
+       "vi": "Tôi thành thật xin lỗi. Chắc dữ liệu của chúng tôi đã cũ. Tôi in lại được, nhưng máy đang khởi động. Mười lăm phút nữa cô quay lại được không?"
+      },
+      {
+       "who": "W",
+       "en": "Not at all. I need to test my slides anyway. Where's Hall C?",
+       "vi": "Không sao. Đằng nào tôi cũng phải chạy thử slide. Hội trường C ở đâu ạ?"
+      },
+      {
+       "who": "M",
+       "en": "Up the escalator and to your left. A technician is already there.",
+       "vi": "Lên thang cuốn rồi rẽ trái. Kỹ thuật viên đang ở đó rồi."
+      }
+     ],
+     "questions": [
+      {
+       "num": 44,
+       "q": "Where are the speakers?",
+       "vi": "Những người nói đang ở đâu?",
+       "options": [
+        "At a job interview",
+        "At a bottling plant",
+        "At a print shop",
+        "At a trade show"
+       ],
+       "answer": 3,
+       "explain": "\"Welcome to the Packaging Expo\" → hội chợ chuyên ngành (trade show)."
+      },
+      {
+       "num": 45,
+       "q": "What is wrong with the woman's badge?",
+       "vi": "Thẻ của người phụ nữ sai chỗ nào?",
+       "options": [
+        "Her name is misspelled.",
+        "It shows a former employer.",
+        "It has the wrong date.",
+        "The photograph is unclear."
+       ],
+       "answer": 1,
+       "explain": "\"this says I'm with Corvale Plastics. I left there in March\" → ghi nơi làm cũ."
+      },
+      {
+       "num": 46,
+       "q": "What will the woman probably do next?",
+       "vi": "Người phụ nữ có lẽ sẽ làm gì tiếp theo?",
+       "options": [
+        "Have a cup of coffee",
+        "Fill in a form",
+        "Check her presentation",
+        "Repair a machine"
+       ],
+       "answer": 2,
+       "explain": "\"I need to test my slides anyway\" → kiểm tra bài thuyết trình."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-3-book-signing",
+     "part": 3,
+     "title": "Buổi ký tặng sách",
+     "voices": {
+      "M": "bm_george",
+      "W": "bf_emma"
+     },
+     "lines": [
+      {
+       "who": "M",
+       "en": "Rosa, we've already had two hundred people sign up for Saturday's event with the novelist.",
+       "vi": "Rosa, đã có hai trăm người đăng ký sự kiện thứ Bảy với nhà văn rồi."
+      },
+      {
+       "who": "W",
+       "en": "Two hundred? Our reading area has sixty chairs.",
+       "vi": "Hai trăm á? Khu đọc sách của mình có sáu mươi ghế."
+      },
+      {
+       "who": "M",
+       "en": "I know. I was thinking of asking the community center across the street. They have a big hall, and they've been helpful in the past.",
+       "vi": "Tôi biết. Tôi đang tính hỏi trung tâm cộng đồng bên kia đường. Họ có hội trường lớn, và trước giờ họ hay giúp mình."
+      },
+      {
+       "who": "W",
+       "en": "Good idea. But let's still sell the books here in the store. People can walk back over after the talk.",
+       "vi": "Ý hay. Nhưng mình vẫn bán sách ở cửa hàng nhé. Nói chuyện xong mọi người đi bộ qua lại đây."
+      },
+      {
+       "who": "M",
+       "en": "Right. I'll phone the center. Can you let the author's agent know about the change?",
+       "vi": "Được. Tôi gọi cho trung tâm. Chị báo cho người đại diện của tác giả về thay đổi này được không?"
+      },
+      {
+       "who": "W",
+       "en": "I'll write to her this minute.",
+       "vi": "Tôi viết cho cô ấy ngay đây."
+      }
+     ],
+     "questions": [
+      {
+       "num": 47,
+       "q": "What does the woman imply when she says, \"Our reading area has sixty chairs\"?",
+       "vi": "Người phụ nữ ngụ ý gì khi nói \"Our reading area has sixty chairs\"?",
+       "options": [
+        "A space is too small.",
+        "Some furniture was donated.",
+        "Attendance was lower than expected.",
+        "A setup is complete."
+       ],
+       "answer": 0,
+       "explain": "Hai trăm người đăng ký mà chỉ có sáu mươi ghế → chỗ không đủ."
+      },
+      {
+       "num": 48,
+       "q": "What does the man want to ask a community center for?",
+       "vi": "Người đàn ông muốn hỏi trung tâm cộng đồng điều gì?",
+       "options": [
+        "Help with advertising",
+        "Extra parking spaces",
+        "A list of members",
+        "The use of a hall"
+       ],
+       "answer": 3,
+       "explain": "\"They have a big hall\" → muốn mượn hội trường."
+      },
+      {
+       "num": 49,
+       "q": "Who will the woman contact?",
+       "vi": "Người phụ nữ sẽ liên hệ với ai?",
+       "options": [
+        "An author's representative",
+        "A book printer",
+        "A furniture store",
+        "A newspaper editor"
+       ],
+       "answer": 0,
+       "explain": "\"Can you let the author's agent know\" - \"I'll write to her this minute\" (agent = representative)."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-3-three-app-test",
+     "part": 3,
+     "title": "Nhân viên thử ứng dụng đặt món (3 người)",
+     "voices": {
+      "W": "af_heart",
+      "M": "am_fenrir",
+      "M2": "am_puck"
+     },
+     "lines": [
+      {
+       "who": "W",
+       "en": "Thanks for testing our ordering app, both of you. What did you think?",
+       "vi": "Cảm ơn hai anh đã dùng thử ứng dụng đặt món. Các anh thấy sao?"
+      },
+      {
+       "who": "M",
+       "en": "I liked the pictures. They made everything look delicious. But I couldn't find where to remove an item from my order.",
+       "vi": "Tôi thích phần hình ảnh. Món nào nhìn cũng ngon. Nhưng tôi không tìm ra chỗ bỏ món khỏi đơn."
+      },
+      {
+       "who": "M2",
+       "en": "Same here. I ended up closing the app and starting over.",
+       "vi": "Tôi cũng vậy. Cuối cùng tôi phải tắt ứng dụng rồi làm lại từ đầu."
+      },
+      {
+       "who": "W",
+       "en": "You're not the first to say so. We'll add a clear button for that. Was anything else confusing?",
+       "vi": "Nhiều người cũng nói vậy rồi. Chúng tôi sẽ thêm một nút dễ thấy. Còn gì khó hiểu nữa không?"
+      },
+      {
+       "who": "M2",
+       "en": "Not confusing, but I'd love to save my favorite meals. I get the same lunch almost every day.",
+       "vi": "Khó hiểu thì không, nhưng tôi rất muốn lưu được món hay ăn. Trưa nào tôi cũng gọi gần như một món."
+      },
+      {
+       "who": "W",
+       "en": "That's a great suggestion. I'll bring it up with the programmers. Before you leave, please pick up a meal voucher at reception.",
+       "vi": "Góp ý hay quá. Tôi sẽ nêu với nhóm lập trình. Trước khi về, hai anh ghé lễ tân nhận phiếu ăn nhé."
+      }
+     ],
+     "questions": [
+      {
+       "num": 50,
+       "q": "What did the men have trouble doing?",
+       "vi": "Hai người đàn ông gặp khó khăn khi làm gì?",
+       "options": [
+        "Creating a password",
+        "Making a payment",
+        "Changing an order",
+        "Viewing some pictures"
+       ],
+       "answer": 2,
+       "explain": "\"I couldn't find where to remove an item from my order\" - \"Same here\"."
+      },
+      {
+       "num": 51,
+       "q": "What new feature is suggested?",
+       "vi": "Tính năng mới nào được đề xuất?",
+       "options": [
+        "A delivery map",
+        "A way to store favorite choices",
+        "A customer review page",
+        "A list of ingredients"
+       ],
+       "answer": 1,
+       "explain": "\"I'd love to save my favorite meals\" (save = store)."
+      },
+      {
+       "num": 52,
+       "q": "What will the men receive?",
+       "vi": "Hai người đàn ông sẽ nhận được gì?",
+       "options": [
+        "A signed contract",
+        "A printed menu",
+        "A free phone",
+        "A food voucher"
+       ],
+       "answer": 3,
+       "explain": "\"please pick up a meal voucher at reception\"."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-3-school-visit",
+     "part": 3,
+     "title": "Đoàn học sinh thăm nhà kính",
+     "voices": {
+      "W": "bf_isabella",
+      "M": "bm_fable"
+     },
+     "lines": [
+      {
+       "who": "W",
+       "en": "Hello, this is Naomi Brandt from Elmhurst Primary School. I'm calling about bringing my class to your greenhouse in May.",
+       "vi": "Xin chào, tôi là Naomi Brandt ở trường tiểu học Elmhurst. Tôi gọi để hỏi về việc đưa lớp tới thăm nhà kính vào tháng Năm."
+      },
+      {
+       "who": "M",
+       "en": "We'd be delighted. How many children are there?",
+       "vi": "Chúng tôi rất vui được đón. Có bao nhiêu cháu ạ?"
+      },
+      {
+       "who": "W",
+       "en": "Twenty-six, aged eight and nine.",
+       "vi": "Hai mươi sáu cháu, tám chín tuổi."
+      },
+      {
+       "who": "M",
+       "en": "Our paths are quite narrow, so we'd divide them into two groups. One could plant seeds while the other looks around, and then they'd switch.",
+       "vi": "Lối đi của chúng tôi khá hẹp nên sẽ chia hai nhóm. Một nhóm gieo hạt, nhóm kia đi xem, rồi đổi lại."
+      },
+      {
+       "who": "W",
+       "en": "They'd enjoy that. Can they take the plants home?",
+       "vi": "Các cháu sẽ thích lắm. Các cháu mang cây về được không?"
+      },
+      {
+       "who": "M",
+       "en": "Of course. Just ask them to bring empty milk cartons to use as pots.",
+       "vi": "Được chứ. Cô chỉ cần dặn các cháu đem vỏ hộp sữa rỗng để làm chậu."
+      },
+      {
+       "who": "W",
+       "en": "Perfect. Some parents will want to come along. Is that all right?",
+       "vi": "Tuyệt. Một số phụ huynh sẽ muốn đi cùng. Có được không ạ?"
+      },
+      {
+       "who": "M",
+       "en": "Yes, up to four adults get in free. I'll e-mail you a booking form.",
+       "vi": "Được, tối đa bốn người lớn được vào miễn phí. Tôi sẽ gửi cô mẫu đặt chỗ qua e-mail."
+      }
+     ],
+     "questions": [
+      {
+       "num": 53,
+       "q": "Who most likely is the woman?",
+       "vi": "Người phụ nữ nhiều khả năng là ai?",
+       "options": [
+        "A gardener",
+        "A travel agent",
+        "A teacher",
+        "A dairy farmer"
+       ],
+       "answer": 2,
+       "explain": "\"Elmhurst Primary School\" và \"bringing my class\" → giáo viên."
+      },
+      {
+       "num": 54,
+       "q": "Why will the children be divided into groups?",
+       "vi": "Vì sao các cháu sẽ được chia nhóm?",
+       "options": [
+        "There are few tools.",
+        "The walkways are not wide.",
+        "They are different ages.",
+        "A guide is unavailable."
+       ],
+       "answer": 1,
+       "explain": "\"Our paths are quite narrow, so we'd divide them into two groups\" (narrow = not wide)."
+      },
+      {
+       "num": 55,
+       "q": "What should the children bring?",
+       "vi": "Các cháu nên mang theo gì?",
+       "options": [
+        "Some used containers",
+        "Packets of seeds",
+        "Waterproof boots",
+        "Their own lunches"
+       ],
+       "answer": 0,
+       "explain": "\"bring empty milk cartons to use as pots\" → vỏ hộp đã dùng."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-3-vet-schedule",
+     "part": 3,
+     "title": "Đổi ca ở phòng khám thú y",
+     "voices": {
+      "M": "am_puck",
+      "W": "af_bella"
+     },
+     "lines": [
+      {
+       "who": "M",
+       "en": "Leila, I just looked at next week's schedule. You've put me on the Tuesday evening shift.",
+       "vi": "Leila, tôi vừa xem lịch tuần sau. Chị xếp tôi trực ca tối thứ Ba."
+      },
+      {
+       "who": "W",
+       "en": "Yes, Dr. Novak will be at a conference, so we're short one vet that night.",
+       "vi": "Ừ, bác sĩ Novak đi hội thảo nên tối đó thiếu một bác sĩ thú y."
+      },
+      {
+       "who": "M",
+       "en": "The trouble is, I teach a course at the college every Tuesday at six.",
+       "vi": "Khổ nỗi thứ Ba nào sáu giờ tôi cũng dạy một lớp ở trường cao đẳng."
+      },
+      {
+       "who": "W",
+       "en": "Oh, I forgot about your class. What if you worked Thursday evening, and I asked Dr. Lindqvist to cover Tuesday?",
+       "vi": "Ôi, tôi quên mất lớp của anh. Hay anh trực tối thứ Năm, còn tôi nhờ bác sĩ Lindqvist trực thứ Ba?"
+      },
+      {
+       "who": "M",
+       "en": "Thursday is no problem. And she did mention wanting some extra hours.",
+       "vi": "Thứ Năm thì được. Mà cô ấy cũng từng nói muốn làm thêm giờ."
+      },
+      {
+       "who": "W",
+       "en": "Wonderful. I'll give her a call, and if she agrees, I'll post the new schedule in the staff room by noon.",
+       "vi": "Tuyệt quá. Tôi gọi cho cô ấy, nếu cô ấy đồng ý thì trước trưa tôi dán lịch mới ở phòng nhân viên."
+      }
+     ],
+     "questions": [
+      {
+       "num": 56,
+       "q": "Where do the speakers most likely work?",
+       "vi": "Những người nói nhiều khả năng làm ở đâu?",
+       "options": [
+        "At a pet food factory",
+        "At a college",
+        "At a conference center",
+        "At an animal clinic"
+       ],
+       "answer": 3,
+       "explain": "\"we're short one vet that night\" (vet = bác sĩ thú y). College chỉ là nơi anh dạy thêm."
+      },
+      {
+       "num": 57,
+       "q": "Why is the man unable to work on Tuesday evening?",
+       "vi": "Vì sao tối thứ Ba người đàn ông không làm được?",
+       "options": [
+        "He has to teach.",
+        "He is meeting a client.",
+        "He has a medical appointment.",
+        "He is attending a conference."
+       ],
+       "answer": 0,
+       "explain": "\"I teach a course at the college every Tuesday at six\". Người đi hội thảo là bác sĩ Novak."
+      },
+      {
+       "num": 58,
+       "q": "What will the woman do before noon?",
+       "vi": "Trước trưa người phụ nữ sẽ làm gì?",
+       "options": [
+        "Write a reference letter",
+        "Put up a revised schedule",
+        "Order some supplies",
+        "Interview a job applicant"
+       ],
+       "answer": 1,
+       "explain": "\"I'll post the new schedule in the staff room by noon\" (post = put up; new = revised)."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-3-menu-printing",
+     "part": 3,
+     "title": "In lại thực đơn trước ngày khai trương",
+     "voices": {
+      "W": "af_sarah",
+      "M": "am_michael"
+     },
+     "lines": [
+      {
+       "who": "W",
+       "en": "Hi, Tomasz. Are the menus for our grand opening back from the printer?",
+       "vi": "Chào Tomasz. Thực đơn cho ngày khai trương in xong chưa?"
+      },
+      {
+       "who": "M",
+       "en": "They came this morning. The paper is beautiful, but take a look at the dessert page.",
+       "vi": "Sáng nay có rồi. Giấy đẹp lắm, nhưng chị xem trang tráng miệng đi."
+      },
+      {
+       "who": "W",
+       "en": "Oh no. The lemon tart is listed at sixty dollars instead of six.",
+       "vi": "Ôi không. Bánh tart chanh ghi sáu mươi đô thay vì sáu đô."
+      },
+      {
+       "who": "M",
+       "en": "I checked the file we sent, and the price is right there. So it's the print shop's mistake.",
+       "vi": "Tôi xem lại file mình gửi thì giá đúng. Vậy là lỗi của tiệm in."
+      },
+      {
+       "who": "W",
+       "en": "Can they redo them in time? We open on Friday.",
+       "vi": "Họ in lại kịp không? Thứ Sáu mình khai trương rồi."
+      },
+      {
+       "who": "M",
+       "en": "The owner said they'd work overnight. We'll have them by tomorrow afternoon, at no extra cost.",
+       "vi": "Chủ tiệm nói sẽ làm xuyên đêm. Chiều mai mình có hàng, không tính thêm tiền."
+      },
+      {
+       "who": "W",
+       "en": "Well, I can finally relax. In the meantime, let's go over the seating plan.",
+       "vi": "Vậy là tôi thở phào được rồi. Trong lúc chờ, mình xem lại sơ đồ chỗ ngồi đi."
+      }
+     ],
+     "questions": [
+      {
+       "num": 59,
+       "q": "What problem do the speakers discuss?",
+       "vi": "Những người nói bàn về vấn đề gì?",
+       "options": [
+        "A dessert is no longer available.",
+        "Some paper was damaged.",
+        "A price was printed incorrectly.",
+        "A printer has run out of ink."
+       ],
+       "answer": 2,
+       "explain": "\"The lemon tart is listed at sixty dollars instead of six\"."
+      },
+      {
+       "num": 60,
+       "q": "Why does the woman say, \"We open on Friday\"?",
+       "vi": "Vì sao người phụ nữ nói \"We open on Friday\"?",
+       "options": [
+        "To show that a matter is urgent",
+        "To explain why a shop is closed",
+        "To correct a mistake in a notice",
+        "To invite the man to an event"
+       ],
+       "answer": 0,
+       "explain": "Cô vừa hỏi \"Can they redo them in time?\" → nhấn mạnh thời gian gấp."
+      },
+      {
+       "num": 61,
+       "q": "What will the speakers most likely do next?",
+       "vi": "Những người nói nhiều khả năng sẽ làm gì tiếp theo?",
+       "options": [
+        "Visit a print shop",
+        "Taste some desserts",
+        "Review a seating arrangement",
+        "Interview some servers"
+       ],
+       "answer": 2,
+       "explain": "\"let's go over the seating plan\" (go over = review)."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-3-museum-rooms",
+     "part": 3,
+     "title": "Tìm phòng triển lãm",
+     "voices": {
+      "M": "bm_george",
+      "W": "bf_emma"
+     },
+     "lines": [
+      {
+       "who": "M",
+       "en": "Good afternoon. Are you two here for a particular exhibit?",
+       "vi": "Chào buổi chiều. Quý khách tới xem triển lãm nào ạ?"
+      },
+      {
+       "who": "W",
+       "en": "Yes, my mother has always wanted to see the old clocks. But the sign at the door says that gallery is closed.",
+       "vi": "Vâng, mẹ tôi vẫn muốn xem đồng hồ cổ. Nhưng biển ngoài cửa ghi phòng đó đóng."
+      },
+      {
+       "who": "M",
+       "en": "Only the original one, because the ceiling is being painted. The clocks have been moved into the room where we normally show maps.",
+       "vi": "Chỉ phòng cũ thôi, vì đang sơn trần. Đồng hồ đã được chuyển sang phòng bình thường trưng bày bản đồ."
+      },
+      {
+       "who": "W",
+       "en": "Oh, that's a relief. Is it far? She can't walk very quickly.",
+       "vi": "Ôi, may quá. Có xa không ạ? Mẹ tôi đi hơi chậm."
+      },
+      {
+       "who": "M",
+       "en": "Not at all. And we have wheelchairs you can borrow at no charge. I'll fetch one for you.",
+       "vi": "Không xa đâu. Chúng tôi còn có xe lăn cho mượn miễn phí. Để tôi đi lấy một chiếc."
+      },
+      {
+       "who": "W",
+       "en": "That would be a big help. Thank you.",
+       "vi": "Vậy thì đỡ quá. Cảm ơn anh."
+      }
+     ],
+     "graphic": {
+      "title": "Hartwell Museum",
+      "kind": "floor guide",
+      "rows": [
+       [
+        "Room 1",
+        "Clocks"
+       ],
+       [
+        "Room 2",
+        "Costumes"
+       ],
+       [
+        "Room 3",
+        "Maps"
+       ],
+       [
+        "Room 4",
+        "Musical instruments"
+       ]
+      ],
+      "head": [
+       "Room",
+       "Exhibit"
+      ]
+     },
+     "questions": [
+      {
+       "num": 62,
+       "q": "Look at the graphic. Where will the women most likely go?",
+       "vi": "Nhìn bảng. Hai người phụ nữ nhiều khả năng sẽ tới phòng nào?",
+       "options": [
+        "Room 4",
+        "Room 2",
+        "Room 1",
+        "Room 3"
+       ],
+       "answer": 3,
+       "explain": "Đồng hồ được chuyển vào \"the room where we normally show maps\" → theo bảng, Maps ở Room 3. Room 1 đang đóng."
+      },
+      {
+       "num": 63,
+       "q": "Why is a gallery closed?",
+       "vi": "Vì sao một phòng trưng bày đóng cửa?",
+       "options": [
+        "Its lights are broken.",
+        "It is being painted.",
+        "It is rented for a party.",
+        "Its floor is being cleaned."
+       ],
+       "answer": 1,
+       "explain": "\"because the ceiling is being painted\"."
+      },
+      {
+       "num": 64,
+       "q": "What does the man say he will do?",
+       "vi": "Người đàn ông nói sẽ làm gì?",
+       "options": [
+        "Lead a guided tour",
+        "Hold some coats",
+        "Refund an entry fee",
+        "Bring a wheelchair"
+       ],
+       "answer": 3,
+       "explain": "\"we have wheelchairs you can borrow at no charge. I'll fetch one for you\" (fetch = đi lấy)."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-3-paint-prices",
+     "part": 3,
+     "title": "Chọn sơn cho phòng khách",
+     "voices": {
+      "W": "af_heart",
+      "M": "am_fenrir"
+     },
+     "lines": [
+      {
+       "who": "W",
+       "en": "Hello. I'm painting my living room this weekend, and I can't decide what to buy.",
+       "vi": "Chào anh. Cuối tuần này tôi sơn phòng khách mà chưa biết mua loại nào."
+      },
+      {
+       "who": "M",
+       "en": "Let me help. Do you have children or pets?",
+       "vi": "Để tôi giúp. Nhà chị có trẻ nhỏ hay thú cưng không?"
+      },
+      {
+       "who": "W",
+       "en": "Two boys and a dog, so the walls get dirty all the time.",
+       "vi": "Hai cậu con trai với một con chó, nên tường lúc nào cũng bẩn."
+      },
+      {
+       "who": "M",
+       "en": "Then get something washable. SatinPlus is what I used at home. You can wipe it with a wet cloth.",
+       "vi": "Vậy chị lấy loại lau rửa được. Nhà tôi dùng SatinPlus. Lấy khăn ướt lau là sạch."
+      },
+      {
+       "who": "W",
+       "en": "That sounds right. Does it have a strong smell?",
+       "vi": "Nghe hợp đấy. Có nặng mùi không anh?"
+      },
+      {
+       "who": "M",
+       "en": "Hardly any. How big is the room?",
+       "vi": "Gần như không. Phòng rộng cỡ nào ạ?"
+      },
+      {
+       "who": "W",
+       "en": "I wrote down the measurements. They're here on my phone.",
+       "vi": "Tôi có ghi kích thước. Có trong điện thoại đây."
+      },
+      {
+       "who": "M",
+       "en": "Great. I'll work out how many cans you'll need.",
+       "vi": "Tốt quá. Để tôi tính xem chị cần mấy thùng."
+      }
+     ],
+     "graphic": {
+      "title": "Interior Paint",
+      "kind": "price list",
+      "rows": [
+       [
+        "BasicCoat",
+        "$18"
+       ],
+       [
+        "QuickDry",
+        "$24"
+       ],
+       [
+        "SatinPlus",
+        "$31"
+       ],
+       [
+        "UltraShine",
+        "$39"
+       ]
+      ],
+      "head": [
+       "Product",
+       "Price per can"
+      ]
+     },
+     "questions": [
+      {
+       "num": 65,
+       "q": "What does the woman say about her walls?",
+       "vi": "Người phụ nữ nói gì về tường nhà mình?",
+       "options": [
+        "They often need cleaning.",
+        "They have small cracks.",
+        "They are made of brick.",
+        "They were painted recently."
+       ],
+       "answer": 0,
+       "explain": "\"the walls get dirty all the time\"."
+      },
+      {
+       "num": 66,
+       "q": "Look at the graphic. How much does the recommended paint cost per can?",
+       "vi": "Nhìn bảng. Loại sơn được khuyên dùng giá bao nhiêu một thùng?",
+       "options": [
+        "$18",
+        "$31",
+        "$39",
+        "$24"
+       ],
+       "answer": 1,
+       "explain": "Anh khuyên dùng \"SatinPlus\" → theo bảng là $31."
+      },
+      {
+       "num": 67,
+       "q": "What will the man do next?",
+       "vi": "Người đàn ông sẽ làm gì tiếp theo?",
+       "options": [
+        "Open a can",
+        "Mix a color",
+        "Calculate a quantity",
+        "Call another store"
+       ],
+       "answer": 2,
+       "explain": "\"I'll work out how many cans you'll need\" (work out = calculate)."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-3-training-day",
+     "part": 3,
+     "title": "Lịch tập huấn nhân viên mới",
+     "voices": {
+      "M": "bm_fable",
+      "W": "bf_isabella"
+     },
+     "lines": [
+      {
+       "who": "M",
+       "en": "Fatima, have you seen the schedule for Monday's orientation? I need to make a change.",
+       "vi": "Fatima, chị xem lịch buổi định hướng thứ Hai chưa? Tôi cần đổi một chỗ."
+      },
+      {
+       "who": "W",
+       "en": "Sure. What's going on?",
+       "vi": "Được. Có chuyện gì vậy?"
+      },
+      {
+       "who": "M",
+       "en": "The fire department is sending someone to talk about safety, but she can't get here before two.",
+       "vi": "Sở cứu hoả cử người tới nói về an toàn, nhưng hai giờ cô ấy mới tới được."
+      },
+      {
+       "who": "W",
+       "en": "So we could swap the safety talk with the session that starts at two. I'm leading that one, and I'm free all morning.",
+       "vi": "Vậy mình đổi buổi an toàn với buổi bắt đầu lúc hai giờ. Buổi đó tôi phụ trách, mà sáng tôi rảnh."
+      },
+      {
+       "who": "M",
+       "en": "That would solve it. I'll send everyone the updated version.",
+       "vi": "Vậy là xong. Tôi sẽ gửi mọi người bản mới."
+      },
+      {
+       "who": "W",
+       "en": "Wait until this afternoon. We may have two more people joining us, and I'd like to add their names first.",
+       "vi": "Đợi tới chiều nhé. Có thể có thêm hai người nữa, tôi muốn thêm tên họ vào đã."
+      }
+     ],
+     "graphic": {
+      "title": "Orientation",
+      "kind": "schedule",
+      "rows": [
+       [
+        "9:00",
+        "Company history"
+       ],
+       [
+        "10:30",
+        "Workplace safety"
+       ],
+       [
+        "2:00",
+        "Payroll and benefits"
+       ],
+       [
+        "3:30",
+        "Building tour"
+       ]
+      ],
+      "head": [
+       "Time",
+       "Session"
+      ]
+     },
+     "questions": [
+      {
+       "num": 68,
+       "q": "Why does the man want to make a change?",
+       "vi": "Vì sao người đàn ông muốn thay đổi?",
+       "options": [
+        "Some documents are not ready.",
+        "A fire alarm will be tested.",
+        "A presenter cannot come in the morning.",
+        "A meeting room is too noisy."
+       ],
+       "answer": 2,
+       "explain": "\"she can't get here before two\" → khách mời không tới được buổi sáng."
+      },
+      {
+       "num": 69,
+       "q": "Look at the graphic. Which session will the woman lead?",
+       "vi": "Nhìn bảng. Người phụ nữ sẽ phụ trách buổi nào?",
+       "options": [
+        "Payroll and benefits",
+        "Workplace safety",
+        "Company history",
+        "Building tour"
+       ],
+       "answer": 0,
+       "explain": "Cô nói \"the session that starts at two. I'm leading that one\" → theo bảng, 2:00 là Payroll and benefits."
+      },
+      {
+       "num": 70,
+       "q": "Why does the woman ask the man to wait?",
+       "vi": "Vì sao người phụ nữ bảo người đàn ông đợi?",
+       "options": [
+        "Her manager has to approve a budget.",
+        "A list of participants may change.",
+        "A printer is being repaired.",
+        "The building will be closed."
+       ],
+       "answer": 1,
+       "explain": "\"We may have two more people joining us, and I'd like to add their names first\"."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-4-store-closing",
+     "part": 4,
+     "title": "Thông báo siêu thị sắp đóng cửa",
+     "kind": "announcement",
+     "voices": {
+      "W": "bf_emma"
+     },
+     "lines": [
+      {
+       "who": "W",
+       "en": "Attention, Goldfinch Market shoppers. The time is now eight forty-five, and we will be closing in fifteen minutes. Please bring your final purchases to the front of the store.",
+       "vi": "Quý khách của Goldfinch Market xin chú ý. Bây giờ là tám giờ bốn mươi lăm, cửa hàng sẽ đóng cửa sau mười lăm phút nữa. Xin quý khách mang những món cuối cùng ra phía trước."
+      },
+      {
+       "who": "W",
+       "en": "To help you get home sooner, we have opened two extra registers near the bakery. All bread and pastries baked today are now half price, so do stop there on your way out.",
+       "vi": "Để quý khách về sớm hơn, chúng tôi đã mở thêm hai quầy tính tiền gần khu bánh. Bánh mì và bánh ngọt nướng hôm nay giờ giảm nửa giá, quý khách hãy ghé qua khi ra về."
+      },
+      {
+       "who": "W",
+       "en": "Please also remember that tomorrow is a public holiday. We will open two hours later than usual, at ten A.M. Thanks for choosing Goldfinch Market, and have a pleasant evening.",
+       "vi": "Cũng xin nhắc ngày mai là ngày lễ. Chúng tôi sẽ mở cửa trễ hơn thường lệ hai tiếng, vào mười giờ sáng. Cảm ơn quý khách đã mua sắm và chúc quý khách buổi tối vui vẻ."
+      }
+     ],
+     "questions": [
+      {
+       "num": 71,
+       "q": "What has the store done to help shoppers?",
+       "vi": "Cửa hàng đã làm gì để giúp khách?",
+       "options": [
+        "Provided extra shopping carts",
+        "Opened more checkout lines",
+        "Added a delivery service",
+        "Extended its hours"
+       ],
+       "answer": 1,
+       "explain": "\"we have opened two extra registers\" (register = quầy tính tiền = checkout line)."
+      },
+      {
+       "num": 72,
+       "q": "What is being offered at a discount?",
+       "vi": "Món gì đang được giảm giá?",
+       "options": [
+        "Frozen meals",
+        "Holiday decorations",
+        "Dairy products",
+        "Baked goods"
+       ],
+       "answer": 3,
+       "explain": "\"All bread and pastries baked today are now half price\"."
+      },
+      {
+       "num": 73,
+       "q": "What does the speaker say about tomorrow?",
+       "vi": "Người nói cho biết gì về ngày mai?",
+       "options": [
+        "The store will be closed for the whole day.",
+        "New products will arrive.",
+        "The store will open later than usual.",
+        "A cooking class will be held."
+       ],
+       "answer": 2,
+       "explain": "\"We will open two hours later than usual, at ten A.M.\" → vẫn mở, chỉ là mở trễ."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-4-dentist-message",
+     "part": 4,
+     "title": "Lời nhắn đổi lịch khám răng",
+     "kind": "telephone message",
+     "voices": {
+      "M": "am_fenrir"
+     },
+     "lines": [
+      {
+       "who": "M",
+       "en": "Good morning. This message is for Ms. Halvorsen. It's Kwame calling from Dr. Pereira's dental office about your cleaning on the nineteenth.",
+       "vi": "Chào buổi sáng. Lời nhắn này gửi cô Halvorsen. Tôi là Kwame ở phòng nha bác sĩ Pereira, gọi về buổi lấy cao răng của cô ngày mười chín."
+      },
+      {
+       "who": "M",
+       "en": "Unfortunately, the city is replacing a pipe on our street that morning, and we won't have any water, so we can't see patients until the afternoon. Dr. Pereira can see you at three o'clock on the same day, or at your original time on the twentieth.",
+       "vi": "Tiếc là sáng hôm đó thành phố thay đường ống trên phố này nên chúng tôi không có nước, tới chiều chúng tôi mới nhận bệnh nhân được. Bác sĩ Pereira có thể khám cho cô lúc ba giờ cùng ngày, hoặc đúng giờ cũ vào ngày hai mươi."
+      },
+      {
+       "who": "M",
+       "en": "Please call 555-0142 and tell us which time suits you. Also, I noticed that your insurance card on file has expired. When you come in, please bring the new one so that we can make a copy.",
+       "vi": "Cô vui lòng gọi 555-0142 cho biết cô chọn lịch nào. Ngoài ra, tôi thấy thẻ bảo hiểm trong hồ sơ của cô đã hết hạn. Khi tới, cô nhớ mang thẻ mới để chúng tôi sao lại."
+      }
+     ],
+     "questions": [
+      {
+       "num": 74,
+       "q": "Why must an appointment be changed?",
+       "vi": "Vì sao phải đổi lịch hẹn?",
+       "options": [
+        "The water supply will be interrupted.",
+        "A dentist will be on vacation.",
+        "An office is moving.",
+        "A piece of equipment needs to be replaced."
+       ],
+       "answer": 0,
+       "explain": "\"the city is replacing a pipe on our street that morning, and we won't have any water\"."
+      },
+      {
+       "num": 75,
+       "q": "What is the listener asked to do by phone?",
+       "vi": "Người nghe được nhờ làm gì qua điện thoại?",
+       "options": [
+        "Choose a new time",
+        "Pay a bill",
+        "Describe a problem",
+        "Confirm an address"
+       ],
+       "answer": 0,
+       "explain": "\"Please call 555-0142 and tell us which time suits you\" → chọn một trong hai giờ."
+      },
+      {
+       "num": 76,
+       "q": "What should the listener bring?",
+       "vi": "Người nghe nên mang theo gì?",
+       "options": [
+        "A list of medicines",
+        "A previous receipt",
+        "A completed survey",
+        "An updated insurance card"
+       ],
+       "answer": 3,
+       "explain": "\"your insurance card on file has expired … please bring the new one\"."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-4-warehouse-meeting",
+     "part": 4,
+     "title": "Họp kho về hàng trả lại",
+     "kind": "excerpt from a meeting",
+     "voices": {
+      "W": "bf_isabella"
+     },
+     "lines": [
+      {
+       "who": "W",
+       "en": "Next on the agenda is returns. Last month, almost one in ten orders came back to us, which is twice what we normally see. I went through the forms, and most customers gave the same reason. The item arrived broken.",
+       "vi": "Tiếp theo là chuyện hàng trả lại. Tháng trước, gần một phần mười đơn hàng bị trả về, gấp đôi bình thường. Tôi đã xem các phiếu, và đa số khách ghi cùng một lý do. Hàng tới nơi thì vỡ."
+      },
+      {
+       "who": "W",
+       "en": "Now, some of you have blamed the delivery company. But we switched to thinner boxes in April. I think the answer is fairly clear.",
+       "vi": "Có người đổ cho bên giao hàng. Nhưng tháng Tư mình đã đổi sang loại thùng mỏng hơn. Tôi nghĩ câu trả lời khá rõ rồi."
+      },
+      {
+       "who": "W",
+       "en": "So, starting today, we're going back to the stronger ones. They cost a little more, but refunds are costing us far more than that. Please take the thin boxes to the recycling area before your lunch break.",
+       "vi": "Vì vậy, từ hôm nay mình dùng lại loại thùng chắc hơn. Giá cao hơn một chút, nhưng tiền hoàn lại cho khách còn tốn hơn nhiều. Mọi người đem thùng mỏng ra khu tái chế trước giờ nghỉ trưa nhé."
+      }
+     ],
+     "questions": [
+      {
+       "num": 77,
+       "q": "What is the speaker mainly discussing?",
+       "vi": "Người nói chủ yếu bàn về điều gì?",
+       "options": [
+        "A plan to raise prices",
+        "Applications for a job in the warehouse",
+        "Goods that customers have sent back",
+        "A change in working hours"
+       ],
+       "answer": 2,
+       "explain": "\"Next on the agenda is returns\" → hàng khách trả lại."
+      },
+      {
+       "num": 78,
+       "q": "What does the speaker imply when she says, \"we switched to thinner boxes in April\"?",
+       "vi": "Người nói ngụ ý gì khi nói \"we switched to thinner boxes in April\"?",
+       "options": [
+        "The company has saved enough money.",
+        "The packaging caused a problem.",
+        "Some workers were not informed.",
+        "A supplier delivered the wrong boxes."
+       ],
+       "answer": 1,
+       "explain": "Hàng vỡ nhiều từ sau khi đổi thùng mỏng, \"I think the answer is fairly clear\" → lỗi do thùng."
+      },
+      {
+       "num": 79,
+       "q": "What are the listeners asked to do before lunch?",
+       "vi": "Người nghe được yêu cầu làm gì trước bữa trưa?",
+       "options": [
+        "Contact some customers",
+        "Count some inventory",
+        "Fill out some forms",
+        "Remove some materials"
+       ],
+       "answer": 3,
+       "explain": "\"take the thin boxes to the recycling area before your lunch break\"."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-4-meal-kit-ad",
+     "part": 4,
+     "title": "Quảng cáo hộp nguyên liệu nấu ăn",
+     "kind": "advertisement",
+     "voices": {
+      "M": "am_puck"
+     },
+     "lines": [
+      {
+       "who": "M",
+       "en": "Tired of asking what's for dinner? Let Harvest Crate decide for you! Every week, we send a box of fresh vegetables, meat or fish, and simple recipe cards straight to your door. Everything is already washed and measured, so you can have a hot meal on the table in under half an hour.",
+       "vi": "Chán cảnh ngày nào cũng hỏi tối nay ăn gì? Hãy để Harvest Crate quyết định giúp bạn! Mỗi tuần, chúng tôi gửi tận cửa một hộp rau tươi, thịt hoặc cá cùng thẻ công thức đơn giản. Mọi thứ đã rửa và cân sẵn, nên chưa tới nửa tiếng là có bữa nóng trên bàn."
+      },
+      {
+       "who": "M",
+       "en": "And unlike other services, we buy only from farms within a hundred kilometers of your home. Going away? Skip a week whenever you like, with no penalty.",
+       "vi": "Và khác các dịch vụ khác, chúng tôi chỉ mua từ nông trại trong vòng một trăm ki-lô-mét quanh nhà bạn. Đi vắng? Cứ bỏ qua một tuần bất cứ lúc nào, không bị phạt."
+      },
+      {
+       "who": "M",
+       "en": "Order by the end of this month and mention this radio station, and we'll add a free dessert to your first three boxes.",
+       "vi": "Đặt trước cuối tháng này và nhắc tên đài phát thanh này, chúng tôi sẽ tặng món tráng miệng cho ba hộp đầu tiên."
+      }
+     ],
+     "questions": [
+      {
+       "num": 80,
+       "q": "What does Harvest Crate provide?",
+       "vi": "Harvest Crate cung cấp gì?",
+       "options": [
+        "Ingredients for home cooking",
+        "Kitchen equipment",
+        "Tours of local farms",
+        "Catering for office parties and weddings"
+       ],
+       "answer": 0,
+       "explain": "\"a box of fresh vegetables, meat or fish, and simple recipe cards\" → nguyên liệu nấu ở nhà."
+      },
+      {
+       "num": 81,
+       "q": "According to the speaker, how is the company different from others?",
+       "vi": "Theo người nói, công ty khác các bên khác ở điểm nào?",
+       "options": [
+        "It has the lowest prices.",
+        "It uses only local suppliers.",
+        "It employs famous chefs.",
+        "It delivers at night."
+       ],
+       "answer": 1,
+       "explain": "\"unlike other services, we buy only from farms within a hundred kilometers of your home\"."
+      },
+      {
+       "num": 82,
+       "q": "How can listeners get a free dessert?",
+       "vi": "Người nghe làm sao để được tặng món tráng miệng?",
+       "options": [
+        "By writing a review",
+        "By inviting a friend",
+        "By naming a radio station",
+        "By downloading an app"
+       ],
+       "answer": 2,
+       "explain": "\"mention this radio station, and we'll add a free dessert\" (mention = name)."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-4-career-podcast",
+     "part": 4,
+     "title": "Podcast về đổi nghề",
+     "kind": "podcast",
+     "voices": {
+      "W": "af_sarah"
+     },
+     "lines": [
+      {
+       "who": "W",
+       "en": "You're listening to Second Start, the podcast about changing careers. I'm your host, Delphine Marsh. My guest today is Ravi Menon, who spent twenty years as an airline pilot before opening a school for beekeepers.",
+       "vi": "Bạn đang nghe Second Start, podcast về chuyện đổi nghề. Tôi là Delphine Marsh. Khách mời hôm nay là Ravi Menon, người từng làm phi công hai mươi năm trước khi mở trường dạy nuôi ong."
+      },
+      {
+       "who": "W",
+       "en": "When Ravi told his friends about the idea, they laughed. Well, his classes are now full until next spring.",
+       "vi": "Khi Ravi kể ý tưởng này, bạn bè đã cười. Vậy mà giờ các lớp của anh kín chỗ tới tận mùa xuân năm sau."
+      },
+      {
+       "who": "W",
+       "en": "Today he'll explain how he raised the money and what he wishes he had known at the start. After our chat, he'll answer questions from the audience, so send yours in now through our website. But first, a short word from our sponsor.",
+       "vi": "Hôm nay anh sẽ kể cách mình huy động vốn và những điều anh ước đã biết từ đầu. Sau phần trò chuyện, anh sẽ trả lời câu hỏi của khán giả, nên hãy gửi câu hỏi qua trang web ngay bây giờ. Nhưng trước hết, xin dành ít phút cho nhà tài trợ."
+      }
+     ],
+     "questions": [
+      {
+       "num": 83,
+       "q": "What was Mr. Menon's previous job?",
+       "vi": "Nghề trước đây của ông Menon là gì?",
+       "options": [
+        "Journalist",
+        "Pilot",
+        "Banker",
+        "Farmer"
+       ],
+       "answer": 1,
+       "explain": "\"spent twenty years as an airline pilot\"."
+      },
+      {
+       "num": 84,
+       "q": "Why does the speaker say, \"his classes are now full until next spring\"?",
+       "vi": "Vì sao người nói nói \"his classes are now full until next spring\"?",
+       "options": [
+        "To show that a business is successful",
+        "To apologize for a delay",
+        "To explain why a guest is absent",
+        "To encourage listeners to enroll quickly"
+       ],
+       "answer": 0,
+       "explain": "Bạn bè từng cười ý tưởng này, nhưng giờ lớp kín chỗ → kinh doanh thành công."
+      },
+      {
+       "num": 85,
+       "q": "What are listeners invited to do?",
+       "vi": "Người nghe được mời làm gì?",
+       "options": [
+        "Buy some honey",
+        "Call one of the sponsors",
+        "Submit questions online",
+        "Visit a school"
+       ],
+       "answer": 2,
+       "explain": "\"send yours in now through our website\" (yours = your questions)."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-4-chocolate-tour",
+     "part": 4,
+     "title": "Tham quan nhà máy sô-cô-la",
+     "kind": "tour information",
+     "voices": {
+      "M": "bm_george"
+     },
+     "lines": [
+      {
+       "who": "M",
+       "en": "Welcome to the Van Loon chocolate factory. I'm Pieter, and I'll be showing you around this morning. First of all, everyone needs a paper hat and shoe covers. You'll find them in the basket by the door. Watches and rings must come off too, so leave them in the lockers behind you.",
+       "vi": "Chào mừng quý khách tới nhà máy sô-cô-la Van Loon. Tôi là Pieter, sáng nay tôi sẽ đưa quý khách đi tham quan. Trước hết, ai cũng cần đội mũ giấy và mang bọc giày. Chúng ở trong giỏ cạnh cửa. Đồng hồ và nhẫn cũng phải tháo ra, quý khách để trong tủ khoá phía sau."
+      },
+      {
+       "who": "M",
+       "en": "We'll begin in the roasting room. It's quite loud in there, so I'll explain everything now and take your questions once we're out.",
+       "vi": "Ta sẽ bắt đầu ở phòng rang. Trong đó khá ồn, nên tôi giải thích hết ở đây và trả lời câu hỏi khi ra ngoài."
+      },
+      {
+       "who": "M",
+       "en": "The tour ends in our tasting room, where you'll try a new orange bar that isn't in stores yet. We'd love to hear what you think, so please fill in the comment card before you leave.",
+       "vi": "Chuyến tham quan kết thúc ở phòng nếm thử, nơi quý khách được thử thanh sô-cô-la vị cam chưa bán ngoài cửa hàng. Chúng tôi rất muốn nghe ý kiến, nên xin điền phiếu góp ý trước khi về."
+      }
+     ],
+     "questions": [
+      {
+       "num": 86,
+       "q": "What are listeners told to do first?",
+       "vi": "Người nghe được dặn làm gì trước tiên?",
+       "options": [
+        "Sign a guest book",
+        "Form two lines",
+        "Watch a video",
+        "Wear protective items"
+       ],
+       "answer": 3,
+       "explain": "\"everyone needs a paper hat and shoe covers\" → mang đồ bảo hộ."
+      },
+      {
+       "num": 87,
+       "q": "What does the speaker say about the roasting room?",
+       "vi": "Người nói cho biết gì về phòng rang?",
+       "options": [
+        "It is noisy.",
+        "It was recently built.",
+        "It is very cold.",
+        "It is closed today."
+       ],
+       "answer": 0,
+       "explain": "\"It's quite loud in there\" (loud = noisy)."
+      },
+      {
+       "num": 88,
+       "q": "What is mentioned about the orange bar?",
+       "vi": "Điều gì được nhắc tới về thanh sô-cô-la vị cam?",
+       "options": [
+        "It won an award.",
+        "It is made by hand.",
+        "It has not been released yet.",
+        "It contains no sugar."
+       ],
+       "answer": 2,
+       "explain": "\"a new orange bar that isn't in stores yet\" → chưa bán ra."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-4-festival-traffic",
+     "part": 4,
+     "title": "Tin giao thông ngày lễ hội",
+     "kind": "news report",
+     "voices": {
+      "W": "af_heart"
+     },
+     "lines": [
+      {
+       "who": "W",
+       "en": "Good morning. This is Anneke Dahl with your Bayside traffic update. If you're driving downtown today, leave early. The Kite Festival begins at noon on Marina Beach, and police will close Ocean Drive to all vehicles from ten o'clock until midnight.",
+       "vi": "Chào buổi sáng. Tôi là Anneke Dahl với bản tin giao thông Bayside. Nếu hôm nay bạn lái xe vào trung tâm, hãy đi sớm. Lễ hội Thả diều bắt đầu lúc trưa ở bãi biển Marina, và cảnh sát sẽ cấm mọi xe trên đường Ocean Drive từ mười giờ sáng tới nửa đêm."
+      },
+      {
+       "who": "W",
+       "en": "More than thirty thousand people are expected, which would be a new record for the event. The city is urging visitors to leave their cars at Bayside Stadium, where parking is free, and to take one of the special buses that run every ten minutes.",
+       "vi": "Dự kiến có hơn ba mươi nghìn người, sẽ là kỷ lục mới của sự kiện. Thành phố khuyên khách gửi xe ở sân vận động Bayside, nơi đỗ xe miễn phí, rồi đi xe buýt riêng cứ mười phút có một chuyến."
+      },
+      {
+       "who": "W",
+       "en": "And it should be a perfect day for kites, with sunny skies and a steady wind. Our weather reporter has the details, right after this.",
+       "vi": "Và hôm nay rất hợp để thả diều, trời nắng, gió đều. Phóng viên thời tiết sẽ có chi tiết ngay sau đây."
+      }
+     ],
+     "questions": [
+      {
+       "num": 89,
+       "q": "What will happen at ten o'clock?",
+       "vi": "Chuyện gì sẽ xảy ra lúc mười giờ?",
+       "options": [
+        "A festival will begin.",
+        "A stadium will open.",
+        "A race will start.",
+        "A road will be closed."
+       ],
+       "answer": 3,
+       "explain": "\"police will close Ocean Drive to all vehicles from ten o'clock until midnight\". Lễ hội thì tới trưa mới bắt đầu."
+      },
+      {
+       "num": 90,
+       "q": "What does the speaker say about the festival?",
+       "vi": "Người nói cho biết gì về lễ hội?",
+       "options": [
+        "It is being held for the first time.",
+        "It may attract its largest crowd ever.",
+        "It requires a ticket.",
+        "It has been moved to a stadium."
+       ],
+       "answer": 1,
+       "explain": "\"More than thirty thousand people are expected, which would be a new record for the event\"."
+      },
+      {
+       "num": 91,
+       "q": "What are visitors advised to do?",
+       "vi": "Khách được khuyên làm gì?",
+       "options": [
+        "Book a hotel room",
+        "Arrive after sunset",
+        "Bring warm clothing",
+        "Travel by bus"
+       ],
+       "answer": 3,
+       "explain": "Gửi xe ở sân vận động rồi \"take one of the special buses\"."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-4-photo-workshop",
+     "part": 4,
+     "title": "Lớp chụp ảnh sản phẩm",
+     "kind": "talk",
+     "voices": {
+      "M": "bm_fable"
+     },
+     "lines": [
+      {
+       "who": "M",
+       "en": "Good evening, everyone. I'm glad to see so many small-business owners here. Over the next two hours, you'll learn to take better photographs of the products you sell online.",
+       "vi": "Chào buổi tối mọi người. Tôi rất vui khi thấy nhiều chủ cửa hàng nhỏ ở đây. Trong hai tiếng tới, các bạn sẽ học cách chụp đẹp hơn cho sản phẩm mình bán trên mạng."
+      },
+      {
+       "who": "M",
+       "en": "I know what some of you are thinking. You don't own a professional camera. Well, every picture on my website was taken with this old phone. What matters is light. So the first thing we'll do is build a simple light box out of cardboard and white paper.",
+       "vi": "Tôi biết có bạn đang nghĩ gì. Bạn không có máy ảnh chuyên nghiệp. Thật ra, mọi tấm ảnh trên trang web của tôi đều chụp bằng chiếc điện thoại cũ này. Quan trọng là ánh sáng. Vì vậy việc đầu tiên là làm một hộp sáng đơn giản từ bìa cứng và giấy trắng."
+      },
+      {
+       "who": "M",
+       "en": "I hope you all remembered to bring something small from your shop, because you'll be photographing it. If you didn't, there are some cups and candles on the back table that you can borrow.",
+       "vi": "Mong là mọi người đều nhớ mang theo một món nhỏ của cửa hàng, vì các bạn sẽ chụp nó. Nếu quên, trên bàn cuối phòng có ít cốc và nến cho mượn."
+      }
+     ],
+     "questions": [
+      {
+       "num": 92,
+       "q": "Who are the listeners?",
+       "vi": "Người nghe là ai?",
+       "options": [
+        "Web designers",
+        "Art students",
+        "Shop owners",
+        "Professional photographers"
+       ],
+       "answer": 2,
+       "explain": "\"so many small-business owners here\", \"the products you sell online\"."
+      },
+      {
+       "num": 93,
+       "q": "What does the speaker imply when he says, \"every picture on my website was taken with this old phone\"?",
+       "vi": "Người nói ngụ ý gì khi nói \"every picture on my website was taken with this old phone\"?",
+       "options": [
+        "Expensive equipment is not necessary.",
+        "He plans to buy a new phone.",
+        "Some pictures are of poor quality.",
+        "His website needs to be updated soon."
+       ],
+       "answer": 0,
+       "explain": "Người nghe lo \"You don't own a professional camera\" → anh trấn an: điện thoại cũ cũng đủ."
+      },
+      {
+       "num": 94,
+       "q": "What can listeners borrow?",
+       "vi": "Người nghe có thể mượn gì?",
+       "options": [
+        "Light boxes",
+        "Small objects",
+        "Cameras",
+        "Reference books"
+       ],
+       "answer": 1,
+       "explain": "\"there are some cups and candles on the back table that you can borrow\"."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-4-platform-change",
+     "part": 4,
+     "title": "Thông báo đổi sân ga",
+     "kind": "announcement",
+     "voices": {
+      "W": "af_bella"
+     },
+     "lines": [
+      {
+       "who": "W",
+       "en": "Your attention, please. Because of a fallen tree near Millbrook, some trains are running late this morning. The eight fifteen service to Carrington is now expected to leave at eight fifty. In addition, the train to Port Hale will depart from platform six instead of the platform shown on the board. Passengers for Port Hale should make their way there now.",
+       "vi": "Xin quý khách chú ý. Do cây đổ gần Millbrook, sáng nay một số tàu chạy trễ. Chuyến tám giờ mười lăm đi Carrington dự kiến tám giờ năm mươi mới khởi hành. Ngoài ra, tàu đi Port Hale sẽ rời từ sân ga số sáu thay vì sân ga ghi trên bảng. Hành khách đi Port Hale xin di chuyển tới đó ngay."
+      },
+      {
+       "who": "W",
+       "en": "If you've missed a connection as a result of these delays, please speak to our staff at the information desk. They will find you a seat on a later train free of charge. We're also offering hot drinks in the main hall while you wait. We apologize for the inconvenience.",
+       "vi": "Nếu quý khách bị lỡ chuyến nối vì sự chậm trễ này, xin gặp nhân viên ở quầy thông tin. Họ sẽ xếp cho quý khách một chỗ ở chuyến sau, không tính phí. Chúng tôi cũng phục vụ đồ uống nóng ở sảnh chính trong lúc chờ. Xin lỗi quý khách vì sự bất tiện này."
+      }
+     ],
+     "graphic": {
+      "title": "Departures",
+      "kind": "departure board",
+      "rows": [
+       [
+        "Carrington",
+        "8:15",
+        "2"
+       ],
+       [
+        "Port Hale",
+        "8:30",
+        "4"
+       ],
+       [
+        "Westerly",
+        "8:40",
+        "5"
+       ],
+       [
+        "Ashdown",
+        "9:05",
+        "1"
+       ]
+      ],
+      "head": [
+       "Destination",
+       "Time",
+       "Platform"
+      ]
+     },
+     "questions": [
+      {
+       "num": 95,
+       "q": "What has caused the delays?",
+       "vi": "Điều gì đã gây chậm trễ?",
+       "options": [
+        "A signal failure",
+        "A fallen tree",
+        "Heavy snow",
+        "A staff shortage"
+       ],
+       "answer": 1,
+       "explain": "\"Because of a fallen tree near Millbrook\"."
+      },
+      {
+       "num": 96,
+       "q": "Look at the graphic. Which platform number on the board is no longer correct?",
+       "vi": "Nhìn bảng. Số sân ga nào trên bảng không còn đúng?",
+       "options": [
+        "1",
+        "5",
+        "2",
+        "4"
+       ],
+       "answer": 3,
+       "explain": "Tàu Port Hale chuyển sang \"platform six\" → số 4 ghi trên bảng cho Port Hale không còn đúng."
+      },
+      {
+       "num": 97,
+       "q": "Why should some passengers go to the information desk?",
+       "vi": "Vì sao một số hành khách nên tới quầy thông tin?",
+       "options": [
+        "To get a seat on another train",
+        "To report lost luggage",
+        "To receive a hot drink",
+        "To pick up a timetable"
+       ],
+       "answer": 0,
+       "explain": "\"They will find you a seat on a later train free of charge\". Đồ uống nóng thì ở sảnh chính."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-4-cafeteria-survey",
+     "part": 4,
+     "title": "Kết quả khảo sát căng tin",
+     "kind": "excerpt from a meeting",
+     "voices": {
+      "M": "am_michael"
+     },
+     "lines": [
+      {
+       "who": "M",
+       "en": "Thanks for joining me on such short notice. I have the results of the survey about our staff cafeteria. We asked employees what they would most like us to improve, and the chart on the screen shows their answers.",
+       "vi": "Cảm ơn mọi người đã tới họp dù báo gấp. Tôi có kết quả khảo sát về căng tin nhân viên. Mình hỏi nhân viên muốn cải thiện điều gì nhất, và biểu đồ trên màn hình là câu trả lời."
+      },
+      {
+       "who": "M",
+       "en": "The top answer didn't surprise anyone, and we're already talking to a builder about making the room bigger. But that will take months, so today I'd like us to focus on the second most common request. It's something we can fix right away.",
+       "vi": "Câu trả lời đứng đầu thì không ai ngạc nhiên, và mình đang bàn với nhà thầu để mở rộng phòng. Nhưng việc đó mất nhiều tháng, nên hôm nay tôi muốn tập trung vào yêu cầu nhiều thứ hai. Việc này mình làm được ngay."
+      },
+      {
+       "who": "M",
+       "en": "I've invited the head cook to join us at half past. Until then, let's break into pairs and write down as many ideas as we can.",
+       "vi": "Tôi đã mời bếp trưởng tới họp lúc ba mươi phút. Từ giờ tới lúc đó, mình chia cặp và ghi ra càng nhiều ý càng tốt."
+      }
+     ],
+     "graphic": {
+      "title": "What should we improve?",
+      "kind": "chart",
+      "rows": [
+       [
+        "More seating",
+        "46%"
+       ],
+       [
+        "Healthier meals",
+        "28%"
+       ],
+       [
+        "Lower prices",
+        "17%"
+       ],
+       [
+        "Longer hours",
+        "9%"
+       ]
+      ],
+      "head": [
+       "Request",
+       "Employees"
+      ]
+     },
+     "questions": [
+      {
+       "num": 98,
+       "q": "What does the speaker say about the first request?",
+       "vi": "Người nói cho biết gì về yêu cầu đầu tiên?",
+       "options": [
+        "It was made by only a few people.",
+        "It surprised the management.",
+        "It will take a long time to complete.",
+        "It is too expensive to consider."
+       ],
+       "answer": 2,
+       "explain": "Về việc mở rộng phòng, anh nói \"that will take months\"."
+      },
+      {
+       "num": 99,
+       "q": "Look at the graphic. What does the speaker want to focus on today?",
+       "vi": "Nhìn bảng. Hôm nay người nói muốn tập trung vào điều gì?",
+       "options": [
+        "More seating",
+        "Longer hours",
+        "Healthier meals",
+        "Lower prices"
+       ],
+       "answer": 2,
+       "explain": "\"the second most common request\" → theo bảng, đứng thứ hai là Healthier meals, 28%."
+      },
+      {
+       "num": 100,
+       "q": "What will the listeners do next?",
+       "vi": "Người nghe sẽ làm gì tiếp theo?",
+       "options": [
+        "Tour a cafeteria",
+        "Work in pairs",
+        "Complete a survey",
+        "Interview a cook"
+       ],
+       "answer": 1,
+       "explain": "\"let's break into pairs and write down as many ideas as we can\". Bếp trưởng tới lúc ba mươi phút."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-5-756449d9",
+     "part": 5,
+     "topic": "pronouns",
+     "questions": [
+      {
+       "num": 101,
+       "q": "Ms. Baptiste will present ------- findings to the city council on Thursday evening.",
+       "vi": "Cô Baptiste sẽ trình bày kết quả nghiên cứu của mình trước hội đồng thành phố vào tối thứ Năm.",
+       "options": [
+        "herself",
+        "hers",
+        "she",
+        "her"
+       ],
+       "answer": 3,
+       "explain": "Trước danh từ \"findings\" cần tính từ sở hữu → her."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-5-3954d257",
+     "part": 5,
+     "topic": "word-form",
+     "questions": [
+      {
+       "num": 102,
+       "q": "The new scheduling software has made it much ------- for nurses to exchange shifts.",
+       "vi": "Phần mềm xếp lịch mới giúp y tá đổi ca dễ hơn nhiều.",
+       "options": [
+        "easily",
+        "easing",
+        "easier",
+        "ease"
+       ],
+       "answer": 2,
+       "explain": "\"make it + tính từ + for ai to V\"; có \"much\" nhấn mạnh so sánh hơn → easier."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-5-2207e211",
+     "part": 5,
+     "topic": "prepositions",
+     "questions": [
+      {
+       "num": 103,
+       "q": "The elevators in the north wing will remain switched off ------- Tuesday afternoon.",
+       "vi": "Thang máy ở cánh bắc sẽ ngừng hoạt động tới chiều thứ Ba.",
+       "options": [
+        "among",
+        "until",
+        "by",
+        "onto"
+       ],
+       "answer": 1,
+       "explain": "Trạng thái kéo dài tới một mốc → until. by chỉ hạn chót của một hành động hoàn tất."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-5-41ab9aed",
+     "part": 5,
+     "topic": "vocab-in-context",
+     "questions": [
+      {
+       "num": 104,
+       "q": "Because demand was higher than -------, the publisher printed another five thousand copies of the cookbook.",
+       "vi": "Vì nhu cầu cao hơn dự kiến, nhà xuất bản đã in thêm năm nghìn cuốn sách nấu ăn.",
+       "options": [
+        "anticipated",
+        "dictated",
+        "hesitated",
+        "participated"
+       ],
+       "answer": 0,
+       "explain": "\"cao hơn dự kiến\" → higher than anticipated. hesitate: do dự; participate: tham gia; dictate: đọc cho chép."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-5-0506cd07",
+     "part": 5,
+     "topic": "word-form",
+     "questions": [
+      {
+       "num": 105,
+       "q": "Mr. Lindgren's ------- to detail makes him an excellent proofreader.",
+       "vi": "Tính tỉ mỉ khiến ông Lindgren trở thành người soát lỗi xuất sắc.",
+       "options": [
+        "attend",
+        "attentive",
+        "attention",
+        "attentively"
+       ],
+       "answer": 2,
+       "explain": "Sau sở hữu cách \"Mr. Lindgren's\" cần danh từ → attention. \"attention to detail\" = sự tỉ mỉ."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-5-f7e99e4e",
+     "part": 5,
+     "topic": "conjunctions",
+     "questions": [
+      {
+       "num": 106,
+       "q": "Guests may check in at any time ------- they have informed the front desk in advance.",
+       "vi": "Khách có thể nhận phòng bất cứ lúc nào, miễn là đã báo trước cho lễ tân.",
+       "options": [
+        "provided that",
+        "on behalf of",
+        "as well as",
+        "in spite of"
+       ],
+       "answer": 0,
+       "explain": "Sau chỗ trống là mệnh đề nêu điều kiện → provided that (miễn là). Ba cụm còn lại đi với danh từ."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-5-8d2d8d9c",
+     "part": 5,
+     "topic": "vocab-in-context",
+     "questions": [
+      {
+       "num": 107,
+       "q": "All laboratory visitors must wear a badge that is clearly ------- at all times.",
+       "vi": "Mọi khách tới phòng thí nghiệm phải đeo thẻ ở chỗ dễ nhìn thấy trong suốt thời gian ở đó.",
+       "options": [
+        "responsible",
+        "capable",
+        "flexible",
+        "visible"
+       ],
+       "answer": 3,
+       "explain": "Thẻ phải \"nhìn thấy rõ\" → visible. capable: có khả năng; flexible: linh hoạt; responsible: có trách nhiệm."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-5-0802380a",
+     "part": 5,
+     "topic": "tenses",
+     "questions": [
+      {
+       "num": 108,
+       "q": "Since it opened two years ago, the Harborview Clinic ------- more than nine thousand patients.",
+       "vi": "Từ khi mở cửa hai năm trước, phòng khám Harborview đã chữa trị cho hơn chín nghìn bệnh nhân.",
+       "options": [
+        "treats",
+        "has treated",
+        "was treating",
+        "will treat"
+       ],
+       "answer": 1,
+       "explain": "\"Since + mốc quá khứ\" → hiện tại hoàn thành has treated."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-5-6c02d93f",
+     "part": 5,
+     "topic": "vocab-in-context",
+     "questions": [
+      {
+       "num": 109,
+       "q": "Please ------- from using the rear parking lot while the surface is being repaved.",
+       "vi": "Vui lòng không dùng bãi xe phía sau trong lúc mặt sân đang được trải lại.",
+       "options": [
+        "forbid",
+        "prevent",
+        "avoid",
+        "refrain"
+       ],
+       "answer": 3,
+       "explain": "\"refrain from + V-ing\" = tránh, đừng làm gì. avoid đi thẳng với V-ing; prevent và forbid cần tân ngữ."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-5-b819f7b7",
+     "part": 5,
+     "topic": "word-form",
+     "questions": [
+      {
+       "num": 110,
+       "q": "The two companies worked ------- to develop a lighter bicycle helmet.",
+       "vi": "Hai công ty đã hợp tác với nhau để phát triển loại mũ bảo hiểm xe đạp nhẹ hơn.",
+       "options": [
+        "cooperatively",
+        "cooperative",
+        "cooperate",
+        "cooperation"
+       ],
+       "answer": 0,
+       "explain": "Bổ nghĩa cho động từ \"worked\" → trạng từ cooperatively."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-5-98d4e7f2",
+     "part": 5,
+     "topic": "prepositions",
+     "questions": [
+      {
+       "num": 111,
+       "q": "The bakery on Alder Street is known ------- its hand-rolled croissants.",
+       "vi": "Tiệm bánh trên đường Alder nổi tiếng với bánh sừng bò cán tay.",
+       "options": [
+        "to",
+        "for",
+        "with",
+        "as"
+       ],
+       "answer": 1,
+       "explain": "\"known for + điều nổi tiếng\" → for. known as + tên gọi/vai trò; known to + người."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-5-bf5d40f9",
+     "part": 5,
+     "topic": "vocab-in-context",
+     "questions": [
+      {
+       "num": 112,
+       "q": "Ms. Rahimi was given a promotion in ------- of her outstanding sales record.",
+       "vi": "Cô Rahimi được thăng chức để ghi nhận thành tích bán hàng xuất sắc.",
+       "options": [
+        "competition",
+        "permission",
+        "recognition",
+        "instruction"
+       ],
+       "answer": 2,
+       "explain": "\"in recognition of\" = để ghi nhận. Ba từ kia không tạo thành cụm có nghĩa ở đây."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-5-1a09f429",
+     "part": 5,
+     "topic": "passive",
+     "questions": [
+      {
+       "num": 113,
+       "q": "Travel expenses will not be reimbursed unless the original receipts -------.",
+       "vi": "Chi phí đi lại sẽ không được hoàn lại nếu không nộp biên lai gốc.",
+       "options": [
+        "are submitted",
+        "submit",
+        "have submitted",
+        "submitting"
+       ],
+       "answer": 0,
+       "explain": "Biên lai \"được nộp\" → bị động; sau unless dùng hiện tại → are submitted."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-5-1ee463cf",
+     "part": 5,
+     "topic": "conjunctions",
+     "questions": [
+      {
+       "num": 114,
+       "q": "------- the storm damaged several booths, the outdoor craft fair opened on schedule.",
+       "vi": "Dù cơn bão làm hỏng vài gian hàng, hội chợ thủ công ngoài trời vẫn khai mạc đúng lịch.",
+       "options": [
+        "Whether",
+        "Because",
+        "Although",
+        "Unless"
+       ],
+       "answer": 2,
+       "explain": "Hai vế trái ngược: hư hại nhưng vẫn mở đúng giờ → Although."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-5-f5ca0d36",
+     "part": 5,
+     "topic": "vocab-in-context",
+     "questions": [
+      {
+       "num": 115,
+       "q": "The hotel's shuttle runs ------- between the lobby and the convention center, so no reservation is needed.",
+       "vi": "Xe đưa đón của khách sạn chạy liên tục giữa sảnh và trung tâm hội nghị nên không cần đặt trước.",
+       "options": [
+        "reluctantly",
+        "accidentally",
+        "mistakenly",
+        "continuously"
+       ],
+       "answer": 3,
+       "explain": "Không cần đặt trước vì xe chạy \"liên tục\" → continuously. mistakenly: nhầm; reluctantly: miễn cưỡng; accidentally: vô tình."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-5-6ce9b23c",
+     "part": 5,
+     "topic": "agreement",
+     "questions": [
+      {
+       "num": 116,
+       "q": "Each of the applicants ------- required to complete a short writing exercise.",
+       "vi": "Mỗi ứng viên phải làm một bài viết ngắn.",
+       "options": [
+        "are",
+        "is",
+        "were",
+        "have been"
+       ],
+       "answer": 1,
+       "explain": "Chủ ngữ \"Each of + danh từ số nhiều\" chia số ít → is."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-5-096428e1",
+     "part": 5,
+     "topic": "word-form",
+     "questions": [
+      {
+       "num": 117,
+       "q": "Fernwood Cabinets offers furniture that is both ------- and attractive.",
+       "vi": "Fernwood Cabinets cung cấp đồ nội thất vừa tiện dụng vừa đẹp mắt.",
+       "options": [
+        "functional",
+        "functions",
+        "functionally",
+        "function"
+       ],
+       "answer": 0,
+       "explain": "\"both A and B\" cần hai từ cùng loại; \"attractive\" là tính từ → functional."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-5-678ca3a5",
+     "part": 5,
+     "topic": "vocab-in-context",
+     "questions": [
+      {
+       "num": 118,
+       "q": "The marketing team will ------- the findings of the audit report at tomorrow's staff meeting.",
+       "vi": "Nhóm tiếp thị sẽ tóm tắt các phát hiện trong báo cáo kiểm toán trong cuộc họp nhân viên ngày mai.",
+       "options": [
+        "authorize",
+        "apologize",
+        "summarize",
+        "specialize"
+       ],
+       "answer": 2,
+       "explain": "\"tóm tắt các phát hiện\" → summarize. authorize: cho phép; specialize và apologize không có tân ngữ trực tiếp như vậy."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-5-4c48679f",
+     "part": 5,
+     "topic": "relative",
+     "questions": [
+      {
+       "num": 119,
+       "q": "Mr. Osei, ------- article on urban farming won a national prize, will speak at the library tonight.",
+       "vi": "Ông Osei, người có bài viết về nông nghiệp đô thị đoạt giải quốc gia, sẽ nói chuyện ở thư viện tối nay.",
+       "options": [
+        "that",
+        "whose",
+        "who",
+        "which"
+       ],
+       "answer": 1,
+       "explain": "Sau chỗ trống là danh từ \"article\" thuộc về ông Osei → whose."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-5-44154a94",
+     "part": 5,
+     "topic": "vocab-in-context",
+     "questions": [
+      {
+       "num": 120,
+       "q": "Customers who are not ------- satisfied may return the mattress within sixty nights.",
+       "vi": "Khách không hoàn toàn hài lòng có thể trả nệm trong vòng sáu mươi đêm.",
+       "options": [
+        "tightly",
+        "closely",
+        "recently",
+        "completely"
+       ],
+       "answer": 3,
+       "explain": "\"hoàn toàn hài lòng\" → completely satisfied. recently: gần đây; closely: kỹ, sát; tightly: chặt."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-5-7661a66c",
+     "part": 5,
+     "topic": "verb-forms",
+     "questions": [
+      {
+       "num": 121,
+       "q": "The board has decided ------- the opening of the Vancouver branch until spring.",
+       "vi": "Hội đồng đã quyết định hoãn việc khai trương chi nhánh Vancouver tới mùa xuân.",
+       "options": [
+        "postponed",
+        "postponing",
+        "to postpone",
+        "postpone"
+       ],
+       "answer": 2,
+       "explain": "decide + to V → to postpone."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-5-e3fdebfb",
+     "part": 5,
+     "topic": "comparison",
+     "questions": [
+      {
+       "num": 122,
+       "q": "Of the four proposals, Ms. Achterberg's was by far the most ------- to put into practice.",
+       "vi": "Trong bốn đề xuất, đề xuất của cô Achterberg có chi phí thực hiện dễ chịu nhất.",
+       "options": [
+        "affordable",
+        "affordably",
+        "afforded",
+        "affording"
+       ],
+       "answer": 0,
+       "explain": "\"the most + tính từ\" sau \"was\" → affordable. \"by far\" nhấn mạnh so sánh nhất."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-5-b7c77748",
+     "part": 5,
+     "topic": "vocab-in-context",
+     "questions": [
+      {
+       "num": 123,
+       "q": "Orders placed before noon are usually ------- from our warehouse on the same day.",
+       "vi": "Đơn đặt trước buổi trưa thường được gửi khỏi kho ngay trong ngày.",
+       "options": [
+        "discussed",
+        "dispatched",
+        "dismissed",
+        "dissolved"
+       ],
+       "answer": 1,
+       "explain": "Đơn hàng \"được gửi đi\" từ kho → dispatched. dismiss: cho giải tán; discuss: bàn; dissolve: hoà tan."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-5-5f82aee7",
+     "part": 5,
+     "topic": "prepositions",
+     "questions": [
+      {
+       "num": 124,
+       "q": "------- its low price, the Ardent X2 vacuum cleaner performs as well as more expensive models.",
+       "vi": "Dù giá thấp, máy hút bụi Ardent X2 vẫn chạy tốt ngang các mẫu đắt hơn.",
+       "options": [
+        "Except",
+        "Whereas",
+        "Even though",
+        "Despite"
+       ],
+       "answer": 3,
+       "explain": "Theo sau là cụm danh từ \"its low price\", ý tương phản → Despite. Even though và Whereas cần mệnh đề."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-5-2d4f8fe6",
+     "part": 5,
+     "topic": "vocab-in-context",
+     "questions": [
+      {
+       "num": 125,
+       "q": "The city has set a ------- of March 31 for submitting bridge design proposals.",
+       "vi": "Thành phố ấn định hạn chót nộp đề xuất thiết kế cầu là ngày 31 tháng 3.",
+       "options": [
+        "guideline",
+        "deadline",
+        "pipeline",
+        "headline"
+       ],
+       "answer": 1,
+       "explain": "\"hạn chót nộp\" → deadline. headline: tít báo; guideline: hướng dẫn; pipeline: đường ống."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-5-bcc20642",
+     "part": 5,
+     "topic": "participles",
+     "questions": [
+      {
+       "num": 126,
+       "q": "Passengers ------- to Montreal should proceed to Gate 14 immediately.",
+       "vi": "Hành khách đi Montreal cần tới cửa số 14 ngay.",
+       "options": [
+        "traveled",
+        "travels",
+        "travel",
+        "traveling"
+       ],
+       "answer": 3,
+       "explain": "Rút gọn của \"who are traveling\", chủ động → traveling. Câu đã có động từ chính \"should proceed\"."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-5-a1a1f75d",
+     "part": 5,
+     "topic": "tenses",
+     "questions": [
+      {
+       "num": 127,
+       "q": "The gallery ------- its collection of ceramics to a larger space next month.",
+       "vi": "Tháng sau phòng tranh sẽ chuyển bộ sưu tập gốm sang chỗ rộng hơn.",
+       "options": [
+        "has moved",
+        "had been moving",
+        "will be moving",
+        "was moved"
+       ],
+       "answer": 2,
+       "explain": "\"next month\" → tương lai: will be moving."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-5-c48fbd74",
+     "part": 5,
+     "topic": "quantifiers",
+     "questions": [
+      {
+       "num": 128,
+       "q": "------- employee at the Dresden plant received a bonus for the record-breaking quarter.",
+       "vi": "Mọi nhân viên ở nhà máy Dresden đều được thưởng nhờ quý kỷ lục.",
+       "options": [
+        "Every",
+        "Most",
+        "All",
+        "Several"
+       ],
+       "answer": 0,
+       "explain": "Danh từ số ít \"employee\" → Every. All, Most, Several đi với danh từ số nhiều."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-5-ea02079d",
+     "part": 5,
+     "topic": "vocab-in-context",
+     "questions": [
+      {
+       "num": 129,
+       "q": "The landlord agreed to cover the ------- of replacing the broken water heater.",
+       "vi": "Chủ nhà đồng ý chịu chi phí thay bình nước nóng bị hỏng.",
+       "options": [
+        "income",
+        "wage",
+        "value",
+        "cost"
+       ],
+       "answer": 3,
+       "explain": "\"chịu chi phí\" → cover the cost. value: giá trị; income: thu nhập; wage: tiền công."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-5-7dd51f0f",
+     "part": 5,
+     "topic": "noun-clauses",
+     "questions": [
+      {
+       "num": 130,
+       "q": "The mayor has not yet decided ------- the park should stay open later in summer.",
+       "vi": "Thị trưởng chưa quyết định có nên để công viên mở cửa muộn hơn vào mùa hè hay không.",
+       "options": [
+        "about",
+        "despite",
+        "whether",
+        "which"
+       ],
+       "answer": 2,
+       "explain": "\"chưa quyết định có ... hay không\" → whether + mệnh đề. despite và about không đi với mệnh đề."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-6-water-meter-notice",
+     "part": 6,
+     "docs": [
+      [
+       "To: Residents of Larch Court",
+       "From: Building Management",
+       "Date: September 8",
+       "Subject: New water meters",
+       "On Wednesday, September 17, technicians from Dunmore Utilities will replace the water meter in every apartment. The work [131] about twenty minutes in each home, and an adult must be present to let the technician in.",
+       "Please choose a time slot on the sign-up sheet in the lobby. [132] If none of the times suits you, contact the management office, and we will try to arrange a visit on another day.",
+       "Water to the building will be turned off for a short period [133] the work is being done. We suggest that you fill a few bottles the night before.",
+       "The new meters send readings automatically, so you will no longer have to report your water [134] every three months. Thank you for your cooperation."
+      ]
+     ],
+     "questions": [
+      {
+       "num": 131,
+       "vi": "Việc thay sẽ mất khoảng hai mươi phút ở mỗi căn hộ, và cần có người lớn ở nhà để mở cửa cho kỹ thuật viên.",
+       "options": [
+        "will take",
+        "has taken",
+        "took",
+        "taking"
+       ],
+       "answer": 0,
+       "explain": "Thông báo ngày 8/9 nói về việc diễn ra ngày 17/9 → tương lai will take. taking không làm động từ chính được."
+      },
+      {
+       "num": 132,
+       "vi": "Các khung giờ được xếp theo thứ tự ai đăng ký trước được trước.",
+       "options": [
+        "The technicians enjoyed their visit.",
+        "Monthly rent includes the cost of heating.",
+        "These are given on a first-come, first-served basis.",
+        "The lobby was repainted last summer."
+       ],
+       "answer": 2,
+       "explain": "Câu trước bảo chọn khung giờ, câu sau nói nếu không giờ nào hợp → \"These\" = các khung giờ. Các câu kia lạc đề."
+      },
+      {
+       "num": 133,
+       "vi": "Nước của toà nhà sẽ bị ngắt trong một thời gian ngắn khi công việc được tiến hành.",
+       "options": [
+        "so that",
+        "in case of",
+        "during",
+        "while"
+       ],
+       "answer": 3,
+       "explain": "Sau chỗ trống là mệnh đề \"the work is being done\" → while. during và in case of đi với danh từ."
+      },
+      {
+       "num": 134,
+       "vi": "Đồng hồ mới tự gửi chỉ số nên quý vị không còn phải báo lượng nước sử dụng ba tháng một lần.",
+       "options": [
+        "pressure",
+        "usage",
+        "quality",
+        "shortage"
+       ],
+       "answer": 1,
+       "explain": "Đồng hồ nước đo lượng dùng → water usage. pressure: áp lực; quality: chất lượng; shortage: sự thiếu."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-6-library-director-article",
+     "part": 6,
+     "docs": [
+      [
+       "WESTON FALLS (April 2)—The Weston Falls Public Library has named Imogen Clarke as its new director. Ms. Clarke, who [135] the children's department for the past six years, will begin her new role on May 1.",
+       "\"Imogen knows this library and the people who use it,\" said board member Omar Siddiq. \"She was the [136] choice for all of us.\"",
+       "During her time in the children's department, Ms. Clarke started a popular reading program that now takes place in every school in the district. [137]",
+       "Among her first tasks will be planning the renovation of the main reading room. Ms. Clarke says she hopes to add more study spaces [138] losing the room's historic character."
+      ]
+     ],
+     "questions": [
+      {
+       "num": 135,
+       "vi": "Cô Clarke, người đã phụ trách khu thiếu nhi suốt sáu năm qua, sẽ nhận vai trò mới từ ngày 1 tháng 5.",
+       "options": [
+        "will manage",
+        "is managed",
+        "has managed",
+        "managing"
+       ],
+       "answer": 2,
+       "explain": "\"for the past six years\" → hiện tại hoàn thành has managed."
+      },
+      {
+       "num": 136,
+       "vi": "Cô ấy là lựa chọn hiển nhiên của tất cả chúng tôi.",
+       "options": [
+        "obviousness",
+        "obvious",
+        "obviously",
+        "more obvious"
+       ],
+       "answer": 1,
+       "explain": "Đứng trước danh từ \"choice\" → tính từ obvious. Không so sánh với ai nên không dùng more obvious."
+      },
+      {
+       "num": 137,
+       "vi": "Cô cũng từng xin được tiền tài trợ để mua một chiếc xe thư viện lưu động.",
+       "options": [
+        "She also won a grant to buy a traveling book van.",
+        "The library is closed on public holidays.",
+        "The former director will return in the fall.",
+        "Children must be accompanied by an adult."
+       ],
+       "answer": 0,
+       "explain": "Đoạn đang kể thành tích của cô Clarke, \"also\" nối thêm một thành tích → câu về khoản tài trợ."
+      },
+      {
+       "num": 138,
+       "vi": "Cô Clarke hy vọng thêm nhiều chỗ học mà không làm mất nét lịch sử của căn phòng.",
+       "options": [
+        "unlike",
+        "by",
+        "besides",
+        "without"
+       ],
+       "answer": 3,
+       "explain": "Muốn thêm chỗ nhưng \"không làm mất\" nét cổ → without + V-ing."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-6-delayed-order-email",
+     "part": 6,
+     "docs": [
+      [
+       "To: Marguerite Dufour",
+       "From: Ansel Home Goods",
+       "Date: November 12",
+       "Subject: Your order #70418",
+       "Dear Ms. Dufour,",
+       "Thank you for ordering the Ansel walnut bookcase. We are writing to let you know that your order has been [139]. Our supplier recently informed us that the wood needed for this model will not reach our workshop until December 1.",
+       "We now expect to deliver your bookcase during the week of December 15. [140], you may choose a similar bookcase in oak, which is ready to ship today at the same price.",
+       "[141] In either case, simply reply to this e-mail with your decision.",
+       "As an apology for the wait, we have [142] a coupon for 15 percent off your next purchase.",
+       "Sincerely,",
+       "Ansel Customer Service"
+      ]
+     ],
+     "questions": [
+      {
+       "num": 139,
+       "vi": "Chúng tôi viết thư này để báo rằng đơn hàng của quý khách bị chậm.",
+       "options": [
+        "delayed",
+        "duplicated",
+        "refunded",
+        "delivered"
+       ],
+       "answer": 0,
+       "explain": "Gỗ tới 1/12 mới về nên giao trễ → delayed. Hàng chưa giao và chưa hoàn tiền."
+      },
+      {
+       "num": 140,
+       "vi": "Hoặc quý khách có thể chọn mẫu tủ sách tương tự bằng gỗ sồi, có thể gửi ngay hôm nay với giá như cũ.",
+       "options": [
+        "Similarly",
+        "Previously",
+        "Consequently",
+        "Alternatively"
+       ],
+       "answer": 3,
+       "explain": "Đưa ra lựa chọn thứ hai → Alternatively (hoặc là). Consequently: do đó; Previously: trước đây."
+      },
+      {
+       "num": 141,
+       "vi": "Nếu quý khách muốn huỷ đơn, chúng tôi sẽ hoàn lại toàn bộ số tiền.",
+       "options": [
+        "Bookcases should be kept away from direct sunlight.",
+        "If you would rather cancel, we will return your full payment.",
+        "Our workshop has been open for thirty years.",
+        "Please leave a review of your new bookcase."
+       ],
+       "answer": 1,
+       "explain": "Câu sau \"In either case, simply reply ... with your decision\" → trước đó phải là một lựa chọn khác để khách quyết định."
+      },
+      {
+       "num": 142,
+       "vi": "Để xin lỗi vì đã để quý khách phải chờ, chúng tôi gửi kèm phiếu giảm 15 phần trăm cho lần mua sau.",
+       "options": [
+        "enclosing",
+        "encloses",
+        "enclosed",
+        "enclosure"
+       ],
+       "answer": 2,
+       "explain": "\"have + V3\" → enclosed (đính kèm)."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-6-cafeteria-memo",
+     "part": 6,
+     "docs": [
+      [
+       "MEMO",
+       "To: All staff",
+       "From: Priyanka Nair, Office Services",
+       "Re: Reusable cups",
+       "Last year, our offices threw away more than sixty thousand paper cups. To reduce this waste, we will stop [143] paper cups in the kitchens as of March 3.",
+       "Every employee will receive a ceramic mug with the company logo. Mugs can be picked up from the mail room [144] next week. [145] If you already have a favorite cup at home, you are welcome to bring that instead.",
+       "Paper cups will still be available for clients and other visitors. They will be kept at the reception desk [146] than in the kitchens.",
+       "Thank you for helping us make our workplace greener."
+      ]
+     ],
+     "questions": [
+      {
+       "num": 143,
+       "vi": "Để giảm lượng rác này, từ ngày 3 tháng 3 chúng tôi sẽ ngừng cung cấp cốc giấy trong bếp.",
+       "options": [
+        "provision",
+        "provided",
+        "providing",
+        "to provide"
+       ],
+       "answer": 2,
+       "explain": "\"stop + V-ing\" = ngừng làm việc gì. \"stop to V\" là dừng lại để làm việc khác."
+      },
+      {
+       "num": 144,
+       "vi": "Có thể nhận cốc ở phòng thư từ bất cứ lúc nào trong tuần tới.",
+       "options": [
+        "anytime",
+        "somewhere",
+        "anyone",
+        "everything"
+       ],
+       "answer": 0,
+       "explain": "Nói về thời gian \"next week\" → anytime. somewhere chỉ nơi chốn."
+      },
+      {
+       "num": 145,
+       "vi": "Ghi chữ cái đầu tên mình lên cốc sẽ giúp tránh nhầm lẫn.",
+       "options": [
+        "Coffee prices have risen this year.",
+        "The mail room is on the third floor.",
+        "The logo was designed by an outside agency.",
+        "Marking your mug with your initials will help prevent mix-ups."
+       ],
+       "answer": 3,
+       "explain": "Vừa nói ai cũng nhận cốc giống nhau → dặn ghi tên cho khỏi nhầm. Câu sau tiếp tục nói về cốc riêng."
+      },
+      {
+       "num": 146,
+       "vi": "Chúng sẽ được để ở quầy lễ tân thay vì trong bếp.",
+       "options": [
+        "less",
+        "rather",
+        "other",
+        "sooner"
+       ],
+       "answer": 1,
+       "explain": "\"rather than\" = thay vì."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-7-laundry-sign",
+     "part": 7,
+     "docs": [
+      [
+       "SPARROW LAUNDRY",
+       "Please note before you start:",
+       "• Machines accept cards only. The change machine has been removed.",
+       "• Washers 7 and 8 are for blankets, rugs, and other large items.",
+       "• Do not leave clothes in a dryer after it stops. Staff will place them in a basket on the folding table so that others can use the machine.",
+       "• The last wash must begin by 9:00 P.M. Doors lock at 10:00 P.M.",
+       "Lost something? Ask at the shoe repair shop next door. Its owner keeps our lost-and-found box."
+      ]
+     ],
+     "questions": [
+      {
+       "num": 147,
+       "q": "What is indicated about the machines?",
+       "vi": "Có thông tin gì về các máy giặt sấy?",
+       "options": [
+        "They are of equal size.",
+        "They are cleaned every evening.",
+        "They cannot be operated with cash.",
+        "They were installed only a few weeks ago."
+       ],
+       "answer": 2,
+       "explain": "\"Machines accept cards only\" → không dùng tiền mặt được."
+      },
+      {
+       "num": 148,
+       "q": "Where should customers go to look for a missing item?",
+       "vi": "Khách nên tới đâu để tìm đồ thất lạc?",
+       "options": [
+        "To the office of the building manager",
+        "To the folding table",
+        "To the front entrance",
+        "To a neighboring business"
+       ],
+       "answer": 3,
+       "explain": "\"Ask at the shoe repair shop next door\" → cửa tiệm bên cạnh (neighboring business)."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-7-catering-texts",
+     "part": 7,
+     "docs": [
+      [
+       "Hollis Grant (10:41 A.M.): Mina, I'm at the Ashby wedding site. The tent is up, but there's no sign of the tables.",
+       "Mina Sato (10:43 A.M.): The rental company said ten o'clock. Let me call them.",
+       "Mina Sato (10:49 A.M.): They went to the wrong Ashby. There's an Ashby Farm on the other side of the valley. The driver is turning around now.",
+       "Hollis Grant (10:50 A.M.): How long will that take?",
+       "Mina Sato (10:51 A.M.): Forty minutes, he thinks.",
+       "Hollis Grant (10:52 A.M.): We can live with that. The guests won't be here until two. I'll have the crew unpack the glasses and plates first.",
+       "Mina Sato (10:53 A.M.): Good. I'll bring the flowers over at noon, so please keep a shady spot free for them."
+      ]
+     ],
+     "questions": [
+      {
+       "num": 149,
+       "q": "Why are the tables late?",
+       "vi": "Vì sao bàn tới trễ?",
+       "options": [
+        "A truck broke down.",
+        "A driver went to the wrong place.",
+        "An order was never confirmed by phone.",
+        "A road was closed."
+       ],
+       "answer": 1,
+       "explain": "\"They went to the wrong Ashby\" → tài xế đi nhầm chỗ trùng tên."
+      },
+      {
+       "num": 150,
+       "q": "At 10:52 A.M., what does Mr. Grant most likely mean when he writes, \"We can live with that\"?",
+       "vi": "Lúc 10:52, ông Grant nhiều khả năng có ý gì khi viết \"We can live with that\"?",
+       "options": [
+        "A delay will not cause a serious problem.",
+        "He agrees with Ms. Sato's choice of flowers.",
+        "The tent is large enough.",
+        "He would like to stay at a farm."
+       ],
+       "answer": 0,
+       "explain": "Bàn tới sau bốn mươi phút, nhưng \"The guests won't be here until two\" → vẫn kịp."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-7-running-shoe-coupon",
+     "part": 7,
+     "docs": [
+      [
+       "STRIDE & CO.",
+       "Your old shoes still have miles to give!",
+       "Bring a pair of used running shoes to any Stride & Co. store between June 1 and June 30, and receive $20 off a new pair costing $80 or more.",
+       "Shoes in good condition will be cleaned and given to youth sports clubs. The rest will be ground up and turned into soft surfaces for playgrounds.",
+       "One discount per customer. The offer cannot be used online or combined with the Stride Rewards discount. Shoes with metal spikes cannot be accepted."
+      ]
+     ],
+     "questions": [
+      {
+       "num": 151,
+       "q": "What must customers do to receive a discount?",
+       "vi": "Khách phải làm gì để được giảm giá?",
+       "options": [
+        "Buy two pairs of shoes",
+        "Visit a store in June",
+        "Join a rewards program",
+        "Place an order online"
+       ],
+       "answer": 1,
+       "explain": "\"Bring a pair of used running shoes to any Stride & Co. store between June 1 and June 30\"."
+      },
+      {
+       "num": 152,
+       "q": "What will happen to shoes that are in poor condition?",
+       "vi": "Giày đã hỏng sẽ được xử lý thế nào?",
+       "options": [
+        "They will be sold at a lower price.",
+        "They will be returned to customers.",
+        "They will be repaired by a sports club.",
+        "They will be made into another product."
+       ],
+       "answer": 3,
+       "explain": "\"The rest will be ground up and turned into soft surfaces for playgrounds\" → tái chế thành vật liệu khác."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-7-translator-letter",
+     "part": 7,
+     "docs": [
+      [
+       "Oriel Translation Services",
+       "14 Quayside, Bristol",
+       "March 21",
+       "Dear Ms. Vasquez,",
+       "Thank you for visiting us last Friday. We were impressed by your sample translation of the medical leaflet, and I am delighted to offer you the position of Spanish translator, starting on April 14.",
+       "As we discussed, you will work from home three days a week and join the team in our Bristol office on Tuesdays and Thursdays. Your first month will include training in the software we use to keep terms consistent across documents. A laptop will be mailed to you before your first day.",
+       "Two copies of the contract are enclosed. Please sign both, keep one for your records, and return the other to us by April 1. If you have any questions about the terms, call me directly at 555-0177.",
+       "We look forward to working with you.",
+       "Yours sincerely,",
+       "Gareth Pugh",
+       "Head of Recruitment"
+      ]
+     ],
+     "questions": [
+      {
+       "num": 153,
+       "q": "What is suggested about Ms. Vasquez?",
+       "vi": "Có thể suy ra điều gì về cô Vasquez?",
+       "options": [
+        "She recently completed a test of her skills.",
+        "She used to work with Mr. Pugh.",
+        "She has written a textbook for medical students.",
+        "She plans to move to Bristol in March."
+       ],
+       "answer": 0,
+       "explain": "\"We were impressed by your sample translation of the medical leaflet\" → cô đã làm bài dịch thử."
+      },
+      {
+       "num": 154,
+       "q": "What is Ms. Vasquez asked to do by April 1?",
+       "vi": "Cô Vasquez được yêu cầu làm gì trước ngày 1 tháng 4?",
+       "options": [
+        "Call the training department",
+        "Submit a sample of her work",
+        "Send back a signed document",
+        "Mail a laptop"
+       ],
+       "answer": 2,
+       "explain": "\"Please sign both, keep one for your records, and return the other to us by April 1\"."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-7-rooftop-farm-article",
+     "part": 7,
+     "docs": [
+      [
+       "Lettuce with a View",
+       "ROSEMONT (July 9)—Shoppers at the Fairway supermarket on Hale Street may not realize that some of the vegetables they are buying were grown directly above their heads. Since April, the store's flat roof has been home to a 900-square-meter farm run by a local company, Skyline Greens.",
+       "\"The produce travels about forty steps,\" says co-founder Petra Vondrak. \"We pick it in the morning, carry it down the stairs, and it is on the shelf before lunch.\"",
+       "The arrangement is good for both sides. Skyline Greens pays no rent, and in return Fairway buys the harvest at a fixed price. The soil and plants also keep the building cool, and the store's electricity bill for June was 12 percent lower than in the previous year.",
+       "The project was not without its difficulties. Before any planting could begin, engineers had to strengthen the roof, which took nearly five months. Strong winds destroyed the first tomato plants, so the farm now concentrates on low-growing crops such as lettuce, radishes, and herbs.",
+       "Fairway has eleven other stores in the region. According to spokesperson Neil Okafor, the company is studying which of them have roofs that could support similar farms."
+      ]
+     ],
+     "questions": [
+      {
+       "num": 155,
+       "q": "What is the article mainly about?",
+       "vi": "Bài báo chủ yếu nói về điều gì?",
+       "options": [
+        "A competition among farmers in the region",
+        "Rising prices of fresh produce",
+        "The opening of a new supermarket",
+        "An unusual source of a store's vegetables"
+       ],
+       "answer": 3,
+       "explain": "Bài nói về nông trại trên mái siêu thị: \"some of the vegetables they are buying were grown directly above their heads\"."
+      },
+      {
+       "num": 156,
+       "q": "What benefit to Fairway is mentioned?",
+       "vi": "Fairway được lợi gì theo bài báo?",
+       "options": [
+        "It receives monthly rent.",
+        "It uses less electricity.",
+        "It attracts more tourists.",
+        "It needs fewer employees."
+       ],
+       "answer": 1,
+       "explain": "\"the store's electricity bill for June was 12 percent lower\". Tiền thuê thì ngược lại: \"Skyline Greens pays no rent\"."
+      },
+      {
+       "num": 157,
+       "q": "Why does the farm no longer grow tomatoes?",
+       "vi": "Vì sao nông trại không trồng cà chua nữa?",
+       "options": [
+        "The plants were damaged by the weather.",
+        "Customers preferred other kinds of vegetables.",
+        "The soil was not deep enough.",
+        "They required too much water."
+       ],
+       "answer": 0,
+       "explain": "\"Strong winds destroyed the first tomato plants\"."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-7-conference-room-policy",
+     "part": 7,
+     "docs": [
+      [
+       "To: All Employees",
+       "From: Dana Whitcombe, Facilities Manager",
+       "Date: October 6",
+       "Subject: Meeting rooms",
+       "Several of you have told me that it has become difficult to find a free meeting room. — [1] —. When I checked, however, I found that nearly a third of the rooms that had been reserved last month were never used.",
+       "Beginning on October 20, a small screen will be mounted beside the door of each room. — [2] —. When you arrive for your meeting, touch the screen to confirm that you are there. If nobody does so within ten minutes of the start time, the reservation will be canceled automatically, and the room will become available to others.",
+       "Rooms may be reserved up to four weeks ahead. — [3] —. If you need a room for a longer series of meetings, such as a training course, please write to me directly.",
+       "Finally, please remember that the two small rooms on the second floor cannot be reserved at all. — [4] —. They are meant for private phone calls and short conversations."
+      ]
+     ],
+     "questions": [
+      {
+       "num": 158,
+       "q": "Why did Ms. Whitcombe write the e-mail?",
+       "vi": "Vì sao cô Whitcombe viết e-mail này?",
+       "options": [
+        "To request ideas for a meeting",
+        "To invite staff to a training course",
+        "To explain a new system",
+        "To announce a renovation"
+       ],
+       "answer": 2,
+       "explain": "Từ 20/10 có màn hình xác nhận ở cửa, không ai xác nhận thì \"the reservation will be canceled automatically\" → giải thích cách làm mới."
+      },
+      {
+       "num": 159,
+       "q": "What did Ms. Whitcombe discover?",
+       "vi": "Cô Whitcombe phát hiện ra điều gì?",
+       "options": [
+        "The company needs a larger building.",
+        "Many reserved rooms remained empty.",
+        "Employees were arriving late.",
+        "Some screens were not working."
+       ],
+       "answer": 1,
+       "explain": "\"nearly a third of the rooms that had been reserved last month were never used\"."
+      },
+      {
+       "num": 160,
+       "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"It will display the room's schedule for the day.\"",
+       "vi": "Câu \"It will display the room's schedule for the day.\" hợp nhất ở vị trí nào?",
+       "options": [
+        "[1]",
+        "[2]",
+        "[3]",
+        "[4]"
+       ],
+       "answer": 1,
+       "explain": "\"It\" = \"a small screen\" vừa nhắc ở câu trước → vị trí [2]."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-7-pottery-studio-web",
+     "part": 7,
+     "docs": [
+      [
+       "https://www.claycornerstudio.example/memberships",
+       "Clay Corner Studio",
+       "Home | Classes | Memberships | Gallery | Contact",
+       "Do you already know how to use a potter's wheel? Then a membership may be a better choice for you than a class. Members come and go as they please, seven days a week, and work on their own projects.",
+       "Every membership includes:",
+       "• Use of our twelve wheels and all hand tools",
+       "• A personal shelf for storing work in progress",
+       "• Two firings a month in our kiln",
+       "• 10 percent off clay and glazes",
+       "Prices: $95 per month, or $260 for three months. New members pay a one-time registration fee of $25, which is waived for anyone who has taken a class with us in the past year.",
+       "Because the kiln can be dangerous, it is operated only by our staff. Please leave finished pieces on the green cart with your name and the date. They are normally ready within five days.",
+       "We currently have space for six more members. To apply, come in for a short visit so that we can show you around and see you work at the wheel."
+      ]
+     ],
+     "questions": [
+      {
+       "num": 161,
+       "q": "Who are the memberships intended for?",
+       "vi": "Gói hội viên dành cho ai?",
+       "options": [
+        "People with some experience in pottery",
+        "People who want to sell their artwork",
+        "People who are looking for a private teacher",
+        "People who own a kiln"
+       ],
+       "answer": 0,
+       "explain": "\"Do you already know how to use a potter's wheel? Then a membership may be a better choice\" → người đã biết làm gốm."
+      },
+      {
+       "num": 162,
+       "q": "What is NOT included in a membership?",
+       "vi": "Gói hội viên KHÔNG gồm gì?",
+       "options": [
+        "The use of tools",
+        "Storage space",
+        "The firing of finished work",
+        "Free clay"
+       ],
+       "answer": 3,
+       "explain": "Đất sét chỉ được \"10 percent off clay and glazes\", không miễn phí. Ba mục kia đều có trong danh sách."
+      },
+      {
+       "num": 163,
+       "q": "How can new members avoid paying a registration fee?",
+       "vi": "Hội viên mới làm sao để khỏi trả phí đăng ký?",
+       "options": [
+        "By applying online",
+        "By bringing a friend",
+        "By paying for three months at once",
+        "By having taken a class recently"
+       ],
+       "answer": 3,
+       "explain": "Phí 25 đô \"is waived for anyone who has taken a class with us in the past year\" (waive = miễn)."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-7-trade-fair-chat",
+     "part": 7,
+     "docs": [
+      [
+       "Ulrike Baum (1:15 P.M.): Hi, all. The trade fair in Lyon is three weeks away. Where do we stand?",
+       "Dominic Shaw (1:17 P.M.): The booth is paid for, and I've booked our train tickets. We leave on the ninth at 7:40 in the morning.",
+       "Aiko Tanabe (1:18 P.M.): The new catalogs come back from the printer on Friday. I ordered 800.",
+       "Ulrike Baum (1:20 P.M.): Only 800? We ran out on the second day last year.",
+       "Aiko Tanabe (1:21 P.M.): That was before we had the digital version. This time there will be a large poster with a code that visitors can scan. I think most people would rather not carry paper around.",
+       "Ulrike Baum (1:23 P.M.): Fair point. What about the sample chairs?",
+       "Dominic Shaw (1:25 P.M.): That's the one thing I'm worried about. The freight company needs them by Monday, but the workshop is still waiting for the green fabric.",
+       "Ulrike Baum (1:26 P.M.): Do they have to be green?",
+       "Dominic Shaw (1:28 P.M.): Not really. There's plenty of gray in stock. It would match the booth, too.",
+       "Ulrike Baum (1:29 P.M.): Then let's go with that. Can you tell the workshop today?",
+       "Dominic Shaw (1:30 P.M.): I'm on my way down there now.",
+       "Aiko Tanabe (1:31 P.M.): I'll need to change the photo on the poster, then. I'll take a new one as soon as a chair is finished."
+      ]
+     ],
+     "questions": [
+      {
+       "num": 164,
+       "q": "What kind of company do the writers most likely work for?",
+       "vi": "Những người viết nhiều khả năng làm cho công ty nào?",
+       "options": [
+        "A printing company",
+        "A travel agency",
+        "A furniture maker",
+        "A clothing store"
+       ],
+       "answer": 2,
+       "explain": "Họ mang \"sample chairs\" tới hội chợ và có xưởng bọc vải → công ty nội thất."
+      },
+      {
+       "num": 165,
+       "q": "Why does Ms. Tanabe believe 800 catalogs will be enough?",
+       "vi": "Vì sao cô Tanabe tin 800 cuốn catalog là đủ?",
+       "options": [
+        "Visitors will be able to view a digital copy.",
+        "More can be printed in Lyon.",
+        "Many catalogs are left over from last year's fair.",
+        "The fair is smaller this year."
+       ],
+       "answer": 0,
+       "explain": "\"there will be a large poster with a code that visitors can scan\" → khách xem bản số."
+      },
+      {
+       "num": 166,
+       "q": "At 1:23 P.M., what does Ms. Baum mean when she writes, \"Fair point\"?",
+       "vi": "Lúc 1:23, cô Baum có ý gì khi viết \"Fair point\"?",
+       "options": [
+        "She has found a mistake in a catalog.",
+        "She accepts Ms. Tanabe's reasoning.",
+        "She thinks a price is reasonable.",
+        "She wants to discuss the fair later."
+       ],
+       "answer": 1,
+       "explain": "Cô vừa nghi 800 cuốn là ít, nghe giải thích xong thì đồng tình (\"Fair point\" = nói có lý)."
+      },
+      {
+       "num": 167,
+       "q": "What will Mr. Shaw most likely do next?",
+       "vi": "Ông Shaw nhiều khả năng sẽ làm gì tiếp theo?",
+       "options": [
+        "Order some green fabric",
+        "Call a freight company",
+        "Take a photograph",
+        "Speak with staff in a workshop"
+       ],
+       "answer": 3,
+       "explain": "Được nhờ \"tell the workshop today\", anh đáp \"I'm on my way down there now\"."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-7-lighthouse-hotel-article",
+     "part": 7,
+     "docs": [
+      [
+       "From Lighthouse to Guesthouse",
+       "By Corinne Adeyemi",
+       "For 131 years, the lighthouse on Skerry Point guided ships safely past the rocks. When it was switched off in 2014, many people in the village of Tarbeck assumed it would simply fall into ruin. — [1] —.",
+       "Instead, it has become the most sought-after place to stay on the coast. Brothers Ewan and Callum Reid, whose grandfather was the last keeper of the light, bought the property in 2019 and spent three years turning it into a five-room guesthouse. — [2] —.",
+       "The work was slow because everything had to be brought in by boat. The narrow road to the point had been washed away by a storm, and the council did not repair it until the project was nearly finished. The brothers did much of the building themselves, but they hired a specialist from Edinburgh to restore the great glass lens at the top of the tower. — [3] —. It no longer shines out to sea, but guests can climb the 142 steps to admire it.",
+       "Rooms are booked months in advance, and the Reids are often asked whether they will add more. \"No,\" says Ewan firmly. \"People come here for the quiet. With ten rooms, it would be a different place.\" — [4] —.",
+       "They do have other plans, however. Next spring, the old boathouse will open as a small café serving soup, bread, and locally smoked fish. Unlike the guesthouse, it will welcome anyone who happens to be walking by."
+      ]
+     ],
+     "questions": [
+      {
+       "num": 168,
+       "q": "What is indicated about the Reid brothers?",
+       "vi": "Có thông tin gì về hai anh em nhà Reid?",
+       "options": [
+        "They grew up in Edinburgh.",
+        "A family member once worked at the lighthouse.",
+        "They used to be ship captains.",
+        "They wrote a history of the village."
+       ],
+       "answer": 1,
+       "explain": "\"whose grandfather was the last keeper of the light\"."
+      },
+      {
+       "num": 169,
+       "q": "Why did the project take a long time?",
+       "vi": "Vì sao công trình kéo dài?",
+       "options": [
+        "The site was hard to reach.",
+        "The council rejected a plan.",
+        "The tower was too tall.",
+        "The brothers ran out of money."
+       ],
+       "answer": 0,
+       "explain": "\"The work was slow because everything had to be brought in by boat\", đường bị bão cuốn trôi."
+      },
+      {
+       "num": 170,
+       "q": "What do the Reids plan to do next year?",
+       "vi": "Anh em nhà Reid định làm gì vào năm sau?",
+       "options": [
+        "Repair a road",
+        "Build more guest rooms",
+        "Open a place to eat",
+        "Offer boat trips"
+       ],
+       "answer": 2,
+       "explain": "\"Next spring, the old boathouse will open as a small café\". Thêm phòng thì Ewan nói \"No\"."
+      },
+      {
+       "num": 171,
+       "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"He spent four months cleaning and polishing it by hand.\"",
+       "vi": "Câu \"He spent four months cleaning and polishing it by hand.\" hợp nhất ở vị trí nào?",
+       "options": [
+        "[1]",
+        "[2]",
+        "[3]",
+        "[4]"
+       ],
+       "answer": 2,
+       "explain": "\"He\" = người thợ từ Edinburgh, \"it\" = \"the great glass lens\" → ngay sau câu nhắc tới hai thứ này, vị trí [3]."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-7-fleet-report",
+     "part": 7,
+     "docs": [
+      [
+       "MEMORANDUM",
+       "To: Regional Managers, Portico Parcel Service",
+       "From: Lucien Moreau, Director of Operations",
+       "Date: February 11",
+       "Re: Electric van trial",
+       "As you know, twenty of our delivery vans in the Hanley district were replaced with electric models last August. The six-month trial has now ended, and I would like to share the main findings.",
+       "The drivers' response has been overwhelmingly positive. They describe the vans as quiet, comfortable, and easy to handle on narrow streets. Fuel and maintenance costs fell by 38 percent, which is better than the 30 percent we had hoped for.",
+       "The trial also brought some weaknesses to light. In the coldest weeks of January, the distance the vans could cover on a single charge dropped by almost a quarter, and several drivers had to return to the depot in the middle of their routes. In addition, the depot has only eight charging points, so staff had to move vehicles around during the night.",
+       "We have therefore decided to proceed in stages. This summer, electric vans will be introduced in Hanley's neighboring districts, Coldbrook and Penn Vale, where routes are short. Districts with longer routes will keep their present vehicles until vans with larger batteries come on the market. Before any new vans arrive, each depot will be fitted with one charging point per vehicle.",
+       "Managers in Coldbrook and Penn Vale should send me a list of their current routes, with distances, by February 28."
+      ]
+     ],
+     "questions": [
+      {
+       "num": 172,
+       "q": "What is the purpose of the memo?",
+       "vi": "Mục đích của bản ghi nhớ là gì?",
+       "options": [
+        "To complain about the behavior of some drivers",
+        "To report the results of an experiment",
+        "To compare two delivery companies",
+        "To introduce a new director"
+       ],
+       "answer": 1,
+       "explain": "\"The six-month trial has now ended, and I would like to share the main findings\" (trial = thử nghiệm)."
+      },
+      {
+       "num": 173,
+       "q": "What was better than expected?",
+       "vi": "Điều gì tốt hơn mong đợi?",
+       "options": [
+        "The speed of deliveries",
+        "The number of new customers",
+        "The amount of money saved",
+        "The size of the vans"
+       ],
+       "answer": 2,
+       "explain": "Chi phí giảm 38 phần trăm, \"which is better than the 30 percent we had hoped for\"."
+      },
+      {
+       "num": 174,
+       "q": "What problem occurred in January?",
+       "vi": "Tháng Một xảy ra vấn đề gì?",
+       "options": [
+        "The vans could not travel as far as usual.",
+        "A depot had to close.",
+        "Several vans were involved in minor accidents.",
+        "Drivers complained about the noise."
+       ],
+       "answer": 0,
+       "explain": "\"the distance the vans could cover on a single charge dropped by almost a quarter\"."
+      },
+      {
+       "num": 175,
+       "q": "The word \"present\" in paragraph 4 is closest in meaning to",
+       "vi": "Từ \"present\" ở đoạn 4 gần nghĩa nhất với từ nào?",
+       "options": [
+        "gifted",
+        "official",
+        "current",
+        "attending"
+       ],
+       "answer": 2,
+       "explain": "\"keep their present vehicles\" = giữ những xe đang dùng → current (hiện tại)."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-7-garden-design-double",
+     "part": 7,
+     "docs": [
+      [
+       "To: Beatrix Holloway",
+       "From: Samir Haddad, Haddad Garden Design",
+       "Date: March 4",
+       "Subject: Your garden plan",
+       "Dear Ms. Holloway,",
+       "Thank you for showing me your garden last week. The attached drawing shows my proposal, and you will also find a price estimate. Here are the main ideas.",
+       "The area beside the house gets sun for most of the day, so I suggest a stone terrace there, large enough for a table and six chairs. The lawn behind it will stay, but I would make it smaller and plant a border of lavender and roses along the fence. At the far end, where nothing seems to grow under the old beech tree, I recommend ferns and other plants that are happy without much sun.",
+       "You also asked about a pond. I would advise against one, since you mentioned that your grandchildren visit often. A small wall fountain would give you the sound of water without the risk.",
+       "If you approve the plan by March 15, my team could start on April 6 and finish in about three weeks.",
+       "Kind regards,",
+       "Samir Haddad"
+      ],
+      [
+       "HADDAD GARDEN DESIGN",
+       "Price estimate for: Ms. B. Holloway, 8 Tannery Lane",
+       "Item | Description | Price",
+       "1 | Stone terrace | $4,200",
+       "2 | Border plants, soil, and planting | $1,150",
+       "3 | Shade plants and planting | $480",
+       "4 | Wall fountain, including electrical work | $890",
+       "Total | $6,720",
+       "A deposit of 20 percent is due when the plan is approved. The balance is payable when the work is completed.",
+       "Prices are guaranteed for 30 days. Plants that die within the first year will be replaced free of charge, provided that they have been watered as instructed."
+      ]
+     ],
+     "questions": [
+      {
+       "num": 176,
+       "q": "Why does Mr. Haddad recommend against a pond?",
+       "vi": "Vì sao ông Haddad khuyên không nên làm ao?",
+       "options": [
+        "It could be dangerous for children.",
+        "It would cost too much.",
+        "It would attract insects.",
+        "It would need too much sunlight."
+       ],
+       "answer": 0,
+       "explain": "\"I would advise against one, since you mentioned that your grandchildren visit often\" và nhắc tới \"the risk\"."
+      },
+      {
+       "num": 177,
+       "q": "What does Mr. Haddad say about the lawn?",
+       "vi": "Ông Haddad nói gì về bãi cỏ?",
+       "options": [
+        "It is in the shade.",
+        "It will be reduced in size.",
+        "It will be replaced with stone.",
+        "It needs more water."
+       ],
+       "answer": 1,
+       "explain": "\"The lawn behind it will stay, but I would make it smaller\"."
+      },
+      {
+       "num": 178,
+       "q": "How much will it cost to improve the area under the beech tree?",
+       "vi": "Cải tạo khu vực dưới cây dẻ gai hết bao nhiêu?",
+       "options": [
+        "$1,150",
+        "$890",
+        "$4,200",
+        "$480"
+       ],
+       "answer": 3,
+       "explain": "Dưới \"the old beech tree\" sẽ trồng cây ưa bóng (thư) → bảng giá: Shade plants and planting, $480."
+      },
+      {
+       "num": 179,
+       "q": "According to the estimate, when should the final payment be made?",
+       "vi": "Theo bảng giá, khi nào phải trả phần còn lại?",
+       "options": [
+        "Within 30 days of the visit",
+        "When the plan is approved",
+        "When the work is finished",
+        "After the first year"
+       ],
+       "answer": 2,
+       "explain": "\"The balance is payable when the work is completed\" (balance = phần còn lại)."
+      },
+      {
+       "num": 180,
+       "q": "What is Ms. Holloway expected to do to have dead plants replaced for free?",
+       "vi": "Cô Holloway phải làm gì để được thay cây chết miễn phí?",
+       "options": [
+        "Follow watering directions",
+        "Pay an additional deposit",
+        "Plant them herself",
+        "Send photographs"
+       ],
+       "answer": 0,
+       "explain": "\"provided that they have been watered as instructed\" (as instructed = theo hướng dẫn)."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-7-speaker-series-double",
+     "part": 7,
+     "docs": [
+      [
+       "The Alder Institute",
+       "Spring Evening Lectures",
+       "All lectures begin at 7:00 P.M. in Fenwick Hall and last about an hour. Admission is free for members of the institute. Nonmembers pay $12 at the door.",
+       "April 9 | Dr. Hana Kobayashi | How Cities Sound: Designing Quieter Streets",
+       "April 16 | Prof. Miles Obuya | The Secret Life of Bridges",
+       "April 23 | Lotte Verhoeven | What Our Trash Says about Us",
+       "April 30 | Dr. Rafael Pinto | Homes from Earth: Building with Clay",
+       "Lectures are recorded and can be viewed on our Web site one week after each event. Seating is limited to 200. Members may reserve seats by writing to events@alderinstitute.example."
+      ],
+      [
+       "To: events@alderinstitute.example",
+       "From: Tessa Lindholm",
+       "Date: April 17",
+       "Subject: Thank you, and a question",
+       "Hello,",
+       "I attended last night's lecture with two colleagues from my engineering firm, and we all enjoyed it very much. The speaker had a gift for making a technical subject entertaining. We were still talking about it on the train home.",
+       "As nonmembers, we paid at the door, but I have since looked into joining. I would like to register for an individual membership before the final lecture in the series, which deals with the very material our firm is planning to use for a new school. Could you tell me how long it takes to process an application?",
+       "I also have a small suggestion. From the back rows, it was hard to read the text on the slides. Perhaps the speakers could be asked to use larger letters, or the slides could be shared in advance.",
+       "Best regards,",
+       "Tessa Lindholm"
+      ]
+     ],
+     "questions": [
+      {
+       "num": 181,
+       "q": "What is indicated about the lectures?",
+       "vi": "Có thông tin gì về các buổi nói chuyện?",
+       "options": [
+        "They are held in different buildings.",
+        "They are for members only.",
+        "They take place every weekday.",
+        "They can be watched online later."
+       ],
+       "answer": 3,
+       "explain": "\"Lectures are recorded and can be viewed on our Web site one week after each event\"."
+      },
+      {
+       "num": 182,
+       "q": "Whose lecture did Ms. Lindholm attend?",
+       "vi": "Cô Lindholm đã dự buổi nói chuyện của ai?",
+       "options": [
+        "Dr. Pinto's",
+        "Professor Obuya's",
+        "Ms. Verhoeven's",
+        "Dr. Kobayashi's"
+       ],
+       "answer": 1,
+       "explain": "E-mail ngày 17/4 viết \"last night's lecture\" → ngày 16/4, theo lịch là Prof. Miles Obuya."
+      },
+      {
+       "num": 183,
+       "q": "What did Ms. Lindholm most likely do on April 16?",
+       "vi": "Ngày 16 tháng 4, cô Lindholm nhiều khả năng đã làm gì?",
+       "options": [
+        "She took photographs of some slides.",
+        "She paid $12.",
+        "She reserved a seat by e-mail.",
+        "She gave a presentation."
+       ],
+       "answer": 1,
+       "explain": "\"As nonmembers, we paid at the door\"; tờ chương trình ghi \"Nonmembers pay $12 at the door\"."
+      },
+      {
+       "num": 184,
+       "q": "What is suggested about Ms. Lindholm's firm?",
+       "vi": "Có thể suy ra điều gì về công ty của cô Lindholm?",
+       "options": [
+        "It plans to construct a building with clay.",
+        "It is moving to a new office in the city center.",
+        "It sponsors the lecture series.",
+        "It designs bridges for railways."
+       ],
+       "answer": 0,
+       "explain": "Buổi cuối, 30/4, nói về \"Building with Clay\"; cô viết đó là \"the very material our firm is planning to use for a new school\"."
+      },
+      {
+       "num": 185,
+       "q": "What does Ms. Lindholm suggest?",
+       "vi": "Cô Lindholm góp ý điều gì?",
+       "options": [
+        "Lowering the price of admission",
+        "Adding more seats",
+        "Making some text easier to read",
+        "Starting the lectures earlier"
+       ],
+       "answer": 2,
+       "explain": "\"it was hard to read the text on the slides. Perhaps the speakers could be asked to use larger letters\"."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-7-appliance-triple",
+     "part": 7,
+     "docs": [
+      [
+       "BRIGHTWELL APPLIANCES",
+       "Autumn Trade-In Event, October 3–19",
+       "Hand over your old appliance and pay less for its replacement!",
+       "Old refrigerator: $150 off",
+       "Old washing machine: $100 off",
+       "Old dishwasher: $80 off",
+       "Old microwave oven: $20 off",
+       "Your old appliance does not have to work, but it must be the same type as the one you are buying. We will collect it when we deliver your new one. Delivery is free within 40 kilometers of our store. Beyond that, a charge of $35 applies."
+      ],
+      [
+       "To: service@brightwell.example",
+       "From: Jonah Petrakis",
+       "Date: October 21",
+       "Subject: Order 5583",
+       "Hello,",
+       "On October 11, I bought a Lumo dishwasher at your store, and it was delivered to my home in Eastmere this morning. The two delivery workers were polite and quick, and they took my old dishwasher away as promised.",
+       "However, when I looked at my receipt, I noticed that the trade-in discount had not been subtracted. I was charged the full price of $640 plus $35 for delivery. The salesperson, Glenda, had told me that the discount would be applied automatically.",
+       "Could you please correct this? A photo of the receipt is attached.",
+       "Thank you,",
+       "Jonah Petrakis"
+      ],
+      [
+       "To: Jonah Petrakis",
+       "From: Brightwell Customer Service",
+       "Date: October 22",
+       "Subject: RE: Order 5583",
+       "Dear Mr. Petrakis,",
+       "I am sorry about the mistake with your order. You are quite right. Our register was not updated until the second week of the event, and a few early orders were affected. The amount you are owed will be returned to your credit card within three business days.",
+       "To apologize for the trouble, we would also like to extend the warranty on your dishwasher from two years to three. You do not need to do anything, as the new date has already been entered in our records.",
+       "Your kind words about our delivery team made my day, and I have passed them on to their supervisor.",
+       "Sincerely,",
+       "Moira Kent"
+      ]
+     ],
+     "questions": [
+      {
+       "num": 186,
+       "q": "What is a requirement of the trade-in event?",
+       "vi": "Điều kiện của chương trình đổi cũ lấy mới là gì?",
+       "options": [
+        "The new appliance must cost at least $150.",
+        "The old appliance must be in working order.",
+        "The old appliance must be brought to the store.",
+        "The old and new appliances must be of the same kind."
+       ],
+       "answer": 3,
+       "explain": "\"it must be the same type as the one you are buying\". Máy cũ hỏng vẫn được nhận."
+      },
+      {
+       "num": 187,
+       "q": "What is suggested about Mr. Petrakis's home?",
+       "vi": "Có thể suy ra điều gì về nhà ông Petrakis?",
+       "options": [
+        "It is on the same street as the Brightwell store.",
+        "It has recently been renovated.",
+        "It is difficult to find.",
+        "It is more than 40 kilometers from the store."
+       ],
+       "answer": 3,
+       "explain": "Ông bị tính \"$35 for delivery\"; quảng cáo ghi phí này áp dụng khi ngoài 40 km."
+      },
+      {
+       "num": 188,
+       "q": "How much money will be returned to Mr. Petrakis?",
+       "vi": "Ông Petrakis sẽ được hoàn lại bao nhiêu tiền?",
+       "options": [
+        "$80",
+        "$150",
+        "$100",
+        "$35"
+       ],
+       "answer": 0,
+       "explain": "Ông đổi máy rửa bát, khoản giảm chưa trừ; quảng cáo ghi \"Old dishwasher: $80 off\"."
+      },
+      {
+       "num": 189,
+       "q": "According to Ms. Kent, what caused the problem?",
+       "vi": "Theo cô Kent, vì sao có sự cố?",
+       "options": [
+        "A salesperson wrote down the wrong date.",
+        "A register had not been updated in time.",
+        "A credit card had expired.",
+        "A receipt was lost."
+       ],
+       "answer": 1,
+       "explain": "\"Our register was not updated until the second week of the event, and a few early orders were affected\"."
+      },
+      {
+       "num": 190,
+       "q": "What did Ms. Kent do after reading the e-mail?",
+       "vi": "Đọc e-mail xong, cô Kent đã làm gì?",
+       "options": [
+        "She changed a delivery route.",
+        "She mailed a new receipt.",
+        "She shared some praise with a supervisor.",
+        "She sent a technician to a home."
+       ],
+       "answer": 2,
+       "explain": "Về lời khen nhóm giao hàng: \"I have passed them on to their supervisor\"."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-7-film-festival-triple",
+     "part": 7,
+     "docs": [
+      [
+       "SHORT FILMS WANTED",
+       "The Kelso Bay Film Festival is looking for short films by new directors. The festival will be held from August 21 to 24.",
+       "Rules",
+       "• Films may be no longer than 15 minutes.",
+       "• The director must not have made a full-length film.",
+       "• Films in languages other than English must have English subtitles.",
+       "• Entries must reach us by May 31. The entry fee is $30, or $15 for students.",
+       "Prizes",
+       "Best Film: $5,000 | Best Camera Work: $2,000 | Best Sound: $1,500 | Audience Award: $1,000",
+       "Selected directors will be notified by July 1 and will receive two free passes to the festival."
+      ],
+      [
+       "To: Ines Carvalho",
+       "From: Howard Tilley, Kelso Bay Film Festival",
+       "Date: June 28",
+       "Subject: \"The Ferryman's Radio\"",
+       "Dear Ms. Carvalho,",
+       "Congratulations! Our selection committee watched more than 400 entries this year, and yours is one of the 24 that will be shown at the festival. We were especially moved by the final scene, in which not a single word is spoken.",
+       "Your film will be screened on Friday, August 22, at 4:00 P.M. at the Regent Theater. We hope you can be there, as each screening is followed by a short conversation with the director.",
+       "There is one thing we need from you. The copy you sent us has subtitles only for the first nine minutes. Please send a corrected version by July 20.",
+       "Warm regards,",
+       "Howard Tilley"
+      ],
+      [
+       "Kelso Bay Festival Draws Record Crowds",
+       "August 26—The Kelso Bay Film Festival ended on Sunday with an awards ceremony at the Regent Theater. Organizers say that nearly 7,000 tickets were sold, up from 5,200 last year.",
+       "The award for Best Film went to Tobias Renner for \"Snow Day,\" a comedy about two brothers stuck in an airport. Ines Carvalho, who is still a student at Lisbon Film School, took home two prizes: Best Sound and the Audience Award. \"I recorded most of it on my uncle's boat,\" she told the crowd. \"He will be very surprised.\"",
+       "Festival director Howard Tilley announced that next year's event will be a day longer and will include a program of films for children."
+      ]
+     ],
+     "questions": [
+      {
+       "num": 191,
+       "q": "What is stated about films entered in the festival?",
+       "vi": "Có thông tin gì về phim dự thi?",
+       "options": [
+        "They must have been shown before.",
+        "They must not be longer than 15 minutes.",
+        "They must be sent in by July 1.",
+        "They must be in English."
+       ],
+       "answer": 1,
+       "explain": "\"Films may be no longer than 15 minutes\". Phim tiếng khác vẫn được, miễn có phụ đề tiếng Anh."
+      },
+      {
+       "num": 192,
+       "q": "In the e-mail, the word \"moved\" in paragraph 1 is closest in meaning to",
+       "vi": "Trong e-mail, từ \"moved\" ở đoạn 1 gần nghĩa nhất với từ nào?",
+       "options": [
+        "touched",
+        "transferred",
+        "hurried",
+        "postponed"
+       ],
+       "answer": 0,
+       "explain": "\"moved by the final scene\" = xúc động vì cảnh cuối → touched."
+      },
+      {
+       "num": 193,
+       "q": "What did Mr. Tilley ask Ms. Carvalho to do?",
+       "vi": "Ông Tilley nhờ cô Carvalho làm gì?",
+       "options": [
+        "Pay an entry fee",
+        "Interview one of the other directors",
+        "Complete the subtitles for a film",
+        "Shorten a final scene"
+       ],
+       "answer": 2,
+       "explain": "\"The copy you sent us has subtitles only for the first nine minutes. Please send a corrected version\"."
+      },
+      {
+       "num": 194,
+       "q": "What is most likely true about Ms. Carvalho?",
+       "vi": "Điều gì nhiều khả năng đúng về cô Carvalho?",
+       "options": [
+        "She works at an airport.",
+        "She lives in Kelso Bay.",
+        "She has made a full-length film.",
+        "She paid $15 to enter the festival."
+       ],
+       "answer": 3,
+       "explain": "Bài báo ghi cô \"is still a student at Lisbon Film School\"; phí dự thi là \"$15 for students\"."
+      },
+      {
+       "num": 195,
+       "q": "How much prize money did Ms. Carvalho receive in total?",
+       "vi": "Cô Carvalho nhận tổng cộng bao nhiêu tiền thưởng?",
+       "options": [
+        "$2,500",
+        "$2,000",
+        "$1,500",
+        "$3,000"
+       ],
+       "answer": 0,
+       "explain": "\"Best Sound and the Audience Award\" → theo thông báo: $1,500 + $1,000 = $2,500."
+      }
+     ]
+    },
+    {
+     "id": "m-de-2-7-warehouse-lease-triple",
+     "part": 7,
+     "docs": [
+      [
+       "FOR RENT: Commercial spaces in the Millrace district",
+       "Unit A, 12 Canal Street: 300 square meters, ground floor, loading dock, no heating. $2,100 per month.",
+       "Unit B, 40 Canal Street: 450 square meters, ground floor, loading dock, heating, small office. $3,400 per month.",
+       "Unit C, 7 Foundry Road: 450 square meters, third floor, freight elevator, heating. $2,800 per month.",
+       "Unit D, 19 Foundry Road: 700 square meters, ground floor, two loading docks, heating, parking for ten vehicles. $5,200 per month.",
+       "Minimum lease of two years. For a viewing, contact Paulina Reyes at Millrace Properties, 555-0163."
+      ],
+      [
+       "To: Paulina Reyes",
+       "From: Edmund Achebe, Papertrail Books",
+       "Date: January 14",
+       "Subject: Storage space",
+       "Dear Ms. Reyes,",
+       "My company sells secondhand books online, and we have outgrown our present building. I saw your list of properties and would like to arrange a viewing.",
+       "We need at least 400 square meters. Because paper is easily damaged by cold and damp, the space must be heated. Trucks deliver to us every day, so we also need to be on the ground floor. Our budget is $4,000 a month at most.",
+       "I am free any morning next week except Wednesday. Our current lease ends on March 31, so we would hope to move in by the middle of March.",
+       "Regards,",
+       "Edmund Achebe"
+      ],
+      [
+       "To: Edmund Achebe",
+       "From: Paulina Reyes",
+       "Date: January 15",
+       "Subject: RE: Storage space",
+       "Dear Mr. Achebe,",
+       "Thank you for your message. One of our units meets all of your requirements, and I would be glad to show it to you on Tuesday at 9:30 A.M. The present tenant, a bicycle importer, is moving out at the end of February, so your schedule should not be a problem.",
+       "You should know that the owner plans to replace the loading dock doors during the first week of March. The work will be finished well before you move in.",
+       "You may also like to hear that the owner is willing to lower the rent by $200 a month for tenants who sign a four-year lease. If that interests you, I can bring both versions of the contract on Tuesday.",
+       "Best regards,",
+       "Paulina Reyes"
+      ]
+     ],
+     "questions": [
+      {
+       "num": 196,
+       "q": "What is indicated about all of the units?",
+       "vi": "Có thông tin gì về tất cả các mặt bằng?",
+       "options": [
+        "They include parking spaces.",
+        "They are on the same street.",
+        "They cannot be rented for less than two years.",
+        "They have a loading dock."
+       ],
+       "answer": 2,
+       "explain": "\"Minimum lease of two years\" áp dụng cho cả danh sách. Unit C không có bến bốc hàng."
+      },
+      {
+       "num": 197,
+       "q": "Why does Mr. Achebe want to move?",
+       "vi": "Vì sao ông Achebe muốn chuyển chỗ?",
+       "options": [
+        "His rent has increased.",
+        "His building was damaged.",
+        "His customers want a store to visit.",
+        "His business needs more space."
+       ],
+       "answer": 3,
+       "explain": "\"we have outgrown our present building\" (outgrow = lớn quá so với chỗ cũ)."
+      },
+      {
+       "num": 198,
+       "q": "Which unit will Ms. Reyes show Mr. Achebe?",
+       "vi": "Cô Reyes sẽ cho ông Achebe xem mặt bằng nào?",
+       "options": [
+        "Unit A",
+        "Unit B",
+        "Unit C",
+        "Unit D"
+       ],
+       "answer": 1,
+       "explain": "Cần từ 400 m², có sưởi, tầng trệt, tối đa $4,000 → chỉ Unit B (450 m², $3,400). A thiếu sưởi, C ở tầng ba, D quá giá."
+      },
+      {
+       "num": 199,
+       "q": "What does Ms. Reyes mention about the property?",
+       "vi": "Cô Reyes nhắc tới điều gì về mặt bằng?",
+       "options": [
+        "Its heating system is new.",
+        "It is currently empty.",
+        "Some doors will be replaced.",
+        "It will be sold in March."
+       ],
+       "answer": 2,
+       "explain": "\"the owner plans to replace the loading dock doors\". Hiện vẫn còn người thuê tới cuối tháng Hai."
+      },
+      {
+       "num": 200,
+       "q": "How much would Papertrail Books pay each month under a four-year lease?",
+       "vi": "Nếu ký bốn năm, Papertrail Books trả bao nhiêu mỗi tháng?",
+       "options": [
+        "$3,400",
+        "$3,200",
+        "$3,800",
+        "$2,600"
+       ],
+       "answer": 1,
+       "explain": "Unit B giá $3,400, ký bốn năm thì \"lower the rent by $200 a month\" → $3,200."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "mau",
    "title": "Đề rút gọn",
    "full": false,

@@ -1,0 +1,44 @@
+# Part 1 (Mô tả tranh). Tranh: scripts/illustrations/part1/*.mjs
+# @ id | khoá tranh     + câu đúng | dịch     - câu sai | dịch | lý do sai (3 dòng)     E: giải thích
+
+@ window | window-wipe
++ He's wiping a window with a cloth. | Anh ấy đang lau cửa sổ bằng khăn.
+- He's carrying a ladder across the street. | Anh ấy đang vác thang qua đường. | Thang đang dựng và anh ấy đứng trên đó.
+- He's emptying a bucket. | Anh ấy đang đổ xô nước. | Chiếc xô nằm dưới đất, không ai chạm vào.
+- He's putting on his gloves. | Anh ấy đang đeo găng tay vào. | Anh ấy đã đeo găng sẵn; "putting on" là đang trong lúc đeo.
+E: Người đàn ông đứng trên thang, tay cầm khăn áp lên kính → "wiping a window". Bẫy hay gặp: "putting on" (đang đeo vào) khác "wearing" (đang đeo sẵn).
+
+@ copier | copier-woman
++ She's using a photocopier. | Cô ấy đang dùng máy photocopy.
+- She's watering a potted plant. | Cô ấy đang tưới chậu cây. | Chậu cây ở góc phòng, cô ấy không chạm vào.
+- She's pinning a notice to a board. | Cô ấy đang ghim thông báo lên bảng. | Giấy đã ghim sẵn trên bảng sau lưng.
+- She's opening a desk drawer. | Cô ấy đang mở ngăn bàn. | Trong hình không có bàn làm việc.
+E: Một tay cô ấy đặt trên máy, giấy đang ra ở khay → "using a photocopier".
+
+@ market | fruit-stand
++ Some fruit is on display at an outdoor stand. | Trái cây được bày ở quầy ngoài trời.
+- A customer is paying a cashier. | Khách đang trả tiền cho thu ngân. | Không có quầy thu ngân hay người bán.
+- A basket is lying on the ground. | Một chiếc giỏ nằm dưới đất. | Người phụ nữ đang cầm giỏ trên tay.
+- An awning is being taken down. | Mái che đang được tháo xuống. | Mái che vẫn căng phía trên, không ai tháo.
+E: Các thùng trái cây xếp dưới mái che ngoài trời → "on display" (được trưng bày). Câu đúng có thể tả đồ vật dù trong tranh có người.
+
+@ bench | bench-two
++ One of the people is reading a newspaper. | Một trong hai người đang đọc báo.
+- They're strolling along a path. | Họ đang đi dạo dọc lối đi. | Cả hai đang ngồi trên ghế.
+- They're facing each other across a table. | Họ ngồi đối diện nhau qua bàn. | Họ ngồi cạnh nhau, không có bàn.
+- One of the people is feeding some birds. | Một người đang cho chim ăn. | Có chim trên bãi cỏ nhưng không ai cho ăn.
+E: Hai người ngồi cạnh nhau trên ghế băng, một người mở tờ báo → "reading a newspaper".
+
+@ patio | patio-tables
++ Chairs surround several outdoor tables. | Ghế vây quanh mấy chiếc bàn ngoài trời.
+- Diners are studying their menus. | Thực khách đang xem thực đơn. | Trong tranh không có người.
+- The umbrellas are being folded. | Các cây dù đang được gập lại. | Dù đang mở và không có ai gập.
+- Plates have been stacked on a counter. | Đĩa được xếp chồng trên quầy. | Mặt bàn trống, không có đĩa.
+E: Sân quán không có người, ghế xếp quanh bàn dưới dù → loại ngay các câu có người hoặc "being + V3".
+
+@ platform | platform-train
++ A train has stopped beside a platform. | Một con tàu đã dừng bên sân ga.
+- Passengers are climbing some stairs. | Hành khách đang leo cầu thang. | Không có cầu thang trong tranh.
+- A man is loading a suitcase onto a train. | Một người đàn ông đang chất vali lên tàu. | Vali đứng dưới sân ga, cạnh anh ấy.
+- Some workers are repairing the tracks. | Vài công nhân đang sửa đường ray. | Không ai ở dưới đường ray.
+E: Tàu đứng yên cạnh sân ga, cửa đóng, người đang chờ → "has stopped beside a platform".

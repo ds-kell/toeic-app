@@ -1,0 +1,92 @@
+# Part 5. ## id chủ điểm (src/data/grammar.ts)
+# câu có ------- | ĐÁP ÁN ĐÚNG | sai | sai | sai | giải thích | bản dịch
+
+## pronouns
+Ms. Baptiste will present ------- findings to the city council on Thursday evening. | her | she | hers | herself | Trước danh từ "findings" cần tính từ sở hữu → her. | Cô Baptiste sẽ trình bày kết quả nghiên cứu của mình trước hội đồng thành phố vào tối thứ Năm.
+
+## word-form
+The new scheduling software has made it much ------- for nurses to exchange shifts. | easier | easily | ease | easing | "make it + tính từ + for ai to V"; có "much" nhấn mạnh so sánh hơn → easier. | Phần mềm xếp lịch mới giúp y tá đổi ca dễ hơn nhiều.
+
+## prepositions
+The elevators in the north wing will remain switched off ------- Tuesday afternoon. | until | by | among | onto | Trạng thái kéo dài tới một mốc → until. by chỉ hạn chót của một hành động hoàn tất. | Thang máy ở cánh bắc sẽ ngừng hoạt động tới chiều thứ Ba.
+
+## vocab-in-context
+Because demand was higher than -------, the publisher printed another five thousand copies of the cookbook. | anticipated | hesitated | participated | dictated | "cao hơn dự kiến" → higher than anticipated. hesitate: do dự; participate: tham gia; dictate: đọc cho chép. | Vì nhu cầu cao hơn dự kiến, nhà xuất bản đã in thêm năm nghìn cuốn sách nấu ăn.
+
+## word-form
+Mr. Lindgren's ------- to detail makes him an excellent proofreader. | attention | attentive | attend | attentively | Sau sở hữu cách "Mr. Lindgren's" cần danh từ → attention. "attention to detail" = sự tỉ mỉ. | Tính tỉ mỉ khiến ông Lindgren trở thành người soát lỗi xuất sắc.
+
+## conjunctions
+Guests may check in at any time ------- they have informed the front desk in advance. | provided that | in spite of | as well as | on behalf of | Sau chỗ trống là mệnh đề nêu điều kiện → provided that (miễn là). Ba cụm còn lại đi với danh từ. | Khách có thể nhận phòng bất cứ lúc nào, miễn là đã báo trước cho lễ tân.
+
+## vocab-in-context
+All laboratory visitors must wear a badge that is clearly ------- at all times. | visible | capable | flexible | responsible | Thẻ phải "nhìn thấy rõ" → visible. capable: có khả năng; flexible: linh hoạt; responsible: có trách nhiệm. | Mọi khách tới phòng thí nghiệm phải đeo thẻ ở chỗ dễ nhìn thấy trong suốt thời gian ở đó.
+
+## tenses
+Since it opened two years ago, the Harborview Clinic ------- more than nine thousand patients. | has treated | treats | will treat | was treating | "Since + mốc quá khứ" → hiện tại hoàn thành has treated. | Từ khi mở cửa hai năm trước, phòng khám Harborview đã chữa trị cho hơn chín nghìn bệnh nhân.
+
+## vocab-in-context
+Please ------- from using the rear parking lot while the surface is being repaved. | refrain | prevent | avoid | forbid | "refrain from + V-ing" = tránh, đừng làm gì. avoid đi thẳng với V-ing; prevent và forbid cần tân ngữ. | Vui lòng không dùng bãi xe phía sau trong lúc mặt sân đang được trải lại.
+
+## word-form
+The two companies worked ------- to develop a lighter bicycle helmet. | cooperatively | cooperative | cooperation | cooperate | Bổ nghĩa cho động từ "worked" → trạng từ cooperatively. | Hai công ty đã hợp tác với nhau để phát triển loại mũ bảo hiểm xe đạp nhẹ hơn.
+
+## prepositions
+The bakery on Alder Street is known ------- its hand-rolled croissants. | for | as | to | with | "known for + điều nổi tiếng" → for. known as + tên gọi/vai trò; known to + người. | Tiệm bánh trên đường Alder nổi tiếng với bánh sừng bò cán tay.
+
+## vocab-in-context
+Ms. Rahimi was given a promotion in ------- of her outstanding sales record. | recognition | permission | instruction | competition | "in recognition of" = để ghi nhận. Ba từ kia không tạo thành cụm có nghĩa ở đây. | Cô Rahimi được thăng chức để ghi nhận thành tích bán hàng xuất sắc.
+
+## passive
+Travel expenses will not be reimbursed unless the original receipts -------. | are submitted | submit | have submitted | submitting | Biên lai "được nộp" → bị động; sau unless dùng hiện tại → are submitted. | Chi phí đi lại sẽ không được hoàn lại nếu không nộp biên lai gốc.
+
+## conjunctions
+------- the storm damaged several booths, the outdoor craft fair opened on schedule. | Although | Because | Unless | Whether | Hai vế trái ngược: hư hại nhưng vẫn mở đúng giờ → Although. | Dù cơn bão làm hỏng vài gian hàng, hội chợ thủ công ngoài trời vẫn khai mạc đúng lịch.
+
+## vocab-in-context
+The hotel's shuttle runs ------- between the lobby and the convention center, so no reservation is needed. | continuously | mistakenly | reluctantly | accidentally | Không cần đặt trước vì xe chạy "liên tục" → continuously. mistakenly: nhầm; reluctantly: miễn cưỡng; accidentally: vô tình. | Xe đưa đón của khách sạn chạy liên tục giữa sảnh và trung tâm hội nghị nên không cần đặt trước.
+
+## agreement
+Each of the applicants ------- required to complete a short writing exercise. | is | are | were | have been | Chủ ngữ "Each of + danh từ số nhiều" chia số ít → is. | Mỗi ứng viên phải làm một bài viết ngắn.
+
+## word-form
+Fernwood Cabinets offers furniture that is both ------- and attractive. | functional | function | functions | functionally | "both A and B" cần hai từ cùng loại; "attractive" là tính từ → functional. | Fernwood Cabinets cung cấp đồ nội thất vừa tiện dụng vừa đẹp mắt.
+
+## vocab-in-context
+The marketing team will ------- the findings of the audit report at tomorrow's staff meeting. | summarize | authorize | specialize | apologize | "tóm tắt các phát hiện" → summarize. authorize: cho phép; specialize và apologize không có tân ngữ trực tiếp như vậy. | Nhóm tiếp thị sẽ tóm tắt các phát hiện trong báo cáo kiểm toán trong cuộc họp nhân viên ngày mai.
+
+## relative
+Mr. Osei, ------- article on urban farming won a national prize, will speak at the library tonight. | whose | who | which | that | Sau chỗ trống là danh từ "article" thuộc về ông Osei → whose. | Ông Osei, người có bài viết về nông nghiệp đô thị đoạt giải quốc gia, sẽ nói chuyện ở thư viện tối nay.
+
+## vocab-in-context
+Customers who are not ------- satisfied may return the mattress within sixty nights. | completely | recently | closely | tightly | "hoàn toàn hài lòng" → completely satisfied. recently: gần đây; closely: kỹ, sát; tightly: chặt. | Khách không hoàn toàn hài lòng có thể trả nệm trong vòng sáu mươi đêm.
+
+## verb-forms
+The board has decided ------- the opening of the Vancouver branch until spring. | to postpone | postponing | postponed | postpone | decide + to V → to postpone. | Hội đồng đã quyết định hoãn việc khai trương chi nhánh Vancouver tới mùa xuân.
+
+## comparison
+Of the four proposals, Ms. Achterberg's was by far the most ------- to put into practice. | affordable | afforded | affordably | affording | "the most + tính từ" sau "was" → affordable. "by far" nhấn mạnh so sánh nhất. | Trong bốn đề xuất, đề xuất của cô Achterberg có chi phí thực hiện dễ chịu nhất.
+
+## vocab-in-context
+Orders placed before noon are usually ------- from our warehouse on the same day. | dispatched | dismissed | discussed | dissolved | Đơn hàng "được gửi đi" từ kho → dispatched. dismiss: cho giải tán; discuss: bàn; dissolve: hoà tan. | Đơn đặt trước buổi trưa thường được gửi khỏi kho ngay trong ngày.
+
+## prepositions
+------- its low price, the Ardent X2 vacuum cleaner performs as well as more expensive models. | Despite | Even though | Except | Whereas | Theo sau là cụm danh từ "its low price", ý tương phản → Despite. Even though và Whereas cần mệnh đề. | Dù giá thấp, máy hút bụi Ardent X2 vẫn chạy tốt ngang các mẫu đắt hơn.
+
+## vocab-in-context
+The city has set a ------- of March 31 for submitting bridge design proposals. | deadline | headline | guideline | pipeline | "hạn chót nộp" → deadline. headline: tít báo; guideline: hướng dẫn; pipeline: đường ống. | Thành phố ấn định hạn chót nộp đề xuất thiết kế cầu là ngày 31 tháng 3.
+
+## participles
+Passengers ------- to Montreal should proceed to Gate 14 immediately. | traveling | traveled | travels | travel | Rút gọn của "who are traveling", chủ động → traveling. Câu đã có động từ chính "should proceed". | Hành khách đi Montreal cần tới cửa số 14 ngay.
+
+## tenses
+The gallery ------- its collection of ceramics to a larger space next month. | will be moving | has moved | was moved | had been moving | "next month" → tương lai: will be moving. | Tháng sau phòng tranh sẽ chuyển bộ sưu tập gốm sang chỗ rộng hơn.
+
+## quantifiers
+------- employee at the Dresden plant received a bonus for the record-breaking quarter. | Every | All | Most | Several | Danh từ số ít "employee" → Every. All, Most, Several đi với danh từ số nhiều. | Mọi nhân viên ở nhà máy Dresden đều được thưởng nhờ quý kỷ lục.
+
+## vocab-in-context
+The landlord agreed to cover the ------- of replacing the broken water heater. | cost | value | income | wage | "chịu chi phí" → cover the cost. value: giá trị; income: thu nhập; wage: tiền công. | Chủ nhà đồng ý chịu chi phí thay bình nước nóng bị hỏng.
+
+## noun-clauses
+The mayor has not yet decided ------- the park should stay open later in summer. | whether | despite | about | which | "chưa quyết định có ... hay không" → whether + mệnh đề. despite và about không đi với mệnh đề. | Thị trưởng chưa quyết định có nên để công viên mở cửa muộn hơn vào mùa hè hay không.

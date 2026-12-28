@@ -1,0 +1,221 @@
+# Part 4 (Bài nói). Định dạng như part3.txt; thêm K: loại bài nói (tiếng Anh, giọng đọc nhắc tới)
+
+@ store-closing | Thông báo siêu thị sắp đóng cửa
+K: announcement
+W: Attention, Goldfinch Market shoppers. The time is now eight forty-five, and we will be closing in fifteen minutes. Please bring your final purchases to the front of the store.
+= Quý khách của Goldfinch Market xin chú ý. Bây giờ là tám giờ bốn mươi lăm, cửa hàng sẽ đóng cửa sau mười lăm phút nữa. Xin quý khách mang những món cuối cùng ra phía trước.
+W: To help you get home sooner, we have opened two extra registers near the bakery. All bread and pastries baked today are now half price, so do stop there on your way out.
+= Để quý khách về sớm hơn, chúng tôi đã mở thêm hai quầy tính tiền gần khu bánh. Bánh mì và bánh ngọt nướng hôm nay giờ giảm nửa giá, quý khách hãy ghé qua khi ra về.
+W: Please also remember that tomorrow is a public holiday. We will open two hours later than usual, at ten A.M. Thanks for choosing Goldfinch Market, and have a pleasant evening.
+= Cũng xin nhắc ngày mai là ngày lễ. Chúng tôi sẽ mở cửa trễ hơn thường lệ hai tiếng, vào mười giờ sáng. Cảm ơn quý khách đã mua sắm và chúc quý khách buổi tối vui vẻ.
+Q: What has the store done to help shoppers? | Cửa hàng đã làm gì để giúp khách?
++ Opened more checkout lines
+- Extended its hours | Added a delivery service | Provided extra shopping carts
+E: "we have opened two extra registers" (register = quầy tính tiền = checkout line).
+Q: What is being offered at a discount? | Món gì đang được giảm giá?
++ Baked goods
+- Dairy products | Holiday decorations | Frozen meals
+E: "All bread and pastries baked today are now half price".
+Q: What does the speaker say about tomorrow? | Người nói cho biết gì về ngày mai?
++ The store will open later than usual.
+- The store will be closed for the whole day. | New products will arrive. | A cooking class will be held.
+E: "We will open two hours later than usual, at ten A.M." → vẫn mở, chỉ là mở trễ.
+
+@ dentist-message | Lời nhắn đổi lịch khám răng
+K: telephone message
+M: Good morning. This message is for Ms. Halvorsen. It's Kwame calling from Dr. Pereira's dental office about your cleaning on the nineteenth.
+= Chào buổi sáng. Lời nhắn này gửi cô Halvorsen. Tôi là Kwame ở phòng nha bác sĩ Pereira, gọi về buổi lấy cao răng của cô ngày mười chín.
+M: Unfortunately, the city is replacing a pipe on our street that morning, and we won't have any water, so we can't see patients until the afternoon. Dr. Pereira can see you at three o'clock on the same day, or at your original time on the twentieth.
+= Tiếc là sáng hôm đó thành phố thay đường ống trên phố này nên chúng tôi không có nước, tới chiều chúng tôi mới nhận bệnh nhân được. Bác sĩ Pereira có thể khám cho cô lúc ba giờ cùng ngày, hoặc đúng giờ cũ vào ngày hai mươi.
+M: Please call 555-0142 and tell us which time suits you. Also, I noticed that your insurance card on file has expired. When you come in, please bring the new one so that we can make a copy.
+= Cô vui lòng gọi 555-0142 cho biết cô chọn lịch nào. Ngoài ra, tôi thấy thẻ bảo hiểm trong hồ sơ của cô đã hết hạn. Khi tới, cô nhớ mang thẻ mới để chúng tôi sao lại.
+Q: Why must an appointment be changed? | Vì sao phải đổi lịch hẹn?
++ The water supply will be interrupted.
+- A dentist will be on vacation. | An office is moving. | A piece of equipment needs to be replaced.
+E: "the city is replacing a pipe on our street that morning, and we won't have any water".
+Q: What is the listener asked to do by phone? | Người nghe được nhờ làm gì qua điện thoại?
++ Choose a new time
+- Confirm an address | Describe a problem | Pay a bill
+E: "Please call 555-0142 and tell us which time suits you" → chọn một trong hai giờ.
+Q: What should the listener bring? | Người nghe nên mang theo gì?
++ An updated insurance card
+- A list of medicines | A completed survey | A previous receipt
+E: "your insurance card on file has expired … please bring the new one".
+
+@ warehouse-meeting | Họp kho về hàng trả lại
+K: excerpt from a meeting
+W: Next on the agenda is returns. Last month, almost one in ten orders came back to us, which is twice what we normally see. I went through the forms, and most customers gave the same reason. The item arrived broken.
+= Tiếp theo là chuyện hàng trả lại. Tháng trước, gần một phần mười đơn hàng bị trả về, gấp đôi bình thường. Tôi đã xem các phiếu, và đa số khách ghi cùng một lý do. Hàng tới nơi thì vỡ.
+W: Now, some of you have blamed the delivery company. But we switched to thinner boxes in April. I think the answer is fairly clear.
+= Có người đổ cho bên giao hàng. Nhưng tháng Tư mình đã đổi sang loại thùng mỏng hơn. Tôi nghĩ câu trả lời khá rõ rồi.
+W: So, starting today, we're going back to the stronger ones. They cost a little more, but refunds are costing us far more than that. Please take the thin boxes to the recycling area before your lunch break.
+= Vì vậy, từ hôm nay mình dùng lại loại thùng chắc hơn. Giá cao hơn một chút, nhưng tiền hoàn lại cho khách còn tốn hơn nhiều. Mọi người đem thùng mỏng ra khu tái chế trước giờ nghỉ trưa nhé.
+Q: What is the speaker mainly discussing? | Người nói chủ yếu bàn về điều gì?
++ Goods that customers have sent back
+- A change in working hours | Applications for a job in the warehouse | A plan to raise prices
+E: "Next on the agenda is returns" → hàng khách trả lại.
+Q: What does the speaker imply when she says, "we switched to thinner boxes in April"? | Người nói ngụ ý gì khi nói "we switched to thinner boxes in April"?
++ The packaging caused a problem.
+- The company has saved enough money. | A supplier delivered the wrong boxes. | Some workers were not informed.
+E: Hàng vỡ nhiều từ sau khi đổi thùng mỏng, "I think the answer is fairly clear" → lỗi do thùng.
+Q: What are the listeners asked to do before lunch? | Người nghe được yêu cầu làm gì trước bữa trưa?
++ Remove some materials
+- Count some inventory | Contact some customers | Fill out some forms
+E: "take the thin boxes to the recycling area before your lunch break".
+
+@ meal-kit-ad | Quảng cáo hộp nguyên liệu nấu ăn
+K: advertisement
+M: Tired of asking what's for dinner? Let Harvest Crate decide for you! Every week, we send a box of fresh vegetables, meat or fish, and simple recipe cards straight to your door. Everything is already washed and measured, so you can have a hot meal on the table in under half an hour.
+= Chán cảnh ngày nào cũng hỏi tối nay ăn gì? Hãy để Harvest Crate quyết định giúp bạn! Mỗi tuần, chúng tôi gửi tận cửa một hộp rau tươi, thịt hoặc cá cùng thẻ công thức đơn giản. Mọi thứ đã rửa và cân sẵn, nên chưa tới nửa tiếng là có bữa nóng trên bàn.
+M: And unlike other services, we buy only from farms within a hundred kilometers of your home. Going away? Skip a week whenever you like, with no penalty.
+= Và khác các dịch vụ khác, chúng tôi chỉ mua từ nông trại trong vòng một trăm ki-lô-mét quanh nhà bạn. Đi vắng? Cứ bỏ qua một tuần bất cứ lúc nào, không bị phạt.
+M: Order by the end of this month and mention this radio station, and we'll add a free dessert to your first three boxes.
+= Đặt trước cuối tháng này và nhắc tên đài phát thanh này, chúng tôi sẽ tặng món tráng miệng cho ba hộp đầu tiên.
+Q: What does Harvest Crate provide? | Harvest Crate cung cấp gì?
++ Ingredients for home cooking
+- Catering for office parties and weddings | Tours of local farms | Kitchen equipment
+E: "a box of fresh vegetables, meat or fish, and simple recipe cards" → nguyên liệu nấu ở nhà.
+Q: According to the speaker, how is the company different from others? | Theo người nói, công ty khác các bên khác ở điểm nào?
++ It uses only local suppliers.
+- It delivers at night. | It has the lowest prices. | It employs famous chefs.
+E: "unlike other services, we buy only from farms within a hundred kilometers of your home".
+Q: How can listeners get a free dessert? | Người nghe làm sao để được tặng món tráng miệng?
++ By naming a radio station
+- By writing a review | By inviting a friend | By downloading an app
+E: "mention this radio station, and we'll add a free dessert" (mention = name).
+
+@ career-podcast | Podcast về đổi nghề
+K: podcast
+W: You're listening to Second Start, the podcast about changing careers. I'm your host, Delphine Marsh. My guest today is Ravi Menon, who spent twenty years as an airline pilot before opening a school for beekeepers.
+= Bạn đang nghe Second Start, podcast về chuyện đổi nghề. Tôi là Delphine Marsh. Khách mời hôm nay là Ravi Menon, người từng làm phi công hai mươi năm trước khi mở trường dạy nuôi ong.
+W: When Ravi told his friends about the idea, they laughed. Well, his classes are now full until next spring.
+= Khi Ravi kể ý tưởng này, bạn bè đã cười. Vậy mà giờ các lớp của anh kín chỗ tới tận mùa xuân năm sau.
+W: Today he'll explain how he raised the money and what he wishes he had known at the start. After our chat, he'll answer questions from the audience, so send yours in now through our website. But first, a short word from our sponsor.
+= Hôm nay anh sẽ kể cách mình huy động vốn và những điều anh ước đã biết từ đầu. Sau phần trò chuyện, anh sẽ trả lời câu hỏi của khán giả, nên hãy gửi câu hỏi qua trang web ngay bây giờ. Nhưng trước hết, xin dành ít phút cho nhà tài trợ.
+Q: What was Mr. Menon's previous job? | Nghề trước đây của ông Menon là gì?
++ Pilot
+- Farmer | Banker | Journalist
+E: "spent twenty years as an airline pilot".
+Q: Why does the speaker say, "his classes are now full until next spring"? | Vì sao người nói nói "his classes are now full until next spring"?
++ To show that a business is successful
+- To apologize for a delay | To encourage listeners to enroll quickly | To explain why a guest is absent
+E: Bạn bè từng cười ý tưởng này, nhưng giờ lớp kín chỗ → kinh doanh thành công.
+Q: What are listeners invited to do? | Người nghe được mời làm gì?
++ Submit questions online
+- Visit a school | Buy some honey | Call one of the sponsors
+E: "send yours in now through our website" (yours = your questions).
+
+@ chocolate-tour | Tham quan nhà máy sô-cô-la
+K: tour information
+M: Welcome to the Van Loon chocolate factory. I'm Pieter, and I'll be showing you around this morning. First of all, everyone needs a paper hat and shoe covers. You'll find them in the basket by the door. Watches and rings must come off too, so leave them in the lockers behind you.
+= Chào mừng quý khách tới nhà máy sô-cô-la Van Loon. Tôi là Pieter, sáng nay tôi sẽ đưa quý khách đi tham quan. Trước hết, ai cũng cần đội mũ giấy và mang bọc giày. Chúng ở trong giỏ cạnh cửa. Đồng hồ và nhẫn cũng phải tháo ra, quý khách để trong tủ khoá phía sau.
+M: We'll begin in the roasting room. It's quite loud in there, so I'll explain everything now and take your questions once we're out.
+= Ta sẽ bắt đầu ở phòng rang. Trong đó khá ồn, nên tôi giải thích hết ở đây và trả lời câu hỏi khi ra ngoài.
+M: The tour ends in our tasting room, where you'll try a new orange bar that isn't in stores yet. We'd love to hear what you think, so please fill in the comment card before you leave.
+= Chuyến tham quan kết thúc ở phòng nếm thử, nơi quý khách được thử thanh sô-cô-la vị cam chưa bán ngoài cửa hàng. Chúng tôi rất muốn nghe ý kiến, nên xin điền phiếu góp ý trước khi về.
+Q: What are listeners told to do first? | Người nghe được dặn làm gì trước tiên?
++ Wear protective items
+- Watch a video | Sign a guest book | Form two lines
+E: "everyone needs a paper hat and shoe covers" → mang đồ bảo hộ.
+Q: What does the speaker say about the roasting room? | Người nói cho biết gì về phòng rang?
++ It is noisy.
+- It is very cold. | It was recently built. | It is closed today.
+E: "It's quite loud in there" (loud = noisy).
+Q: What is mentioned about the orange bar? | Điều gì được nhắc tới về thanh sô-cô-la vị cam?
++ It has not been released yet.
+- It won an award. | It is made by hand. | It contains no sugar.
+E: "a new orange bar that isn't in stores yet" → chưa bán ra.
+
+@ festival-traffic | Tin giao thông ngày lễ hội
+K: news report
+W: Good morning. This is Anneke Dahl with your Bayside traffic update. If you're driving downtown today, leave early. The Kite Festival begins at noon on Marina Beach, and police will close Ocean Drive to all vehicles from ten o'clock until midnight.
+= Chào buổi sáng. Tôi là Anneke Dahl với bản tin giao thông Bayside. Nếu hôm nay bạn lái xe vào trung tâm, hãy đi sớm. Lễ hội Thả diều bắt đầu lúc trưa ở bãi biển Marina, và cảnh sát sẽ cấm mọi xe trên đường Ocean Drive từ mười giờ sáng tới nửa đêm.
+W: More than thirty thousand people are expected, which would be a new record for the event. The city is urging visitors to leave their cars at Bayside Stadium, where parking is free, and to take one of the special buses that run every ten minutes.
+= Dự kiến có hơn ba mươi nghìn người, sẽ là kỷ lục mới của sự kiện. Thành phố khuyên khách gửi xe ở sân vận động Bayside, nơi đỗ xe miễn phí, rồi đi xe buýt riêng cứ mười phút có một chuyến.
+W: And it should be a perfect day for kites, with sunny skies and a steady wind. Our weather reporter has the details, right after this.
+= Và hôm nay rất hợp để thả diều, trời nắng, gió đều. Phóng viên thời tiết sẽ có chi tiết ngay sau đây.
+Q: What will happen at ten o'clock? | Chuyện gì sẽ xảy ra lúc mười giờ?
++ A road will be closed.
+- A festival will begin. | A stadium will open. | A race will start.
+E: "police will close Ocean Drive to all vehicles from ten o'clock until midnight". Lễ hội thì tới trưa mới bắt đầu.
+Q: What does the speaker say about the festival? | Người nói cho biết gì về lễ hội?
++ It may attract its largest crowd ever.
+- It is being held for the first time. | It has been moved to a stadium. | It requires a ticket.
+E: "More than thirty thousand people are expected, which would be a new record for the event".
+Q: What are visitors advised to do? | Khách được khuyên làm gì?
++ Travel by bus
+- Bring warm clothing | Arrive after sunset | Book a hotel room
+E: Gửi xe ở sân vận động rồi "take one of the special buses".
+
+@ photo-workshop | Lớp chụp ảnh sản phẩm
+K: talk
+M: Good evening, everyone. I'm glad to see so many small-business owners here. Over the next two hours, you'll learn to take better photographs of the products you sell online.
+= Chào buổi tối mọi người. Tôi rất vui khi thấy nhiều chủ cửa hàng nhỏ ở đây. Trong hai tiếng tới, các bạn sẽ học cách chụp đẹp hơn cho sản phẩm mình bán trên mạng.
+M: I know what some of you are thinking. You don't own a professional camera. Well, every picture on my website was taken with this old phone. What matters is light. So the first thing we'll do is build a simple light box out of cardboard and white paper.
+= Tôi biết có bạn đang nghĩ gì. Bạn không có máy ảnh chuyên nghiệp. Thật ra, mọi tấm ảnh trên trang web của tôi đều chụp bằng chiếc điện thoại cũ này. Quan trọng là ánh sáng. Vì vậy việc đầu tiên là làm một hộp sáng đơn giản từ bìa cứng và giấy trắng.
+M: I hope you all remembered to bring something small from your shop, because you'll be photographing it. If you didn't, there are some cups and candles on the back table that you can borrow.
+= Mong là mọi người đều nhớ mang theo một món nhỏ của cửa hàng, vì các bạn sẽ chụp nó. Nếu quên, trên bàn cuối phòng có ít cốc và nến cho mượn.
+Q: Who are the listeners? | Người nghe là ai?
++ Shop owners
+- Professional photographers | Web designers | Art students
+E: "so many small-business owners here", "the products you sell online".
+Q: What does the speaker imply when he says, "every picture on my website was taken with this old phone"? | Người nói ngụ ý gì khi nói "every picture on my website was taken with this old phone"?
++ Expensive equipment is not necessary.
+- He plans to buy a new phone. | His website needs to be updated soon. | Some pictures are of poor quality.
+E: Người nghe lo "You don't own a professional camera" → anh trấn an: điện thoại cũ cũng đủ.
+Q: What can listeners borrow? | Người nghe có thể mượn gì?
++ Small objects
+- Cameras | Light boxes | Reference books
+E: "there are some cups and candles on the back table that you can borrow".
+
+@ platform-change | Thông báo đổi sân ga
+K: announcement
+W: Your attention, please. Because of a fallen tree near Millbrook, some trains are running late this morning. The eight fifteen service to Carrington is now expected to leave at eight fifty. In addition, the train to Port Hale will depart from platform six instead of the platform shown on the board. Passengers for Port Hale should make their way there now.
+= Xin quý khách chú ý. Do cây đổ gần Millbrook, sáng nay một số tàu chạy trễ. Chuyến tám giờ mười lăm đi Carrington dự kiến tám giờ năm mươi mới khởi hành. Ngoài ra, tàu đi Port Hale sẽ rời từ sân ga số sáu thay vì sân ga ghi trên bảng. Hành khách đi Port Hale xin di chuyển tới đó ngay.
+W: If you've missed a connection as a result of these delays, please speak to our staff at the information desk. They will find you a seat on a later train free of charge. We're also offering hot drinks in the main hall while you wait. We apologize for the inconvenience.
+= Nếu quý khách bị lỡ chuyến nối vì sự chậm trễ này, xin gặp nhân viên ở quầy thông tin. Họ sẽ xếp cho quý khách một chỗ ở chuyến sau, không tính phí. Chúng tôi cũng phục vụ đồ uống nóng ở sảnh chính trong lúc chờ. Xin lỗi quý khách vì sự bất tiện này.
+T: Departures | departure board
+T= Destination | Time | Platform
+T- Carrington | 8:15 | 2
+T- Port Hale | 8:30 | 4
+T- Westerly | 8:40 | 5
+T- Ashdown | 9:05 | 1
+Q: What has caused the delays? | Điều gì đã gây chậm trễ?
++ A fallen tree
+- Heavy snow | A signal failure | A staff shortage
+E: "Because of a fallen tree near Millbrook".
+Q: Look at the graphic. Which platform number on the board is no longer correct? | Nhìn bảng. Số sân ga nào trên bảng không còn đúng?
++ 4
+- 1 | 2 | 5
+E: Tàu Port Hale chuyển sang "platform six" → số 4 ghi trên bảng cho Port Hale không còn đúng.
+Q: Why should some passengers go to the information desk? | Vì sao một số hành khách nên tới quầy thông tin?
++ To get a seat on another train
+- To receive a hot drink | To report lost luggage | To pick up a timetable
+E: "They will find you a seat on a later train free of charge". Đồ uống nóng thì ở sảnh chính.
+
+@ cafeteria-survey | Kết quả khảo sát căng tin
+K: excerpt from a meeting
+M: Thanks for joining me on such short notice. I have the results of the survey about our staff cafeteria. We asked employees what they would most like us to improve, and the chart on the screen shows their answers.
+= Cảm ơn mọi người đã tới họp dù báo gấp. Tôi có kết quả khảo sát về căng tin nhân viên. Mình hỏi nhân viên muốn cải thiện điều gì nhất, và biểu đồ trên màn hình là câu trả lời.
+M: The top answer didn't surprise anyone, and we're already talking to a builder about making the room bigger. But that will take months, so today I'd like us to focus on the second most common request. It's something we can fix right away.
+= Câu trả lời đứng đầu thì không ai ngạc nhiên, và mình đang bàn với nhà thầu để mở rộng phòng. Nhưng việc đó mất nhiều tháng, nên hôm nay tôi muốn tập trung vào yêu cầu nhiều thứ hai. Việc này mình làm được ngay.
+M: I've invited the head cook to join us at half past. Until then, let's break into pairs and write down as many ideas as we can.
+= Tôi đã mời bếp trưởng tới họp lúc ba mươi phút. Từ giờ tới lúc đó, mình chia cặp và ghi ra càng nhiều ý càng tốt.
+T: What should we improve? | chart
+T= Request | Employees
+T- More seating | 46%
+T- Healthier meals | 28%
+T- Lower prices | 17%
+T- Longer hours | 9%
+Q: What does the speaker say about the first request? | Người nói cho biết gì về yêu cầu đầu tiên?
++ It will take a long time to complete.
+- It is too expensive to consider. | It was made by only a few people. | It surprised the management.
+E: Về việc mở rộng phòng, anh nói "that will take months".
+Q: Look at the graphic. What does the speaker want to focus on today? | Nhìn bảng. Hôm nay người nói muốn tập trung vào điều gì?
++ Healthier meals
+- More seating | Lower prices | Longer hours
+E: "the second most common request" → theo bảng, đứng thứ hai là Healthier meals, 28%.
+Q: What will the listeners do next? | Người nghe sẽ làm gì tiếp theo?
++ Work in pairs
+- Interview a cook | Complete a survey | Tour a cafeteria
+E: "let's break into pairs and write down as many ideas as we can". Bếp trưởng tới lúc ba mươi phút.

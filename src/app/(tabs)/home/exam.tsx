@@ -3,7 +3,7 @@ import { useCallback, useState } from 'react';
 import { View } from 'react-native';
 import { Icon } from '@/components/Icon';
 import { Button, Card, Pill, Progress, Screen, SectionTitle, T } from '@/components/ui';
-import { halfId, MOCK_TESTS, mockTest, questionsOf, READING_TESTS } from '@/data/mock';
+import { halfId, hasVoices, MOCK_TESTS, mockTest, questionsOf, READING_TESTS } from '@/data/mock';
 import { ask } from '@/lib/confirm';
 import { answeredCount, clearExam, estimateTotal, examLeft, loadExam, mmss, newExam, sumParts, type ExamSession } from '@/lib/exam';
 import { useStore } from '@/lib/store';
@@ -51,6 +51,21 @@ export default function ExamHome() {
         <SectionTitle>Nghe và đọc</SectionTitle>
         {MOCK_TESTS.map((t) => {
           const last = lastOf(t.id);
+          if (!hasVoices(t)) {
+            const id = halfId(t.id, 'reading');
+            const read = mockTest(id)!;
+            const lastRead = lastOf(id);
+            return (
+              <Card key={t.id} style={{ gap: space.md }}>
+                <View style={{ gap: 4 }}>
+                  <T kind="h2">{t.title}</T>
+                  <T kind="sub">{`${questionsOf(read).length} câu đọc · ${read.readingMinutes} phút · phần nghe chưa có giọng đọc`}</T>
+                  {lastRead ? <T kind="sub">{`Lần gần nhất đúng ${sumParts(lastRead, [5, 6, 7]).join('/')} câu`}</T> : null}
+                </View>
+                <Button title={lastRead ? 'Thi lại phần đọc' : 'Thi phần đọc'} icon="book" variant={open ? 'soft' : 'solid'} onPress={() => start(id)} />
+              </Card>
+            );
+          }
           return (
             <Card key={t.id} style={{ gap: space.md }}>
               <View style={{ gap: 4 }}>

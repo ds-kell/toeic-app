@@ -1,0 +1,77 @@
+# Part 2 (Hỏi đáp). ## dạng câu hỏi (id nhóm trong scripts/listening/part2.txt)
+# câu hỏi | dịch | đáp án đúng | dịch đáp án đúng | đáp án sai | đáp án sai | giải thích
+
+## who
+Who's keeping the supply cabinet key this week? | Tuần này ai giữ chìa khoá tủ văn phòng phẩm? | Priya, at the front desk. | Priya, ở quầy lễ tân. | Mostly pens and folders. | It's beside the elevator. | Hỏi người → tên người. "pens and folders" liên tưởng tới tủ văn phòng phẩm.
+
+## when
+When does the pharmacy close? | Mấy giờ hiệu thuốc đóng cửa? | Nine on weeknights. | Chín giờ các tối trong tuần. | It's quite close to here. | Two tablets a day. | Hỏi giờ → "Nine". "close" ở đáp án sai là tính từ nghĩa là gần, đọc khác với động từ close.
+
+## what
+What was your impression of the job candidate? | Bạn có ấn tượng gì về ứng viên đó? | She was very well prepared. | Cô ấy chuẩn bị rất kỹ. | Yes, I applied last week. | A candle would be nice. | "What was your impression" hỏi ý kiến → lời nhận xét. "candle" nghe giống "candidate".
+
+## yesno
+Has the plumber looked at the sink yet? | Thợ ống nước đã xem bồn rửa chưa? | He's under it right now. | Anh ấy đang ở dưới đó đấy. | I think it's stainless steel. | No, a dozen plums. | Không nói Yes nhưng cho biết đang sửa. "plums" nghe giống "plumber".
+
+## where
+Where should I set up the coffee station? | Tôi nên bày bàn cà phê ở đâu? | Near the back door, please. | Gần cửa sau giúp tôi. | The train station is downtown. | With milk but no sugar. | Hỏi nơi chốn → vị trí. "station" lặp lại nhưng là nhà ga.
+
+## request
+Could you proofread this press release for me? | Bạn soát lỗi thông cáo báo chí này giúp tôi được không? | Sure, but not before lunch. | Được, nhưng phải sau bữa trưa. | Press the green button. | It was released in theaters. | Lời nhờ → đồng ý kèm điều kiện. "Press" và "released" lặp từ, khác nghĩa.
+
+## why
+Why is the parking garage so full today? | Sao hôm nay bãi xe đông thế? | There's a trade fair next door. | Bên cạnh có hội chợ thương mại. | No thanks, I've eaten enough. | On the third level. | Hỏi lý do → nêu nguyên nhân. "full" bị hiểu sang nghĩa no bụng.
+
+## choice
+Should we take the stairs or wait for the elevator? | Mình đi thang bộ hay đợi thang máy? | It's only one floor up. | Chỉ lên có một tầng thôi mà. | I weigh about the same. | They were staring at the screen. | Ngụ ý đi bộ cho nhanh vì chỉ có một tầng. "weigh" nghe giống "wait", "staring" giống "stairs".
+
+## how
+How did your sales pitch go yesterday? | Buổi chào hàng hôm qua của bạn thế nào? | We got three new orders. | Chúng tôi có thêm ba đơn hàng. | By taxi, I believe. | The boat sails at half past noon. | Hỏi diễn ra ra sao → kết quả tốt. "By taxi" trả lời cho câu hỏi đi bằng gì; "sails" nghe giống "sales".
+
+## statement
+The conference room projector keeps shutting off. | Máy chiếu phòng họp cứ tự tắt. | I'll let the IT team know. | Để tôi báo bên IT. | He's working on several projects. | Please shut the door quietly. | Câu nêu sự cố → đề nghị xử lý. "projects" nghe giống "projector".
+
+## tag
+This is the last shuttle to the airport, isn't it? | Đây là chuyến xe đưa đón ra sân bay cuối cùng phải không? | No, there's one at eleven. | Không, còn một chuyến lúc mười một giờ. | It lasted for almost two hours. | A window seat, please. | Trả lời "No" và cho biết còn chuyến khác. "lasted" lặp gốc từ "last".
+
+## when
+When are you going to train the new cashiers? | Khi nào bạn đào tạo thu ngân mới? | Didn't you see the schedule? | Bạn chưa xem lịch à? | The train arrived right on time. | Cash or credit card. | Hỏi ngược lại, ý là lịch đã ghi rồi. "train" ở đáp án sai là tàu hoả.
+
+## who
+Who's going to replace Mr. Ferreira when he retires? | Ai sẽ thay ông Ferreira khi ông ấy nghỉ hưu? | The board is still discussing it. | Hội đồng vẫn đang bàn. | At the end of October. | He's changing a flat tire. | Trả lời gián tiếp: chưa quyết định. "tire" nghe giống "retires".
+
+## what
+Which caterer did you choose for the banquet? | Bạn chọn bên nấu tiệc nào? | The one Hannah recommended. | Bên mà Hannah giới thiệu. | About eighty guests. | It was delicious, thank you. | "Which caterer" → "The one ..." chỉ rõ bên nào. "eighty guests" trả lời cho How many.
+
+## request
+Would you be interested in touring our workshop? | Anh có muốn tham quan xưởng của chúng tôi không? | I'd love to, if there's time. | Rất muốn, nếu còn thời gian. | The shop sells hats. | She's worked here for years. | Lời mời → nhận lời. "shop" và "worked" lặp âm với "workshop".
+
+## how
+How much paint will we need for the hallway? | Cần bao nhiêu sơn cho hành lang? | I haven't measured it yet. | Tôi chưa đo nữa. | Pale yellow, I think. | It's down the hall to the left. | Chưa biết được vì chưa đo → đáp án gián tiếp. "Pale yellow" trả lời cho câu hỏi màu gì.
+
+## yesno
+Do you know if the invoice has been paid? | Bạn có biết hoá đơn đã được thanh toán chưa? | Accounting would have a record. | Bên kế toán chắc có ghi lại. | In a clear and rather loud voice. | Yes, he paid me a visit. | Không biết chắc nên chỉ chỗ hỏi. "voice" nghe giống "invoice".
+
+## why
+Why don't we move the meeting to Wednesday? | Hay mình dời họp sang thứ Tư nhé? | That works better for me. | Vậy tiện cho tôi hơn. | Because the movers were late. | About the annual budget. | "Why don't we" là lời đề nghị, không hỏi lý do, nên không chọn câu có Because.
+
+## where
+Where was this photograph taken? | Bức ảnh này chụp ở đâu? | You'd have to ask Leonardo. | Bạn phải hỏi Leonardo thôi. | It takes about an hour. | No, the frame is included. | Không biết nên chỉ người khác. "takes" lặp gốc từ "taken".
+
+## choice
+Do you want the report printed or sent as a file? | Bạn muốn bản in hay gửi file báo cáo? | Actually, I need both. | Thật ra tôi cần cả hai. | The printer is on the shelf. | It's a ten-page report. | Câu lựa chọn → chọn cả hai. Hai câu sai lặp "printer", "report" nhưng không chọn gì.
+
+## statement
+I heard our Lisbon office is expanding. | Nghe nói văn phòng Lisbon sắp mở rộng. | Yes, they're hiring ten people. | Đúng rồi, họ đang tuyển mười người. | It's an expensive restaurant. | I couldn't hear the announcement. | Xác nhận và nói thêm chi tiết. "expensive" nghe giống "expanding".
+
+## tag
+You've used this software before, haven't you? | Bạn từng dùng phần mềm này rồi phải không? | Only the older version. | Mới dùng bản cũ thôi. | It's much softer than that one. | Before the end of the day. | Trả lời có, nhưng chỉ bản cũ. "softer" nghe giống "software".
+
+## how
+How often do the filters have to be changed? | Bao lâu phải thay bộ lọc một lần? | The manual says every six months. | Sách hướng dẫn ghi sáu tháng một lần. | Exact change only. | With a small screwdriver. | "How often" → tần suất. "change" ở đáp án sai là tiền lẻ.
+
+## yesno
+Are you attending the awards dinner tonight? | Tối nay bạn dự tiệc trao giải chứ? | My flight leaves at seven. | Bảy giờ tôi bay rồi. | It's a beautiful trophy. | The chicken, please. | Ngụ ý không dự được vì phải ra sân bay. "trophy" và "chicken" chỉ liên tưởng tới tiệc trao giải.
+
+## what
+What's holding up the shipment from Oslo? | Lô hàng từ Oslo bị kẹt vì sao? | Some customs forms were missing. | Thiếu mấy tờ khai hải quan. | Hold it with both hands. | It weighs forty kilos. | "hold up" là làm chậm trễ → nêu nguyên nhân. "Hold" ở đáp án sai là cầm.
