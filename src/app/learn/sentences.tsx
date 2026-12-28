@@ -74,6 +74,7 @@ export default function SentenceSession() {
 
   return (
     <LearnShell
+      leaveNote="Câu đã ráp đúng vẫn được lưu, phần còn lại lần sau học tiếp."
       progress={(doneCount + (result?.ok ? 1 : 0)) / steps.length}
       right={<T kind="sub">{`${doneCount}/${steps.length}`}</T>}
       footer={

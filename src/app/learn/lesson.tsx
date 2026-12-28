@@ -1,9 +1,10 @@
 import { useLocalSearchParams } from 'expo-router';
 import { type ReactNode, useEffect, useRef, useState } from 'react';
-import { KeyboardAvoidingView, Platform, Pressable, ScrollView, TextInput, View } from 'react-native';
+import { Pressable, TextInput, View } from 'react-native';
 import { Build, type Result } from '@/components/Build';
 import { Choice, FeedbackBar, LearnShell, SessionDone } from '@/components/learn';
 import { Icon, type IconName } from '@/components/Icon';
+import { KeyboardScreen, KeyboardScroll } from '@/components/KeyboardScroll';
 import { LetterFill } from '@/components/LetterFill';
 import { Button, Card, IconButton, Pill, T } from '@/components/ui';
 import { WordPicture } from '@/components/WordPicture';
@@ -94,8 +95,9 @@ export default function LessonScreen() {
   const detail = word ? `${word.word}${word.ipa ? ' ' + word.ipa : ''} — ${word.vi}` : undefined;
 
   return (
-    <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
+    <KeyboardScreen>
       <LearnShell
+        leaveNote="Thoát bây giờ thì từ mới của bài này chưa được tính là đã học, lần sau phải làm lại từ đầu."
         progress={(doneCount + (result ? 1 : 0)) / total}
         right={<T kind="sub">{`${doneCount + 1}/${total}`}</T>}
         footer={
@@ -106,15 +108,15 @@ export default function LessonScreen() {
           ) : null
         }
       >
-        <ScrollView scrollEnabled={!dragging} contentContainerStyle={{ padding: space.lg, gap: space.lg }} keyboardShouldPersistTaps="handled">
+        <KeyboardScroll scrollEnabled={!dragging} contentContainerStyle={{ padding: space.lg, gap: space.lg }}>
           <View style={{ gap: 6 }}>
             {ex.kind === 'intro' ? <Pill label="TỪ MỚI" color={c.warn} bg={c.warnSoft} /> : null}
             <T kind="title">{EXERCISE_TITLE[ex.kind]}</T>
           </View>
           <Body key={ex.uid} ex={ex} result={result} onAnswer={answer} onDragChange={setDragging} />
-        </ScrollView>
+        </KeyboardScroll>
       </LearnShell>
-    </KeyboardAvoidingView>
+    </KeyboardScreen>
   );
 }
 

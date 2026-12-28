@@ -113,6 +113,7 @@ function QAQuestion({
 
   return (
     <LearnShell
+      leaveNote="Các câu đã trả lời vẫn được ghi nhận, nhưng lần sau sẽ là một lượt luyện mới."
       progress={(index + (answered ? 1 : 0)) / total}
       right={<T kind="sub">{`${index + 1}/${total}`}</T>}
       footer={
@@ -198,6 +199,7 @@ function Talk({ part, talk, rate, onRate, onDone }: { part: 3 | 4; talk: Listeni
 
   return (
     <LearnShell
+      leaveNote="Bài nghe này chưa làm xong, lần sau phải làm lại từ đầu."
       progress={count / total}
       right={<T kind="sub">{`${count}/${total}`}</T>}
       footer={

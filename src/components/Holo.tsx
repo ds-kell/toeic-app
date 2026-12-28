@@ -49,7 +49,7 @@ function Sheen({ image }: { image: string }) {
 }
 
 /** Thẻ chính của màn hình: việc nên làm tiếp theo. */
-export function HeroCard({ icon, eyebrow, title, sub, onPress }: { icon: IconName; eyebrow: string; title: string; sub: string; onPress: () => void }) {
+export function HeroCard({ icon, eyebrow, title, topic, sub, onPress }: { icon: IconName; eyebrow: string; title: string; topic?: string; sub: string; onPress: () => void }) {
   const c = useColors();
   const g = c.g;
   const fg = g?.onHero ?? c.text;
@@ -83,6 +83,11 @@ export function HeroCard({ icon, eyebrow, title, sub, onPress }: { icon: IconNam
       <View style={{ flex: 1, gap: g ? 2 : 0 }}>
         <Text style={[type.caption, { color: accent }]}>{eyebrow}</Text>
         <Text style={[type.h2, g && { fontSize: 19 }, { color: fg }]}>{title}</Text>
+        {topic ? (
+          <Text style={[type.body, { color: fg, fontWeight: '700' }]} numberOfLines={2}>
+            {topic}
+          </Text>
+        ) : null}
         <Text style={[type.sub, { color: g?.onHeroSub ?? c.sub }]}>{sub}</Text>
       </View>
       <Icon name="play" size={20} color={accent} />

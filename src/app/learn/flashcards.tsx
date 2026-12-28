@@ -1,8 +1,9 @@
 import { useLocalSearchParams } from 'expo-router';
 import { useEffect, useState } from 'react';
-import { KeyboardAvoidingView, Platform, Pressable, ScrollView, View } from 'react-native';
+import { Pressable, View } from 'react-native';
 import Animated, { interpolate, useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated';
 import { HoloFill } from '@/components/Holo';
+import { KeyboardScreen, KeyboardScroll } from '@/components/KeyboardScroll';
 import { LearnShell, SessionDone } from '@/components/learn';
 import { Button, Pill, SpeakButton, T } from '@/components/ui';
 import { CopyType } from '@/components/CopyType';
@@ -105,8 +106,9 @@ export default function Flashcards() {
   const edge = c.g ? <HoloFill color={c.card} ring={c.g.ring} radius={radius.xl} /> : null;
 
   return (
-    <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
+    <KeyboardScreen>
     <LearnShell
+      leaveNote="Các thẻ đã chấm vẫn được lưu, những thẻ còn lại để lần sau học tiếp."
       progress={stats.done / ids.length}
       right={<T kind="sub">{queue.length}</T>}
       footer={
@@ -157,7 +159,7 @@ export default function Flashcards() {
         {/* Mặt sau */}
         <Animated.View style={[faceStyle, back]} pointerEvents={flipped ? 'auto' : 'none'}>
           {edge}
-          <ScrollView contentContainerStyle={{ gap: space.md, flexGrow: 1, justifyContent: 'center' }}>
+          <KeyboardScroll contentContainerStyle={{ gap: space.md, flexGrow: 1, justifyContent: 'center' }}>
             <WordPicture word={word} size={word.emoji ? 88 : 132} />
             <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: space.sm }}>
               <T kind="title" style={{ flexShrink: 1 }}>{word.word}</T>
@@ -188,10 +190,10 @@ export default function Flashcards() {
             ) : null}
             <MemoryTip word={word} />
             <CopyType key={word.id} word={word.word} />
-          </ScrollView>
+          </KeyboardScroll>
         </Animated.View>
       </Pressable>
     </LearnShell>
-    </KeyboardAvoidingView>
+    </KeyboardScreen>
   );
 }

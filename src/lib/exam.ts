@@ -48,6 +48,9 @@ export const clearExam = () => AsyncStorage.removeItem(KEY).catch(() => {});
 
 export const newExam = (t: MockTest): ExamSession => ({ test: t.id, clip: 0, at: 0, left: t.readingMinutes * 60, pos: 0, answers: {}, flags: [], pauses: 0 });
 
+/** Đã nghe hoặc đã chạy đồng hồ đọc. */
+export const started = (t: MockTest, s: ExamSession) => s.clip > 0 || s.at > 0 || s.left < t.readingMinutes * 60;
+
 export type Clip = { id: string; part: Part; group?: MockGroup };
 
 /** Các đoạn nghe theo thứ tự phát: lời hướng dẫn đầu mỗi phần rồi tới từng nhóm câu. */
@@ -103,10 +106,16 @@ export function estimate(skill: keyof typeof CURVE, [ok, n]: [number, number]): 
   return [curve(skill, Math.max(0, mid - half)), curve(skill, Math.min(1, mid + half))];
 }
 
+/** Điểm ước lượng từng kỹ năng; kỹ năng không thi thì bỏ trống, tổng chỉ tính phần đã thi (tối đa 495 hoặc 990). */
 export function estimateTotal(r: ExamResult) {
-  const listening = estimate('listening', sumParts(r, [1, 2, 3, 4]));
-  const reading = estimate('reading', sumParts(r, [5, 6, 7]));
-  return { listening, reading, total: [listening[0] + reading[0], listening[1] + reading[1]] as [number, number] };
+  const one = (skill: keyof typeof CURVE, parts: Part[]) => {
+    const sum = sumParts(r, parts);
+    return sum[1] ? estimate(skill, sum) : undefined;
+  };
+  const listening = one('listening', [1, 2, 3, 4]);
+  const reading = one('reading', [5, 6, 7]);
+  const total: [number, number] = [(listening?.[0] ?? 0) + (reading?.[0] ?? 0), (listening?.[1] ?? 0) + (reading?.[1] ?? 0)];
+  return { listening, reading, total, max: listening && reading ? 990 : 495 };
 }
 
 export const readingQuestions = (t: MockTest) => t.groups.filter((g) => !isListening(g)).flatMap((group) => group.questions.map((q) => ({ q, group })));

@@ -9,6 +9,7 @@ import { Button, Card, Pill, Progress, SectionTitle, T } from '@/components/ui';
 import { ALL_QUESTIONS, GRAMMAR, LETTERS, QMAP, TOPIC_NAME } from '@/data/grammar';
 import { ask } from '@/lib/confirm';
 import { haptic } from '@/lib/feedback';
+import { useLeaveGuard } from '@/lib/leaveGuard';
 import { shuffle } from '@/lib/session';
 import { useStore } from '@/lib/store';
 import { radius, space, useColors } from '@/theme';
@@ -48,6 +49,7 @@ export default function MockTest() {
   const [review, setReview] = useState<number | null>(null);
   const [started] = useState(() => Date.now());
   const submitted = useRef(false);
+  useLeaveGuard(!result, 'Thoát bài thi?', 'Bài làm sẽ không được lưu.');
 
   const submit = useCallback(() => {
     if (submitted.current) return;
@@ -179,7 +181,7 @@ export default function MockTest() {
     <SafeAreaView style={{ flex: 1, backgroundColor: c.bg }}>
       <Glow />
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: space.md, paddingHorizontal: space.lg, paddingVertical: space.sm }}>
-        <Pressable onPress={() => ask('Thoát bài thi?', 'Bài làm sẽ không được lưu.', 'Thoát', () => router.back())} hitSlop={12} accessibilityLabel="Thoát">
+        <Pressable onPress={() => router.back()} hitSlop={12} accessibilityLabel="Thoát">
           <Icon name="close" size={22} color={c.sub} />
         </Pressable>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6, backgroundColor: low ? c.badSoft : c.card, paddingHorizontal: 12, paddingVertical: 6, borderRadius: radius.pill }}>

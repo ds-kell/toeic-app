@@ -77,9 +77,12 @@ function Report({ result, test }: { result: ExamResult; test?: MockTest }) {
             <T kind="hero" center>
               {range(est.total)}
             </T>
+            <T kind="sub" center>
+              {`trên thang ${est.max}`}
+            </T>
           </View>
           <View style={{ flexDirection: 'row' }}>
-            {([['Nghe', est.listening, [1, 2, 3, 4]], ['Đọc', est.reading, [5, 6, 7]]] as const).map(([name, e, ps]) => (
+            {([['Nghe', est.listening, [1, 2, 3, 4]], ['Đọc', est.reading, [5, 6, 7]]] as const).map(([name, e, ps]) => e && (
               <View key={name} style={{ flex: 1, alignItems: 'center', gap: 2 }}>
                 <T kind="h2">{range(e)}</T>
                 <T kind="sub">{`${name} · đúng ${sumParts(result, [...ps]).join('/')}`}</T>

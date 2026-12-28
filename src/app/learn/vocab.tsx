@@ -1,6 +1,7 @@
 import { useLocalSearchParams } from 'expo-router';
 import { useEffect, useRef, useState } from 'react';
-import { KeyboardAvoidingView, Platform, ScrollView, TextInput, View } from 'react-native';
+import { TextInput, View } from 'react-native';
+import { KeyboardScreen, KeyboardScroll } from '@/components/KeyboardScroll';
 import { Choice, FeedbackBar, LearnShell, SessionDone } from '@/components/learn';
 import { LetterFill } from '@/components/LetterFill';
 import { Button, Card, IconButton, Pill, T } from '@/components/ui';
@@ -146,8 +147,9 @@ export default function VocabQuiz() {
   const retry = q.key.includes('~');
 
   return (
-    <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
+    <KeyboardScreen>
       <LearnShell
+        leaveNote="Các câu đã trả lời vẫn được ghi nhận, nhưng lần sau sẽ là một lượt luyện mới."
         progress={(cleared + (ok ? 1 : 0)) / total}
         right={<T kind="sub">{`${cleared}/${total}`}</T>}
         footer={
@@ -170,7 +172,7 @@ export default function VocabQuiz() {
           ) : null
         }
       >
-        <ScrollView contentContainerStyle={{ padding: space.lg, gap: space.lg }} keyboardShouldPersistTaps="handled">
+        <KeyboardScroll contentContainerStyle={{ padding: space.lg, gap: space.lg }}>
           <View style={{ gap: 6 }}>
             <View style={{ flexDirection: 'row', gap: space.sm }}>
               <Pill label={modeTitle.toUpperCase()} color={c.purple} bg={c.purpleSoft} />
@@ -279,8 +281,8 @@ export default function VocabQuiz() {
               ))}
             </View>
           )}
-        </ScrollView>
+        </KeyboardScroll>
       </LearnShell>
-    </KeyboardAvoidingView>
+    </KeyboardScreen>
   );
 }

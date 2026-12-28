@@ -47,10 +47,10 @@
    "word": "purchase",
    "pos": "n, v",
    "ipa": "/ˈpɜːtʃəs/",
-   "vi": "việc mua, món hàng đã mua; mua",
+   "vi": "mua; món hàng đã mua",
    "def": "to buy something; something that you buy",
    "ex": "Keep your receipt in case you need to return your purchase.",
-   "exVi": "Hãy giữ biên lai phòng khi bạn cần trả lại món hàng đã mua.",
+   "exVi": "Hãy giữ biên lai phòng khi bạn cần trả hàng.",
    "topic": "extra"
   },
   {
@@ -58,10 +58,10 @@
    "word": "feature",
    "pos": "n, v",
    "ipa": "/ˈfiːtʃə(r)/",
-   "vi": "tính năng, đặc điểm; có (điểm nổi bật)",
+   "vi": "tính năng, điểm nổi bật; có (điểm nổi bật)",
    "def": "an important part or quality of something",
    "ex": "The most popular feature of this phone is its long battery life.",
-   "exVi": "Tính năng được ưa chuộng nhất của chiếc điện thoại này là pin dùng lâu.",
+   "exVi": "Tính năng được ưa chuộng nhất của điện thoại này là pin lâu.",
    "topic": "extra"
   },
   {
@@ -113,10 +113,10 @@
    "word": "facility",
    "pos": "n",
    "ipa": "/fəˈsɪləti/",
-   "vi": "cơ sở, tiện nghi",
+   "vi": "cơ sở, cơ sở vật chất",
    "def": "a place or building used for a particular purpose",
    "ex": "The company is building a new storage facility near the port.",
-   "exVi": "Công ty đang xây một cơ sở lưu trữ mới gần cảng.",
+   "exVi": "Công ty đang xây một kho chứa mới gần cảng.",
    "topic": "extra"
   },
   {
@@ -124,7 +124,7 @@
    "word": "renovation",
    "pos": "n",
    "ipa": "/ˌrenəˈveɪʃn/",
-   "vi": "sự cải tạo, sửa sang (tòa nhà)",
+   "vi": "việc cải tạo, sửa sang (toà nhà)",
    "def": "work done to repair and improve a building",
    "ex": "The library will stay open during the renovation.",
    "exVi": "Thư viện vẫn mở cửa trong thời gian cải tạo.",
@@ -171,7 +171,7 @@
    "vi": "phê duyệt, chấp thuận",
    "def": "to officially agree to something",
    "ex": "The director approved our request for more staff.",
-   "exVi": "Giám đốc đã phê duyệt đề nghị bổ sung nhân sự của chúng tôi.",
+   "exVi": "Giám đốc đã duyệt đề nghị tuyển thêm người của chúng tôi.",
    "topic": "extra"
   },
   {
@@ -179,10 +179,10 @@
    "word": "transportation",
    "pos": "n",
    "ipa": "/ˌtrænspɔːˈteɪʃn/",
-   "vi": "phương tiện đi lại, sự vận chuyển",
+   "vi": "phương tiện đi lại, việc vận chuyển",
    "def": "a way of moving people or goods",
    "ex": "The hotel provides free transportation to the airport.",
-   "exVi": "Khách sạn cung cấp phương tiện đưa đón miễn phí ra sân bay.",
+   "exVi": "Khách sạn có xe đưa đón sân bay miễn phí.",
    "topic": "extra"
   },
   {
@@ -281,7 +281,7 @@
    "vi": "tạm thời",
    "def": "lasting for only a short time",
    "ex": "The store hires temporary workers during the holiday season.",
-   "exVi": "Cửa hàng thuê lao động thời vụ trong mùa lễ.",
+   "exVi": "Mùa lễ, cửa hàng thuê thêm lao động tạm thời.",
    "topic": "extra"
   },
   {
@@ -322,7 +322,7 @@
    "word": "brochure",
    "pos": "n",
    "ipa": "/ˈbrəʊʃə(r)/",
-   "vi": "tờ giới thiệu, sách quảng cáo mỏng",
+   "vi": "tờ giới thiệu, tờ quảng cáo",
    "def": "a thin book with pictures that advertises something",
    "ex": "The brochure lists all of our summer tours.",
    "exVi": "Tờ giới thiệu liệt kê mọi tour mùa hè của chúng tôi.",
@@ -333,7 +333,7 @@
    "word": "complimentary",
    "pos": "adj",
    "ipa": "/ˌkɒmplɪˈmentri/",
-   "vi": "miễn phí, tặng kèm; khen ngợi",
+   "vi": "miễn phí, tặng kèm",
    "def": "given for free",
    "ex": "Guests can enjoy a complimentary breakfast from 7 to 10 A.M.",
    "exVi": "Khách được dùng bữa sáng miễn phí từ 7 đến 10 giờ sáng.",
@@ -377,10 +377,10 @@
    "word": "employer",
    "pos": "n",
    "ipa": "/ɪmˈplɔɪə(r)/",
-   "vi": "người sử dụng lao động, chủ",
+   "vi": "chủ (lao động), nơi làm việc",
    "def": "a person or company that pays people to work",
    "ex": "My employer pays for our language classes.",
-   "exVi": "Chủ của tôi trả tiền cho các lớp học ngoại ngữ của chúng tôi.",
+   "exVi": "Công ty tôi trả tiền cho nhân viên học ngoại ngữ.",
    "topic": "extra-work"
   },
   {
@@ -435,7 +435,7 @@
    "vi": "khả năng lãnh đạo, ban lãnh đạo",
    "def": "the ability to guide a group of people",
    "ex": "The team grew quickly under her leadership.",
-   "exVi": "Đội ngũ phát triển nhanh dưới sự lãnh đạo của cô ấy.",
+   "exVi": "Dưới sự dẫn dắt của cô ấy, đội phát triển rất nhanh.",
    "topic": "extra-work"
   },
   {
@@ -457,7 +457,7 @@
    "vi": "trợ lý; phó, phụ tá",
    "def": "a person who helps someone do their job",
    "ex": "Please leave the package with my assistant.",
-   "exVi": "Vui lòng để kiện hàng lại cho trợ lý của tôi.",
+   "exVi": "Vui lòng gửi kiện hàng lại cho trợ lý của tôi.",
    "topic": "extra-work"
   },
   {
@@ -468,7 +468,7 @@
    "vi": "chuyên môn, kiến thức chuyên sâu",
    "def": "special skill or knowledge",
    "ex": "We need someone with expertise in tax law.",
-   "exVi": "Chúng tôi cần người có chuyên môn về luật thuế.",
+   "exVi": "Chúng tôi cần người rành về luật thuế.",
    "topic": "extra-work"
   },
   {
@@ -644,7 +644,7 @@
    "vi": "bản tóm tắt",
    "def": "a short statement of the main points",
    "ex": "The first page is a summary of the whole report.",
-   "exVi": "Trang đầu là phần tóm tắt của toàn bộ báo cáo.",
+   "exVi": "Trang đầu tóm tắt toàn bộ báo cáo.",
    "topic": "extra-office"
   },
   {
@@ -666,7 +666,7 @@
    "vi": "giấy tờ, công việc giấy tờ",
    "def": "forms and records that must be completed",
    "ex": "Buying a house involves a lot of paperwork.",
-   "exVi": "Mua nhà cần rất nhiều giấy tờ.",
+   "exVi": "Mua nhà phải làm rất nhiều giấy tờ.",
    "topic": "extra-office"
   },
   {
@@ -754,7 +754,7 @@
    "vi": "cảm kích, trân trọng; đánh giá cao",
    "def": "to be thankful for something",
    "ex": "We appreciate your help with the move.",
-   "exVi": "Chúng tôi rất cảm kích bạn đã giúp chuyển nhà.",
+   "exVi": "Chúng tôi rất biết ơn bạn đã giúp chuyển nhà.",
    "topic": "extra-office"
   },
   {
@@ -831,7 +831,7 @@
    "vi": "phiếu giảm giá",
    "def": "a piece of paper or code that gives a lower price",
    "ex": "This coupon saves you two dollars on shampoo.",
-   "exVi": "Phiếu này giúp bạn tiết kiệm hai đô la khi mua dầu gội.",
+   "exVi": "Dùng phiếu này, bạn được giảm hai đô la khi mua dầu gội.",
    "topic": "extra-sales"
   },
   {
@@ -850,7 +850,7 @@
    "word": "retail",
    "pos": "n, adj",
    "ipa": "/ˈriːteɪl/",
-   "vi": "bán lẻ, sự bán lẻ",
+   "vi": "bán lẻ, ngành bán lẻ",
    "def": "the selling of goods to the public",
    "ex": "He worked in retail before opening a café.",
    "exVi": "Anh ấy từng làm trong ngành bán lẻ trước khi mở quán cà phê.",
@@ -883,10 +883,10 @@
    "word": "subscription",
    "pos": "n",
    "ipa": "/səbˈskrɪpʃn/",
-   "vi": "gói đăng ký dài hạn, sự đặt mua dài hạn",
+   "vi": "gói đăng ký, việc đặt mua dài hạn",
    "def": "payment to receive something regularly",
    "ex": "My subscription to the magazine ends in July.",
-   "exVi": "Gói đặt mua tạp chí của tôi hết vào tháng Bảy.",
+   "exVi": "Gói đặt tạp chí của tôi hết hạn vào tháng Bảy.",
    "topic": "extra-sales"
   },
   {
@@ -894,7 +894,7 @@
    "word": "membership",
    "pos": "n",
    "ipa": "/ˈmembəʃɪp/",
-   "vi": "tư cách hội viên, thẻ hội viên",
+   "vi": "tư cách hội viên, gói hội viên",
    "def": "the state of belonging to a club or group",
    "ex": "Gym membership is free for our staff.",
    "exVi": "Nhân viên chúng tôi được làm hội viên phòng tập miễn phí.",
@@ -996,7 +996,7 @@
    "vi": "lợi nhuận; thu lợi (+ from)",
    "def": "money left after all costs are paid",
    "ex": "The café made a small profit in its first year.",
-   "exVi": "Quán cà phê có lãi nhỏ trong năm đầu.",
+   "exVi": "Năm đầu, quán cà phê có lãi chút ít.",
    "topic": "extra-sales"
   },
   {
@@ -1037,7 +1037,7 @@
    "word": "resident",
    "pos": "n",
    "ipa": "/ˈrezɪdənt/",
-   "vi": "cư dân, người sống ở (nơi nào đó)",
+   "vi": "cư dân, người dân (trong khu vực)",
    "def": "a person who lives in a place",
    "ex": "Residents may park behind the building overnight.",
    "exVi": "Cư dân có thể đỗ xe qua đêm phía sau tòa nhà.",
@@ -1070,10 +1070,10 @@
    "word": "construction",
    "pos": "n",
    "ipa": "/kənˈstrʌkʃn/",
-   "vi": "sự xây dựng, công trình xây dựng",
+   "vi": "việc xây dựng, công trình xây dựng",
    "def": "the work of building something",
    "ex": "Construction of the new school will take two years.",
-   "exVi": "Việc xây ngôi trường mới sẽ mất hai năm.",
+   "exVi": "Xây ngôi trường mới sẽ mất hai năm.",
    "topic": "extra-property"
   },
   {
@@ -1106,7 +1106,7 @@
    "vi": "sự kiểm tra, thanh tra",
    "def": "a careful look to see if something is correct or safe",
    "ex": "The kitchen passed its health inspection.",
-   "exVi": "Nhà bếp đã đạt đợt kiểm tra vệ sinh.",
+   "exVi": "Nhà bếp đã qua đợt kiểm tra vệ sinh.",
    "topic": "extra-property"
   },
   {
@@ -1147,7 +1147,7 @@
    "word": "neighborhood",
    "pos": "n",
    "ipa": "/ˈneɪbəhʊd/",
-   "vi": "khu phố, vùng lân cận",
+   "vi": "khu phố, khu dân cư",
    "def": "a part of a town where people live",
    "ex": "There are three parks in our neighborhood.",
    "exVi": "Khu phố của chúng tôi có ba công viên.",
@@ -1180,10 +1180,10 @@
    "word": "storage",
    "pos": "n",
    "ipa": "/ˈstɔːrɪdʒ/",
-   "vi": "sự lưu trữ, chỗ chứa",
+   "vi": "chỗ chứa đồ, sự lưu trữ",
    "def": "space for keeping things",
    "ex": "The bed has extra storage under the frame.",
-   "exVi": "Chiếc giường có thêm chỗ chứa đồ dưới khung.",
+   "exVi": "Dưới khung giường có thêm chỗ để đồ.",
    "topic": "extra-property"
   },
   {
@@ -1194,7 +1194,7 @@
    "vi": "thiết bị gia dụng",
    "def": "a machine used in the home",
    "ex": "Unplug every appliance before you go on vacation.",
-   "exVi": "Hãy rút phích cắm mọi thiết bị gia dụng trước khi đi nghỉ.",
+   "exVi": "Trước khi đi nghỉ, hãy rút phích cắm mọi thiết bị gia dụng.",
    "topic": "extra-property"
   },
   {
@@ -1238,7 +1238,7 @@
    "vi": "vật thay thế, người thay thế; sự thay thế",
    "def": "a thing or person that takes the place of another",
    "ex": "The store sent a replacement for the broken lamp.",
-   "exVi": "Cửa hàng đã gửi một chiếc thay cho cái đèn bị vỡ.",
+   "exVi": "Cửa hàng đã gửi cái khác thay cho chiếc đèn bị vỡ.",
    "topic": "extra-property"
   },
   {
@@ -1422,7 +1422,7 @@
    "word": "admission",
    "pos": "n",
    "ipa": "/ədˈmɪʃn/",
-   "vi": "sự vào cửa, tiền vào cửa; sự nhận vào",
+   "vi": "việc vào cửa, vé vào cửa; sự nhận vào (học)",
    "def": "permission to enter; the price of entering",
    "ex": "Admission is free for children under six.",
    "exVi": "Trẻ em dưới sáu tuổi được vào cửa miễn phí.",
@@ -1491,7 +1491,7 @@
    "vi": "trước, trước đó",
    "def": "happening or existing before",
    "ex": "His previous job was in a flower shop.",
-   "exVi": "Công việc trước của anh ấy là ở tiệm hoa.",
+   "exVi": "Trước đây anh ấy làm ở tiệm hoa.",
    "topic": "extra-describe"
   },
   {
@@ -1513,7 +1513,7 @@
    "vi": "thêm, bổ sung",
    "def": "more than what is already there",
    "ex": "An additional bus will run on Saturdays.",
-   "exVi": "Sẽ có thêm một chuyến xe buýt vào thứ Bảy.",
+   "exVi": "Thứ Bảy sẽ có thêm một chuyến xe buýt.",
    "topic": "extra-describe"
   },
   {
@@ -1524,7 +1524,7 @@
    "vi": "độc đáo, duy nhất",
    "def": "not like anything else",
    "ex": "Every bowl in the shop has a unique pattern.",
-   "exVi": "Mỗi chiếc bát trong cửa hàng có một hoa văn độc đáo.",
+   "exVi": "Mỗi chiếc bát trong cửa hàng có một hoa văn riêng, không cái nào giống cái nào.",
    "topic": "extra-describe"
   },
   {
@@ -1543,7 +1543,7 @@
    "word": "extensive",
    "pos": "adj",
    "ipa": "/ɪkˈstensɪv/",
-   "vi": "rộng, bao quát, sâu rộng",
+   "vi": "rộng lớn, bao quát",
    "def": "large in area or amount",
    "ex": "The hotel has extensive gardens.",
    "exVi": "Khách sạn có khu vườn rộng lớn.",
@@ -1634,7 +1634,7 @@
    "vi": "trước, có trước (prior to = trước khi)",
    "def": "existing or happening before",
    "ex": "No prior cooking experience is needed for this class.",
-   "exVi": "Lớp này không cần kinh nghiệm nấu ăn trước đó.",
+   "exVi": "Lớp này không yêu cầu biết nấu ăn trước.",
    "topic": "extra-describe"
   },
   {
@@ -1667,7 +1667,7 @@
    "vi": "ngắn gọn; báo cáo vắn tắt cho",
    "def": "short in time or length",
    "ex": "The mayor gave a brief speech.",
-   "exVi": "Thị trưởng có bài phát biểu ngắn.",
+   "exVi": "Thị trưởng phát biểu ngắn gọn.",
    "topic": "extra-describe"
   },
   {
@@ -1678,7 +1678,7 @@
    "vi": "có giá trị, quý giá",
    "def": "worth a lot of money or very useful",
    "ex": "Do not leave valuable items in your car.",
-   "exVi": "Đừng để đồ có giá trị trong xe.",
+   "exVi": "Đừng để đồ quý trong xe.",
    "topic": "extra-describe"
   },
   {
@@ -1689,7 +1689,7 @@
    "vi": "ban đầu; chữ cái đầu tên",
    "def": "happening at the beginning",
    "ex": "The initial plan was to build only one tower.",
-   "exVi": "Kế hoạch ban đầu là chỉ xây một tòa tháp.",
+   "exVi": "Ban đầu, kế hoạch chỉ là xây một toà tháp.",
    "topic": "extra-describe"
   },
   {
@@ -1777,7 +1777,7 @@
    "vi": "vật thay thế; thay thế",
    "def": "a thing used instead of another; to use instead",
    "ex": "Honey is a good substitute for sugar.",
-   "exVi": "Mật ong là thứ thay thế tốt cho đường.",
+   "exVi": "Có thể dùng mật ong thay cho đường.",
    "topic": "extra-core"
   },
   {
@@ -1818,10 +1818,10 @@
    "word": "preference",
    "pos": "n",
    "ipa": "/ˈprefrəns/",
-   "vi": "sự ưa thích hơn, lựa chọn ưu tiên",
+   "vi": "sở thích, lựa chọn ưu tiên",
    "def": "something that you like better than another",
    "ex": "Do you have a seating preference?",
-   "exVi": "Bạn có muốn chọn chỗ ngồi nào hơn không?",
+   "exVi": "Bạn thích ngồi chỗ nào hơn?",
    "topic": "extra-core"
   },
   {
@@ -1851,7 +1851,7 @@
    "word": "redeem",
    "pos": "v",
    "ipa": "/rɪˈdiːm/",
-   "vi": "đổi (phiếu, điểm) lấy hàng",
+   "vi": "đổi (phiếu, điểm) lấy quà",
    "def": "to exchange a coupon or points for goods",
    "ex": "Redeem your points for a free mug.",
    "exVi": "Hãy đổi điểm lấy một chiếc cốc miễn phí.",
@@ -1884,10 +1884,10 @@
    "word": "loyalty",
    "pos": "n",
    "ipa": "/ˈlɔɪəlti/",
-   "vi": "lòng trung thành",
+   "vi": "lòng trung thành, sự gắn bó",
    "def": "the quality of continuing to support someone or something",
    "ex": "The bakery rewards loyalty with free bread.",
-   "exVi": "Tiệm bánh tặng bánh mì cho khách trung thành.",
+   "exVi": "Tiệm bánh tặng bánh mì để tri ân khách quen.",
    "topic": "extra-core"
   },
   {
@@ -1906,10 +1906,10 @@
    "word": "customize",
    "pos": "v",
    "ipa": "/ˈkʌstəmaɪz/",
-   "vi": "tuỳ chỉnh theo ý khách",
+   "vi": "làm theo yêu cầu, tuỳ chỉnh",
    "def": "to change something to suit a person",
    "ex": "You can customize the shoes with your name.",
-   "exVi": "Bạn có thể tuỳ chỉnh đôi giày với tên mình.",
+   "exVi": "Bạn có thể đặt làm đôi giày có tên mình.",
    "topic": "extra-core"
   },
   {
@@ -1917,10 +1917,10 @@
    "word": "versatile",
    "pos": "adj",
    "ipa": "/ˈvɜːsətaɪl/",
-   "vi": "đa năng, linh hoạt",
+   "vi": "đa năng, dùng được nhiều việc",
    "def": "useful in many different ways",
    "ex": "A black jacket is versatile and easy to wear.",
-   "exVi": "Áo khoác đen rất linh hoạt và dễ mặc.",
+   "exVi": "Áo khoác đen dễ phối đồ, mặc dịp nào cũng hợp.",
    "topic": "extra-core"
   },
   {
@@ -1931,7 +1931,7 @@
    "vi": "ấn tượng",
    "def": "causing admiration",
    "ex": "The dancers wore impressive gold costumes.",
-   "exVi": "Các vũ công mặc trang phục vàng ấn tượng.",
+   "exVi": "Các vũ công mặc trang phục vàng rất ấn tượng.",
    "topic": "extra-core"
   },
   {
@@ -1942,7 +1942,7 @@
    "vi": "chống thấm nước",
    "def": "not letting water through",
    "ex": "These waterproof boots kept my feet dry.",
-   "exVi": "Đôi ủng chống nước này giữ chân tôi khô ráo.",
+   "exVi": "Đi đôi ủng chống nước này, chân tôi luôn khô ráo.",
    "topic": "extra-core"
   },
   {
@@ -1972,7 +1972,7 @@
    "word": "excessive",
    "pos": "adj",
    "ipa": "/ɪkˈsesɪv/",
-   "vi": "quá mức",
+   "vi": "quá mức, quá nhiều",
    "def": "more than is reasonable",
    "ex": "Excessive noise can damage your hearing.",
    "exVi": "Tiếng ồn quá mức có thể hại thính giác.",
@@ -1986,7 +1986,7 @@
    "vi": "loại bỏ",
    "def": "to remove something completely",
    "ex": "He eliminated sugar from his diet.",
-   "exVi": "Anh ấy loại bỏ đường khỏi chế độ ăn.",
+   "exVi": "Anh ấy bỏ hẳn đường trong chế độ ăn.",
    "topic": "extra-core"
   },
   {
@@ -1994,7 +1994,7 @@
    "word": "substance",
    "pos": "n",
    "ipa": "/ˈsʌbstəns/",
-   "vi": "chất",
+   "vi": "chất, hoá chất",
    "def": "a type of solid, liquid, or gas",
    "ex": "Keep harmful substances away from children.",
    "exVi": "Hãy để các chất độc hại xa tầm tay trẻ em.",
@@ -2008,7 +2008,7 @@
    "vi": "vệ sinh",
    "def": "keeping yourself and things clean",
    "ex": "Good hygiene is essential in a kitchen.",
-   "exVi": "Vệ sinh tốt là điều thiết yếu trong bếp.",
+   "exVi": "Trong bếp, giữ vệ sinh là điều thiết yếu.",
    "topic": "extra-core"
   },
   {
@@ -2030,7 +2030,7 @@
    "vi": "trải qua (phẫu thuật, thay đổi)",
    "def": "to experience something such as an operation",
    "ex": "He will undergo surgery on his knee.",
-   "exVi": "Anh ấy sẽ trải qua phẫu thuật đầu gối.",
+   "exVi": "Anh ấy sắp phẫu thuật đầu gối.",
    "topic": "extra-core"
   },
   {
@@ -2140,7 +2140,7 @@
    "vi": "người đi làm xa hằng ngày",
    "def": "a person who travels to work every day",
    "ex": "Commuters filled the platform at eight.",
-   "exVi": "Người đi làm đứng kín sân ga lúc tám giờ.",
+   "exVi": "Tám giờ, sân ga chật kín người đi làm.",
    "topic": "extra-core"
   },
   {
@@ -2184,7 +2184,7 @@
    "vi": "phòng trống; vị trí còn trống",
    "def": "an empty room or an open job",
    "ex": "The motel has no vacancies this weekend.",
-   "exVi": "Nhà nghỉ hết phòng trống cuối tuần này.",
+   "exVi": "Cuối tuần này nhà nghỉ hết phòng.",
    "topic": "extra-core"
   },
   {
@@ -2195,7 +2195,7 @@
    "vi": "lòng hiếu khách; ngành khách sạn",
    "def": "friendly treatment of guests",
    "ex": "Thank you for your warm hospitality.",
-   "exVi": "Cảm ơn lòng hiếu khách nồng hậu của bạn.",
+   "exVi": "Cảm ơn bạn đã tiếp đón nồng hậu.",
    "topic": "extra-core"
   },
   {
@@ -2225,7 +2225,7 @@
    "word": "amenity",
    "pos": "n",
    "ipa": "/əˈmiːnəti/",
-   "vi": "tiện nghi",
+   "vi": "tiện nghi, tiện ích",
    "def": "a useful thing or service in a place",
    "ex": "A pool is one of the hotel’s amenities.",
    "exVi": "Hồ bơi là một trong các tiện nghi của khách sạn.",
@@ -2239,7 +2239,7 @@
    "vi": "xung quanh",
    "def": "near or around a place",
    "ex": "We hiked in the surrounding hills.",
-   "exVi": "Chúng tôi đi bộ trên những ngọn đồi xung quanh.",
+   "exVi": "Chúng tôi đi bộ trên những ngọn đồi quanh đó.",
    "topic": "extra-core"
   },
   {
@@ -2272,7 +2272,7 @@
    "vi": "có cảnh đẹp",
    "def": "having beautiful views",
    "ex": "Take the scenic road along the cliffs.",
-   "exVi": "Hãy đi con đường ngắm cảnh dọc vách đá.",
+   "exVi": "Hãy đi con đường ven vách đá để ngắm cảnh.",
    "topic": "extra-core"
   },
   {
@@ -2291,7 +2291,7 @@
    "word": "captivate",
    "pos": "v",
    "ipa": "/ˈkæptɪveɪt/",
-   "vi": "làm say mê",
+   "vi": "làm say mê, cuốn hút",
    "def": "to hold someone’s attention completely",
    "ex": "The young pianist captivated the crowd.",
    "exVi": "Nghệ sĩ piano trẻ làm đám đông say mê.",
@@ -2434,7 +2434,7 @@
    "word": "inaugural",
    "pos": "adj",
    "ipa": "/ɪˈnɔːɡjərəl/",
-   "vi": "đầu tiên, khai mạc",
+   "vi": "lần đầu tiên, khai mạc",
    "def": "being the first in a series",
    "ex": "Hundreds came to the inaugural book fair.",
    "exVi": "Hàng trăm người đến hội sách lần đầu tiên.",
@@ -2599,10 +2599,10 @@
    "word": "orientation",
    "pos": "n",
    "ipa": "/ˌɔːriənˈteɪʃn/",
-   "vi": "buổi định hướng (cho người mới)",
+   "vi": "buổi giới thiệu (cho người mới), sự định hướng",
    "def": "training or information for new people",
    "ex": "New staff attend orientation on Monday.",
-   "exVi": "Nhân viên mới dự buổi định hướng vào thứ Hai.",
+   "exVi": "Nhân viên mới dự buổi giới thiệu vào thứ Hai.",
    "topic": "extra-core"
   },
   {
@@ -2676,7 +2676,7 @@
    "word": "adjourn",
    "pos": "v",
    "ipa": "/əˈdʒɜːn/",
-   "vi": "tạm dừng, kết thúc (cuộc họp)",
+   "vi": "kết thúc, tạm dừng (cuộc họp)",
    "def": "to stop a meeting",
    "ex": "The meeting adjourned at noon.",
    "exVi": "Cuộc họp kết thúc lúc trưa.",
@@ -2701,7 +2701,7 @@
    "vi": "sự đồng thuận",
    "def": "agreement among a group",
    "ex": "The board reached a consensus quickly.",
-   "exVi": "Hội đồng nhanh chóng đạt đồng thuận.",
+   "exVi": "Hội đồng nhanh chóng đi đến đồng thuận.",
    "topic": "extra-core"
   },
   {
@@ -2709,10 +2709,10 @@
    "word": "unanimous",
    "pos": "adj",
    "ipa": "/juˈnænɪməs/",
-   "vi": "nhất trí hoàn toàn",
+   "vi": "nhất trí, đồng lòng",
    "def": "agreed by everyone",
    "ex": "The vote to build a library was unanimous.",
-   "exVi": "Cuộc bỏ phiếu xây thư viện được nhất trí hoàn toàn.",
+   "exVi": "Mọi người nhất trí bỏ phiếu xây thư viện.",
    "topic": "extra-core"
   },
   {
@@ -2811,7 +2811,7 @@
    "vi": "dự kiến, chưa chắc chắn",
    "def": "not yet certain",
    "ex": "June 4 is a tentative date for the move.",
-   "exVi": "Ngày 4 tháng 6 là ngày dự kiến chuyển nhà.",
+   "exVi": "Ngày chuyển nhà dự kiến là 4 tháng 6.",
    "topic": "extra-core"
   },
   {
@@ -2822,7 +2822,7 @@
    "vi": "kịp thời, đúng lúc",
    "def": "happening at the right time",
    "ex": "Thank you for your timely help.",
-   "exVi": "Cảm ơn sự giúp đỡ kịp thời của bạn.",
+   "exVi": "Cảm ơn bạn đã giúp đỡ kịp thời.",
    "topic": "extra-core"
   },
   {
@@ -2833,7 +2833,7 @@
    "vi": "đẩy nhanh, xúc tiến",
    "def": "to make something happen faster",
    "ex": "We paid extra to expedite the visa.",
-   "exVi": "Chúng tôi trả thêm tiền để đẩy nhanh visa.",
+   "exVi": "Chúng tôi trả thêm tiền để được cấp visa nhanh hơn.",
    "topic": "extra-core"
   },
   {
@@ -2874,10 +2874,10 @@
    "word": "payroll",
    "pos": "n",
    "ipa": "/ˈpeɪrəʊl/",
-   "vi": "bảng lương",
+   "vi": "bảng lương, quỹ lương",
    "def": "the list of workers and their pay",
    "ex": "The hotel has ninety people on its payroll.",
-   "exVi": "Khách sạn có chín mươi người trong bảng lương.",
+   "exVi": "Khách sạn đang trả lương cho chín mươi người.",
    "topic": "extra-core"
   },
   {
@@ -2885,10 +2885,10 @@
    "word": "incentive",
    "pos": "n",
    "ipa": "/ɪnˈsentɪv/",
-   "vi": "sự khích lệ, ưu đãi thúc đẩy",
+   "vi": "sự khích lệ, ưu đãi",
    "def": "something that encourages you to do something",
    "ex": "Free lunch is a nice incentive to come early.",
-   "exVi": "Bữa trưa miễn phí là khích lệ tốt để đến sớm.",
+   "exVi": "Được ăn trưa miễn phí là lý do tốt để đến sớm.",
    "topic": "extra-core"
   },
   {
@@ -2921,7 +2921,7 @@
    "vi": "tiền bồi thường, thù lao",
    "def": "money paid for work or for damage",
    "ex": "She received compensation for the broken window.",
-   "exVi": "Cô ấy nhận tiền bồi thường cho ô cửa sổ vỡ.",
+   "exVi": "Cô ấy được bồi thường cho ô cửa sổ vỡ.",
    "topic": "extra-core"
   },
   {
@@ -2929,7 +2929,7 @@
    "word": "delegate",
    "pos": "v, n",
    "ipa": "/ˈdelɪɡeɪt/",
-   "vi": "giao phó (việc); đại biểu",
+   "vi": "giao việc, uỷ thác; đại biểu",
    "def": "to give part of your work to someone else",
    "ex": "A good manager knows how to delegate.",
    "exVi": "Một quản lý giỏi biết cách giao việc.",
@@ -2943,7 +2943,7 @@
    "vi": "cấp dưới",
    "def": "a person with a lower position",
    "ex": "He treats his subordinates with respect.",
-   "exVi": "Anh ấy đối xử với cấp dưới bằng sự tôn trọng.",
+   "exVi": "Anh ấy luôn tôn trọng cấp dưới.",
    "topic": "extra-core"
   },
   {
@@ -2987,7 +2987,7 @@
    "vi": "sự phê duyệt, chấp thuận",
    "def": "permission or agreement",
    "ex": "You need approval to paint the walls.",
-   "exVi": "Bạn cần được chấp thuận mới được sơn tường.",
+   "exVi": "Muốn sơn tường, bạn phải được chấp thuận trước.",
    "topic": "extra-core"
   },
   {
@@ -3020,7 +3020,7 @@
    "vi": "vượt qua, vượt trội hơn",
    "def": "to be better or greater than",
    "ex": "This year’s harvest surpassed the last one.",
-   "exVi": "Vụ mùa năm nay vượt vụ trước.",
+   "exVi": "Vụ mùa năm nay vượt năm ngoái.",
    "topic": "extra-core"
   },
   {
@@ -3039,10 +3039,10 @@
    "word": "commitment",
    "pos": "n",
    "ipa": "/kəˈmɪtmənt/",
-   "vi": "sự tận tâm, cam kết",
+   "vi": "sự tận tâm, sự cam kết",
    "def": "a promise or strong effort to do something",
    "ex": "Her commitment to the team is clear.",
-   "exVi": "Sự tận tâm của cô ấy với đội rất rõ.",
+   "exVi": "Ai cũng thấy cô ấy tận tâm với đội.",
    "topic": "extra-core"
   },
   {
@@ -3072,10 +3072,10 @@
    "word": "reluctant",
    "pos": "adj",
    "ipa": "/rɪˈlʌktənt/",
-   "vi": "miễn cưỡng",
+   "vi": "miễn cưỡng, ngần ngại",
    "def": "not wanting to do something",
    "ex": "My son is reluctant to try new food.",
-   "exVi": "Con trai tôi miễn cưỡng thử món mới.",
+   "exVi": "Con trai tôi ngại thử món mới.",
    "topic": "extra-core"
   },
   {
@@ -3086,7 +3086,7 @@
    "vi": "đáng tin cậy",
    "def": "that you can trust to do what is needed",
    "ex": "Our babysitter is kind and dependable.",
-   "exVi": "Người trông trẻ của chúng tôi tốt bụng và đáng tin.",
+   "exVi": "Người trông trẻ nhà tôi tốt bụng và đáng tin.",
    "topic": "extra-core"
   },
   {
@@ -3152,7 +3152,7 @@
    "vi": "sự hào hứng, nhiệt tình",
    "def": "a strong feeling of interest",
    "ex": "Shoppers showed little enthusiasm for the gadget.",
-   "exVi": "Người mua ít hào hứng với món đồ này.",
+   "exVi": "Người mua không mấy hào hứng với món này.",
    "topic": "extra-core"
   },
   {
@@ -3163,7 +3163,7 @@
    "vi": "bất tiện",
    "def": "causing trouble or difficulty",
    "ex": "The early closing time is inconvenient for workers.",
-   "exVi": "Giờ đóng cửa sớm bất tiện cho người đi làm.",
+   "exVi": "Đóng cửa sớm gây bất tiện cho người đi làm.",
    "topic": "extra-core"
   },
   {
@@ -3174,7 +3174,7 @@
    "vi": "sự lịch sự; (dịch vụ) miễn phí",
    "def": "polite behavior; provided free of charge",
    "ex": "The clerks treat every shopper with courtesy.",
-   "exVi": "Nhân viên đối xử lịch sự với mọi người mua.",
+   "exVi": "Nhân viên lịch sự với mọi người mua hàng.",
    "topic": "extra-core"
   },
   {
@@ -3196,7 +3196,7 @@
    "vi": "vượt quá",
    "def": "to be more than",
    "ex": "The hotel exceeded our expectations.",
-   "exVi": "Khách sạn vượt quá mong đợi của chúng tôi.",
+   "exVi": "Khách sạn tốt hơn chúng tôi mong đợi.",
    "topic": "extra-core"
   },
   {
@@ -3207,7 +3207,7 @@
    "vi": "nhanh chóng, kịp thời",
    "def": "done without delay",
    "ex": "Thank you for your prompt reply.",
-   "exVi": "Cảm ơn bạn đã trả lời nhanh chóng.",
+   "exVi": "Cảm ơn bạn đã trả lời nhanh.",
    "topic": "extra-core"
   },
   {
@@ -3240,7 +3240,7 @@
    "vi": "thông số kỹ thuật",
    "def": "a detailed description of how something is made",
    "ex": "The door was built to our specifications.",
-   "exVi": "Cánh cửa được làm theo thông số của chúng tôi.",
+   "exVi": "Cánh cửa được làm đúng thông số chúng tôi đưa ra.",
    "topic": "extra-core"
   },
   {
@@ -3273,7 +3273,7 @@
    "vi": "sự lắp ráp",
    "def": "the act of putting parts together",
    "ex": "The desk requires some assembly.",
-   "exVi": "Chiếc bàn cần lắp ráp một chút.",
+   "exVi": "Chiếc bàn này phải lắp ráp một chút.",
    "topic": "extra-core"
   },
   {
@@ -3284,7 +3284,7 @@
    "vi": "hàng hoá vận chuyển, cước hàng",
    "def": "goods carried by truck, ship, or plane",
    "ex": "Freight moves through this port day and night.",
-   "exVi": "Hàng hoá qua cảng này ngày đêm.",
+   "exVi": "Hàng hoá qua cảng này suốt ngày đêm.",
    "topic": "extra-core"
   },
   {
@@ -3314,10 +3314,10 @@
    "word": "shortage",
    "pos": "n",
    "ipa": "/ˈʃɔːtɪdʒ/",
-   "vi": "sự thiếu hụt",
+   "vi": "sự thiếu hụt, khan hiếm",
    "def": "a situation in which there is not enough",
    "ex": "A shortage of eggs raised prices.",
-   "exVi": "Thiếu trứng khiến giá tăng.",
+   "exVi": "Trứng khan hiếm khiến giá tăng.",
    "topic": "extra-core"
   },
   {
@@ -3328,7 +3328,7 @@
    "vi": "số dư, phần thừa",
    "def": "more than is needed",
    "ex": "The farm sells its surplus apples as juice.",
-   "exVi": "Nông trại bán táo dư dưới dạng nước ép.",
+   "exVi": "Táo dư được nông trại ép nước đem bán.",
    "topic": "extra-core"
   },
   {
@@ -3336,10 +3336,10 @@
    "word": "availability",
    "pos": "n",
    "ipa": "/əˌveɪləˈbɪləti/",
-   "vi": "tình trạng có sẵn",
+   "vi": "tình trạng còn hàng, sự sẵn có",
    "def": "the fact that you can get or use something",
    "ex": "Call the shop to check availability.",
-   "exVi": "Hãy gọi cửa hàng để hỏi còn hàng không.",
+   "exVi": "Hãy gọi cửa hàng hỏi xem còn hàng không.",
    "topic": "extra-core"
   },
   {
@@ -3449,7 +3449,7 @@
    "vi": "tình huống dự phòng",
    "def": "something that might happen in the future",
    "ex": "We need a contingency plan for rain.",
-   "exVi": "Chúng ta cần kế hoạch dự phòng khi trời mưa.",
+   "exVi": "Chúng ta cần phương án dự phòng nếu trời mưa.",
    "topic": "extra-core"
   },
   {
@@ -3526,7 +3526,7 @@
    "vi": "khoản trả góp",
    "def": "one of several regular payments",
    "ex": "He paid for the sofa in six installments.",
-   "exVi": "Anh ấy trả góp chiếc sofa sáu lần.",
+   "exVi": "Anh ấy trả góp chiếc sofa trong sáu kỳ.",
    "topic": "extra-core"
   },
   {
@@ -3592,7 +3592,7 @@
    "vi": "sinh lợi, béo bở",
    "def": "making a lot of money",
    "ex": "Selling ice cream is lucrative in July.",
-   "exVi": "Bán kem rất sinh lợi vào tháng Bảy.",
+   "exVi": "Tháng Bảy bán kem rất lời.",
    "topic": "extra-core"
   },
   {
@@ -3600,7 +3600,7 @@
    "word": "stakeholder",
    "pos": "n",
    "ipa": "/ˈsteɪkhəʊldə(r)/",
-   "vi": "bên liên quan, cổ đông",
+   "vi": "bên liên quan",
    "def": "a person with an interest in a business",
    "ex": "The plan was explained to all stakeholders.",
    "exVi": "Kế hoạch được giải thích cho mọi bên liên quan.",
@@ -3625,7 +3625,7 @@
    "vi": "sự suy giảm; giảm; từ chối",
    "def": "to become less; to say no politely",
    "ex": "Oil prices declined for a third week.",
-   "exVi": "Giá dầu giảm tuần thứ ba.",
+   "exVi": "Giá dầu giảm tuần thứ ba liên tiếp.",
    "topic": "extra-core"
   },
   {
@@ -3647,7 +3647,7 @@
    "vi": "chấm dứt",
    "def": "to end something",
    "ex": "Either side may terminate the deal.",
-   "exVi": "Mỗi bên đều có thể chấm dứt thoả thuận.",
+   "exVi": "Bên nào cũng có thể chấm dứt thoả thuận.",
    "topic": "extra-core"
   },
   {
@@ -3658,7 +3658,7 @@
    "vi": "sự gia hạn",
    "def": "the act of making something continue",
    "ex": "Your license is due for renewal.",
-   "exVi": "Giấy phép của bạn đã đến hạn gia hạn.",
+   "exVi": "Giấy phép của bạn đã đến lúc gia hạn.",
    "topic": "extra-core"
   },
   {
@@ -3669,7 +3669,7 @@
    "vi": "sự đàm phán",
    "def": "formal talks to reach an agreement",
    "ex": "Negotiations ended without a deal.",
-   "exVi": "Cuộc đàm phán kết thúc mà không có thoả thuận.",
+   "exVi": "Cuộc đàm phán kết thúc mà không đạt được thoả thuận.",
    "topic": "extra-core"
   },
   {
@@ -3680,7 +3680,7 @@
    "vi": "quy định rõ",
    "def": "to state clearly what must be done",
    "ex": "The rental form stipulates a two-week notice.",
-   "exVi": "Giấy thuê nhà quy định phải báo trước hai tuần.",
+   "exVi": "Hợp đồng thuê nhà quy định phải báo trước hai tuần.",
    "topic": "extra-core"
   },
   {
@@ -3757,7 +3757,7 @@
    "vi": "lỗi thời, không còn dùng",
    "def": "no longer used because something new exists",
    "ex": "Phones like this became obsolete years ago.",
-   "exVi": "Điện thoại kiểu này đã lỗi thời nhiều năm trước.",
+   "exVi": "Điện thoại kiểu này lỗi thời từ nhiều năm trước rồi.",
    "topic": "extra-core"
   },
   {
@@ -3768,7 +3768,7 @@
    "vi": "sự cố mất điện, gián đoạn dịch vụ",
    "def": "a time when power or a service stops",
    "ex": "The outage lasted until midnight.",
-   "exVi": "Sự cố mất điện kéo dài đến nửa đêm.",
+   "exVi": "Mất điện kéo dài đến nửa đêm.",
    "topic": "extra-core"
   },
   {
@@ -3779,7 +3779,7 @@
    "vi": "sự trục trặc; bị trục trặc",
    "def": "a failure to work properly",
    "ex": "A malfunction stopped the ski lift.",
-   "exVi": "Một trục trặc làm cáp treo trượt tuyết dừng lại.",
+   "exVi": "Cáp treo trượt tuyết dừng lại vì trục trặc.",
    "topic": "extra-core"
   },
   {
@@ -3790,7 +3790,7 @@
    "vi": "sự lắp đặt",
    "def": "the act of putting equipment in place",
    "ex": "Installation of the heater is free.",
-   "exVi": "Lắp đặt máy sưởi miễn phí.",
+   "exVi": "Máy sưởi được lắp đặt miễn phí.",
    "topic": "extra-core"
   },
   {
@@ -3801,7 +3801,7 @@
    "vi": "đúng cách",
    "def": "in the correct way",
    "ex": "The door does not close properly.",
-   "exVi": "Cánh cửa không đóng đúng cách.",
+   "exVi": "Cánh cửa đóng không khít.",
    "topic": "extra-core"
   },
   {
@@ -3911,7 +3911,7 @@
    "vi": "nảy sinh",
    "def": "to start to happen",
    "ex": "Call me if any problems arise.",
-   "exVi": "Hãy gọi tôi nếu có vấn đề nảy sinh.",
+   "exVi": "Nếu nảy sinh vấn đề gì, cứ gọi tôi.",
    "topic": "extra-core"
   },
   {
@@ -3941,10 +3941,10 @@
    "word": "critical",
    "pos": "adj",
    "ipa": "/ˈkrɪtɪkl/",
-   "vi": "cực kỳ quan trọng; phê phán",
+   "vi": "cực kỳ quan trọng, mang tính quyết định; phê phán",
    "def": "very important",
    "ex": "The next two hours are critical.",
-   "exVi": "Hai giờ tới cực kỳ quan trọng.",
+   "exVi": "Hai giờ tới sẽ mang tính quyết định.",
    "topic": "extra-core"
   },
   {
@@ -3955,7 +3955,7 @@
    "vi": "không thể tránh khỏi",
    "def": "certain to happen",
    "ex": "With so much snow, delays are inevitable.",
-   "exVi": "Tuyết nhiều như vậy, chậm trễ là không tránh khỏi.",
+   "exVi": "Tuyết nhiều thế này thì chậm trễ là khó tránh khỏi.",
    "topic": "extra-core"
   },
   {
@@ -3966,7 +3966,7 @@
    "vi": "theo đó, cho phù hợp",
    "def": "in a way that suits the situation",
    "ex": "Check the weather and dress accordingly.",
-   "exVi": "Hãy xem thời tiết và ăn mặc cho phù hợp.",
+   "exVi": "Xem thời tiết rồi ăn mặc cho phù hợp.",
    "topic": "extra-core"
   },
   {
@@ -3999,7 +3999,7 @@
    "vi": "biện pháp phòng ngừa",
    "def": "something done to avoid danger",
    "ex": "Wear gloves as a precaution.",
-   "exVi": "Hãy đeo găng tay để phòng ngừa.",
+   "exVi": "Hãy đeo găng tay cho an toàn.",
    "topic": "extra-core"
   },
   {
@@ -4142,7 +4142,7 @@
    "vi": "sự tham gia",
    "def": "the act of taking part",
    "ex": "Participation in the cleanup is free.",
-   "exVi": "Tham gia buổi dọn dẹp là miễn phí.",
+   "exVi": "Tham gia buổi dọn dẹp không mất phí.",
    "topic": "extra-core"
   },
   {
@@ -4153,7 +4153,7 @@
    "vi": "hoạt động tiếp cận cộng đồng",
    "def": "work to bring help to people who need it",
    "ex": "The clinic runs an outreach program for farmers.",
-   "exVi": "Phòng khám có chương trình tiếp cận nông dân.",
+   "exVi": "Phòng khám có chương trình đến tận nơi hỗ trợ nông dân.",
    "topic": "extra-core"
   },
   {
@@ -4271,10 +4271,10 @@
    "word": "drastically",
    "pos": "adv",
    "ipa": "/ˈdræstɪkli/",
-   "vi": "mạnh mẽ, triệt để",
+   "vi": "mạnh, đáng kể",
    "def": "in a sudden and extreme way",
    "ex": "The river has shrunk drastically.",
-   "exVi": "Con sông đã thu hẹp mạnh.",
+   "exVi": "Con sông đã thu hẹp đi rất nhiều.",
    "topic": "extra-core"
   },
   {
@@ -4296,7 +4296,7 @@
    "vi": "dồi dào, dư đủ",
    "def": "more than enough",
    "ex": "There is ample soup for everyone.",
-   "exVi": "Có dư súp cho mọi người.",
+   "exVi": "Súp còn nhiều, đủ cho mọi người.",
    "topic": "extra-core"
   },
   {
@@ -4362,7 +4362,7 @@
    "vi": "không có người trông",
    "def": "left alone, without anyone watching",
    "ex": "Never leave your bags unattended.",
-   "exVi": "Đừng bao giờ để túi không người trông.",
+   "exVi": "Đừng bao giờ để túi xách không có người trông.",
    "topic": "extra-core"
   },
   {
@@ -4373,7 +4373,7 @@
    "vi": "làm gián đoạn",
    "def": "to stop something from continuing normally",
    "ex": "Heavy snow disrupted bus service.",
-   "exVi": "Tuyết dày làm gián đoạn xe buýt.",
+   "exVi": "Tuyết dày làm gián đoạn các tuyến xe buýt.",
    "topic": "extra-core"
   },
   {
@@ -4406,7 +4406,7 @@
    "vi": "đáng công, bõ công",
    "def": "worth the time or effort",
    "ex": "The long climb was worthwhile.",
-   "exVi": "Chuyến leo dài thật đáng công.",
+   "exVi": "Leo lâu nhưng rất bõ công.",
    "topic": "extra-core"
   },
   {
@@ -4450,7 +4450,7 @@
    "vi": "đáng chú ý, phi thường",
    "def": "unusual in a way that people notice",
    "ex": "The mask is in remarkable condition.",
-   "exVi": "Chiếc mặt nạ còn nguyên vẹn đáng kinh ngạc.",
+   "exVi": "Thật đáng kinh ngạc, chiếc mặt nạ vẫn còn nguyên vẹn.",
    "topic": "extra-core"
   },
   {
@@ -4472,7 +4472,7 @@
    "vi": "sự thành thạo",
    "def": "the ability to do something well",
    "ex": "The job calls for proficiency in Spanish.",
-   "exVi": "Công việc cần thành thạo tiếng Tây Ban Nha.",
+   "exVi": "Công việc này đòi hỏi thành thạo tiếng Tây Ban Nha.",
    "topic": "extra-core"
   },
   {
@@ -4502,7 +4502,7 @@
    "word": "proceedings",
    "pos": "n",
    "ipa": "/prəˈsiːdɪŋz/",
-   "vi": "diễn biến cuộc họp, kỷ yếu",
+   "vi": "diễn biến (cuộc họp, phiên toà); kỷ yếu",
    "def": "the events at a formal meeting",
    "ex": "A reporter wrote down the proceedings.",
    "exVi": "Một phóng viên ghi lại diễn biến cuộc họp.",
@@ -4571,7 +4571,7 @@
    "vi": "vô giá, cực kỳ quý",
    "def": "extremely useful",
    "ex": "Your advice was invaluable to us.",
-   "exVi": "Lời khuyên của bạn vô cùng quý với chúng tôi.",
+   "exVi": "Lời khuyên của bạn vô cùng quý giá với chúng tôi.",
    "topic": "extra-core"
   },
   {
@@ -4593,7 +4593,7 @@
    "vi": "sự quảng bá, sự chú ý của công chúng",
    "def": "attention from newspapers, TV, and so on",
    "ex": "The rescue brought the zoo a lot of publicity.",
-   "exVi": "Vụ giải cứu khiến sở thú được chú ý nhiều.",
+   "exVi": "Nhờ vụ giải cứu, sở thú được nhiều người chú ý.",
    "topic": "extra-core"
   },
   {
@@ -4604,7 +4604,7 @@
    "vi": "bị lỗi",
    "def": "having a fault",
    "ex": "Return any defective toaster for a new one.",
-   "exVi": "Hãy trả lò nướng bị lỗi để đổi cái mới.",
+   "exVi": "Hãy mang lò nướng bị lỗi đến đổi cái mới.",
    "topic": "extra-core"
   },
   {
@@ -4648,7 +4648,7 @@
    "vi": "tinh gọn, tối ưu hoá",
    "def": "to make a process simpler and faster",
    "ex": "One form will streamline the whole process.",
-   "exVi": "Một mẫu đơn sẽ tinh gọn cả quy trình.",
+   "exVi": "Dùng chung một mẫu đơn sẽ giúp cả quy trình gọn hơn.",
    "topic": "extra-core"
   },
   {
@@ -4681,7 +4681,7 @@
    "vi": "sự phá sản",
    "def": "the state of being unable to pay debts",
    "ex": "Rising rents drove the café into bankruptcy.",
-   "exVi": "Tiền thuê tăng đẩy quán cà phê đến phá sản.",
+   "exVi": "Tiền thuê tăng khiến quán cà phê phá sản.",
    "topic": "extra-core"
   },
   {
@@ -4703,7 +4703,7 @@
    "vi": "sự sụt giảm, đi xuống",
    "def": "a fall in business activity",
    "ex": "The downturn hurt small hotels the most.",
-   "exVi": "Đợt sụt giảm ảnh hưởng nặng nhất đến khách sạn nhỏ.",
+   "exVi": "Khách sạn nhỏ chịu ảnh hưởng nặng nhất trong đợt suy giảm.",
    "topic": "extra-core"
   },
   {
@@ -4714,7 +4714,7 @@
    "vi": "sự đồng ý; đồng ý",
    "def": "permission or agreement",
    "ex": "Parents must give written consent.",
-   "exVi": "Phụ huynh phải đồng ý bằng văn bản.",
+   "exVi": "Phải có sự đồng ý bằng văn bản của phụ huynh.",
    "topic": "extra-core"
   },
   {
@@ -4736,7 +4736,7 @@
    "vi": "sự định giá, đánh giá",
    "def": "an opinion about value or quality",
    "ex": "The appraisal put the house at half a million.",
-   "exVi": "Bản định giá đưa ngôi nhà ở mức nửa triệu.",
+   "exVi": "Ngôi nhà được định giá nửa triệu.",
    "topic": "extra-core"
   },
   {
@@ -4813,7 +4813,7 @@
    "vi": "to lớn, rất nhiều",
    "def": "very great",
    "ex": "Volunteers made a tremendous difference.",
-   "exVi": "Tình nguyện viên đã tạo khác biệt to lớn.",
+   "exVi": "Các tình nguyện viên đã tạo ra thay đổi rất lớn.",
    "topic": "extra-core"
   },
   {

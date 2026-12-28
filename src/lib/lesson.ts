@@ -1,6 +1,6 @@
 // Bài học kiểu Duolingo: mỗi từ mới gặp lại nhiều lần với độ khó tăng dần,
 // có cả bài tập theo câu (Anh → Việt, Việt → Anh) và tự viết. Sai thì câu đó quay lại cuối bài.
-import { isStructureTopic, PHRASES, WORDS, type Word } from "@/data/vocab";
+import { findTopic, isStructureTopic, PHRASES, type Topic, WORDS, type Word } from "@/data/vocab";
 import {
   allWords,
   distractors,
@@ -368,6 +368,14 @@ export type Lesson = {
   newWords: Word[];
   reviewWords: Word[];
 };
+
+/** Chủ đề của "Bài học hôm nay": theo các từ mới sắp học, hết từ mới thì theo các từ sẽ ôn. */
+export function lessonTopics(state: State): Topic[] {
+  const fresh = newIds(state).slice(0, LESSON_NEW);
+  const ids = fresh.length ? fresh : dueIds(state).slice(0, LESSON_REVIEW);
+  const topics = ids.map((id) => findTopic(lookupWord(state, id)?.topic));
+  return [...new Set(topics)].filter((t): t is Topic => !!t);
+}
 
 /** Ghép bài: lần lượt từng "vòng" bậc của mọi từ, để mỗi từ quay lại nhiều lần xen kẽ nhau. */
 export function buildLesson(state: State, topic?: string): Lesson {

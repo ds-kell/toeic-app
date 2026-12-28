@@ -3,7 +3,7 @@ import { useCallback, useState } from 'react';
 import { View } from 'react-native';
 import { Icon } from '@/components/Icon';
 import { Button, Card, Pill, Progress, Screen, SectionTitle, T } from '@/components/ui';
-import { MOCK_TESTS, mockTest, questionsOf } from '@/data/mock';
+import { halfId, MOCK_TESTS, mockTest, questionsOf, READING_TESTS } from '@/data/mock';
 import { ask } from '@/lib/confirm';
 import { answeredCount, clearExam, estimateTotal, examLeft, loadExam, mmss, newExam, sumParts, type ExamSession } from '@/lib/exam';
 import { useStore } from '@/lib/store';
@@ -32,6 +32,7 @@ export default function ExamHome() {
     else go();
   };
   const history = [...state.exams].reverse();
+  const lastOf = (id: string) => history.find((r) => r.test === id);
 
   return (
     <>
@@ -47,9 +48,9 @@ export default function ExamHome() {
           </Card>
         ) : null}
 
-        <SectionTitle>Chọn đề</SectionTitle>
+        <SectionTitle>Nghe và đọc</SectionTitle>
         {MOCK_TESTS.map((t) => {
-          const last = history.find((r) => r.test === t.id);
+          const last = lastOf(t.id);
           return (
             <Card key={t.id} style={{ gap: space.md }}>
               <View style={{ gap: 4 }}>
@@ -57,19 +58,39 @@ export default function ExamHome() {
                 <T kind="sub">{`${questionsOf(t).length} câu · khoảng ${Math.round(examLeft(t, newExam(t)) / 60)} phút · đủ 7 phần`}</T>
                 {last ? <T kind="sub">{`Lần gần nhất đúng ${sumParts(last, [1, 2, 3, 4, 5, 6, 7]).join('/')} câu`}</T> : null}
               </View>
-              <Button title={last ? 'Thi lại' : 'Vào thi'} icon="timer" variant={open ? 'soft' : 'solid'} onPress={() => start(t.id)} />
+              <Button title={last ? 'Thi lại cả bài' : 'Thi cả bài'} icon="timer" variant={open ? 'soft' : 'solid'} onPress={() => start(t.id)} />
+              <View style={{ flexDirection: 'row', gap: space.sm }}>
+                <Button small title="Chỉ phần nghe" icon="headphones" variant="soft" style={{ flex: 1 }} onPress={() => start(halfId(t.id, 'listening'))} />
+                <Button small title="Chỉ phần đọc" icon="book" variant="soft" style={{ flex: 1 }} onPress={() => start(halfId(t.id, 'reading'))} />
+              </View>
+            </Card>
+          );
+        })}
+
+        <SectionTitle>Chỉ đọc · Part 5, 6, 7</SectionTitle>
+        <T kind="sub">Mỗi đề 100 câu trong 75 phút như phần Reading của đề thật. Câu hỏi lấy từ phần luyện tập, nên đề nào chưa luyện thì điểm sát hơn.</T>
+        {READING_TESTS.map((t) => {
+          const last = lastOf(t.id);
+          return (
+            <Card key={t.id} onPress={() => start(t.id)} style={{ flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: space.md }}>
+              <Icon name="book" size={20} color={c.primary} />
+              <View style={{ flex: 1 }}>
+                <T kind="h2">{t.title}</T>
+                <T kind="sub">{last ? `Lần gần nhất đúng ${sumParts(last, [5, 6, 7]).join('/')} câu` : `${questionsOf(t).length} câu · ${t.readingMinutes} phút`}</T>
+              </View>
+              <Icon name="chevron" size={14} color={c.sub} />
             </Card>
           );
         })}
 
         {history.length ? <SectionTitle>Lịch sử điểm</SectionTitle> : null}
         {history.map((r) => {
-          const { total } = estimateTotal(r);
+          const { total, max } = estimateTotal(r);
           const [ok, n] = sumParts(r, [1, 2, 3, 4, 5, 6, 7]);
           return (
             <Card key={r.at} onPress={() => router.push(`/learn/exam-result?at=${r.at}`)} style={{ flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: space.md }}>
               <View style={{ flex: 1, gap: 4 }}>
-                <T kind="h2">{`${total[0]}–${total[1]} điểm`}</T>
+                <T kind="h2">{`${total[0]}–${total[1]}/${max} điểm`}</T>
                 <T kind="sub">{`${mockTest(r.test)?.title ?? 'Đề đã gỡ'} · đúng ${ok}/${n} · ${new Date(r.at).toLocaleDateString('vi-VN')}`}</T>
               </View>
               <Icon name="chevron" size={14} color={c.sub} />

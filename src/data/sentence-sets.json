@@ -27,7 +27,7 @@
     {
      "id": "set-hiring:1705b96e",
      "en": "Before you apply, make sure your background matches the qualifications in the job ad.",
-     "vi": "Trước khi nộp đơn, hãy chắc chắn rằng nền tảng của bạn phù hợp với các yêu cầu về trình độ trong tin tuyển dụng.",
+     "vi": "Trước khi nộp đơn, hãy xem kinh nghiệm của mình có khớp với yêu cầu trình độ trong tin tuyển dụng không.",
      "words": [
       {
        "id": "apply-and-interviewing:apply",
@@ -209,7 +209,7 @@
     {
      "id": "set-job-ad:653b2522",
      "en": "There is an abundant supply of graduates seeking employment.",
-     "vi": "Có nguồn cung dồi dào các sinh viên tốt nghiệp đang tìm việc làm.",
+     "vi": "Hiện có rất nhiều sinh viên tốt nghiệp đang tìm việc làm.",
      "words": [
       {
        "id": "job-ads-recruitment:abundant",
@@ -256,7 +256,7 @@
     {
      "id": "set-job-ad:a663e7f7",
      "en": "The job is permanent and entitles you to four weeks of paid leave.",
-     "vi": "Đây là công việc lâu dài và cho bạn quyền nghỉ phép có lương bốn tuần.",
+     "vi": "Đây là công việc lâu dài và bạn được nghỉ phép có lương bốn tuần.",
      "words": [
       {
        "id": "exam-adj:permanent",
@@ -411,7 +411,7 @@
     {
      "id": "set-interview:0a02d057",
      "en": "He sounded hesitant and answered weakly, so the panel was not impressed.",
-     "vi": "Anh ấy có vẻ do dự và trả lời yếu ớt nên hội đồng không có ấn tượng tốt.",
+     "vi": "Anh ấy ngập ngừng, trả lời thiếu tự tin nên không gây được ấn tượng với hội đồng.",
      "words": [
       {
        "id": "apply-and-interviewing:hesitant",
@@ -649,7 +649,7 @@
     {
      "id": "set-new-staff:864778f0",
      "en": "He spoke nervously at first, but his team gave him encouragement.",
-     "vi": "Lúc đầu anh ấy nói năng lo lắng, nhưng cả nhóm đã động viên anh.",
+     "vi": "Lúc đầu anh ấy nói rất run, nhưng cả nhóm đã động viên anh.",
      "words": [
       {
        "id": "car-rentals:nervously",
@@ -707,7 +707,7 @@
     {
      "id": "set-new-staff:05cbb260",
      "en": "A good trainer shows initiative and has a friendly approach to teaching.",
-     "vi": "Một người huấn luyện giỏi thể hiện sự chủ động và có cách tiếp cận thân thiện khi dạy.",
+     "vi": "Người huấn luyện giỏi luôn chủ động và dạy một cách thân thiện.",
      "words": [
       {
        "id": "office-technology:initiative",
@@ -1136,7 +1136,7 @@
     {
      "id": "set-lease:34656438",
      "en": "The office is in good condition and is adjacent to the station.",
-     "vi": "Văn phòng ở trong tình trạng tốt và nằm sát nhà ga.",
+     "vi": "Văn phòng còn tốt và nằm sát nhà ga.",
      "words": [
       {
        "id": "renting-and-leasing:condition",
@@ -1235,7 +1235,7 @@
     {
      "id": "set-office:e1939d87",
      "en": "A quiet room is conducive to work because there are few distractions.",
-     "vi": "Một căn phòng yên tĩnh thuận lợi cho công việc vì có ít thứ gây xao nhãng.",
+     "vi": "Phòng yên tĩnh giúp làm việc tốt hơn vì ít bị xao nhãng.",
      "words": [
       {
        "id": "property-departments:conducive",
@@ -1519,7 +1519,7 @@
     {
      "id": "set-office-machines:5d6133b3",
      "en": "The machine is physically small but performs many functions.",
-     "vi": "Chiếc máy này nhỏ về kích thước nhưng làm được nhiều chức năng.",
+     "vi": "Chiếc máy này nhỏ gọn nhưng có nhiều chức năng.",
      "words": [
       {
        "id": "office-technology:physically",
@@ -1536,7 +1536,7 @@
     {
      "id": "set-office-machines:a391fdc0",
      "en": "A good manager stays on top of repairs and keeps daily work smooth.",
-     "vi": "Người quản lý giỏi luôn nắm việc sửa chữa và giữ cho công việc hằng ngày trôi chảy.",
+     "vi": "Người quản lý giỏi luôn theo sát việc sửa chữa để công việc hằng ngày suôn sẻ.",
      "words": [
       {
        "id": "office-technology:stay on top of",
@@ -1554,7 +1554,7 @@
     {
      "id": "set-office-machines:23d1dacc",
      "en": "Regular maintenance is crucial because it generates real savings.",
-     "vi": "Bảo trì thường xuyên rất quan trọng vì nó tạo ra khoản tiết kiệm thực sự.",
+     "vi": "Bảo trì thường xuyên rất quan trọng vì giúp tiết kiệm thật sự.",
      "words": [
       {
        "id": "extra:maintenance",
@@ -1681,7 +1681,7 @@
     {
      "id": "set-computers:85f8bd19",
      "en": "A quick search helped me identify the cause.",
-     "vi": "Một lượt tìm kiếm nhanh đã giúp tôi xác định nguyên nhân.",
+     "vi": "Tìm nhanh một lượt là tôi xác định được nguyên nhân.",
      "words": [
       {
        "id": "computers-and-the-internet:search",
@@ -1796,7 +1796,7 @@
     {
      "id": "set-technology:08405cc0",
      "en": "The process is technically difficult but worth the effort.",
-     "vi": "Quy trình này khó về mặt kỹ thuật nhưng xứng đáng với công sức.",
+     "vi": "Quy trình này khó về mặt kỹ thuật nhưng bõ công.",
      "words": [
       {
        "id": "electronics:process",
@@ -2211,7 +2211,7 @@
     {
      "id": "set-logistics:0f5470d3",
      "en": "Remember to keep the shelves sufficiently full.",
-     "vi": "Hãy nhớ giữ cho các kệ đủ hàng.",
+     "vi": "Nhớ để kệ lúc nào cũng đủ hàng.",
      "words": [
       {
        "id": "shipping:remember",
@@ -2390,7 +2390,7 @@
     {
      "id": "set-quality:59f1123d",
      "en": "The store took back the shirts because the color was not acceptable.",
-     "vi": "Cửa hàng đã nhận lại những chiếc áo vì màu sắc không chấp nhận được.",
+     "vi": "Cửa hàng đã nhận lại những chiếc áo vì màu không đạt yêu cầu.",
      "words": [
       {
        "id": "quality-control:take back",
@@ -2473,7 +2473,7 @@
     {
      "id": "set-warranty:cc8d7c59",
      "en": "The guarantee is valid until the expiration date.",
-     "vi": "Cam kết bảo hành có hiệu lực đến ngày hết hạn.",
+     "vi": "Bảo hành có hiệu lực đến ngày hết hạn.",
      "words": [
       {
        "id": "exam-n:guarantee",
@@ -2512,7 +2512,7 @@
     {
      "id": "set-warranty:1ea8ea66",
      "en": "The shop promises fast repairs and has an excellent reputation.",
-     "vi": "Cửa hàng hứa sửa chữa nhanh và có uy tín rất tốt.",
+     "vi": "Cửa hàng cam kết sửa nhanh và rất có uy tín.",
      "words": [
       {
        "id": "warranties:promise",
@@ -2729,7 +2729,7 @@
     {
      "id": "set-shopping:b5839c48",
      "en": "Buying online is a growing trend that is changing shoppers' behaviour.",
-     "vi": "Mua hàng trực tuyến là xu hướng đang tăng và làm thay đổi hành vi của người mua sắm.",
+     "vi": "Mua hàng trực tuyến đang là xu hướng và làm thay đổi hành vi của người mua sắm.",
      "words": [
       {
        "id": "shopping:trend",
@@ -3008,7 +3008,7 @@
     {
      "id": "set-marketing:e8d74551",
      "en": "It was a productive year, and sales grew significantly.",
-     "vi": "Đó là một năm hiệu quả và doanh số tăng đáng kể.",
+     "vi": "Đó là một năm làm ăn hiệu quả, doanh số tăng đáng kể.",
      "words": [
       {
        "id": "marketing:productive",
@@ -3695,7 +3695,7 @@
     {
      "id": "set-financial-report:b6e59c51",
      "en": "The company is financially healthy and highly profitable.",
-     "vi": "Công ty lành mạnh về tài chính và rất có lãi.",
+     "vi": "Công ty có tài chính vững và lãi cao.",
      "words": [
       {
        "id": "exam-adv:financially",
@@ -3801,7 +3801,7 @@
     {
      "id": "set-accounting:2aad236a",
      "en": "The firm accumulated large debts in its first year.",
-     "vi": "Công ty đã tích lũy những khoản nợ lớn trong năm đầu tiên.",
+     "vi": "Ngay năm đầu, công ty đã gánh những khoản nợ lớn.",
      "words": [
       {
        "id": "accounting:accumulate",
@@ -3915,7 +3915,7 @@
     {
      "id": "set-accounting:9be86b0e",
      "en": "The unpaid debt became a serious liability.",
-     "vi": "Khoản nợ chưa trả đã trở thành một gánh nặng nghiêm trọng.",
+     "vi": "Khoản nợ chưa trả đã trở thành gánh nặng lớn.",
      "words": [
       {
        "id": "accounting:debt",
@@ -4110,7 +4110,7 @@
     {
      "id": "set-billing:9bab789b",
      "en": "The hotel charged me for a beverage I did not order.",
-     "vi": "Khách sạn tính tiền tôi một đồ uống mà tôi không gọi.",
+     "vi": "Khách sạn tính tiền cả món đồ uống tôi không gọi.",
      "words": [
       {
        "id": "invoice:charge",
@@ -4127,7 +4127,7 @@
     {
      "id": "set-billing:595bf641",
      "en": "The terms state precisely when payment is due.",
-     "vi": "Các điều khoản nêu chính xác khi nào phải thanh toán.",
+     "vi": "Điều khoản ghi rõ khi nào phải thanh toán.",
      "words": [
       {
        "id": "invoice:terms",
@@ -4837,7 +4837,7 @@
     {
      "id": "set-partners:765705d6",
      "en": "A cooperative partner is someone you can count on.",
-     "vi": "Một đối tác có tinh thần hợp tác là người bạn có thể trông cậy.",
+     "vi": "Đối tác biết hợp tác là người bạn có thể trông cậy.",
      "words": [
       {
        "id": "exam-adj:cooperative",
@@ -4932,7 +4932,7 @@
     {
      "id": "set-partners:3117c984",
      "en": "The new shop is a welcome addition to our chain of stores.",
-     "vi": "Cửa hàng mới là một sự bổ sung đáng mừng cho chuỗi cửa hàng của chúng tôi.",
+     "vi": "Chúng tôi rất vui khi chuỗi cửa hàng có thêm cửa hàng mới này.",
      "words": [
       {
        "id": "exam-n:addition",
@@ -4997,7 +4997,7 @@
     {
      "id": "set-mail:06e45813",
      "en": "The layout of the card is simple but shows elegance.",
-     "vi": "Bố cục của tấm thiệp đơn giản nhưng thể hiện sự thanh lịch.",
+     "vi": "Bố cục của tấm thiệp đơn giản mà thanh lịch.",
      "words": [
       {
        "id": "correspondence:layout",
@@ -5031,7 +5031,7 @@
     {
      "id": "set-mail:6c3c77d3",
      "en": "Volunteers assembled hundreds of names for the petition.",
-     "vi": "Các tình nguyện viên đã thu thập hàng trăm tên cho đơn kiến nghị.",
+     "vi": "Các tình nguyện viên đã xin được hàng trăm người ký tên vào đơn kiến nghị.",
      "words": [
       {
        "id": "correspondence:assemble",
@@ -5048,7 +5048,7 @@
     {
      "id": "set-mail:a50a08ff",
      "en": "Register the package so that you can verify its arrival.",
-     "vi": "Hãy gửi bảo đảm gói hàng để bạn có thể xác minh khi nó đến.",
+     "vi": "Hãy gửi bảo đảm để kiểm tra được khi nào gói hàng đến nơi.",
      "words": [
       {
        "id": "correspondence:register",
@@ -5473,7 +5473,7 @@
     {
      "id": "set-airport:702eb72b",
      "en": "Bad weather delayed the flight, which finally departed at noon.",
-     "vi": "Thời tiết xấu làm chuyến bay bị hoãn, cuối cùng nó khởi hành lúc trưa.",
+     "vi": "Thời tiết xấu làm chuyến bay bị hoãn, đến trưa mới khởi hành.",
      "words": [
       {
        "id": "general-travel:delay",
@@ -5559,7 +5559,7 @@
     {
      "id": "set-airport:6650ebd1",
      "en": "Put a tag on your bag so you can distinguish it instantly.",
-     "vi": "Hãy gắn thẻ vào túi để bạn có thể nhận ra nó ngay lập tức.",
+     "vi": "Hãy gắn thẻ vào túi để nhận ra ngay lập tức.",
      "words": [
       {
        "id": "airlines:distinguish",
@@ -5694,7 +5694,7 @@
     {
      "id": "set-transport:a44048d4",
      "en": "A new restriction keeps bicycles away from the station entrance.",
-     "vi": "Một quy định hạn chế mới không cho xe đạp đến gần lối vào nhà ga.",
+     "vi": "Quy định mới cấm xe đạp đến gần lối vào nhà ga.",
      "words": [
       {
        "id": "exam-n:restriction",
@@ -5887,7 +5887,7 @@
     {
      "id": "set-trips:2d5c8982",
      "en": "A local guide showed us a path that was not familiar to tourists.",
-     "vi": "Một hướng dẫn viên địa phương chỉ cho chúng tôi con đường không quen thuộc với du khách.",
+     "vi": "Một hướng dẫn viên địa phương chỉ cho chúng tôi một con đường ít du khách biết.",
      "words": [
       {
        "id": "selecting-a-restaurant:guide",
@@ -5999,7 +5999,7 @@
     {
      "id": "set-hotel:36b720e3",
      "en": "Our policy precludes changes to a paid reservation.",
-     "vi": "Chính sách của chúng tôi không cho phép thay đổi đặt phòng đã thanh toán.",
+     "vi": "Theo quy định của chúng tôi, phòng đã thanh toán thì không được đổi.",
      "words": [
       {
        "id": "health:policy",
@@ -6079,7 +6079,7 @@
     {
      "id": "set-hotel:005fadc6",
      "en": "Guests at the deluxe rate receive a complimentary breakfast.",
-     "vi": "Khách ở mức giá hạng sang được ăn sáng miễn phí.",
+     "vi": "Khách đặt phòng hạng sang được ăn sáng miễn phí.",
      "words": [
       {
        "id": "trains:deluxe",
@@ -6143,7 +6143,7 @@
     {
      "id": "set-restaurant:2032683c",
      "en": "The chef daringly mixed sweet and salty elements.",
-     "vi": "Đầu bếp táo bạo pha trộn các yếu tố ngọt và mặn.",
+     "vi": "Đầu bếp táo bạo kết hợp vị ngọt với vị mặn.",
      "words": [
       {
        "id": "selecting-a-restaurant:daringly",
@@ -6288,7 +6288,7 @@
     {
      "id": "set-lunch:e0db8854",
      "en": "It fell to me to make the lunch list.",
-     "vi": "Việc lập danh sách bữa trưa thuộc về tôi.",
+     "vi": "Tôi được giao lập danh sách bữa trưa.",
      "words": [
       {
        "id": "ordering-lunch:fall to",
@@ -6323,7 +6323,7 @@
     {
      "id": "set-lunch:6c8573f6",
      "en": "Free lunches are commonly offered, but they can be a burden on the budget.",
-     "vi": "Bữa trưa miễn phí thường được cung cấp, nhưng có thể là gánh nặng cho ngân sách.",
+     "vi": "Nhiều nơi đãi bữa trưa miễn phí, nhưng khoản này có thể thành gánh nặng cho ngân sách.",
      "words": [
       {
        "id": "ordering-lunch:commonly",
@@ -6477,7 +6477,7 @@
     {
      "id": "set-cooking:9e72083b",
      "en": "The food festival draws an influx of tourists.",
-     "vi": "Lễ hội ẩm thực thu hút một lượng lớn du khách đổ về.",
+     "vi": "Lễ hội ẩm thực thu hút rất đông du khách đổ về.",
      "words": [
       {
        "id": "cooking-as-a-career:draw",
@@ -7231,7 +7231,7 @@
     {
      "id": "set-music:8c7b51c6",
      "en": "Children who study music broaden their interests.",
-     "vi": "Trẻ em học nhạc mở rộng sở thích của mình.",
+     "vi": "Học nhạc giúp trẻ có thêm nhiều sở thích.",
      "words": [
       {
        "id": "music:music",
@@ -7624,7 +7624,7 @@
     {
      "id": "set-communication:12934fff",
      "en": "Under close scrutiny, the report proved reliable.",
-     "vi": "Khi được xem xét kỹ lưỡng, báo cáo tỏ ra đáng tin cậy.",
+     "vi": "Xem xét kỹ lưỡng thì báo cáo này đáng tin cậy.",
      "words": [
       {
        "id": "property-departments:scrutiny",
@@ -7658,7 +7658,7 @@
     {
      "id": "set-communication:478e5b78",
      "en": "The storm effectively shut down the city.",
-     "vi": "Cơn bão gần như làm cả thành phố ngừng hoạt động.",
+     "vi": "Cơn bão gần như làm cả thành phố tê liệt.",
      "words": [
       {
        "id": "exam-adv:effectively",
@@ -7683,7 +7683,7 @@
     {
      "id": "set-career:d28bdfb0",
      "en": "My first employer gave me the opportunity to work abroad.",
-     "vi": "Người chủ đầu tiên đã cho tôi cơ hội làm việc ở nước ngoài.",
+     "vi": "Công ty đầu tiên tôi làm đã cho tôi cơ hội làm việc ở nước ngoài.",
      "words": [
       {
        "id": "extra:employer",
@@ -8114,7 +8114,7 @@
     {
      "id": "set-customers:d05b9461",
      "en": "They advertise mostly to young consumers.",
-     "vi": "Họ chủ yếu quảng cáo tới người tiêu dùng trẻ.",
+     "vi": "Họ chủ yếu nhắm quảng cáo vào người tiêu dùng trẻ.",
      "words": [
       {
        "id": "extra:advertise",
@@ -8382,7 +8382,7 @@
     {
      "id": "set-building:1a461c73",
      "en": "It is hard to find a replacement for these tiles in our region.",
-     "vi": "Khó tìm được loại thay thế cho những viên gạch này trong vùng chúng tôi.",
+     "vi": "Ở vùng chúng tôi rất khó tìm loại gạch thay thế cho những viên này.",
      "words": [
       {
        "id": "extra:replacement",
@@ -8407,7 +8407,7 @@
     {
      "id": "set-on-the-road:ebc423e0",
      "en": "Heavy traffic made my commute an hour longer.",
-     "vi": "Đường đông xe làm quãng đường đi làm của tôi dài thêm một tiếng.",
+     "vi": "Đường đông nên tôi đi làm mất thêm một tiếng.",
      "words": [
       {
        "id": "extra:traffic",
@@ -8544,7 +8544,7 @@
     {
      "id": "set-on-the-road:509bbbd1",
      "en": "We celebrated the occasion with cake and music.",
-     "vi": "Chúng tôi ăn mừng dịp này bằng bánh ngọt và âm nhạc.",
+     "vi": "Chúng tôi ăn mừng dịp này với bánh ngọt và âm nhạc.",
      "words": [
       {
        "id": "extra:celebrate",
@@ -8654,7 +8654,7 @@
     {
      "id": "set-describing:acb7e2cf",
      "en": "The entire street is closed for ongoing repairs.",
-     "vi": "Cả con phố bị đóng vì việc sửa chữa đang diễn ra.",
+     "vi": "Cả con phố bị chặn vì đang sửa chữa.",
      "words": [
       {
        "id": "extra:entire",
@@ -8688,7 +8688,7 @@
     {
      "id": "set-describing:8055524f",
      "en": "The recent change to the menu was made without prior notice.",
-     "vi": "Thay đổi gần đây trong thực đơn được thực hiện mà không báo trước.",
+     "vi": "Thực đơn mới đổi gần đây mà không hề báo trước.",
      "words": [
       {
        "id": "extra:recent",

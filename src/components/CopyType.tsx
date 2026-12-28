@@ -45,7 +45,10 @@ export function CopyType({ word }: { word: string }) {
   return (
     <View style={{ gap: 6 }}>
       <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
-        <T kind="caption">GÕ LẠI TỪ ĐỂ NHỚ MẶT CHỮ</T>
+        {/* Từ cần gõ nằm sát ô: mở bàn phím lên vẫn nhìn thấy */}
+        <T kind="sub" style={{ flexShrink: 1 }}>
+          Gõ lại từ: <T style={{ fontWeight: '800' }} color={c.primary}>{word}</T>
+        </T>
         {reps ? <T kind="caption" color={c.good}>{`ĐÚNG ${reps} LẦN`}</T> : null}
       </View>
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: space.sm, backgroundColor: bg, borderColor: border, borderWidth: 1.5, borderRadius: radius.md, paddingHorizontal: space.md }}>
@@ -58,7 +61,7 @@ export function CopyType({ word }: { word: string }) {
           spellCheck={false}
           autoComplete="off"
           returnKeyType="done"
-          placeholder={`Gõ: ${word}`}
+          placeholder="Gõ vào đây…"
           placeholderTextColor={c.sub}
           style={{ flex: 1, paddingVertical: 12, fontSize: 18, fontWeight: '600', color: c.text, textAlign: 'center' }}
         />
@@ -72,7 +75,7 @@ export function CopyType({ word }: { word: string }) {
       </View>
       {wrong ? (
         <T kind="sub" color={c.bad} center>
-          Chưa đúng, nhìn lại từ phía trên nhé
+          Chưa đúng, nhìn lại từ mẫu nhé
         </T>
       ) : done ? (
         <T kind="sub" color={c.good} center>

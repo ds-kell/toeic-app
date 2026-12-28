@@ -13,7 +13,7 @@ import { LETTERS } from '@/data/grammar';
 import { listeningAudio } from '@/data/listening';
 import { mockTest, PART_NAME, questionsOf, type MockGroup, type MockTest, type Part } from '@/data/mock';
 import { ask } from '@/lib/confirm';
-import { answeredCount, clearExam, examLeft, gradeExam, listeningClips, listeningLeft, loadExam, mmss, newExam, readingQuestions, saveExamSession, type ExamSession } from '@/lib/exam';
+import { answeredCount, clearExam, examLeft, gradeExam, listeningClips, listeningLeft, loadExam, mmss, newExam, readingQuestions, saveExamSession, started, type ExamSession } from '@/lib/exam';
 import { haptic } from '@/lib/feedback';
 import { stopSpeaking } from '@/lib/speech';
 import { useStore } from '@/lib/store';
@@ -61,7 +61,8 @@ function Runner({ test, initial }: { test: MockTest; initial: ExamSession }) {
   const total = useMemo(() => questionsOf(test).length, [test]);
   const clip = clips[s.clip];
   const inReading = !clip;
-  const fresh = s.clip === 0 && s.at === 0;
+  const hasReading = reading.length > 0;
+  const fresh = !started(test, s);
   const answered = answeredCount(test, s);
 
   // ---------- Lưu bài đang làm ----------
@@ -70,7 +71,7 @@ function Runner({ test, initial }: { test: MockTest; initial: ExamSession }) {
   }, [s]);
   const save = useEffectEvent(() => {
     const x = live.current;
-    if (!done.current && (x.clip > 0 || x.at > 0)) saveExamSession(x);
+    if (!done.current && started(test, x)) saveExamSession(x);
   });
   useEffect(() => save(), [s.answers, s.flags, s.clip, s.pos, running]);
   useEffect(() => {
@@ -128,8 +129,13 @@ function Runner({ test, initial }: { test: MockTest; initial: ExamSession }) {
     return () => clearInterval(t);
   }, [running, inReading]);
   useEffect(() => {
-    if (inReading && s.left <= 0) timeUp();
-  }, [inReading, s.left]);
+    if (inReading && hasReading && s.left <= 0) timeUp();
+  }, [inReading, hasReading, s.left]);
+  // Chỉ thi nghe: hết đoạn cuối là xong bài
+  const listeningDone = useEffectEvent(() => finish(false));
+  useEffect(() => {
+    if (inReading && !hasReading) listeningDone();
+  }, [inReading, hasReading]);
 
   const submit = () => {
     const blank = total - answered;
@@ -138,6 +144,8 @@ function Runner({ test, initial }: { test: MockTest; initial: ExamSession }) {
     ask('Nộp bài?', note ? `Còn ${note}.` : 'Nộp xong sẽ không sửa được đáp án.', 'Nộp bài', () => finish(false));
   };
   const answer = (num: number, k: number) => setS((p) => ({ ...p, answers: { ...p.answers, [num]: k } }));
+
+  if (inReading && !hasReading) return <Loading />;
 
   // ---------- Bìa: trước khi bắt đầu, hoặc đang tạm dừng ----------
   if (!running) {
@@ -161,8 +169,8 @@ function Runner({ test, initial }: { test: MockTest; initial: ExamSession }) {
           <Card style={{ gap: space.md }}>
             {(fresh
               ? [
-                  ['headphones', `Phần nghe khoảng ${Math.round(listeningLeft(clips, s) / 60)} phút: mỗi bài phát một lần, tự chuyển câu, không quay lại được.`],
-                  ['book', `Phần đọc ${test.readingMinutes} phút: quay lại câu trước và đánh dấu câu tuỳ ý, hết giờ tự nộp bài.`],
+                  ...(clips.length ? [['headphones', `Phần nghe khoảng ${Math.round(listeningLeft(clips, s) / 60)} phút: mỗi bài phát một lần, tự chuyển câu, không quay lại được.`]] : []),
+                  ...(hasReading ? [['book', `Phần đọc ${test.readingMinutes} phút: quay lại câu trước và đánh dấu câu tuỳ ý, hết giờ tự nộp bài.`]] : []),
                   ['pause', 'Tạm dừng hoặc thoát app thì đồng hồ dừng lại, vào lại sẽ làm tiếp từ đúng chỗ đó.'],
                 ]
               : [

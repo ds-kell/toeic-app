@@ -63,6 +63,7 @@ export default function Quiz() {
 
   return (
     <LearnShell
+      leaveNote="Các câu đã trả lời vẫn được ghi nhận, nhưng lần sau sẽ là một lượt luyện mới."
       progress={(i + (answered ? 1 : 0)) / questions.length}
       right={<T kind="sub">{`${i + 1}/${questions.length}`}</T>}
       footer={

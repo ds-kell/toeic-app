@@ -4,6 +4,7 @@ import { Pressable, View } from 'react-native';
 import Animated, { FadeInDown, ZoomIn } from 'react-native-reanimated';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { haptic } from '@/lib/feedback';
+import { useLeaveGuard } from '@/lib/leaveGuard';
 import { radius, space, useColors } from '@/theme';
 import { Glow, HoloRing } from './Holo';
 import { Icon, type IconName } from './Icon';
@@ -14,8 +15,10 @@ export function close() {
   else router.replace('/home');
 }
 
-export function LearnShell({ children, progress, right, footer }: { children: ReactNode; progress?: number; right?: ReactNode; footer?: ReactNode }) {
+/** `leaveNote`: đang học dở, thoát thì hỏi lại kèm lời nhắc này. Không truyền (màn kết quả) thì thoát ngay. */
+export function LearnShell({ children, progress, right, footer, leaveNote }: { children: ReactNode; progress?: number; right?: ReactNode; footer?: ReactNode; leaveNote?: string }) {
   const c = useColors();
+  useLeaveGuard(leaveNote !== undefined, 'Thoát bài đang học?', leaveNote ?? '');
   return (
     <SafeAreaView style={{ flex: 1, backgroundColor: c.bg }} edges={['top', 'bottom', 'left', 'right']}>
       <Glow />

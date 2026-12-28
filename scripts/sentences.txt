@@ -10,7 +10,7 @@
 
 ## set-hiring | Getting hired | Tuyển dụng: từ tin đăng đến ngày đầu đi làm | 👔
 All [candidates] must [submit] two references before the interview. | Tất cả ứng viên phải nộp hai thư giới thiệu trước buổi phỏng vấn. | submit=nộp
-Before you [apply], make sure your [background] matches the [qualifications] in the job ad. | Trước khi nộp đơn, hãy chắc chắn rằng nền tảng của bạn phù hợp với các yêu cầu về trình độ trong tin tuyển dụng.
+Before you [apply], make sure your [background] matches the [qualifications] in the job ad. | Trước khi nộp đơn, hãy xem kinh nghiệm của mình có khớp với yêu cầu trình độ trong tin tuyển dụng không.
 We offer a [salary] [commensurate] with [experience]. | Chúng tôi trả mức lương tương xứng với kinh nghiệm.
 The company plans to [hire] three [technicians] with good computer [skills]. | Công ty dự định tuyển ba kỹ thuật viên có kỹ năng máy tính tốt. | hire=tuyển, thuê
 She [presented] her [accomplishments] with [confidence] during the interview. | Cô ấy tự tin trình bày các thành tích của mình trong buổi phỏng vấn. | present=trình bày; confidence=sự tự tin
@@ -20,9 +20,9 @@ Each new [recruit] works with a [mentor] during the first month of [training]. |
 ## set-job-ad | Reading job ads | Tin tuyển dụng: yêu cầu công việc | 📋
 The job [profile] calls for [advanced] computer [knowledge]. | Bản mô tả công việc yêu cầu kiến thức máy tính nâng cao. | profile=bản mô tả; advanced=nâng cao
 Reading every application is [time-consuming] but [necessary]. | Đọc từng đơn ứng tuyển thì tốn thời gian nhưng cần thiết.
-There is an [abundant] [supply] of graduates [seeking] [employment]. | Có nguồn cung dồi dào các sinh viên tốt nghiệp đang tìm việc làm. | supply=nguồn cung; abundant=dồi dào
+There is an [abundant] [supply] of graduates [seeking] [employment]. | Hiện có rất nhiều sinh viên tốt nghiệp đang tìm việc làm. | supply=nguồn cung; abundant=dồi dào
 She is a perfect [match] for this [position]. | Cô ấy là người hoàn toàn phù hợp với vị trí này. | match=người phù hợp
-The job is [permanent] and [entitles] you to four weeks of paid leave. | Đây là công việc lâu dài và cho bạn quyền nghỉ phép có lương bốn tuần. | entitle=cho quyền hưởng
+The job is [permanent] and [entitles] you to four weeks of paid leave. | Đây là công việc lâu dài và bạn được nghỉ phép có lương bốn tuần. | entitle=cho quyền hưởng
 Drivers must be [certified] and carry a [valid] [license]. | Tài xế phải có chứng chỉ và mang theo giấy phép còn hiệu lực.
 We [brought together] a small team to [come up with] a better job ad. | Chúng tôi tập hợp một nhóm nhỏ để nghĩ ra một tin tuyển dụng hay hơn. | come up with=nghĩ ra
 The [former] teacher is [open to] working in another [profession]. | Người giáo viên cũ này sẵn lòng làm việc trong một nghề khác. | open to=sẵn lòng, cởi mở với
@@ -31,7 +31,7 @@ A college degree is a [prerequisite] for this job, but [applicants] can [obtain]
 ## set-interview | At the interview | Phỏng vấn: hỏi, đáp và đánh giá | 💬
 Always [be ready for] questions about your [weaknesses]. | Hãy luôn sẵn sàng cho các câu hỏi về điểm yếu của bạn.
 The manager [called in] two [qualified>exam-adj:qualified] [applicants] with impressive [skills]. | Quản lý đã mời hai người nộp đơn đủ năng lực có kỹ năng ấn tượng đến phỏng vấn.
-He sounded [hesitant] and answered [weakly], so the panel was not [impressed]. | Anh ấy có vẻ do dự và trả lời yếu ớt nên hội đồng không có ấn tượng tốt.
+He sounded [hesitant] and answered [weakly], so the panel was not [impressed]. | Anh ấy ngập ngừng, trả lời thiếu tự tin nên không gây được ấn tượng với hội đồng.
 Her answers were [convincing>exam-adj:convincing], and she seemed [confident] and [personable]. | Các câu trả lời của cô ấy rất thuyết phục, và cô ấy có vẻ tự tin, dễ mến.
 We will [follow up] with each [applicant] [shortly] after the interview. | Chúng tôi sẽ liên lạc lại với từng người nộp đơn ngay sau buổi phỏng vấn. | follow up=liên lạc lại
 The panel must stay [impartial] and [judge] every answer [objectively]. | Hội đồng phải công tâm và đánh giá mọi câu trả lời một cách khách quan.
@@ -44,10 +44,10 @@ The trainer [instructed] us to [practice] the steps every day. | Người huấn
 If you miss a class, your [supervisor] will help you [catch up]. | Nếu bạn lỡ một buổi học, người giám sát sẽ giúp bạn theo kịp. | catch up=theo kịp
 The [apprentice] [looks up to] the head chef and works [diligently]. | Người học việc kính trọng bếp trưởng và làm việc chăm chỉ.
 This course helps staff [update] their [skills] and [keep up with] new tools. | Khóa học này giúp nhân viên cập nhật kỹ năng và theo kịp các công cụ mới.
-He spoke [nervously] at first, but his team gave him [encouragement]. | Lúc đầu anh ấy nói năng lo lắng, nhưng cả nhóm đã động viên anh.
+He spoke [nervously] at first, but his team gave him [encouragement]. | Lúc đầu anh ấy nói rất run, nhưng cả nhóm đã động viên anh.
 The first [session] gives an [overview] of the company's [mission]. | Buổi đầu tiên giới thiệu tổng quan về sứ mệnh của công ty. | overview=cái nhìn tổng quan
 It took me a month to become [accustomed to] the new [system]. | Tôi mất một tháng để quen với hệ thống mới. | accustom to=quen với
-A good trainer shows [initiative] and has a friendly [approach] to teaching. | Một người huấn luyện giỏi thể hiện sự chủ động và có cách tiếp cận thân thiện khi dạy. | initiative=sự chủ động; approach=cách tiếp cận
+A good trainer shows [initiative] and has a friendly [approach] to teaching. | Người huấn luyện giỏi luôn chủ động và dạy một cách thân thiện. | initiative=sự chủ động; approach=cách tiếp cận
 
 ## set-pay | Pay and benefits | Lương, phúc lợi và nghỉ hưu | 💵
 The union will [negotiate] higher [wages] for factory workers. | Công đoàn sẽ đàm phán mức lương cao hơn cho công nhân nhà máy.
@@ -74,14 +74,14 @@ The [lease] ends in May, but we have the [option] to [extend] it. | Hợp đồn
 Do not get [locked into] a [contract] that you cannot [get out of]. | Đừng để bị ràng buộc vào một hợp đồng mà bạn không thể rút ra. | get out of=thoát khỏi, rút ra
 The rent [fluctuates] and is [subject to] change every year. | Tiền thuê biến động và có thể thay đổi hằng năm. | subject to=có thể bị
 The people who [occupy] the second floor are [apprehensive] about the noise. | Những người ở tầng hai lo ngại về tiếng ồn. | apprehensive=lo ngại
-The office is in good [condition] and is [adjacent] to the station. | Văn phòng ở trong tình trạng tốt và nằm sát nhà ga.
+The office is in good [condition] and is [adjacent] to the station. | Văn phòng còn tốt và nằm sát nhà ga.
 [Due to] special [circumstances], the owner lowered the rent. | Do hoàn cảnh đặc biệt, chủ nhà đã giảm tiền thuê.
 Rising rents are an [indicator] of strong [demand] for office space. | Giá thuê tăng là dấu hiệu cho thấy nhu cầu văn phòng cao. | indicator=dấu hiệu, chỉ báo
 The building is [centrally] located, in close [proximity] to shops and banks. | Tòa nhà nằm ở trung tâm, gần các cửa hàng và ngân hàng.
 The owner [restored] the old [lobby] during the [renovation]. | Chủ nhà đã phục hồi sảnh cũ trong đợt cải tạo.
 
 ## set-office | A day at the office | Một ngày ở văn phòng | 🏢
-A quiet room is [conducive] to work because there are few [distractions]. | Một căn phòng yên tĩnh thuận lợi cho công việc vì có ít thứ gây xao nhãng. | conducive=thuận lợi cho
+A quiet room is [conducive] to work because there are few [distractions]. | Phòng yên tĩnh giúp làm việc tốt hơn vì ít bị xao nhãng. | conducive=thuận lợi cho
 Some people talk [inconsiderately] on the phone, so it is hard to [concentrate]. | Một số người nói chuyện điện thoại thiếu ý tứ nên rất khó tập trung. | inconsiderately=thiếu ý tứ
 The repairs may cause some [disruption] and [hamper] our work. | Việc sửa chữa có thể gây gián đoạn và cản trở công việc của chúng ta.
 Staff may dress [casually] on Fridays but must still follow the dress [code]. | Nhân viên có thể mặc thoải mái vào thứ Sáu nhưng vẫn phải theo quy định trang phục. | casually=thoải mái
@@ -97,9 +97,9 @@ Tim [is in charge of] [setting up] the new computers. | Tim chịu trách nhiệ
 The [outdated] machine was [replaced] with a more [efficient] model. | Chiếc máy lỗi thời đã được thay bằng một mẫu hiệu quả hơn. | outdated=lỗi thời
 If the problem [recurs], call the service [provider]. | Nếu sự cố lặp lại, hãy gọi cho nhà cung cấp dịch vụ.
 A [technician] checks the [equipment] [periodically] to [prevent] problems. | Kỹ thuật viên kiểm tra thiết bị định kỳ để ngăn ngừa sự cố.
-The machine is [physically] small but performs many [functions]. | Chiếc máy này nhỏ về kích thước nhưng làm được nhiều chức năng.
-A good manager [stays on top of] repairs and keeps daily work [smooth]. | Người quản lý giỏi luôn nắm việc sửa chữa và giữ cho công việc hằng ngày trôi chảy. | smooth=trôi chảy
-Regular [maintenance] is [crucial] because it [generates] real savings. | Bảo trì thường xuyên rất quan trọng vì nó tạo ra khoản tiết kiệm thực sự.
+The machine is [physically] small but performs many [functions]. | Chiếc máy này nhỏ gọn nhưng có nhiều chức năng.
+A good manager [stays on top of] repairs and keeps daily work [smooth]. | Người quản lý giỏi luôn theo sát việc sửa chữa để công việc hằng ngày suôn sẻ. | smooth=trôi chảy
+Regular [maintenance] is [crucial] because it [generates] real savings. | Bảo trì thường xuyên rất quan trọng vì giúp tiết kiệm thật sự.
 
 ## set-computers | Computers and data | Máy tính và dữ liệu | 💻
 We [networked] the computers to give everyone [access] to the files. | Chúng tôi đã kết nối các máy tính để mọi người đều truy cập được tệp.
@@ -107,7 +107,7 @@ This [software] is not [compatible] with my laptop. | Phần mềm này không t
 Do not [ignore] the [warning] [displayed] on the screen. | Đừng bỏ qua cảnh báo hiển thị trên màn hình.
 If you cannot [figure out] the problem, [shut down] the computer. | Nếu không tìm ra vấn đề, hãy tắt máy tính. | figure out=tìm ra
 The system [automatically] [duplicates] each file in case of a [failure]. | Hệ thống tự động sao chép từng tệp phòng khi có sự cố. | failure=sự cố, hỏng hóc
-A quick [search] helped me [identify] the cause. | Một lượt tìm kiếm nhanh đã giúp tôi xác định nguyên nhân.
+A quick [search] helped me [identify] the cause. | Tìm nhanh một lượt là tôi xác định được nguyên nhân.
 One small [disk] can [store] thousands of photos. | Một chiếc đĩa nhỏ có thể lưu hàng nghìn bức ảnh.
 The company [allocated] more [resources] to data safety. | Công ty đã phân bổ thêm nguồn lực cho an toàn dữ liệu.
 The team acted [instantly] to stop the [spread] of the virus. | Nhóm đã hành động ngay lập tức để ngăn vi-rút lây lan.
@@ -115,7 +115,7 @@ I [deleted] the file by accident, and there was no [trace] of it on the [disk]. 
 
 ## set-technology | New technology | Công nghệ và thiết bị mới | 📱
 The phone started a [revolution] and quickly gained [popularity]. | Chiếc điện thoại này mở đầu một cuộc cách mạng và nhanh chóng trở nên phổ biến.
-The [process] is [technically] difficult but worth the effort. | Quy trình này khó về mặt kỹ thuật nhưng xứng đáng với công sức.
+The [process] is [technically] difficult but worth the effort. | Quy trình này khó về mặt kỹ thuật nhưng bõ công.
 The screen is [sharp] and shows no [reflection]. | Màn hình sắc nét và không bị phản chiếu. | sharp=sắc nét
 [Advances] in design led to a [significant] [reduction] in weight. | Những tiến bộ trong thiết kế đã giúp giảm đáng kể trọng lượng.
 The [magnetic] cover [protects] the screen. | Nắp nam châm bảo vệ màn hình.
@@ -138,7 +138,7 @@ A boat brings fresh [supplies] to the [harbor] each week. | Mỗi tuần một c
 Workers [cataloged] the goods and [stocked] the shelves. | Công nhân đã lập danh mục hàng hóa và xếp đầy các kệ. | stock=xếp hàng lên kệ
 Careful packing is an [integral] part of the [delivery] [process]. | Đóng gói cẩn thận là một phần không thể thiếu của quá trình giao hàng.
 We need a [lead time] of ten days to [ship] large orders. | Chúng tôi cần thời gian chuẩn bị mười ngày để gửi các đơn hàng lớn. | lead time=thời gian chuẩn bị trước khi giao
-[Remember] to keep the shelves [sufficiently] full. | Hãy nhớ giữ cho các kệ đủ hàng.
+[Remember] to keep the shelves [sufficiently] full. | Nhớ để kệ lúc nào cũng đủ hàng.
 The clerk [hastily] wrote the wrong [destination] on the box. | Nhân viên vội vàng ghi sai nơi đến trên thùng hàng.
 Fuel prices rose [substantially], so we must [economize]. | Giá nhiên liệu tăng đáng kể nên chúng ta phải tiết kiệm. | substantially=đáng kể
 This truck can [hold] a [maximum] of 200 boxes. | Chiếc xe tải này chứa được tối đa 200 thùng.
@@ -149,15 +149,15 @@ All goods must [conform] to our [quality] standards. | Mọi hàng hóa phải �
 The [garments] are checked for [wrinkles] and loose threads. | Quần áo được kiểm tra xem có nếp nhăn và chỉ thừa không.
 The parts are cut [uniformly] to the [exact] [dimensions]. | Các bộ phận được cắt đồng đều theo đúng kích thước.
 Factory [rejects] are [thrown out] or recycled. | Hàng lỗi của nhà máy bị vứt bỏ hoặc tái chế. | reject=hàng lỗi
-The store [took back] the shirts because the color was not [acceptable]. | Cửa hàng đã nhận lại những chiếc áo vì màu sắc không chấp nhận được. | take back=nhận lại
+The store [took back] the shirts because the color was not [acceptable]. | Cửa hàng đã nhận lại những chiếc áo vì màu không đạt yêu cầu. | take back=nhận lại
 Every new product must pass a [rigorous] [quality] check. | Mỗi sản phẩm mới phải qua một đợt kiểm tra chất lượng nghiêm ngặt.
 A [perceptive] worker noticed a [trace] of oil on the cloth. | Một công nhân tinh ý đã nhận ra vết dầu trên tấm vải. | perceptive=tinh ý
 New machines [enhance] our [productivity] and [minimize] errors. | Máy móc mới nâng cao năng suất và giảm thiểu lỗi.
 
 ## set-warranty | Warranties and claims | Bảo hành và khiếu nại | 🛡️
-The [guarantee] is [valid] until the [expiration] date. | Cam kết bảo hành có hiệu lực đến ngày hết hạn.
+The [guarantee] is [valid] until the [expiration] date. | Bảo hành có hiệu lực đến ngày hết hạn.
 The ad [implies] that repairs are free, but the company [requires] a fee. | Quảng cáo ngụ ý rằng sửa chữa miễn phí, nhưng công ty lại yêu cầu một khoản phí.
-The shop [promises] fast repairs and has an excellent [reputation]. | Cửa hàng hứa sửa chữa nhanh và có uy tín rất tốt.
+The shop [promises] fast repairs and has an excellent [reputation]. | Cửa hàng cam kết sửa nhanh và rất có uy tín.
 [Consider] the [consequences] before you buy a cheap [imitation]. | Hãy cân nhắc hậu quả trước khi mua một món hàng nhái giá rẻ. | consider=cân nhắc
 Strong stitching is a [characteristic] of this [brand]. | Đường may chắc chắn là đặc điểm của thương hiệu này.
 Phone screens break [frequently], so buy a case to [protect] yours. | Màn hình điện thoại hay vỡ, nên hãy mua ốp để bảo vệ máy của bạn.
@@ -170,7 +170,7 @@ Each [item] is scanned at the [checkout]. | Từng món hàng được quét ở
 The store plans to [expand] and sell more [fashionable] clothes. | Cửa hàng dự định mở rộng và bán nhiều quần áo thời trang hơn.
 Visitors can [explore] the store in [comfort]. | Khách có thể thoải mái khám phá cửa hàng.
 Smoking is [strictly] [prohibited] inside the mall. | Nghiêm cấm hút thuốc bên trong trung tâm thương mại.
-Buying online is a growing [trend] that is changing shoppers' [behaviour]. | Mua hàng trực tuyến là xu hướng đang tăng và làm thay đổi hành vi của người mua sắm.
+Buying online is a growing [trend] that is changing shoppers' [behaviour]. | Mua hàng trực tuyến đang là xu hướng và làm thay đổi hành vi của người mua sắm.
 If you cannot [bear] crowds, buying online is more [convenient]. | Nếu bạn không chịu nổi đám đông thì mua trực tuyến tiện hơn.
 It is [mandatory] to show your card to get the [preferred>exam-adj:preferred] [customer] price. | Bạn bắt buộc phải xuất trình thẻ để được giá dành cho khách hàng ưu tiên.
 
@@ -186,7 +186,7 @@ A [lively] ad can [stimulate] sales. | Một quảng cáo sinh động có thể
 The new logo has a [distinctive] look and wide [appeal]. | Logo mới có vẻ ngoài đặc trưng và sức hút rộng rãi.
 Our [competitor] mailed a [brochure] with an [offer] that will [attract] many buyers. | Đối thủ của chúng tôi đã gửi tờ giới thiệu kèm một ưu đãi sẽ thu hút nhiều người mua. | offer=ưu đãi
 The ad got a [favorable] [response] from [prospective] buyers. | Quảng cáo nhận được phản hồi tích cực từ những người mua tiềm năng. | prospective=tiềm năng, tương lai
-It was a [productive>marketing:productive] year, and sales grew [significantly]. | Đó là một năm hiệu quả và doanh số tăng đáng kể.
+It was a [productive>marketing:productive] year, and sales grew [significantly]. | Đó là một năm làm ăn hiệu quả, doanh số tăng đáng kể.
 
 ## set-research | Product research | Nghiên cứu và phát triển sản phẩm | 🔬
 The lab [conducted] an [experiment] on the new drink. | Phòng thí nghiệm đã tiến hành một thí nghiệm về loại đồ uống mới.
@@ -229,20 +229,20 @@ The [overall] result was [satisfactory], although costs rose. | Kết quả chun
 Sales are [projected] to [soar] next year. | Doanh số được dự kiến sẽ tăng vọt vào năm tới. | project=dự kiến
 This report [typically] [details] every cost. | Báo cáo này thường trình bày chi tiết mọi chi phí. | typically=thường, điển hình; detail=trình bày chi tiết
 The shop reported a [considerable] rise in [turnover]. | Cửa hàng báo cáo doanh thu tăng đáng kể.
-The company is [financially] healthy and highly [profitable]. | Công ty lành mạnh về tài chính và rất có lãi.
+The company is [financially] healthy and highly [profitable]. | Công ty có tài chính vững và lãi cao.
 We need a [translation] of the bank [statement]. | Chúng tôi cần bản dịch của sao kê ngân hàng. | statement=bản sao kê
 The owners [desire] faster [growth] than the market [allows]. | Các chủ sở hữu mong muốn tăng trưởng nhanh hơn mức thị trường cho phép.
 
 ## set-accounting | Accounting | Kế toán và sổ sách | 🧮
 An outside [accountant] will [audit] our books. | Một kế toán viên bên ngoài sẽ kiểm toán sổ sách của chúng tôi.
 Please [reconcile] the bank [records] with the [outstanding] bills. | Vui lòng đối chiếu hồ sơ ngân hàng với các hóa đơn chưa thanh toán. | reconcile=đối chiếu; outstanding=chưa thanh toán
-The firm [accumulated] large [debts] in its first year. | Công ty đã tích lũy những khoản nợ lớn trong năm đầu tiên.
+The firm [accumulated] large [debts] in its first year. | Ngay năm đầu, công ty đã gánh những khoản nợ lớn.
 The family slowly [built up] its [assets]. | Gia đình đã dần dần gây dựng tài sản.
 The [accounting] team [calculates] the total each month. | Đội kế toán tính tổng số mỗi tháng.
 She [ran] the store [profitably] on a small [budget]. | Cô ấy điều hành cửa hàng có lãi với một ngân sách nhỏ. | run=điều hành
 [Subtract] the [discount] and record the total [accurately]. | Hãy trừ khoản giảm giá và ghi lại tổng số một cách chính xác.
 The clerk found a [discrepancy] and made an [adjustment]. | Nhân viên phát hiện một điểm chênh lệch và đã điều chỉnh. | discrepancy=sự chênh lệch
-The unpaid [debt] became a [serious] [liability]. | Khoản nợ chưa trả đã trở thành một gánh nặng nghiêm trọng. | serious=nghiêm trọng; liability=gánh nặng, khoản nợ phải trả
+The unpaid [debt] became a [serious] [liability]. | Khoản nợ chưa trả đã trở thành gánh nặng lớn. | serious=nghiêm trọng; liability=gánh nặng, khoản nợ phải trả
 
 ## set-tax | Paying taxes | Nộp thuế | 🧾
 [Fill out] the form and [file] it before the [deadline]. | Hãy điền vào mẫu đơn và nộp trước hạn chót. | fill out=điền (mẫu đơn); file=nộp (hồ sơ)
@@ -255,8 +255,8 @@ The office will [rectify] the error and send your [refund]. | Văn phòng sẽ s
 The city [imposed] a new tax on [commercial] buildings. | Thành phố đã áp một loại thuế mới lên các tòa nhà thương mại. | impose=áp đặt, đánh (thuế)
 
 ## set-billing | Bills and invoices | Hóa đơn và thanh toán | 💳
-The hotel [charged] me for a [beverage] I did not order. | Khách sạn tính tiền tôi một đồ uống mà tôi không gọi.
-The [terms] state [precisely] when payment is due. | Các điều khoản nêu chính xác khi nào phải thanh toán.
+The hotel [charged] me for a [beverage] I did not order. | Khách sạn tính tiền cả món đồ uống tôi không gọi.
+The [terms] state [precisely] when payment is due. | Điều khoản ghi rõ khi nào phải thanh toán.
 We [compile] all monthly costs into one [list]. | Chúng tôi tổng hợp mọi chi phí hằng tháng vào một danh sách. | compile=tổng hợp
 Please [estimate] the cost and send us a written [offer]. | Vui lòng ước tính chi phí và gửi cho chúng tôi một bản chào giá. | offer=bản chào giá
 The shop [quoted] a price of [roughly] $500. | Cửa hàng báo giá khoảng 500 đô la. | quote=báo giá
@@ -299,19 +299,19 @@ The two firms formed a [partnership] after months of [collaboration]. | Hai côn
 The school ended its [affiliation] with the sports [association]. | Trường đã chấm dứt liên kết với hiệp hội thể thao.
 The group [acquired] a [chain] of 20 [hotels]. | Tập đoàn đã mua lại một chuỗi 20 khách sạn. | acquire=mua lại; chain=chuỗi
 [Expansion] into Asia is [expected] next year. | Việc mở rộng sang châu Á được dự kiến diễn ra vào năm tới. | expect=dự kiến
-A [cooperative] partner is someone you can [count on]. | Một đối tác có tinh thần hợp tác là người bạn có thể trông cậy.
+A [cooperative] partner is someone you can [count on]. | Đối tác biết hợp tác là người bạn có thể trông cậy.
 The [organization] [formerly] had offices in Rome and [elsewhere] in Italy. | Tổ chức này trước đây có văn phòng ở Rome và những nơi khác tại Ý.
 The family [relinquished] its share but will [continue] to [influence] key [decisions]. | Gia đình đã từ bỏ cổ phần nhưng sẽ tiếp tục ảnh hưởng đến các quyết định quan trọng.
 The firm [expects] to [relocate] to a larger [facility] and [bring in] new partners. | Công ty dự kiến chuyển đến một cơ sở lớn hơn và mời thêm đối tác mới. | bring in=mời vào, đưa vào; expect=dự kiến
-The new shop is a welcome [addition] to our [chain] of stores. | Cửa hàng mới là một sự bổ sung đáng mừng cho chuỗi cửa hàng của chúng tôi. | chain=chuỗi
+The new shop is a welcome [addition] to our [chain] of stores. | Chúng tôi rất vui khi chuỗi cửa hàng có thêm cửa hàng mới này. | chain=chuỗi
 
 ## set-mail | Letters and mail | Thư từ và chuyển phát | ✉️
 [Fold] the letter and give it to the [courier]. | Hãy gấp lá thư và đưa cho người chuyển phát.
 Send it by [express>correspondence:express] mail and keep the [proof] of [delivery]. | Hãy gửi chuyển phát nhanh và giữ bằng chứng giao hàng.
-The [layout] of the card is simple but shows [elegance]. | Bố cục của tấm thiệp đơn giản nhưng thể hiện sự thanh lịch.
+The [layout] of the card is simple but shows [elegance]. | Bố cục của tấm thiệp đơn giản mà thanh lịch.
 Call us [beforehand] and [mention] your order number. | Hãy gọi trước cho chúng tôi và nêu số đơn hàng của bạn.
-Volunteers [assembled] hundreds of names for the [petition]. | Các tình nguyện viên đã thu thập hàng trăm tên cho đơn kiến nghị.
-[Register>correspondence:register] the package so that you can [verify] its arrival. | Hãy gửi bảo đảm gói hàng để bạn có thể xác minh khi nó đến. | register=gửi bảo đảm
+Volunteers [assembled] hundreds of names for the [petition]. | Các tình nguyện viên đã xin được hàng trăm người ký tên vào đơn kiến nghị.
+[Register>correspondence:register] the package so that you can [verify] its arrival. | Hãy gửi bảo đảm để kiểm tra được khi nào gói hàng đến nơi. | register=gửi bảo đảm
 Our reply to your [inquiry] was [delayed] by a [complication] with the address. | Thư trả lời câu hỏi của bạn bị chậm do một rắc rối về địa chỉ.
 [Regrettably], we cannot [respond] to every letter. | Rất tiếc, chúng tôi không thể trả lời mọi lá thư.
 
@@ -337,12 +337,12 @@ Lunch is included in the [registration] fee, but parking is [charged] [separatel
 
 ## set-airport | At the airport | Sân bay và chuyến bay | ✈️
 Passengers may [board] after the [announcement]. | Hành khách có thể lên máy bay sau thông báo.
-Bad weather [delayed] the flight, which finally [departed] at noon. | Thời tiết xấu làm chuyến bay bị hoãn, cuối cùng nó khởi hành lúc trưa.
+Bad weather [delayed] the flight, which finally [departed] at noon. | Thời tiết xấu làm chuyến bay bị hoãn, đến trưa mới khởi hành.
 The travel [agent] sent me the full [itinerary]. | Đại lý du lịch đã gửi cho tôi toàn bộ lịch trình.
 Fog [blanketed] the airport, and we waited hours for [embarkation]. | Sương mù bao phủ sân bay và chúng tôi chờ hàng giờ mới được lên máy bay.
 You can [claim] the taxi as a business [expense]. | Bạn có thể kê khoản taxi vào chi phí công tác. | claim=kê khai, yêu cầu thanh toán
 The airline must [deal with] this [situation] quickly. | Hãng hàng không phải xử lý tình huống này nhanh chóng.
-Put a tag on your bag so you can [distinguish] it [instantly]. | Hãy gắn thẻ vào túi để bạn có thể nhận ra nó ngay lập tức.
+Put a tag on your bag so you can [distinguish] it [instantly]. | Hãy gắn thẻ vào túi để nhận ra ngay lập tức.
 The airline will [notify] you of any [unforeseen] change. | Hãng hàng không sẽ thông báo cho bạn về mọi thay đổi bất ngờ.
 
 ## set-transport | Trains and city transport | Tàu xe và đi lại | 🚆
@@ -351,7 +351,7 @@ The [fare] for a [deluxe] seat is [relatively] high. | Giá vé ghế hạng san
 Buses [operate] all day, even in [remote] villages. | Xe buýt chạy cả ngày, kể cả ở những ngôi làng hẻo lánh. | operate=hoạt động
 The [directory] lists every station and the [duration] of each trip. | Cuốn danh bạ liệt kê mọi nhà ga và thời gian của từng chuyến.
 This [comprehensive] pass [covers] all city lines. | Loại vé trọn gói này dùng được cho mọi tuyến trong thành phố. | comprehensive=trọn gói, toàn diện; cover=bao gồm
-A new [restriction] keeps bicycles away from the station [entrance]. | Một quy định hạn chế mới không cho xe đạp đến gần lối vào nhà ga.
+A new [restriction] keeps bicycles away from the station [entrance]. | Quy định mới cấm xe đạp đến gần lối vào nhà ga.
 Someone will [pick up] the visitors when they [arrive]. | Sẽ có người đón khách khi họ đến.
 The city [regulates] the number of trucks near the building [site]. | Thành phố kiểm soát số lượng xe tải gần công trường. | regulate=kiểm soát, quy định; site=công trường
 Public [transportation] offers an [alternative] route during the [temporary] closure, with [minor] delays. | Giao thông công cộng có tuyến thay thế trong thời gian đóng tạm thời, chỉ chậm đôi chút. | alternative=thay thế
@@ -363,7 +363,7 @@ The price may [tempt] you, but the lowest [tier] has no insurance. | Giá có th
 I was [disappointed] that our trip [coincided] with a week of rain. | Tôi thất vọng vì chuyến đi của chúng tôi trùng với một tuần mưa.
 Please [contact] us if you need to [reschedule]. | Vui lòng liên hệ với chúng tôi nếu bạn cần dời lịch.
 The boat [excursion] was a real [thrill] for the children. | Chuyến tham quan bằng thuyền thật sự làm bọn trẻ phấn khích. | thrill=niềm phấn khích
-A local [guide] showed us a path that was not [familiar] to tourists. | Một hướng dẫn viên địa phương chỉ cho chúng tôi con đường không quen thuộc với du khách.
+A local [guide] showed us a path that was not [familiar] to tourists. | Một hướng dẫn viên địa phương chỉ cho chúng tôi một con đường ít du khách biết.
 It was [unseasonably] cold, and we were [relieved] to find a café. | Trời lạnh bất thường và chúng tôi nhẹ nhõm khi tìm được một quán cà phê.
 
 ## set-hotel | Staying at a hotel | Ở khách sạn | 🛎️
@@ -371,16 +371,16 @@ The [housekeeper] cleans every room before [check-in]. | Nhân viên buồng ph�
 The hotel offers an [array] of [leisure] activities. | Khách sạn có nhiều hoạt động giải trí. | leisure=giải trí, thư nhàn
 Many guests come here for [relaxation] and [entertainment]. | Nhiều khách đến đây để thư giãn và giải trí.
 A sea view is not [necessarily] [available] in every room. | Không nhất thiết phòng nào cũng có hướng nhìn ra biển.
-Our [policy] [precludes] changes to a paid [reservation]. | Chính sách của chúng tôi không cho phép thay đổi đặt phòng đã thanh toán. | preclude=không cho phép; reservation=việc đặt phòng
+Our [policy] [precludes] changes to a paid [reservation]. | Theo quy định của chúng tôi, phòng đã thanh toán thì không được đổi. | preclude=không cho phép; reservation=việc đặt phòng
 The dining room is [elaborately] decorated, so please dress [suitably]. | Phòng ăn được trang trí công phu, vì vậy xin hãy ăn mặc phù hợp.
 Two rooms can be [combined] at a price [equivalent] to one suite. | Có thể ghép hai phòng với mức giá tương đương một phòng hạng sang.
 [Individual] travelers can [select] a smaller room at a lower [rate]. | Khách đi một mình có thể chọn phòng nhỏ hơn với giá thấp hơn.
-Guests at the [deluxe] [rate] receive a [complimentary] breakfast. | Khách ở mức giá hạng sang được ăn sáng miễn phí.
+Guests at the [deluxe] [rate] receive a [complimentary] breakfast. | Khách đặt phòng hạng sang được ăn sáng miễn phí.
 
 ## set-restaurant | Eating out | Ăn ở nhà hàng | 🍽️
 The [flavor] of the soup depends on fresh [ingredients]. | Hương vị của món súp phụ thuộc vào nguyên liệu tươi.
 Regular [patrons] [prefer] the tables outside. | Khách quen thích các bàn ngoài trời hơn.
-The chef [daringly] [mixed] sweet and salty [elements]. | Đầu bếp táo bạo pha trộn các yếu tố ngọt và mặn. | mix=pha trộn
+The chef [daringly] [mixed] sweet and salty [elements]. | Đầu bếp táo bạo kết hợp vị ngọt với vị mặn. | mix=pha trộn
 I [rely] on [reviews], although they are [subjective]. | Tôi dựa vào các bài đánh giá, mặc dù chúng mang tính chủ quan.
 The waiter [forgot] our drinks, so I had to [remind] him. | Người phục vụ quên đồ uống của chúng tôi nên tôi phải nhắc anh ấy.
 The dessert menu will [excite] children and suit every [taste]. | Thực đơn tráng miệng sẽ làm trẻ em thích thú và hợp mọi khẩu vị. | excite=làm thích thú
@@ -389,9 +389,9 @@ We cannot [predict] how many guests will come without a [reservation]. | Chúng 
 There is a [secure] place for coats near the [entrance]. | Có một chỗ an toàn để áo khoác gần lối vào.
 
 ## set-lunch | Ordering lunch | Đặt bữa trưa cho cả nhóm | 🥪
-It [fell to] me to make the lunch [list]. | Việc lập danh sách bữa trưa thuộc về tôi.
+It [fell to] me to make the lunch [list]. | Tôi được giao lập danh sách bữa trưa.
 We [narrowed] the choice to two cafés and [settled] on the closer one. | Chúng tôi thu hẹp lựa chọn còn hai quán và quyết định chọn quán gần hơn. | settle=quyết định chọn (+ on)
-Free lunches are [commonly] offered, but they can be a [burden] on the [budget]. | Bữa trưa miễn phí thường được cung cấp, nhưng có thể là gánh nặng cho ngân sách.
+Free lunches are [commonly] offered, but they can be a [burden] on the [budget]. | Nhiều nơi đãi bữa trưa miễn phí, nhưng khoản này có thể thành gánh nặng cho ngân sách.
 The menu has large [portions] and an [alternative] dish without meat. | Thực đơn có các suất ăn lớn và một món thay thế không có thịt. | portion=suất ăn; alternative=thay thế
 [Ideally], lunch should arrive [shortly] before noon. | Tốt nhất là bữa trưa đến ngay trước buổi trưa. | shortly=không lâu, ngay
 We [usually] let the visitors [choose] first. | Chúng tôi thường để khách chọn trước.
@@ -401,7 +401,7 @@ She takes orders on a daily [basis>eating-out:basis] and has [multiple] lists. |
 ## set-cooking | Working in a kitchen | Nghề bếp | 👨‍🍳
 She learned [culinary] [methods] in France. | Cô ấy học các phương pháp nấu ăn ở Pháp.
 The [theme] of the book is how to [incorporate] herbs into simple meals. | Chủ đề của cuốn sách là cách đưa rau thơm vào các bữa ăn đơn giản. | incorporate=đưa vào, kết hợp
-The food festival [draws] an [influx] of tourists. | Lễ hội ẩm thực thu hút một lượng lớn du khách đổ về. | influx=dòng người đổ về
+The food festival [draws] an [influx] of tourists. | Lễ hội ẩm thực thu hút rất đông du khách đổ về. | influx=dòng người đổ về
 The bakery opened an [outlet] to meet the growing [demand]. | Tiệm bánh mở một cửa hàng để đáp ứng nhu cầu ngày càng tăng. | outlet=cửa hàng bán lẻ
 A [devoted] chef [actively] looks for new ideas. | Một đầu bếp tận tâm chủ động tìm ý tưởng mới.
 He cuts fish [expertly] after years of [experience]. | Anh ấy cắt cá điêu luyện sau nhiều năm kinh nghiệm.
@@ -451,7 +451,7 @@ The crowd [dispersed] when the show [concluded]. | Đám đông giải tán khi 
 The big fight [occurs] near the end and is full of [action]. | Trận đánh lớn xảy ra gần cuối phim và đầy hành động.
 
 ## set-music | Music | Âm nhạc | 🎵
-Children who study [music] [broaden] their interests. | Trẻ em học nhạc mở rộng sở thích của mình.
+Children who study [music] [broaden] their interests. | Học nhạc giúp trẻ có thêm nhiều sở thích.
 The album mixes [disparate] styles, and that is the [reason] people like it. | Album pha trộn các phong cách hoàn toàn khác nhau, và đó là lý do mọi người thích nó.
 She has a natural [instinct] for [music]. | Cô ấy có năng khiếu âm nhạc bẩm sinh.
 Most of the [audience] [favored] the first song. | Phần lớn khán giả thích bài hát đầu tiên.
@@ -476,12 +476,12 @@ My only [intention] was to [emphasize] safety. | Ý định duy nhất của tô
 The [mistake] was [apparent], and it [exposed] a larger problem. | Lỗi sai rất rõ ràng và nó làm lộ ra một vấn đề lớn hơn.
 We cut costs and [consequently] [incurred] no new [debt]. | Chúng tôi cắt giảm chi phí và do đó không phải gánh thêm khoản nợ mới.
 We changed the rule [specifically] to [protect] our [personnel]. | Chúng tôi thay đổi quy định cụ thể là để bảo vệ nhân viên.
-Under close [scrutiny], the report proved [reliable]. | Khi được xem xét kỹ lưỡng, báo cáo tỏ ra đáng tin cậy.
+Under close [scrutiny], the report proved [reliable]. | Xem xét kỹ lưỡng thì báo cáo này đáng tin cậy.
 This note is [essentially] for [internal] use. | Ghi chú này về cơ bản chỉ dùng nội bộ.
-The storm [effectively] [shut down] the city. | Cơn bão gần như làm cả thành phố ngừng hoạt động.
+The storm [effectively] [shut down] the city. | Cơn bão gần như làm cả thành phố tê liệt.
 
 ## set-career | Building a career | Sự nghiệp: từ việc đầu tiên đến nghỉ hưu | 🧭
-My first [employer] gave me the [opportunity] to work abroad. | Người chủ đầu tiên đã cho tôi cơ hội làm việc ở nước ngoài.
+My first [employer] gave me the [opportunity] to work abroad. | Công ty đầu tiên tôi làm đã cho tôi cơ hội làm việc ở nước ngoài.
 A [coworker] took my evening [shift] when I was sick. | Một đồng nghiệp đã nhận ca tối giúp tôi khi tôi ốm.
 She built her [career] on hard work and good [leadership]. | Cô ấy xây dựng sự nghiệp nhờ chăm chỉ và khả năng lãnh đạo tốt.
 The museum will [appoint] a new director after Mr. Lang's [retirement]. | Bảo tàng sẽ bổ nhiệm giám đốc mới sau khi ông Lang nghỉ hưu.
@@ -509,7 +509,7 @@ This [coupon] will [expire] at the end of the month. | Phiếu giảm giá này 
 Every new [subscription] comes with a gift [voucher]. | Mỗi gói đăng ký mới được tặng kèm một phiếu quà tặng.
 The store will [exchange] any item if the [label] is still on it. | Cửa hàng sẽ đổi mọi món hàng nếu nhãn vẫn còn nguyên.
 The [manufacturer] answered every [complaint] within a day. | Nhà sản xuất trả lời mọi khiếu nại trong vòng một ngày.
-They [advertise] mostly to young [consumers]. | Họ chủ yếu quảng cáo tới người tiêu dùng trẻ.
+They [advertise] mostly to young [consumers]. | Họ chủ yếu nhắm quảng cáo vào người tiêu dùng trẻ.
 The [campaign] helped the shop double its [profit]. | Chiến dịch đã giúp cửa hàng tăng gấp đôi lợi nhuận.
 Each [package] contains a small [promotional] gift. | Mỗi gói hàng có một món quà quảng bá nhỏ.
 After the [merger], the company closed five [retail] shops. | Sau vụ sáp nhập, công ty đã đóng năm cửa hàng bán lẻ.
@@ -526,10 +526,10 @@ The [property] is in a quiet [neighborhood] near a school. | Bất động sản
 The designer chose light [furniture] for the [interior]. | Nhà thiết kế chọn đồ nội thất màu sáng cho phần bên trong.
 The [exterior] was painted green to match the [landscape]. | Mặt ngoài được sơn xanh lá cho hợp với cảnh quan. | landscape=cảnh quan
 Rent is higher [downtown], and [utilities] cost extra. | Tiền thuê ở trung tâm cao hơn, và điện nước tính riêng. | utility=dịch vụ điện nước
-It is hard to find a [replacement] for these tiles in our [region]. | Khó tìm được loại thay thế cho những viên gạch này trong vùng chúng tôi.
+It is hard to find a [replacement] for these tiles in our [region]. | Ở vùng chúng tôi rất khó tìm loại gạch thay thế cho những viên này.
 
 ## set-on-the-road | On the road and at events | Trên đường và tại lễ hội | 🎪
-Heavy [traffic] made my [commute] an hour longer. | Đường đông xe làm quãng đường đi làm của tôi dài thêm một tiếng.
+Heavy [traffic] made my [commute] an hour longer. | Đường đông nên tôi đi làm mất thêm một tiếng.
 Because the [highway] was closed, the bus made a [detour]. | Vì đường cao tốc bị đóng, xe buýt phải đi đường vòng.
 Which [route] is best for a large [vehicle]? | Tuyến đường nào tốt nhất cho xe cỡ lớn?
 [Passengers] can check their [luggage] at Counter 4. | Hành khách có thể ký gửi hành lý ở quầy số 4.
@@ -537,7 +537,7 @@ Please be at the [terminal] an hour before your [departure]. | Vui lòng có m�
 [Admission] to the [festival] is free on the first day. | Vào cửa lễ hội miễn phí trong ngày đầu tiên.
 The [organizer] introduced each [presenter] by name. | Người tổ chức giới thiệu tên từng người thuyết trình.
 The awards [ceremony] ended with a dance [performance]. | Lễ trao giải kết thúc bằng một tiết mục múa. | performance=tiết mục, buổi biểu diễn
-We [celebrated] the [occasion] with cake and music. | Chúng tôi ăn mừng dịp này bằng bánh ngọt và âm nhạc.
+We [celebrated] the [occasion] with cake and music. | Chúng tôi ăn mừng dịp này với bánh ngọt và âm nhạc.
 A [nearby] gallery will [exhibit] his photographs in May. | Một phòng tranh gần đó sẽ trưng bày ảnh của ông ấy vào tháng Năm.
 
 ## set-describing | Describing plans and products | Miêu tả kế hoạch, sản phẩm | 🔎
@@ -545,9 +545,9 @@ The [annual] report is longer than the [previous] one. | Báo cáo hằng năm d
 The [initial] cost is high, but there are no [additional] fees. | Chi phí ban đầu cao nhưng không có phí nào thêm.
 Our [current] office is [similar] in size to the old one. | Văn phòng hiện tại của chúng tôi có diện tích tương tự văn phòng cũ.
 The lamp won [numerous] prizes for its [innovative] shape. | Chiếc đèn giành được nhiều giải thưởng nhờ hình dáng sáng tạo.
-The [entire] street is closed for [ongoing] repairs. | Cả con phố bị đóng vì việc sửa chữa đang diễn ra.
+The [entire] street is closed for [ongoing] repairs. | Cả con phố bị chặn vì đang sửa chữa.
 The guide gives a [brief] history of [various] temples. | Cuốn cẩm nang giới thiệu ngắn gọn lịch sử của nhiều ngôi đền khác nhau.
-The [recent] change to the menu was made without [prior] notice. | Thay đổi gần đây trong thực đơn được thực hiện mà không báo trước.
+The [recent] change to the menu was made without [prior] notice. | Thực đơn mới đổi gần đây mà không hề báo trước.
 We [recommend] keeping [valuable] items in the hotel safe. | Chúng tôi khuyên bạn nên giữ đồ có giá trị trong két của khách sạn.
 The course offers [extensive] practice and [unique] study trips. | Khóa học có nhiều giờ thực hành và những chuyến đi học tập độc đáo. | extensive=nhiều, bao quát
 Managers should [encourage] staff to choose [appropriate] clothing. | Quản lý nên khuyến khích nhân viên chọn trang phục phù hợp.

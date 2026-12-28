@@ -39,7 +39,7 @@
    "ipa": "/ˈsɜːtənti/",
    "vi": "sự chắc chắn",
    "ex": "No one can say with certainty when the snow will stop.",
-   "exVi": "Không ai có thể nói chắc chắn khi nào tuyết sẽ ngừng rơi.",
+   "exVi": "Không ai dám chắc khi nào tuyết sẽ ngừng rơi.",
    "topic": "exam-n"
   },
   {
@@ -79,7 +79,7 @@
    "ipa": "/rɪˈspɒns/",
    "vi": "sự phản hồi; in response to: để đáp lại",
    "ex": "In response to many requests, the café now opens at six.",
-   "exVi": "Để đáp lại nhiều yêu cầu, quán cà phê giờ mở cửa lúc sáu giờ.",
+   "exVi": "Theo yêu cầu của nhiều khách, giờ quán cà phê mở cửa từ sáu giờ.",
    "topic": "exam-n"
   },
   {
@@ -97,9 +97,9 @@
    "word": "registration",
    "pos": "n",
    "ipa": "/ˌredʒɪˈstreɪʃn/",
-   "vi": "sự đăng ký",
+   "vi": "việc đăng ký",
    "ex": "Registration for the swimming course closes on Friday.",
-   "exVi": "Việc đăng ký khoá học bơi kết thúc vào thứ Sáu.",
+   "exVi": "Lớp học bơi chỉ nhận đăng ký đến hết thứ Sáu.",
    "topic": "exam-n"
   },
   {
@@ -109,7 +109,7 @@
    "ipa": "/læk/",
    "vi": "sự thiếu hụt",
    "ex": "The picnic was canceled because of a lack of interest.",
-   "exVi": "Buổi dã ngoại bị huỷ vì thiếu người quan tâm.",
+   "exVi": "Buổi dã ngoại bị huỷ vì ít người quan tâm.",
    "topic": "exam-n"
   },
   {
@@ -179,7 +179,7 @@
    "ipa": "/əˈnæləsɪs/",
    "vi": "sự phân tích",
    "ex": "A quick analysis of the water showed that it was safe.",
-   "exVi": "Một phân tích nhanh mẫu nước cho thấy nước an toàn.",
+   "exVi": "Phân tích nhanh mẫu nước cho thấy nước an toàn.",
    "topic": "exam-n"
   },
   {
@@ -219,7 +219,7 @@
    "ipa": "/ˌprɒdʌkˈtɪvəti/",
    "vi": "năng suất",
    "ex": "Short breaks can improve the productivity of a whole team.",
-   "exVi": "Những lần nghỉ ngắn có thể nâng cao năng suất của cả nhóm.",
+   "exVi": "Nghỉ giải lao ngắn có thể giúp cả nhóm làm việc năng suất hơn.",
    "topic": "exam-n"
   },
   {
@@ -227,9 +227,9 @@
    "word": "restriction",
    "pos": "n",
    "ipa": "/rɪˈstrɪkʃn/",
-   "vi": "sự hạn chế, quy định hạn chế",
+   "vi": "quy định hạn chế, sự giới hạn",
    "ex": "There are restrictions on parking near the hospital entrance.",
-   "exVi": "Có quy định hạn chế đỗ xe gần lối vào bệnh viện.",
+   "exVi": "Khu vực gần lối vào bệnh viện bị hạn chế đỗ xe.",
    "topic": "exam-n"
   },
   {
@@ -257,9 +257,9 @@
    "word": "inquiry",
    "pos": "n",
    "ipa": "/ɪnˈkwaɪəri/",
-   "vi": "câu hỏi, yêu cầu thông tin",
+   "vi": "câu hỏi, thắc mắc",
    "ex": "Please send any inquiry about your bill to our office.",
-   "exVi": "Vui lòng gửi mọi thắc mắc về hoá đơn đến văn phòng chúng tôi.",
+   "exVi": "Mọi thắc mắc về hoá đơn, vui lòng gửi về văn phòng chúng tôi.",
    "topic": "exam-n"
   },
   {
@@ -269,7 +269,7 @@
    "ipa": "/əˌfɪliˈeɪʃn/",
    "vi": "sự liên kết, hợp tác",
    "ex": "The clinic is proud of its affiliation with the university.",
-   "exVi": "Phòng khám tự hào về sự liên kết với trường đại học.",
+   "exVi": "Phòng khám tự hào có liên kết với trường đại học.",
    "topic": "exam-n"
   },
   {
@@ -277,9 +277,9 @@
    "word": "weakness",
    "pos": "n",
    "ipa": "/ˈwiːknəs/",
-   "vi": "sự yếu kém, điểm yếu",
+   "vi": "điểm yếu",
    "ex": "The only weakness of this phone is its small battery.",
-   "exVi": "Điểm yếu duy nhất của chiếc điện thoại này là pin nhỏ.",
+   "exVi": "Điểm yếu duy nhất của điện thoại này là pin nhỏ.",
    "topic": "exam-n"
   },
   {
@@ -299,7 +299,7 @@
    "ipa": "/ˈentrəns/",
    "vi": "lối vào",
    "ex": "A stone lion stands on each side of the entrance.",
-   "exVi": "Mỗi bên lối vào có một con sư tử đá.",
+   "exVi": "Hai bên lối vào đặt hai con sư tử đá.",
    "topic": "exam-n"
   },
   {
@@ -309,7 +309,7 @@
    "ipa": "/ˌækwɪˈzɪʃn/",
    "vi": "sự mua lại, thâu tóm",
    "ex": "The acquisition of a smaller airline gave the company ten new routes.",
-   "exVi": "Việc mua lại một hãng hàng không nhỏ hơn mang đến cho công ty mười đường bay mới.",
+   "exVi": "Nhờ mua lại một hãng hàng không nhỏ hơn, công ty có thêm mười đường bay.",
    "topic": "exam-n"
   },
   {
@@ -317,9 +317,9 @@
    "word": "partnership",
    "pos": "n",
    "ipa": "/ˈpɑːtnəʃɪp/",
-   "vi": "quan hệ đối tác",
+   "vi": "quan hệ đối tác, sự hợp tác",
    "ex": "The two bakeries formed a partnership to share one kitchen.",
-   "exVi": "Hai tiệm bánh lập quan hệ đối tác để dùng chung một gian bếp.",
+   "exVi": "Hai tiệm bánh hợp tác để dùng chung một gian bếp.",
    "topic": "exam-n"
   },
   {
@@ -427,9 +427,9 @@
    "word": "neglect",
    "pos": "v",
    "ipa": "/nɪˈɡlekt/",
-   "vi": "sao nhãng, bỏ quên không làm",
+   "vi": "bỏ bê, lơ là",
    "ex": "If you neglect the garden, weeds will soon cover it.",
-   "exVi": "Nếu bạn bỏ bê khu vườn, cỏ dại sẽ sớm phủ kín.",
+   "exVi": "Bỏ bê khu vườn thì cỏ dại sẽ sớm mọc kín.",
    "topic": "exam-v"
   },
   {
@@ -497,7 +497,7 @@
    "word": "cooperative",
    "pos": "adj",
    "ipa": "/kəʊˈɒpərətɪv/",
-   "vi": "hợp tác",
+   "vi": "sẵn lòng hợp tác",
    "ex": "The neighbors were very cooperative while we repaired the roof.",
    "exVi": "Hàng xóm rất hợp tác trong lúc chúng tôi sửa mái nhà.",
    "topic": "exam-adj"
@@ -509,7 +509,7 @@
    "ipa": "/kəˈmɜːʃl/",
    "vi": "thương mại",
    "ex": "This oven is too big for a home; it is for commercial use.",
-   "exVi": "Chiếc lò này quá lớn cho gia đình; nó dành cho mục đích thương mại.",
+   "exVi": "Lò này quá lớn cho gia đình, vốn để dùng trong kinh doanh.",
    "topic": "exam-adj"
   },
   {
@@ -519,7 +519,7 @@
    "ipa": "/rɪˈliːvd/",
    "vi": "nhẹ nhõm, yên tâm",
    "ex": "We were relieved to find our passports under the seat.",
-   "exVi": "Chúng tôi nhẹ nhõm khi tìm thấy hộ chiếu dưới ghế.",
+   "exVi": "Tìm thấy hộ chiếu dưới ghế, chúng tôi thở phào nhẹ nhõm.",
    "topic": "exam-adj"
   },
   {
@@ -557,7 +557,7 @@
    "word": "impartial",
    "pos": "adj",
    "ipa": "/ɪmˈpɑːʃl/",
-   "vi": "khách quan, công bằng",
+   "vi": "công tâm, không thiên vị",
    "ex": "A good judge must remain impartial at all times.",
    "exVi": "Một giám khảo giỏi phải luôn công bằng.",
    "topic": "exam-adj"
@@ -567,9 +567,9 @@
    "word": "exceptional",
    "pos": "adj",
    "ipa": "/ɪkˈsepʃənl/",
-   "vi": "xuất sắc, vượt trội",
+   "vi": "xuất sắc, đặc biệt",
    "ex": "The waiter was thanked for his exceptional service.",
-   "exVi": "Người phục vụ được cảm ơn vì dịch vụ xuất sắc.",
+   "exVi": "Người phục vụ được cảm ơn vì phục vụ xuất sắc.",
    "topic": "exam-adj"
   },
   {
@@ -637,9 +637,9 @@
    "word": "unfavorable",
    "pos": "adj",
    "ipa": "/ʌnˈfeɪvərəbl/",
-   "vi": "không thuận lợi",
+   "vi": "bất lợi, không thuận lợi",
    "ex": "The boat stayed on land because of unfavorable winds.",
-   "exVi": "Chiếc thuyền ở lại trên bờ vì gió không thuận lợi.",
+   "exVi": "Gió không thuận nên thuyền nằm lại trên bờ.",
    "topic": "exam-adj"
   },
   {
@@ -659,7 +659,7 @@
    "ipa": "/ˈæbsəluːt/",
    "vi": "tuyệt đối",
    "ex": "The pilot asked for absolute silence during the landing.",
-   "exVi": "Phi công yêu cầu im lặng tuyệt đối trong lúc hạ cánh.",
+   "exVi": "Lúc hạ cánh, phi công yêu cầu im lặng tuyệt đối.",
    "topic": "exam-adj"
   },
   {
@@ -677,9 +677,9 @@
    "word": "diagnostic",
    "pos": "adj",
    "ipa": "/daɪəˈɡnɒstɪk/",
-   "vi": "(thuộc) chẩn đoán, kiểm tra",
+   "vi": "(dùng để) chẩn đoán",
    "ex": "The mechanic ran a diagnostic test on the engine.",
-   "exVi": "Thợ máy chạy bài kiểm tra chẩn đoán động cơ.",
+   "exVi": "Thợ máy chạy bài kiểm tra để chẩn đoán lỗi động cơ.",
    "topic": "exam-adj"
   },
   {
@@ -699,7 +699,7 @@
    "ipa": "/əkˈseptəbl/",
    "vi": "chấp nhận được",
    "ex": "Jeans are acceptable at this restaurant, but shorts are not.",
-   "exVi": "Quần jean chấp nhận được ở nhà hàng này, nhưng quần soóc thì không.",
+   "exVi": "Nhà hàng này cho mặc quần jean, nhưng không cho mặc quần soóc.",
    "topic": "exam-adj"
   },
   {
@@ -719,7 +719,7 @@
    "ipa": "/ˌsætɪsˈfæktəri/",
    "vi": "thỏa đáng, đạt yêu cầu",
    "ex": "The hotel gave a satisfactory answer to our complaint.",
-   "exVi": "Khách sạn đã trả lời thoả đáng khiếu nại của chúng tôi.",
+   "exVi": "Khách sạn đã giải quyết thoả đáng khiếu nại của chúng tôi.",
    "topic": "exam-adj"
   },
   {
@@ -729,7 +729,7 @@
    "ipa": "/səˈsteɪnəbl/",
    "vi": "bền vững",
    "ex": "The furniture is made of wood from sustainable forests.",
-   "exVi": "Đồ nội thất được làm từ gỗ của những khu rừng bền vững.",
+   "exVi": "Đồ nội thất làm từ gỗ của những khu rừng được khai thác bền vững.",
    "topic": "exam-adj"
   },
   {
@@ -737,9 +737,9 @@
    "word": "preferred",
    "pos": "adj",
    "ipa": "/prɪˈfɜːd/",
-   "vi": "được ưu tiên, ưa chuộng hơn",
+   "vi": "được ưa chuộng, ưu tiên",
    "ex": "Tell us your preferred delivery time, morning or evening.",
-   "exVi": "Hãy cho chúng tôi biết giờ giao hàng bạn ưa hơn, sáng hay tối.",
+   "exVi": "Hãy cho chúng tôi biết bạn muốn nhận hàng buổi sáng hay buổi tối.",
    "topic": "exam-adj"
   },
   {
@@ -749,7 +749,7 @@
    "ipa": "/kənˈstrʌktɪv/",
    "vi": "mang tính xây dựng",
    "ex": "The teacher’s constructive comments made my essay better.",
-   "exVi": "Nhận xét mang tính xây dựng của giáo viên giúp bài luận của tôi hay hơn.",
+   "exVi": "Nhờ góp ý mang tính xây dựng của giáo viên, bài luận của tôi hay hơn.",
    "topic": "exam-adj"
   },
   {
@@ -777,9 +777,9 @@
    "word": "personable",
    "pos": "adj",
    "ipa": "/ˈpɜːsənəbl/",
-   "vi": "dễ mến, ưa nhìn",
+   "vi": "dễ mến, hoà nhã",
    "ex": "The receptionist is personable and remembers every guest’s name.",
-   "exVi": "Nhân viên lễ tân dễ mến và nhớ tên từng vị khách.",
+   "exVi": "Nhân viên lễ tân rất dễ mến, nhớ tên từng vị khách.",
    "topic": "exam-adj"
   },
   {
@@ -787,9 +787,9 @@
    "word": "magnetic",
    "pos": "adj",
    "ipa": "/mæɡˈnetɪk/",
-   "vi": "có từ tính, nam châm",
+   "vi": "có từ tính, (thuộc) nam châm",
    "ex": "A magnetic strip on the wall holds the kitchen knives.",
-   "exVi": "Một thanh nam châm trên tường giữ các con dao bếp.",
+   "exVi": "Dao bếp được gắn trên thanh nam châm treo tường.",
    "topic": "exam-adj"
   },
   {
@@ -797,9 +797,9 @@
    "word": "engaged",
    "pos": "adj",
    "ipa": "/ɪnˈɡeɪdʒd/",
-   "vi": "chú tâm, cuốn hút; bận",
+   "vi": "chăm chú, hào hứng tham gia; bận",
    "ex": "The puppet show kept the children engaged for an hour.",
-   "exVi": "Vở múa rối khiến bọn trẻ chăm chú suốt một giờ.",
+   "exVi": "Suốt một giờ, bọn trẻ chăm chú xem múa rối.",
    "topic": "exam-adj"
   },
   {
@@ -817,9 +817,9 @@
    "word": "coordinated",
    "pos": "adj",
    "ipa": "/kəʊˈɔːdɪneɪtɪd/",
-   "vi": "phối hợp nhịp nhàng",
+   "vi": "phối hợp nhịp nhàng, đồng bộ",
    "ex": "Thanks to a coordinated effort, the beach was clean by noon.",
-   "exVi": "Nhờ nỗ lực phối hợp nhịp nhàng, bãi biển đã sạch trước buổi trưa.",
+   "exVi": "Nhờ mọi người phối hợp nhịp nhàng, bãi biển đã sạch trước buổi trưa.",
    "topic": "exam-adj"
   },
   {
@@ -877,9 +877,9 @@
    "word": "unseasonably",
    "pos": "adv",
    "ipa": "/ʌnˈsiːznəbli/",
-   "vi": "bất thường so với mùa",
+   "vi": "trái mùa, bất thường so với mùa",
    "ex": "It was unseasonably cold for a day in June.",
-   "exVi": "Trời lạnh bất thường so với một ngày tháng Sáu.",
+   "exVi": "Mới tháng Sáu mà trời lạnh bất thường.",
    "topic": "exam-adv"
   },
   {
@@ -887,9 +887,9 @@
    "word": "consistently",
    "pos": "adv",
    "ipa": "/kənˈsɪstəntli/",
-   "vi": "liên tục, nhất quán",
+   "vi": "luôn luôn, đều đặn",
    "ex": "This bakery is consistently voted the best in town.",
-   "exVi": "Tiệm bánh này liên tục được bình chọn ngon nhất thị trấn.",
+   "exVi": "Tiệm bánh này luôn được bình chọn ngon nhất thị trấn.",
    "topic": "exam-adv"
   },
   {
@@ -917,9 +917,9 @@
    "word": "regrettably",
    "pos": "adv",
    "ipa": "/rɪˈɡretəbli/",
-   "vi": "đáng tiếc là",
+   "vi": "đáng tiếc là, rất tiếc",
    "ex": "Regrettably, the castle is closed to visitors this month.",
-   "exVi": "Đáng tiếc là lâu đài đóng cửa với khách tham quan tháng này.",
+   "exVi": "Rất tiếc, tháng này lâu đài không mở cửa cho khách tham quan.",
    "topic": "exam-adv"
   },
   {
@@ -957,9 +957,9 @@
    "word": "favorably",
    "pos": "adv",
    "ipa": "/ˈfeɪvərəbli/",
-   "vi": "một cách tích cực, thuận lợi",
+   "vi": "tích cực, thuận lợi",
    "ex": "Audiences responded favorably to the young violinist.",
-   "exVi": "Khán giả phản hồi tích cực với nghệ sĩ violin trẻ.",
+   "exVi": "Khán giả đón nhận nghệ sĩ violin trẻ rất nồng nhiệt.",
    "topic": "exam-adv"
   },
   {
@@ -969,7 +969,7 @@
    "ipa": "/faɪˈnænʃəli/",
    "vi": "về mặt tài chính",
    "ex": "Living with his parents helps him financially.",
-   "exVi": "Sống cùng bố mẹ giúp anh ấy về mặt tài chính.",
+   "exVi": "Ở cùng bố mẹ giúp anh ấy đỡ gánh nặng tài chính.",
    "topic": "exam-adv"
   },
   {
@@ -979,7 +979,7 @@
    "ipa": "/ˈnəʊtəbli/",
    "vi": "đáng chú ý là",
    "ex": "Several dishes, notably the fish soup, were excellent.",
-   "exVi": "Một số món, đáng chú ý là súp cá, rất xuất sắc.",
+   "exVi": "Có vài món rất xuất sắc, đáng chú ý là súp cá.",
    "topic": "exam-adv"
   },
   {
@@ -987,9 +987,9 @@
    "word": "specifically",
    "pos": "adv",
    "ipa": "/spəˈsɪfɪkli/",
-   "vi": "đặc biệt, cụ thể là",
+   "vi": "cụ thể là; dành riêng",
    "ex": "This chair is designed specifically for tall people.",
-   "exVi": "Chiếc ghế này được thiết kế đặc biệt cho người cao.",
+   "exVi": "Chiếc ghế này được thiết kế riêng cho người cao.",
    "topic": "exam-adv"
   },
   {
@@ -997,9 +997,9 @@
    "word": "collaboratively",
    "pos": "adv",
    "ipa": "/kəˈlæbərətɪvli/",
-   "vi": "một cách hợp tác",
+   "vi": "cùng nhau, trên tinh thần hợp tác",
    "ex": "The students worked collaboratively on a model of the bridge.",
-   "exVi": "Các sinh viên cùng hợp tác làm mô hình cây cầu.",
+   "exVi": "Các sinh viên cùng nhau làm mô hình cây cầu.",
    "topic": "exam-adv"
   },
   {
@@ -1007,9 +1007,9 @@
    "word": "shortly",
    "pos": "adv",
    "ipa": "/ˈʃɔːtli/",
-   "vi": "sớm, chẳng bao lâu nữa",
+   "vi": "sắp, ngay",
    "ex": "Please take a seat; the doctor will see you shortly.",
-   "exVi": "Mời ngồi; bác sĩ sẽ gặp bạn ngay thôi.",
+   "exVi": "Mời ngồi, bác sĩ sẽ gặp bạn ngay.",
    "topic": "exam-adv"
   },
   {
@@ -1017,9 +1017,9 @@
    "word": "objectively",
    "pos": "adv",
    "ipa": "/əbˈdʒektɪvli/",
-   "vi": "một cách khách quan",
+   "vi": "khách quan",
    "ex": "It is hard to judge your own cooking objectively.",
-   "exVi": "Thật khó để tự đánh giá món mình nấu một cách khách quan.",
+   "exVi": "Thật khó mà tự chấm món mình nấu cho khách quan.",
    "topic": "exam-adv"
   },
   {
@@ -1047,9 +1047,9 @@
    "word": "effectively",
    "pos": "adv",
    "ipa": "/ɪˈfektɪvli/",
-   "vi": "coi như là; một cách hiệu quả",
+   "vi": "gần như là; một cách hiệu quả",
    "ex": "With both roads flooded, the village was effectively an island.",
-   "exVi": "Khi cả hai con đường bị ngập, ngôi làng coi như là một hòn đảo.",
+   "exVi": "Hai con đường đều ngập, ngôi làng chẳng khác gì một hòn đảo.",
    "topic": "exam-adv"
   },
   {
@@ -1089,7 +1089,7 @@
    "ipa": "/ˈsuːtəbli/",
    "vi": "phù hợp, thích hợp",
    "ex": "Everyone was suitably dressed for the rainy hike.",
-   "exVi": "Mọi người đều ăn mặc phù hợp cho chuyến đi bộ dưới mưa.",
+   "exVi": "Ai cũng ăn mặc phù hợp để đi bộ dưới mưa.",
    "topic": "exam-adv"
   },
   {
@@ -1097,9 +1097,9 @@
    "word": "devoted",
    "pos": "adj",
    "ipa": "/dɪˈvəʊtɪd/",
-   "vi": "tận tâm, dồn sức (be devoted to)",
+   "vi": "tận tâm, hết lòng (be devoted to)",
    "ex": "The nurse is devoted to her patients and rarely takes a day off.",
-   "exVi": "Cô y tá tận tâm với bệnh nhân và hiếm khi nghỉ ngày nào.",
+   "exVi": "Cô y tá hết lòng vì bệnh nhân và hiếm khi nghỉ ngày nào.",
    "topic": "exam-adj"
   },
   {
@@ -1119,7 +1119,7 @@
    "ipa": "/ˈɪnstəntli/",
    "vi": "ngay lập tức",
    "ex": "The photo was so good that I shared it instantly.",
-   "exVi": "Bức ảnh đẹp đến mức tôi chia sẻ ngay lập tức.",
+   "exVi": "Bức ảnh đẹp đến mức tôi chia sẻ ngay.",
    "topic": "exam-adv"
   },
   {
@@ -1127,7 +1127,7 @@
    "word": "refrain",
    "pos": "v",
    "ipa": "/rɪˈfreɪn/",
-   "vi": "kiềm chế, hạn chế (refrain from)",
+   "vi": "kiềm chế, tránh (refrain from)",
    "ex": "Please refrain from feeding the ducks.",
    "exVi": "Vui lòng không cho vịt ăn.",
    "topic": "exam-v"
@@ -1159,7 +1159,7 @@
    "ipa": "/ˌnesəˈserəli/",
    "vi": "nhất thiết (not necessarily: không hẳn)",
    "ex": "An expensive wine is not necessarily a good one.",
-   "exVi": "Rượu đắt tiền không hẳn là rượu ngon.",
+   "exVi": "Rượu đắt chưa chắc đã ngon.",
    "topic": "exam-adv"
   },
   {
@@ -1167,9 +1167,9 @@
    "word": "uncertainty",
    "pos": "n",
    "ipa": "/ʌnˈsɜːtənti/",
-   "vi": "sự không chắc chắn, băn khoăn",
+   "vi": "sự không chắc chắn, bất ổn",
    "ex": "There is some uncertainty about the date of the wedding.",
-   "exVi": "Vẫn còn chút chưa chắc chắn về ngày cưới.",
+   "exVi": "Ngày cưới vẫn chưa chắc chắn.",
    "topic": "exam-n"
   },
   {
@@ -1209,7 +1209,7 @@
    "ipa": "/ˈɒnə(r)/",
    "vi": "vinh danh, tôn vinh",
    "ex": "A concert was held to honor the retired conductor.",
-   "exVi": "Một buổi hoà nhạc được tổ chức để vinh danh vị nhạc trưởng đã nghỉ hưu.",
+   "exVi": "Buổi hoà nhạc nhằm vinh danh vị nhạc trưởng đã nghỉ hưu.",
    "topic": "exam-v"
   },
   {
@@ -1219,7 +1219,7 @@
    "ipa": "/ˈekspɜːtli/",
    "vi": "thành thạo, điêu luyện",
    "ex": "The chef expertly cut the fish into thin slices.",
-   "exVi": "Đầu bếp điêu luyện cắt cá thành từng lát mỏng.",
+   "exVi": "Đầu bếp khéo léo thái cá thành từng lát mỏng.",
    "topic": "exam-adv"
   },
   {
@@ -1229,7 +1229,7 @@
    "ipa": "/trænsˈfɜːrəbl/",
    "vi": "có thể chuyển nhượng",
    "ex": "The ticket is transferable, so a friend may use it.",
-   "exVi": "Vé có thể chuyển nhượng nên bạn của bạn dùng được.",
+   "exVi": "Vé chuyển nhượng được nên bạn của bạn cũng dùng được.",
    "topic": "exam-adj"
   },
   {
@@ -1239,7 +1239,7 @@
    "ipa": "/kaʊnt ɒn/",
    "vi": "trông cậy vào",
    "ex": "You can always count on Maria to bring good snacks.",
-   "exVi": "Bạn luôn có thể trông cậy Maria mang đồ ăn vặt ngon đến.",
+   "exVi": "Cứ trông cậy vào Maria, lúc nào cô ấy cũng mang đồ ăn vặt ngon.",
    "topic": "exam-v"
   },
   {
@@ -1247,9 +1247,9 @@
    "word": "attendance",
    "pos": "n",
    "ipa": "/əˈtendəns/",
-   "vi": "sự có mặt, chuyên cần",
+   "vi": "sự có mặt, số người tham dự",
    "ex": "Regular attendance is important in a language class.",
-   "exVi": "Đi học đều đặn rất quan trọng trong lớp ngoại ngữ.",
+   "exVi": "Học ngoại ngữ thì đi học đều rất quan trọng.",
    "topic": "exam-n"
   },
   {
@@ -1269,7 +1269,7 @@
    "ipa": "/ænˈtɪsɪpeɪt/",
    "vi": "dự đoán, lường trước",
    "ex": "Drivers should anticipate long lines at the border this weekend.",
-   "exVi": "Tài xế nên lường trước cảnh xếp hàng dài ở biên giới cuối tuần này.",
+   "exVi": "Cuối tuần này, tài xế nên lường trước cảnh xếp hàng dài ở biên giới.",
    "topic": "exam-v"
   },
   {
@@ -1289,7 +1289,7 @@
    "ipa": "/kənˈsɪdərəbl/",
    "vi": "đáng kể",
    "ex": "Restoring the old piano took considerable time and money.",
-   "exVi": "Phục chế cây đàn piano cũ tốn đáng kể thời gian và tiền bạc.",
+   "exVi": "Phục chế cây đàn piano cũ tốn khá nhiều thời gian và tiền bạc.",
    "topic": "exam-adj"
   },
   {
@@ -1309,7 +1309,7 @@
    "ipa": "/əˈpærənt/",
    "vi": "rõ ràng, hiển nhiên",
    "ex": "It soon became apparent that we were lost.",
-   "exVi": "Chẳng mấy chốc đã rõ ràng là chúng tôi bị lạc.",
+   "exVi": "Chẳng mấy chốc, rõ ràng là chúng tôi đã lạc đường.",
    "topic": "exam-adj"
   },
   {
@@ -1359,7 +1359,7 @@
    "ipa": "/ˈkɒmplɪkeɪtɪd/",
    "vi": "phức tạp",
    "ex": "The rules of the game are too complicated for small children.",
-   "exVi": "Luật trò chơi quá phức tạp với trẻ nhỏ.",
+   "exVi": "Luật chơi quá phức tạp với trẻ nhỏ.",
    "topic": "exam-adj"
   },
   {
@@ -1399,7 +1399,7 @@
    "ipa": "/sɪɡˈnɪfɪkəntli/",
    "vi": "đáng kể",
    "ex": "The new windows have significantly reduced the noise.",
-   "exVi": "Cửa sổ mới đã giảm đáng kể tiếng ồn.",
+   "exVi": "Nhờ cửa sổ mới, tiếng ồn đã giảm đáng kể.",
    "topic": "exam-adv"
   }
  ]

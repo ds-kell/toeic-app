@@ -6,7 +6,7 @@
 📅 | hold a meeting | tổ chức một cuộc họp | We will hold a meeting on Friday to discuss the budget. | Chúng ta sẽ tổ chức họp vào thứ Sáu để bàn về ngân sách.
 🙋 | attend a meeting | tham dự cuộc họp | All managers are required to attend the meeting. | Tất cả quản lý bắt buộc phải dự cuộc họp.
 ⏰ | meet a deadline | kịp thời hạn | The team worked late to meet the deadline. | Cả nhóm làm muộn để kịp thời hạn.
-⏩ | move up a meeting | dời cuộc họp sớm hơn | Can we move up the meeting to 9 a.m.? | Ta dời cuộc họp lên 9 giờ sáng được không?
+⏩ | move up a meeting | dời cuộc họp lên sớm hơn | Can we move up the meeting to 9 a.m.? | Dời cuộc họp lên 9 giờ sáng được không?
 ⏪ | put off a decision | hoãn một quyết định | The board put off the decision until next month. | Hội đồng hoãn quyết định đến tháng sau.
 📝 | take notes | ghi chép | Ms. Lee will take notes during the conference call. | Cô Lee sẽ ghi chép trong cuộc gọi hội nghị.
 📊 | give a presentation | thuyết trình | Mr. Park will give a presentation on sales trends. | Ông Park sẽ thuyết trình về xu hướng doanh số.
@@ -26,13 +26,13 @@
 🗣️ | conduct an interview | tiến hành phỏng vấn | The HR team will conduct interviews next week. | Phòng nhân sự sẽ phỏng vấn vào tuần tới.
 ✅ | meet the requirements | đáp ứng yêu cầu | Applicants must meet the requirements listed below. | Ứng viên phải đáp ứng các yêu cầu bên dưới.
 🎓 | have experience in | có kinh nghiệm về | Candidates should have experience in marketing. | Ứng viên nên có kinh nghiệm về marketing.
-🆕 | fill a vacancy | lấp chỗ trống (tuyển người) | We hope to fill the vacancy by June. | Chúng tôi mong tuyển được người trước tháng Sáu.
+🆕 | fill a vacancy | tuyển người vào vị trí trống | We hope to fill the vacancy by June. | Chúng tôi mong tuyển được người trước tháng Sáu.
 🏅 | be promoted to | được thăng chức lên | Ms. Diaz was promoted to sales director. | Cô Diaz được thăng chức giám đốc kinh doanh.
 👋 | step down | từ chức | The CEO will step down at the end of the year. | Giám đốc điều hành sẽ từ chức vào cuối năm.
 🔄 | take over | tiếp quản | Mr. Grant will take over the Tokyo office. | Ông Grant sẽ tiếp quản văn phòng Tokyo.
 🎉 | retire from | nghỉ hưu, thôi làm ở (nơi nào) | He retired from the company after 30 years. | Ông ấy nghỉ hưu sau 30 năm làm ở công ty.
-📚 | undergo training | trải qua đào tạo | New staff undergo two weeks of training. | Nhân viên mới được đào tạo hai tuần.
-⭐ | performance review | đánh giá hiệu suất làm việc | Performance reviews are held every December. | Đánh giá hiệu suất diễn ra mỗi tháng Mười Hai.
+📚 | undergo training | được đào tạo, tham gia khoá đào tạo | New staff undergo two weeks of training. | Nhân viên mới được đào tạo hai tuần.
+⭐ | performance review | đánh giá kết quả làm việc | Performance reviews are held every December. | Tháng Mười Hai hằng năm có đợt đánh giá kết quả làm việc.
 🏖️ | take a day off | nghỉ một ngày | I need to take a day off on Monday. | Tôi cần nghỉ một ngày vào thứ Hai.
 🩺 | be on sick leave | đang nghỉ ốm | Mr. Tan is on sick leave this week. | Ông Tan nghỉ ốm tuần này.
 💵 | competitive salary | mức lương cạnh tranh | We offer a competitive salary and benefits. | Chúng tôi trả lương cạnh tranh kèm phúc lợi.
@@ -53,7 +53,7 @@
 🏆 | gain market share | giành thị phần | The new model helped us gain market share. | Mẫu mới giúp chúng tôi giành thêm thị phần.
 🧾 | place an order | đặt hàng | You can place an order online or by phone. | Bạn có thể đặt hàng trực tuyến hoặc qua điện thoại.
 💬 | negotiate a deal | đàm phán thương vụ | She negotiated a deal with a major supplier. | Cô ấy đã đàm phán thương vụ với một nhà cung cấp lớn.
-🥇 | be in high demand | đang được ưa chuộng, nhu cầu cao | Electric bikes are in high demand this year. | Xe đạp điện đang có nhu cầu cao năm nay.
+🥇 | be in high demand | được ưa chuộng, có nhu cầu cao | Electric bikes are in high demand this year. | Năm nay xe đạp điện rất hút khách.
 🪙 | cut costs | cắt giảm chi phí | The company moved online to cut costs. | Công ty chuyển sang trực tuyến để giảm chi phí.
 
 ## phr-customer | Customers & Service | Khách hàng & Dịch vụ | 🛎️
@@ -65,7 +65,7 @@
 🙏 | apologize for the inconvenience | xin lỗi vì sự bất tiện | We apologize for any inconvenience this may cause. | Chúng tôi xin lỗi vì bất tiện có thể gây ra.
 📋 | fill out a form | điền vào mẫu đơn | Please fill out this form and return it. | Vui lòng điền mẫu đơn này rồi gửi lại.
 🗳️ | complete a survey | hoàn thành khảo sát | Customers who complete the survey get a coupon. | Khách hoàn thành khảo sát được nhận phiếu giảm giá.
-📞 | contact customer service | liên hệ dịch vụ khách hàng | For help, contact customer service at 555-0199. | Cần hỗ trợ, gọi dịch vụ khách hàng số 555-0199.
+📞 | contact customer service | liên hệ bộ phận chăm sóc khách hàng | For help, contact customer service at 555-0199. | Cần hỗ trợ, hãy gọi bộ phận chăm sóc khách hàng theo số 555-0199.
 🧑‍💼 | assist customers | hỗ trợ khách hàng | Staff are available to assist customers at all times. | Nhân viên luôn sẵn sàng hỗ trợ khách.
 🎟️ | make a reservation | đặt chỗ | I'd like to make a reservation for four people. | Tôi muốn đặt bàn cho bốn người.
 ❌ | cancel an order | hủy đơn hàng | You may cancel your order before it ships. | Bạn có thể hủy đơn trước khi hàng được gửi đi.
@@ -76,7 +76,7 @@
 
 ## phr-finance | Finance & Accounting | Tài chính & Kế toán | 💰
 📑 | approve a budget | phê duyệt ngân sách | The board approved the budget for next year. | Hội đồng phê duyệt ngân sách năm sau.
-🧮 | go over budget | vượt ngân sách | The project went over budget by $5,000. | Dự án vượt ngân sách 5.000 đô.
+🧮 | go over budget | vượt ngân sách | The project went over budget by $5,000. | Dự án vượt ngân sách mất 5.000 đô.
 🧾 | submit an expense report | nộp báo cáo chi phí | Submit an expense report after each trip. | Nộp báo cáo chi phí sau mỗi chuyến công tác.
 💲 | reimburse expenses | hoàn trả chi phí | The company will reimburse travel expenses. | Công ty sẽ hoàn trả chi phí đi lại.
 🏦 | open an account | mở tài khoản | You need an ID to open an account. | Bạn cần giấy tờ tùy thân để mở tài khoản.
@@ -116,7 +116,7 @@
 🚪 | check out | trả phòng | Please check out by 11 a.m. | Vui lòng trả phòng trước 11 giờ sáng.
 🛫 | board a plane | lên máy bay | Passengers are now boarding the plane. | Hành khách đang lên máy bay.
 ⌛ | flight is delayed | chuyến bay bị hoãn | Our flight is delayed by an hour. | Chuyến bay của chúng tôi trễ một tiếng.
-🔀 | catch a connecting flight | bắt chuyến bay nối chuyến | I need to catch a connecting flight in Dubai. | Tôi cần bắt chuyến nối ở Dubai.
+🔀 | catch a connecting flight | bắt chuyến bay nối tiếp | I need to catch a connecting flight in Dubai. | Tôi phải bắt chuyến bay nối tiếp ở Dubai.
 🧳 | go on a business trip | đi công tác | She is going on a business trip to Paris. | Cô ấy sẽ đi công tác Paris.
 🗺️ | travel arrangements | sắp xếp chuyến đi | My assistant made the travel arrangements. | Trợ lý của tôi đã sắp xếp chuyến đi.
 🚗 | rent a car | thuê xe | We rented a car at the airport. | Chúng tôi thuê xe ở sân bay.
@@ -125,7 +125,7 @@
 🪪 | boarding pass | thẻ lên máy bay | Please show your boarding pass at the gate. | Vui lòng trình thẻ lên máy bay ở cửa.
 🚌 | public transportation | phương tiện công cộng | The hotel is close to public transportation. | Khách sạn gần các phương tiện công cộng.
 🗓️ | itinerary | lịch trình chuyến đi | I've sent you the itinerary for the trip. | Tôi đã gửi bạn lịch trình chuyến đi.
-🏨 | room service | dịch vụ phòng | Room service is available 24 hours a day. | Dịch vụ phòng phục vụ 24 giờ.
+🏨 | room service | dịch vụ phục vụ tại phòng | Room service is available 24 hours a day. | Dịch vụ phục vụ tại phòng hoạt động 24 giờ.
 🧭 | give directions | chỉ đường | The receptionist gave us directions to the museum. | Lễ tân chỉ đường cho chúng tôi đến bảo tàng.
 
 ## phr-events | Events & Conferences | Sự kiện & Hội nghị | 🎤
@@ -134,13 +134,13 @@
 💺 | reserve a seat | giữ chỗ | Call now to reserve a seat. | Gọi ngay để giữ chỗ.
 🎙️ | keynote speech | bài phát biểu chính | Dr. Wu will give the keynote speech. | Tiến sĩ Wu sẽ có bài phát biểu chính.
 🏅 | receive an award | nhận giải thưởng | She received an award for her research. | Cô ấy nhận giải thưởng cho công trình nghiên cứu.
-🍽️ | catering service | dịch vụ cung cấp đồ ăn | The catering service will provide lunch. | Dịch vụ ăn uống sẽ cung cấp bữa trưa.
+🍽️ | catering service | dịch vụ tiệc, dịch vụ nấu ăn | The catering service will provide lunch. | Dịch vụ nấu ăn sẽ lo bữa trưa.
 🙌 | be open to the public | mở cửa cho công chúng | The exhibit is open to the public. | Triển lãm mở cửa cho công chúng.
 🎟️ | admission fee | phí vào cửa | The admission fee is $10 for adults. | Phí vào cửa là 10 đô cho người lớn.
 👏 | trade show | hội chợ thương mại | We will set up a booth at the trade show. | Chúng tôi sẽ dựng gian hàng ở hội chợ thương mại.
-🧑‍🏫 | lead a workshop | hướng dẫn hội thảo | Ms. Ahmed will lead a workshop on design. | Cô Ahmed sẽ hướng dẫn hội thảo về thiết kế.
+🧑‍🏫 | lead a workshop | hướng dẫn buổi tập huấn | Ms. Ahmed will lead a workshop on design. | Cô Ahmed sẽ hướng dẫn buổi tập huấn về thiết kế.
 🥂 | welcome reception | tiệc chào mừng | A welcome reception follows the opening session. | Sau phiên khai mạc có tiệc chào mừng.
-📢 | make an announcement | thông báo | The director made an announcement at noon. | Giám đốc đưa ra thông báo vào buổi trưa.
+📢 | make an announcement | đưa ra thông báo | The director made an announcement at noon. | Giám đốc đưa ra thông báo vào buổi trưa.
 🧑‍🤝‍🧑 | volunteer to | tình nguyện làm gì | Several employees volunteered to help. | Một số nhân viên tình nguyện giúp đỡ.
 🌧️ | be postponed | bị hoãn | The picnic was postponed due to rain. | Buổi dã ngoại bị hoãn vì trời mưa.
 💌 | send out invitations | gửi thư mời | We sent out invitations last week. | Chúng tôi đã gửi thư mời tuần trước.
@@ -212,18 +212,18 @@
 🚫 | neither … nor … | không … cũng không … | Neither the manager nor the staff knew. | Cả quản lý lẫn nhân viên đều không biết.
 👯 | both … and … | cả … và … | Both Mr. Lee and Ms. Cho attended. | Cả ông Lee và cô Cho đều tham dự.
 📈 | so + adj + that … | quá … đến nỗi … | The demand was so high that we sold out. | Nhu cầu cao đến mức chúng tôi bán hết hàng.
-🌟 | such + (a) + adj + noun + that … | quá … đến nỗi … | It was such a good offer that I accepted. | Lời mời tốt đến mức tôi đã nhận.
+🌟 | such + (a) + adj + noun + that … | quá … đến nỗi … | It was such a good offer that I accepted. | Lời đề nghị tốt đến mức tôi đã nhận.
 🪜 | the + comparative, the + comparative | càng … càng … | The earlier you book, the cheaper it is. | Đặt càng sớm thì càng rẻ.
-💪 | too + adj + to V | quá … để làm gì | The box is too heavy to lift. | Thùng quá nặng để nâng lên.
+💪 | too + adj + to V | quá … để làm gì | The box is too heavy to lift. | Thùng này nặng quá, không nhấc nổi.
 👌 | adj + enough + to V | đủ … để làm gì | She is experienced enough to lead the team. | Cô ấy đủ kinh nghiệm để dẫn dắt nhóm.
 🧱 | despite / in spite of + noun | mặc dù (+ danh từ) | Despite the rain, the event continued. | Dù trời mưa, sự kiện vẫn tiếp tục.
 🧾 | although + clause | mặc dù (+ mệnh đề) | Although it rained, the event continued. | Dù trời mưa, sự kiện vẫn tiếp tục.
 🎯 | so that + clause | để mà | Arrive early so that you can get a seat. | Đến sớm để có chỗ ngồi.
 🔑 | in order to + V | để (làm gì) | We hired more staff in order to grow. | Chúng tôi tuyển thêm người để phát triển.
 ⏳ | not until … that … | mãi đến … mới … | It was not until noon that he arrived. | Mãi đến trưa anh ấy mới đến.
-❗ | it is essential that + S + V | điều cần thiết là … (V giữ nguyên mẫu) | It is essential that he attend the meeting. | Điều cần thiết là anh ấy dự họp.
-📣 | have something + V3 | nhờ/thuê ai làm gì | We had the printer repaired. | Chúng tôi đã cho sửa máy in.
+❗ | it is essential that + S + V | điều cần thiết là … (V giữ nguyên mẫu) | It is essential that he attend the meeting. | Anh ấy nhất thiết phải dự họp.
+📣 | have something + V3 | nhờ/thuê ai làm gì | We had the printer repaired. | Chúng tôi đã thuê người sửa máy in.
 👀 | whether … or not | liệu … hay không | Let me know whether you can come or not. | Hãy cho tôi biết bạn có đến được hay không.
-⚠️ | unless + clause | trừ khi | The deal will fail unless we act now. | Thương vụ sẽ thất bại trừ khi ta hành động ngay.
+⚠️ | unless + clause | trừ khi | The deal will fail unless we act now. | Nếu ta không hành động ngay, thương vụ sẽ thất bại.
 🌀 | as soon as + clause | ngay khi | Call me as soon as you arrive. | Gọi tôi ngay khi bạn đến.
 🧮 | as + adj + as | … bằng … | The new model is as fast as the old one. | Mẫu mới nhanh bằng mẫu cũ.

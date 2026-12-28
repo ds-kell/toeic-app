@@ -1,8 +1,10 @@
-import { router, Stack } from 'expo-router';
-import { View } from 'react-native';
+import { router, Stack, useFocusEffect } from 'expo-router';
+import { useCallback } from 'react';
+import { BackHandler, View } from 'react-native';
 import { HeroCard, HoloRing } from '@/components/Holo';
 import { Icon, type IconName } from '@/components/Icon';
-import { LESSON_NEW, LESSON_REVIEW } from '@/lib/lesson';
+import { ask } from '@/lib/confirm';
+import { LESSON_NEW, LESSON_REVIEW, lessonTopics } from '@/lib/lesson';
 import { Button, Card, IconTile, Progress, Screen, SectionTitle, T } from '@/components/ui';
 import { dayKey } from '@/lib/srs';
 import { dueIds, newIds } from '@/lib/session';
@@ -25,12 +27,25 @@ export default function Home() {
   const fresh = newIds(state).length;
   const goal = state.settings.dailyGoal;
   const lv = levelOf(totalXpOf(state));
+  const topics = lessonTopics(state);
+
+  // Android: vuốt back ở trang chủ là đóng app, nên hỏi lại
+  useFocusEffect(
+    useCallback(() => {
+      const sub = BackHandler.addEventListener('hardwareBackPress', () => {
+        ask('Thoát ứng dụng?', 'Tiến độ học đã được lưu.', 'Thoát', () => BackHandler.exitApp());
+        return true;
+      });
+      return () => sub.remove();
+    }, []),
+  );
 
   // Việc nên làm tiếp theo
-  const next: { title: string; sub: string; icon: IconName; go: () => void } =
+  const next: { title: string; topic?: string; sub: string; icon: IconName; go: () => void } =
     due > 0 || fresh > 0
       ? {
           title: 'Bài học hôm nay',
+          topic: topics.map((x) => (x.emoji ? `${x.emoji} ${x.vi}` : x.vi)).join(' · '),
           sub: `${[fresh ? `${Math.min(fresh, LESSON_NEW)} từ mới` : '', due ? `${Math.min(due, LESSON_REVIEW)}/${due} từ cần ôn` : ''].filter(Boolean).join(' · ')} · chọn, câu, viết`,
           icon: 'school',
           go: () => router.push('/learn/lesson'),
@@ -48,6 +63,8 @@ export default function Home() {
     { title: 'Flashcard', sub: due ? `${due} thẻ đến hạn` : 'Lật thẻ ôn nhanh', icon: 'cards', color: c.gold, href: due ? '/learn/flashcards?src=due' : '/learn/flashcards?src=new' },
     { title: 'Luyện từ tổng hợp', sub: 'Trắc nghiệm, nghe, gõ', icon: 'bolt', color: c.purple, href: '/learn/vocab?mode=mix' },
     { title: 'Luyện nghe', sub: 'Part 2, 3, 4 như đề thi', icon: 'headphones', color: c.good, href: '/home/listening' },
+    { title: 'Đọc hiểu Part 7', sub: 'Email, thông báo, bài báo…', icon: 'book', color: c.primary, href: '/learn/reading?part=7' },
+    { title: 'Điền đoạn văn Part 6', sub: 'Mỗi bài 4 chỗ trống', icon: 'pencil', color: c.purple, href: '/learn/reading?part=6' },
     { title: 'Nghe chọn từ', sub: 'Luyện tai cho Listening', icon: 'speaker', color: c.good, href: '/learn/vocab?mode=listen' },
     { title: 'Part 5 nhanh', sub: '10 câu trộn chủ điểm', icon: 'pencil', color: c.primary, href: '/learn/quiz?src=mix' },
     { title: 'Thi thử Part 5', sub: '30 câu · 15 phút', icon: 'timer', color: c.fire, href: '/learn/test' },
@@ -126,7 +143,7 @@ export default function Home() {
         </Card>
 
         {/* Học tiếp */}
-        <HeroCard icon={next.icon} eyebrow="HỌC TIẾP" title={next.title} sub={next.sub} onPress={next.go} />
+        <HeroCard icon={next.icon} eyebrow="HỌC TIẾP" title={next.title} topic={next.topic} sub={next.sub} onPress={next.go} />
 
         <View style={{ flexDirection: 'row', gap: space.md }}>
           {counters.map((x) => (
@@ -145,7 +162,7 @@ export default function Home() {
           <IconTile icon="timer" hue={4} color={c.fire} size={44} />
           <View style={{ flex: 1 }}>
             <T kind="h2">Thi thử TOEIC</T>
-            <T kind="sub">Nghe và đọc, đủ 7 phần, có ước lượng điểm</T>
+            <T kind="sub">Thi cả bài, chỉ nghe hoặc chỉ đọc</T>
           </View>
           <Icon name="chevron" size={14} color={c.sub} />
         </Card>

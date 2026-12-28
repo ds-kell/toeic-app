@@ -100,6 +100,7 @@ export default function Reading() {
 
   return (
     <LearnShell
+      leaveNote="Bài đọc này chưa làm xong, lần sau phải làm lại từ câu đầu."
       progress={(i + (answered ? 1 : 0)) / total}
       right={<T kind="sub">{`${i + 1}/${total}`}</T>}
       footer={
