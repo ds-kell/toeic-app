@@ -3,11 +3,11 @@ import { useState } from 'react';
 import { ScrollView, TextInput, View } from 'react-native';
 import { Icon, type IconName } from '@/components/Icon';
 import { PhraseTopics } from '@/components/PhraseTopics';
-import { Card, IconTile, Pill, Progress, Screen, SectionTitle, T } from '@/components/ui';
+import { Button, Card, IconTile, Pill, Progress, Screen, SectionTitle, T } from '@/components/ui';
 import { SENTENCE_COUNT, SENTENCE_SETS } from '@/data/sentences';
-import { CUSTOM_TOPIC, PHRASE_TOPICS, TOPICS, WORDS, type Topic } from '@/data/vocab';
+import { CUSTOM_TOPIC, PHRASE_TOPICS, SECTIONS, TOPICS, WORDS } from '@/data/vocab';
 import { isMature } from '@/lib/srs';
-import { dueIds, topicProgress, VOCAB_MODES, type VocabMode } from '@/lib/session';
+import { topicProgress, VOCAB_MODES, type VocabMode } from '@/lib/session';
 import { sentenceProgress } from '@/lib/sentences';
 import { useStore } from '@/lib/store';
 import { radius, space, useColors } from '@/theme';
@@ -19,9 +19,15 @@ export default function VocabHome() {
   const { state } = useStore();
   const [q, setQ] = useState('');
   const hasCustom = Object.keys(state.customWords).length > 0;
-  const topics: Topic[] = (hasCustom ? [CUSTOM_TOPIC, ...TOPICS] : TOPICS).filter(
-    (t) => !q || `${t.vi} ${t.en}`.toLowerCase().includes(q.trim().toLowerCase()),
-  );
+  const query = q.trim().toLowerCase();
+  const sections = [...(hasCustom ? [{ vi: 'Của tôi', topics: [CUSTOM_TOPIC] }] : []), ...SECTIONS]
+    .map((s) => ({ ...s, topics: s.topics.filter((t) => `${t.vi} ${t.en}`.toLowerCase().includes(query)) }))
+    .filter((s) => s.topics.length);
+  // Chủ đề đang học: chủ đề đầu tiên trong lộ trình còn từ chưa gặp
+  const current = TOPICS.find((t) => {
+    const p = topicProgress(state, t.id);
+    return p.seen < p.total;
+  });
   const cards = Object.values(state.cards);
   const seenWords = WORDS.filter((w) => state.cards[w.id]).length;
   const sentencesSeen = SENTENCE_SETS.reduce((n, s) => n + sentenceProgress(state, s).seen, 0);
@@ -48,6 +54,16 @@ export default function VocabHome() {
           </View>
           <Progress value={seenWords / WORDS.length} color={c.session} />
         </Card>
+
+        {current ? (
+          <Card style={{ gap: space.md }}>
+            <View>
+              <T kind="sub">Học tiếp theo lộ trình</T>
+              <T kind="h2">{`${current.emoji} ${current.vi}`}</T>
+            </View>
+            <Button title="Vào bài học" icon="school" onPress={() => router.push(`/learn/lesson?topic=${current.id}`)} />
+          </Card>
+        ) : null}
 
         <SectionTitle>Chế độ luyện</SectionTitle>
         <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: space.md }} style={{ marginHorizontal: -space.lg }}>
@@ -82,7 +98,7 @@ export default function VocabHome() {
         <SectionTitle>Cụm từ TOEIC</SectionTitle>
         <PhraseTopics topics={PHRASE_TOPICS} href={(id) => `/vocab/${id}`} />
 
-        <SectionTitle>Chủ đề từ vựng</SectionTitle>
+        <SectionTitle>{`Lộ trình · ${TOPICS.length} chủ đề`}</SectionTitle>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: space.sm, backgroundColor: c.card, borderRadius: radius.md, paddingHorizontal: space.md }}>
           <Icon name="search" size={16} color={c.sub} />
           <TextInput
@@ -93,25 +109,13 @@ export default function VocabHome() {
             style={{ flex: 1, paddingVertical: 11, fontSize: 15, color: c.text }}
           />
         </View>
-        {topics.map((t) => {
-          const p = topicProgress(state, t.id);
-          const due = dueIds(state, t.id).length;
-          const done = p.total > 0 && p.seen === p.total;
-          return (
-            <Card key={t.id} onPress={() => router.push(`/vocab/${t.id}`)} style={{ gap: space.sm, paddingVertical: space.md }}>
-              <View style={{ flexDirection: 'row', alignItems: 'center', gap: space.sm }}>
-                <View style={{ flex: 1 }}>
-                  <T kind="h2">{t.vi}</T>
-                  <T kind="sub">{t.en}</T>
-                </View>
-                {due ? <Pill label={`${due} cần ôn`} color={c.warn} bg={c.warnSoft} /> : null}
-                {done ? <Icon name="check" size={20} color={c.good} /> : <T kind="sub">{`${p.seen}/${p.total}`}</T>}
-              </View>
-              <Progress value={p.total ? p.seen / p.total : 0} color={done ? c.good : c.primary} height={5} />
-            </Card>
-          );
-        })}
-        {!topics.length ? (
+        {sections.map((s) => (
+          <View key={s.vi} style={{ gap: space.md }}>
+            <SectionTitle>{s.vi}</SectionTitle>
+            <PhraseTopics topics={s.topics} current={current?.id} href={(id) => `/vocab/${id}`} />
+          </View>
+        ))}
+        {!sections.length ? (
           <T kind="sub" center>
             Không có chủ đề phù hợp
           </T>

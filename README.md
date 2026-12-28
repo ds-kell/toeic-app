@@ -12,8 +12,8 @@ App học TOEIC miễn phí cho **iPhone/iPad và Android**. Chạy offline hoà
 ## Tính năng
 
 - **Bài học kiểu Duolingo:** mỗi bài gồm 3 từ mới và 3 từ đến hạn ôn. Mỗi từ mới được gặp khoảng 8 lần, khó dần: thẻ giới thiệu, chọn nghĩa (Anh→Việt), chọn từ (Việt→Anh) hoặc nghe, điền từ vào câu ví dụ, dịch câu Anh→Việt, ráp âm tiết thành từ, ráp câu Việt→Anh, tự gõ từ. Giữa bài có một lượt nối từ với nghĩa. Làm sai thì câu đó quay lại cuối bài; hết bài, mỗi từ được xếp lịch ôn theo số lần sai.
-- **Từ vựng:** 903 từ TOEIC, 61 chủ đề (138 từ thường gặp trong đề, câu ví dụ tự soạn; 150 từ hay gặp được bổ sung thêm). Flashcard lật 3D, ôn lặp lại ngắt quãng (SM-2 như Anki), 4 kiểu luyện: chọn nghĩa, chọn từ, nghe chọn từ, gõ chính tả.
-- **Bộ câu:** 51 bộ, 442 câu tự soạn, gom các từ hay đi cùng nhau trong một tình huống TOEIC và phủ hết 903 từ. Mỗi phiên 5 câu: đọc và nghe, điền từ vào chỗ trống, ráp lại câu từ bản dịch. Câu sai quay lại cuối bài.
+- **Từ vựng:** 1.052 từ TOEIC (đã bỏ từ quá dễ) xếp thành lộ trình 44 chủ đề theo tình huống (ở nhà, sân bay, phỏng vấn, hợp đồng…), câu ví dụ ngắn, tự soạn. Flashcard lật 3D, ôn lặp lại ngắt quãng (SM-2 như Anki), 4 kiểu luyện: chọn nghĩa, chọn từ, nghe chọn từ, gõ chính tả.
+- **Bộ câu:** 51 bộ, 442 câu tự soạn, gom các từ hay đi cùng nhau trong một tình huống TOEIC và ôn lại 765 trong 1.052 từ của lộ trình. Mỗi phiên 5 câu: đọc và nghe, điền từ vào chỗ trống, ráp lại câu từ bản dịch. Câu sai quay lại cuối bài.
 - **Luyện nghe Part 2, 3, 4:** 100 câu hỏi đáp, 26 hội thoại, 20 bài nói tự soạn, nhiều giọng Mỹ và Anh. Đổi tốc độ, lùi 5 giây; làm xong xem lời thoại kèm bản dịch, nghe lại từng dòng, chạm từ để tra.
 - **Thi thử TOEIC:** một đề đủ 200 câu / khoảng 120 phút theo cấu trúc đề thật (7 phần, có Part 1 mô tả tranh) và một đề rút gọn 23 câu, câu hỏi và tranh tự soạn, không trùng phần luyện tập. Phần nghe phát một lần và tự chuyển câu; phần đọc quay lại và đánh dấu câu được. Tạm dừng hoặc thoát giữa chừng vẫn làm tiếp đúng chỗ. Nộp bài xong xem số câu đúng từng phần, khoảng điểm ước lượng (không phải điểm chính thức), xem lại câu sai kèm giải thích, lời thoại và mở bài luyện đúng phần yếu.
 - **Ngữ pháp Part 5:** 19 chủ điểm, mỗi chủ điểm có bài học lý thuyết (công thức, dấu hiệu, bẫy hay gặp, ví dụ song ngữ), gồm 43 cặp **từ dễ nhầm** (affect/effect, raise/rise…); 721 câu tự soạn (300 câu nằm trong 10 đề Reading theo khung đề TOEIC), có giải thích và bản dịch tiếng Việt, chạm vào từ bất kỳ để tra nghĩa. Ôn lại câu sai, **thi thử 30 câu / 15 phút**, phân tích kết quả theo chủ điểm.
@@ -66,7 +66,7 @@ Mọi thư viện trong app đều có sẵn trong Expo Go, không cần develop
 Kiểm tra trước khi commit:
 
 ```bash
-node scripts/build-sentences.mjs --check && node scripts/build-listening.mjs --check && node scripts/build-mock.mjs --check && npx tsc --noEmit && npx expo lint && npx expo-doctor
+node scripts/build-sentences.mjs --check && node scripts/build-topics.mjs --check && node scripts/build-listening.mjs --check && node scripts/build-mock.mjs --check && npx tsc --noEmit && npx expo lint && npx expo-doctor
 ```
 
 ## Phát hành (GitHub Actions)
@@ -185,7 +185,8 @@ scripts/                 Build Android/iOS, đặt version, sinh dữ liệu + i
 
 | File | Nguồn | Cập nhật |
 |---|---|---|
-| `src/data/toeic600.json` | [toeic-600-words-dataset](https://github.com/tranngocminhhieu/toeic-600-words-dataset). Không ghi license, nội dung gốc của TFLAT: **chỉ dùng cá nhân** | `node scripts/convert-toeic600.mjs <csv>` |
+| `src/data/toeic600.json` | Danh sách 615 từ, nghĩa, phiên âm và định nghĩa tiếng Anh từ [toeic-600-words-dataset](https://github.com/tranngocminhhieu/toeic-600-words-dataset) (không ghi license, gốc TFLAT); câu ví dụ và bản dịch tự soạn | Sửa thẳng trong file; sửa ví dụ thì chạy lại `scripts/gen-audio.mjs` |
+| `src/data/word-topics.json` | Lộ trình chặng → chủ đề → từ, tự soạn | Sửa `scripts/word-topics.txt` rồi `node scripts/build-topics.mjs` (`--check` để chỉ kiểm tra: từ nào cũng nằm đúng một chủ đề). Từ quá dễ nằm ở dòng `- ` cuối file |
 | `assets/dict.db` | [english-vietnamese-dictionary](https://github.com/skypediacode/english-vietnamese-dictionary), CC BY-SA 4.0 | `node scripts/build-dict.mjs <db>`, rồi tăng `DICT_DB_NAME` trong `src/lib/dictionary.ts` |
 | `src/data/grammar.ts`, `grammar-vi.json` | Tự soạn | Thêm câu vào `questions` hoặc `EXTRA` |
 | `src/data/part5-extra.json` | 43 cặp từ dễ nhầm (129 câu) và 120 câu cho 8 chủ điểm ít câu, tự soạn | Sửa `scripts/part5/*.txt` rồi `node scripts/build-part5.mjs` (`--check` để chỉ kiểm tra). Thêm câu ở cuối chủ điểm, đừng chèn giữa: danh sách câu sai lưu theo vị trí |

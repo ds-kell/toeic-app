@@ -7,8 +7,8 @@ import { dueIds, topicProgress } from '@/lib/session';
 import { useStore } from '@/lib/store';
 import { radius, space, useColors } from '@/theme';
 
-/** Danh sách chủ đề cụm từ / cấu trúc, mỗi thẻ có emoji + tiến độ. */
-export function PhraseTopics({ topics, href }: { topics: Topic[]; href: (id: string) => Href }) {
+/** Danh sách chủ đề từ vựng / cụm từ / cấu trúc, mỗi thẻ có emoji + tiến độ. `current` là chủ đề đang học, được viền nổi. */
+export function PhraseTopics({ topics, href, current }: { topics: Topic[]; href: (id: string) => Href; current?: string }) {
   const c = useColors();
   const { state } = useStore();
   return (
@@ -18,10 +18,10 @@ export function PhraseTopics({ topics, href }: { topics: Topic[]; href: (id: str
         const due = dueIds(state, t.id).length;
         const done = p.total > 0 && p.seen === p.total;
         return (
-          <Card key={t.id} onPress={() => router.push(href(t.id))} style={{ gap: space.sm, paddingVertical: space.md }}>
+          <Card key={t.id} ring={t.id === current} onPress={() => router.push(href(t.id))} style={{ gap: space.sm, paddingVertical: space.md }}>
             <View style={{ flexDirection: 'row', alignItems: 'center', gap: space.md }}>
               <View style={{ width: 44, height: 44, borderRadius: radius.md, backgroundColor: c.cardAlt, backgroundImage: c.g?.tiles[i % c.g.tiles.length].bg, alignItems: 'center', justifyContent: 'center' }}>
-                <T style={{ fontSize: 24, lineHeight: 30 }}>{t.emoji}</T>
+                <T style={{ fontSize: 24, lineHeight: 30 }}>{t.emoji ?? '📒'}</T>
               </View>
               <View style={{ flex: 1 }}>
                 <T kind="h2">{t.vi}</T>

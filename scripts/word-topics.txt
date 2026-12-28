@@ -1,0 +1,112 @@
+# Lộ trình học từ vựng: chặng → chủ đề → từ. Sinh dữ liệu: node scripts/build-topics.mjs
+# "# Chặng" mở một chặng; "## id | emoji | tên Việt | tên Anh" mở một chủ đề; các dòng sau là từ, cách nhau bằng dấu phẩy.
+# Thứ tự ở đây là thứ tự học từ mới. Từ có hai thẻ (vd basis) ghi kèm phần đầu của id: basis@salaries-benefits.
+# Chuyển từ sang chủ đề khác không làm mất tiến độ (tiến độ lưu theo id của từ).
+
+# Đời sống hằng ngày
+## d-home | 🏡 | Ở nhà | At home
+appliance, smooth, wrinkle, garment, throw out, shut down, neglect, thorough, separately, reflection, magnetic, convenient, remind, sturdy, fragile, plumbing, recycle, compact, discard
+## d-cook | 🍳 | Vào bếp | Cooking
+ingredient, flavor, combine, portion, as needed, culinary, method, process, absorb, expertly, crucial, randomly, substitution, tedious, time-consuming, subtract, remainder, uniformly, cater, perishable, substitute, seasonal, technique, ample
+## d-eat | 🍽️ | Ăn ngoài | Eating out
+patron, beverage, scan, suggestion, majority, compromise, daringly, appeal, elegance, mix-up, promptly, sufficiently, acceptable, substantially, courteous, preference, reasonable, refreshment, superb
+## d-shop | 🛍️ | Đi mua sắm | Shopping
+bargain, checkout, merchandise, discount, coupon, voucher, receipt, refund, take back, exchange, purchase, brand, retail, vendor, sample, label, bear, redeem, bulk, apparel, loyalty, authentic, rebate
+## d-clothes | 👗 | Thời trang & sở thích | Style and taste
+fashionable, casually, suitably, trend, fad, imitation, distinctive, unique, favor, elaborately, specific, durable, suit, customize, versatile, impressive, waterproof, exclusive
+## d-health | 🏃 | Sống khỏe | Staying healthy
+consume, source, physically, relaxation, relieved, effective, prevent, irritate, recur, refrain, beneficial, recover, excessive, eliminate, substance, hygiene, fatigue
+## d-clinic | 🏥 | Ở bệnh viện | At the clinic
+appointment, diagnose, diagnostic, assess, examine, instrument, recommendation, consult, monitor, interaction, detect, spread, response, admit, permit, concern, devoted, dedication, insurance, undergo, consultation, prescription, symptom, urgent
+
+# Đi lại & du lịch
+## t-airport | ✈️ | Ở sân bay | At the airport
+passenger, luggage, terminal, departure, depart, board, embarkation, carrier, agent, announcement, delay, valid, prohibit, destination, secure, customs, overnight, surcharge, accompany, inconvenience, unattended
+## t-road | 🚆 | Tàu xe & đường phố | Trains and roads
+fare, commute, route, highway, detour, vehicle, transportation, operate, punctually, approach, pick up, adjacent, proximity, frequently, abruptly, continuously, overcrowded, duration, express@correspondence, pedestrian, commuter, congestion, intersection, disrupt
+## t-hotel | 🛎️ | Khách sạn | Hotels
+reservation, confirm, lobby, housekeeper, rate, deluxe, complimentary, cancellation, notify, preclude, chain, centrally, available, extend, disturb, reschedule, directory, accommodation, vacancy, hospitality, spacious, reserve, amenity, vacate, vacant
+## t-trip | 🗺️ | Khám phá | Exploring
+itinerary, excursion, explore, remote, harbor, landscape, region, site, distinguish, familiar, familiarize, glimpse, elsewhere, brochure, abundant, influx, equivalent, prospective, roughly, surrounding, picturesque, accessible, scenic, worthwhile
+
+# Giải trí & sự kiện
+## f-stage | 🎭 | Sân khấu & âm nhạc | Stage and music
+audience, perform, performance, rehearse, audition, dialogue, sell out, review, critic, instinct, thrill, nervously, engage, engaged, enthusiastically, successive, disparate, element, intermission, captivate, talented, rehearsal, acclaim
+## f-media | 📰 | Phim & báo chí | Movies and media
+release, entertainment, description, representation, influence, range, newsletter, subscribe, subscription, quote, in-depth, disseminate, investigate, constantly@media, impact, theme, inspiration, broaden, category, translation, publication, publish, reveal, coverage, editorial, prominent
+## f-museum | 🏛️ | Bảo tàng & nghệ thuật | Museums and art
+collection, exhibit, admission, admire, criticism, express@museums, spectrum, leisure, acquire, valuable, value, auction, restore, scrutiny, interior, exterior, comprehensive, relatively, catalog, sculpture, historic, contemporary, renowned, remarkable
+## f-event | 🎉 | Tổ chức sự kiện | Planning events
+venue, ceremony, occasion, organizer, host, coordinate, coordinated, assist, ideally, dimension, lead time, regulate, upcoming, attendance, bring together, preparation, spectator, postpone, inaugural, delegation, banquet, keynote, preliminary
+
+# Công việc
+## w-apply | 📝 | Tìm việc | Finding a job
+employment, applicant, candidate, apply, background, profile, qualification, qualified, qualify, submit, prerequisite, eligible, hire, employer, seek, full-time, permanent, call in, commensurate, application, reference, requirement, credentials, proficient, criteria, proficiency
+## w-train | 🧑‍🏫 | Người mới & đào tạo | New hires and training
+recruit, training, instruct, instructor, apprentice, mentor, workshop, accustom to, bring in, catch up, keep up with, look up to, encourage, encouragement, optional, certification, certify, guidance, enroll, certificate, internship, informative, orientation, trainee
+## w-office | 🖨️ | Ở văn phòng | At the office
+workplace, colleague, coworker, assistant, stationery, equipment, document, paperwork, fill out, duplicate, attach, layout, on hand, distraction, disruption, hamper, inconsiderately, concentrate, conducive, manual, division, confidential, administrative, punctual, correspondence
+## w-meet | 📅 | Họp & hội nghị | Meetings and conferences
+conference, agenda, attend, session, seminar, presentation, presenter, bring up, go ahead, open to, lengthy, constructive, arrangement, register@conference, registration, participate, take part in, association, representative, committee, adjourn, minutes, consensus, unanimous, council, proceedings
+## w-mail | ✉️ | Thư từ & nhắn tin | Letters and messages
+get in touch, respond, inform, inquire, inquiry, refer, reminder, courier, register@correspondence, revise, draft, summary, overview, apologize, appreciate, follow up, look forward to, verbally, notification, confirmation, apology, clarify, enclose, concise, summarize, recipient, convey
+## w-day | ⏰ | Lịch & hạn chót | Schedules and deadlines
+schedule, deadline, assignment, assign, finalize, on track, stay on top of, priority, beforehand, commence, continue, coincide, temporary, ongoing, hastily, be ready for, tentative, timely, expedite, impending, completion, consecutive, resume
+## w-pay | 💵 | Lương & phúc lợi | Pay and benefits
+salary, wage, basis@salaries-benefits, benefit, compensate, overtime, shift, retire, retirement, flexibly, negotiate, entitle, spouse, reimburse, incur, regardless, withhold, delicately, be aware of, vested, payroll, incentive, allowance, bonus, compensation, reimbursement
+## w-lead | 🧭 | Quản lý & lãnh đạo | Leading a team
+leadership, executive, supervisor, oversee, be in charge of, responsibility, personnel, appoint, elect, authorize, approve, designate, function, fall to, look to, count on, internal, collaborate, collaboratively, delegate, subordinate, implement, resign, workforce, approval, authorization
+## w-award | 🏆 | Sự nghiệp & khen thưởng | Careers and awards
+career, profession, expert, expertise, achievement, accomplishment, attainment, recognition, honor, merit, contribute, loyal, productive@promotions, move up, competition, rank, exceptional, appreciation, specialize, prestigious, nominate, surpass, accomplish, commitment, invaluable
+## w-people | 🙂 | Tính cách con người | Personalities
+attitude, behaviour, personable, confidence, conservative, perceptive, sharp, cooperative, initiative, aggressively, diligently, persistently, actively, generously, anxious, apprehensive, hesitant, reliable, intention, eager, knowledgeable, reluctant, dependable, ambitious, considerate
+
+# Kinh doanh & mua bán
+## b-market | 📣 | Tiếp thị & quảng cáo | Marketing
+marketing, advertise, campaign, promote, promotional, attract, draw, persuasion, convince, convincing, impress, tempt, launch, highlight, feature, target, widely, reputation, repel, stimulate, endorse, slogan, sponsor, unveil, enthusiasm, publicity
+## b-customer | 🤝 | Chăm sóc khách hàng | Customer care
+client, consumer, satisfaction, satisfactory, complaint, disappoint, feedback, questionnaire, survey, membership, accommodate, deal with, rectify, guarantee, warranty, expire, expiration, instantly, inconvenient, courtesy, assistance, exceed, prompt, defective
+## b-quality | 🔍 | Sản phẩm & chất lượng | Products and quality
+quality, defect, reject, inspect, inspection, conform, be made of, manufacturer, production, enhance, innovative, characteristic, variety, array, diverse, potential, demonstrate, evaluate, prototype, component, specification, patent, discontinue, assembly, flaw
+## b-ship | 📦 | Kho & giao hàng | Storage and shipping
+warehouse, stock, inventory, supply, supplier, delivery, ship, shipment, package, distribute, assemble, fulfill, minimize, storage, demand, provider, lack, maximum, obtain, freight, cargo, dispatch, shortage, surplus, availability, consignment
+## b-company | 🏢 | Công ty | Companies
+enterprise, organization, headquarters, establish, commercial, acquisition, merger, partnership, affiliation, joint, collaboration, competitor, diversify, relocate, expand, expansion, former, formerly, relinquish, subsidiary, corporate, founder, merge, outsource, consultant, takeover
+## b-plan | 📈 | Kế hoạch & chiến lược | Planning ahead
+strategy, forecast, predict, anticipate, realistic, long-term, proposal, come up with, determine, conclude, commit, intend, overall, build up, efficient, productivity, feasible, objective, initiate, contingency, setback, thrive, streamline, drawback
+
+# Tiền bạc & hợp đồng
+## m-bank | 🏦 | Ngân hàng & hoá đơn | Banking and bills
+take out, transaction, balance, statement, signature, debt, owe, down payment, mortgage, deduct, charge, invoice, outstanding, settle, due to, impose, penalty, affordable, expense, deposit, withdraw, overdue, waive, installment, premium
+## m-account | 🧮 | Kế toán & ngân sách | Accounting and budgets
+accounting, accountant, audit, budget, calculate, calculation, reconcile, accurately, discrepancy, verify, accumulate, reduction, estimate, economize, offset, turnover, financially, compile, approximately, revenue, quarterly, expenditure, itemize, exempt, bankruptcy
+## m-invest | 💹 | Đầu tư & lợi nhuận | Investing
+invest, investment, portfolio, dividend, fund, asset, profit, profitable, profitably, yield, resource, allocate, fluctuate, soar, indicator, wisely, cautiously, pull-out, uncertainty, unfavorable, favorable, lucrative, stakeholder, shareholder, decline, recession, downturn
+## m-contract | 📜 | Hợp đồng | Contracts
+contract, agreement, party, provision, terms, abide by, obligate, liability, breach, assurance, resolve, specifically, lock into, subject to, transferable, proof, renew, preferred, alternative, get out of, dispute, terminate, renewal, negotiation, stipulate, consent, omit
+## m-home | 🏘️ | Nhà cửa & khu phố | Housing and neighborhoods
+property, lease, tenant, resident, neighborhood, downtown, occupy, utility, facility, elevator, entrance, construction, renovation, maintenance, maintain, reinforce, replacement, residential, premises, contractor, refurbish, landlord, adequate, appraisal, renovate
+
+# Công nghệ & tư duy
+## s-tech | 💻 | Máy tính & thiết bị | Computers and devices
+install, access, activation, compatible, automatically, technician, technically, advanced, outdated, adjustment, capacity, revolution, obsolete, outage, malfunction, installation, properly, transition, sophisticated, retrieve
+## s-research | 🔬 | Nghiên cứu | Research
+research, analysis, experiment, identify, ascertain, expose, trace, factor, aspect, evident, apparent, logical, objectively, systematically, precisely, generate, conduct, gather, advance, analyze, laboratory, breakthrough, observe, illustrate, comprise, statistics
+## s-solve | 🧩 | Gỡ rối | Solving problems
+address, figure out, facilitate, complication, complicated, confusion, consequence, consequently, unforeseen, minor, burden, circumstance, occur, weakness, alleviate, arise, overlook, overcome, critical, inevitable, accordingly, deteriorate
+## s-rules | 🚧 | Quy định & an toàn | Rules and safety
+policy, procedure, guideline, require, mandatory, necessarily, strict, strictly, restricted, restriction, comply, adhere to, rigorous, license, escort, illuminate, ensure, regulation, precaution, hazardous, evacuate, violate, compliance
+## s-opinion | 💬 | Ý kiến & lựa chọn | Opinions and choices
+perspective, subjective, impartial, judge, assume, imply, emphasize, urge, opt, recommend, favorably, regrettably, obviously, certainty, absolute, aware, pertain, pertinent, claim, controversial, oppose, assert, relevant, acknowledge, plausible
+## s-community | 🌱 | Cộng đồng & môi trường | Community and nature
+volunteer, donate, petition, mission, sustainable, unseasonably, disperse, rely, constitute, outlet, incorporate, weakly, constantly@apply, productive@marketing, conserve, charity, initially, drought, participation, outreach, tremendous
+
+# Từ nối ý hay gặp
+## x-time | 🕰️ | Thời gian & tần suất | Time and frequency
+commonly, typically, consistently, decade, previous, previously, prior, current, initial, basis@eating-out, annual, annually, periodically, shortly, regularly, occasionally, simultaneously, gradually, subsequent, eventually, immediately, likewise, seldom
+## x-amount | ⚖️ | Nhiều, ít & mức độ | How much
+multiple, numerous, additional, extensive, entire, considerable, significant, significantly, noticeable, individual, primarily, essentially, notably, effectively, appropriate, brief, tier, minimum, exclusively, marginally, virtually, drastically, integral, primary, sharply
+
+# Bỏ: quá dễ
+# Từ vẫn có dữ liệu (bộ câu, thẻ cũ còn dùng) nhưng không nằm trong danh sách học
+- ability, accept, action, addition, allow, arrive, avoid, blanket, borrow, busy, celebrate, check-in, choose, code, comfort, compare, complete, condition, confident, consider, contact, control, cover, creative, currently, customer, decision, delete, desire, detail, develop, disk, display, divide, event, everyday, exact, excite, expect, experience, failure, fashion, festival, file, fold, forget, furniture, general, give up, goal, growth, guide, habit, health, hold, hospital, hotel, ignore, improve, item, knowledge, level, limit, link, list, lively, location, manage, market, match, matter, media, mention, mistake, mix, movie, museum, music, narrow, nearby, necessary, network, offer, opportunity, option, order, out of, plan, popular, popularity, position, practice, prefer, present, progress, project, promise, protect, raise, reason, recent, record, reduce, remember, repair, replace, reply, result, return, risk, run, search, select, sense, serious, service, set up, shopping, similar, situation, skill, software, solve, stage, store, strong, success, system, task, taste, traffic, train, update, upgrade, usually, various, warning, waste

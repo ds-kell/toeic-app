@@ -4,6 +4,7 @@ import { ILLUSTRATIONS } from './illustrations';
 import { MEMORY_TIPS } from './memory-tips';
 import phrases from './phrases.json';
 import data from './toeic600.json';
+import path from './word-topics.json';
 
 export type Word = {
   id: string;
@@ -20,11 +21,13 @@ export type Word = {
 
 export type Topic = { id: string; en: string; vi: string; emoji?: string };
 
-// exam: từ thường gặp trong đề, ví dụ tự soạn (scripts/tests/vocab.txt), xếp sau 600 từ gốc
-export const TOPICS: Topic[] = [...exam.topics, ...extra.topics, ...data.topics]; // chủ đề của exam hiện lên đầu danh sách
-// extra: từ hay gặp trong đề mà hai bộ trên chưa có (scripts/extra-vocab.txt), xếp cuối để không đổi thứ tự học cũ
-export const WORDS: Word[] = [...data.words, ...exam.words, ...extra.words];
-export const BASE_WORD_COUNT = data.words.length;
+// Lộ trình học: chặng → chủ đề → từ (scripts/word-topics.txt). Ghi đè trường topic của ba bộ từ;
+// thứ tự từ mới mỗi ngày đi theo lộ trình này. Id của từ không đổi nên tiến độ giữ nguyên.
+export const SECTIONS: { vi: string; topics: Topic[] }[] = path.sections;
+export const TOPICS: Topic[] = SECTIONS.flatMap((s) => s.topics);
+// Ba bộ từ: toeic600, exam (scripts/tests/vocab.txt), extra (scripts/extra-vocab.txt)
+const SOURCE: Record<string, Word> = Object.fromEntries([...data.words, ...exam.words, ...extra.words].map((w) => [w.id, w]));
+export const WORDS: Word[] = path.sections.flatMap((s) => s.topics.flatMap((t) => t.words.map((id) => ({ ...SOURCE[id], topic: t.id }))));
 // Cụm từ + cấu trúc ngữ pháp (scripts/phrases.txt → phrases.json). Học bằng flashcard/trắc nghiệm như từ,
 // nhưng KHÔNG nằm trong WORDS: không chiếm quota từ mới mỗi ngày, không trộn vào bài luyện từ tổng hợp.
 export const PHRASES: Word[] = phrases.words;
@@ -32,7 +35,11 @@ export const PHRASE_TOPICS: Topic[] = phrases.topics.filter((t) => t.id.startsWi
 export const STRUCTURE_TOPICS: Topic[] = phrases.topics.filter((t) => t.id.startsWith('gram-')); // tab Ngữ pháp
 export const isStructureTopic = (id?: string) => !!id?.startsWith('gram-');
 
-export const WORD_BY_ID: Record<string, Word> = Object.fromEntries([...WORDS, ...PHRASES].map((w) => [w.id, w]));
+export const WORD_BY_ID: Record<string, Word> = Object.fromEntries([
+  ...path.retired.map((id) => SOURCE[id]), // từ quá dễ: không còn trong danh sách học, bộ câu và thẻ cũ vẫn tra được
+  ...WORDS,
+  ...PHRASES,
+].map((w) => [w.id, w]));
 export const WORDS_BY_TOPIC: Record<string, Word[]> = {};
 for (const w of [...WORDS, ...PHRASES]) (WORDS_BY_TOPIC[w.topic] ??= []).push(w);
 

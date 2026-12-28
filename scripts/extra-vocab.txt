@@ -165,3 +165,292 @@ appropriate|adj|/əˈprəʊpriət/|thích hợp, phù hợp (+ for)|right for a 
 brief|adj, v|/briːf/|ngắn gọn; báo cáo vắn tắt cho|short in time or length|The mayor gave a brief speech.|Thị trưởng có bài phát biểu ngắn.
 valuable|adj|/ˈvæljuəbl/|có giá trị, quý giá|worth a lot of money or very useful|Do not leave valuable items in your car.|Đừng để đồ có giá trị trong xe.
 initial|adj, n|/ɪˈnɪʃl/|ban đầu; chữ cái đầu tên|happening at the beginning|The initial plan was to build only one tower.|Kế hoạch ban đầu là chỉ xây một tòa tháp.
+
+## extra-core | Core TOEIC words | Từ TOEIC cốt lõi
+sturdy|adj|/ˈstɜːdi/|chắc chắn, vững chãi|strong and not easily broken|We need a sturdy ladder to reach the roof.|Chúng tôi cần một cái thang chắc chắn để lên mái nhà.
+fragile|adj|/ˈfrædʒaɪl/|dễ vỡ, mỏng manh|easily broken or damaged|Wrap the fragile cups in newspaper.|Hãy gói những chiếc cốc dễ vỡ bằng giấy báo.
+plumbing|n|/ˈplʌmɪŋ/|hệ thống ống nước|the water pipes in a building|The old house needs new plumbing.|Ngôi nhà cũ cần hệ thống ống nước mới.
+recycle|v|/ˌriːˈsaɪkl/|tái chế|to treat used things so that they can be used again|We recycle glass bottles and cans.|Chúng tôi tái chế chai thuỷ tinh và lon.
+compact|adj|/kəmˈpækt/|nhỏ gọn|small and taking up little space|This compact washer fits under the sink.|Chiếc máy giặt nhỏ gọn này đặt vừa dưới bồn rửa.
+cater|v|/ˈkeɪtə(r)/|phục vụ ăn uống (cho sự kiện)|to provide food and drinks for an event|A local café will cater the lunch.|Một quán cà phê địa phương sẽ lo đồ ăn cho bữa trưa.
+perishable|adj|/ˈperɪʃəbl/|dễ hỏng (thực phẩm)|likely to go bad quickly|Put perishable food in the refrigerator first.|Hãy cất đồ dễ hỏng vào tủ lạnh trước.
+substitute|n, v|/ˈsʌbstɪtjuːt/|vật thay thế; thay thế|a thing used instead of another; to use instead|Honey is a good substitute for sugar.|Mật ong là thứ thay thế tốt cho đường.
+seasonal|adj|/ˈsiːzənl/|theo mùa|happening or available only at certain times of year|The soup is made with seasonal vegetables.|Món súp được nấu bằng rau theo mùa.
+technique|n|/tekˈniːk/|kỹ thuật, cách làm|a special way of doing something|She learned a new technique for slicing onions.|Cô ấy học một kỹ thuật thái hành mới.
+courteous|adj|/ˈkɜːtiəs/|lịch sự, nhã nhặn|polite and kind|The waiters are always courteous.|Các nhân viên phục vụ luôn lịch sự.
+preference|n|/ˈprefrəns/|sự ưa thích hơn, lựa chọn ưu tiên|something that you like better than another|Do you have a seating preference?|Bạn có muốn chọn chỗ ngồi nào hơn không?
+reasonable|adj|/ˈriːznəbl/|hợp lý, phải chăng|fair and not too expensive|The meals are tasty and the prices reasonable.|Đồ ăn ngon và giá cả hợp lý.
+refreshment|n|/rɪˈfreʃmənt/|đồ ăn nhẹ và thức uống|drinks and small things to eat|Light refreshments are served during the break.|Đồ ăn nhẹ được phục vụ trong giờ nghỉ.
+redeem|v|/rɪˈdiːm/|đổi (phiếu, điểm) lấy hàng|to exchange a coupon or points for goods|Redeem your points for a free mug.|Hãy đổi điểm lấy một chiếc cốc miễn phí.
+bulk|n, adj|/bʌlk/|số lượng lớn; (mua, bán) sỉ|a large amount|It is cheaper to buy rice in bulk.|Mua gạo số lượng lớn thì rẻ hơn.
+apparel|n|/əˈpærəl/|quần áo, trang phục|clothes sold in shops|The store sells outdoor apparel for children.|Cửa hàng bán trang phục dã ngoại cho trẻ em.
+loyalty|n|/ˈlɔɪəlti/|lòng trung thành|the quality of continuing to support someone or something|The bakery rewards loyalty with free bread.|Tiệm bánh tặng bánh mì cho khách trung thành.
+authentic|adj|/ɔːˈθentɪk/|đích thực, chính gốc|real, not copied|Is this an authentic leather bag?|Đây có phải túi da thật không?
+customize|v|/ˈkʌstəmaɪz/|tuỳ chỉnh theo ý khách|to change something to suit a person|You can customize the shoes with your name.|Bạn có thể tuỳ chỉnh đôi giày với tên mình.
+versatile|adj|/ˈvɜːsətaɪl/|đa năng, linh hoạt|useful in many different ways|A black jacket is versatile and easy to wear.|Áo khoác đen rất linh hoạt và dễ mặc.
+impressive|adj|/ɪmˈpresɪv/|ấn tượng|causing admiration|The dancers wore impressive gold costumes.|Các vũ công mặc trang phục vàng ấn tượng.
+waterproof|adj|/ˈwɔːtəpruːf/|chống thấm nước|not letting water through|These waterproof boots kept my feet dry.|Đôi ủng chống nước này giữ chân tôi khô ráo.
+beneficial|adj|/ˌbenɪˈfɪʃl/|có lợi|having a good effect|Swimming is beneficial for your back.|Bơi lội có lợi cho lưng của bạn.
+recover|v|/rɪˈkʌvə(r)/|hồi phục|to become healthy again|She recovered from the flu in a week.|Cô ấy khỏi cúm sau một tuần.
+excessive|adj|/ɪkˈsesɪv/|quá mức|more than is reasonable|Excessive noise can damage your hearing.|Tiếng ồn quá mức có thể hại thính giác.
+eliminate|v|/ɪˈlɪmɪneɪt/|loại bỏ|to remove something completely|He eliminated sugar from his diet.|Anh ấy loại bỏ đường khỏi chế độ ăn.
+substance|n|/ˈsʌbstəns/|chất|a type of solid, liquid, or gas|Keep harmful substances away from children.|Hãy để các chất độc hại xa tầm tay trẻ em.
+hygiene|n|/ˈhaɪdʒiːn/|vệ sinh|keeping yourself and things clean|Good hygiene is essential in a kitchen.|Vệ sinh tốt là điều thiết yếu trong bếp.
+insurance|n|/ɪnˈʃʊərəns/|bảo hiểm|an agreement in which you pay a company to cover costs if something bad happens|My insurance covers most dental work.|Bảo hiểm của tôi chi trả phần lớn việc chữa răng.
+undergo|v|/ˌʌndəˈɡəʊ/|trải qua (phẫu thuật, thay đổi)|to experience something such as an operation|He will undergo surgery on his knee.|Anh ấy sẽ trải qua phẫu thuật đầu gối.
+consultation|n|/ˌkɒnslˈteɪʃn/|buổi tư vấn|a meeting to get advice|The first consultation is free of charge.|Buổi tư vấn đầu tiên miễn phí.
+prescription|n|/prɪˈskrɪpʃn/|đơn thuốc|a doctor’s written order for medicine|Take this prescription to the pharmacy.|Hãy mang đơn thuốc này đến nhà thuốc.
+symptom|n|/ˈsɪmptəm/|triệu chứng|a sign of an illness|A dry throat is a common symptom.|Khô họng là triệu chứng thường gặp.
+customs|n|/ˈkʌstəmz/|hải quan|the place where bags are checked when you enter a country|It took an hour to get through customs.|Mất một giờ mới qua được hải quan.
+overnight|adj, adv|/ˌəʊvəˈnaɪt/|qua đêm|during the whole night|We took an overnight flight to Madrid.|Chúng tôi đi chuyến bay đêm đến Madrid.
+surcharge|n|/ˈsɜːtʃɑːdʒ/|phụ phí|an extra amount that you must pay|There is a surcharge for heavy bags.|Có phụ phí cho hành lý nặng.
+accompany|v|/əˈkʌmpəni/|đi cùng, kèm theo|to go with someone|An adult must accompany each child.|Mỗi trẻ em phải có người lớn đi cùng.
+inconvenience|n|/ˌɪnkənˈviːniəns/|sự bất tiện|trouble or difficulty|We are sorry for the inconvenience.|Chúng tôi xin lỗi vì sự bất tiện này.
+pedestrian|n|/pəˈdestriən/|người đi bộ|a person walking in the street|Slow down when pedestrians are crossing.|Hãy giảm tốc độ khi người đi bộ qua đường.
+commuter|n|/kəˈmjuːtə(r)/|người đi làm xa hằng ngày|a person who travels to work every day|Commuters filled the platform at eight.|Người đi làm đứng kín sân ga lúc tám giờ.
+congestion|n|/kənˈdʒestʃən/|sự tắc nghẽn (giao thông)|the state of being too full of traffic|The new tunnel will reduce congestion.|Đường hầm mới sẽ giảm tắc nghẽn.
+intersection|n|/ˌɪntəˈsekʃn/|giao lộ, ngã tư|a place where roads cross|Turn left at the next intersection.|Rẽ trái ở ngã tư tiếp theo.
+accommodation|n|/əˌkɒməˈdeɪʃn/|chỗ ở, chỗ lưu trú|a place to stay or live|The price includes flights and accommodation.|Giá đã gồm vé máy bay và chỗ ở.
+vacancy|n|/ˈveɪkənsi/|phòng trống; vị trí còn trống|an empty room or an open job|The motel has no vacancies this weekend.|Nhà nghỉ hết phòng trống cuối tuần này.
+hospitality|n|/ˌhɒspɪˈtæləti/|lòng hiếu khách; ngành khách sạn|friendly treatment of guests|Thank you for your warm hospitality.|Cảm ơn lòng hiếu khách nồng hậu của bạn.
+spacious|adj|/ˈspeɪʃəs/|rộng rãi|having a lot of space|Our room was clean and spacious.|Phòng của chúng tôi sạch và rộng rãi.
+reserve|v|/rɪˈzɜːv/|đặt trước, dành riêng|to arrange to have something kept for you|I would like to reserve a double room.|Tôi muốn đặt trước một phòng đôi.
+amenity|n|/əˈmiːnəti/|tiện nghi|a useful thing or service in a place|A pool is one of the hotel’s amenities.|Hồ bơi là một trong các tiện nghi của khách sạn.
+surrounding|adj|/səˈraʊndɪŋ/|xung quanh|near or around a place|We hiked in the surrounding hills.|Chúng tôi đi bộ trên những ngọn đồi xung quanh.
+picturesque|adj|/ˌpɪktʃəˈresk/|đẹp như tranh|pretty, like a picture|They stayed in a picturesque fishing village.|Họ ở trong một làng chài đẹp như tranh.
+accessible|adj|/əkˈsesəbl/|dễ đến, dễ tiếp cận|easy to reach or use|The waterfall is accessible only by boat.|Thác nước chỉ đến được bằng thuyền.
+scenic|adj|/ˈsiːnɪk/|có cảnh đẹp|having beautiful views|Take the scenic road along the cliffs.|Hãy đi con đường ngắm cảnh dọc vách đá.
+intermission|n|/ˌɪntəˈmɪʃn/|giờ giải lao (giữa buổi diễn)|a short break in a show|Drinks are sold during the intermission.|Đồ uống được bán trong giờ giải lao.
+captivate|v|/ˈkæptɪveɪt/|làm say mê|to hold someone’s attention completely|The young pianist captivated the crowd.|Nghệ sĩ piano trẻ làm đám đông say mê.
+talented|adj|/ˈtæləntɪd/|tài năng|having a natural ability|The show features six talented singers.|Buổi diễn có sáu ca sĩ tài năng.
+publication|n|/ˌpʌblɪˈkeɪʃn/|sự xuất bản, ấn phẩm|a printed book or magazine; the act of printing it|The guide is a monthly publication.|Cẩm nang này là ấn phẩm hằng tháng.
+publish|v|/ˈpʌblɪʃ/|xuất bản, công bố|to print a book or make information public|Her first novel was published in March.|Tiểu thuyết đầu tay của cô ấy xuất bản vào tháng Ba.
+reveal|v|/rɪˈviːl/|tiết lộ, để lộ|to make something known|The last page reveals the thief’s name.|Trang cuối tiết lộ tên kẻ trộm.
+coverage|n|/ˈkʌvərɪdʒ/|việc đưa tin; phạm vi bảo hiểm|news about something; what insurance pays for|The race got live coverage on television.|Cuộc đua được truyền hình trực tiếp.
+editorial|n, adj|/ˌedɪˈtɔːriəl/|bài xã luận; thuộc biên tập|an article giving the newspaper’s opinion|The editorial praised the new park.|Bài xã luận khen ngợi công viên mới.
+sculpture|n|/ˈskʌlptʃə(r)/|tác phẩm điêu khắc|art made from stone, wood, or metal|A bronze sculpture stands by the gate.|Một bức tượng đồng đứng cạnh cổng.
+historic|adj|/hɪˈstɒrɪk/|có tính lịch sử, cổ kính|important in history|The tour stops at six historic churches.|Chuyến tham quan dừng ở sáu nhà thờ cổ.
+contemporary|adj|/kənˈtemprəri/|đương đại|belonging to the present time|This gallery shows contemporary art.|Phòng tranh này trưng bày nghệ thuật đương đại.
+renowned|adj|/rɪˈnaʊnd/|nổi tiếng, lừng danh|famous and respected|The bridge was drawn by a renowned architect.|Cây cầu do một kiến trúc sư lừng danh thiết kế.
+spectator|n|/spekˈteɪtə(r)/|khán giả (xem trực tiếp)|a person who watches an event|Spectators cheered from both sides of the track.|Khán giả reo hò từ hai bên đường đua.
+postpone|v|/pəˈspəʊn/|hoãn lại|to move an event to a later time|The match was postponed because of fog.|Trận đấu bị hoãn vì sương mù.
+inaugural|adj|/ɪˈnɔːɡjərəl/|đầu tiên, khai mạc|being the first in a series|Hundreds came to the inaugural book fair.|Hàng trăm người đến hội sách lần đầu tiên.
+delegation|n|/ˌdelɪˈɡeɪʃn/|phái đoàn|a group sent to represent others|A delegation from Seoul will visit the fair.|Một phái đoàn từ Seoul sẽ đến thăm hội chợ.
+banquet|n|/ˈbæŋkwɪt/|tiệc lớn, yến tiệc|a formal dinner for many people|The banquet hall seats two hundred.|Sảnh tiệc có hai trăm chỗ.
+keynote|n, adj|/ˈkiːnəʊt/|(bài phát biểu) chính|the most important speech at an event|Dr. Reyes will give the keynote speech.|Tiến sĩ Reyes sẽ đọc bài phát biểu chính.
+application|n|/ˌæplɪˈkeɪʃn/|đơn xin, đơn đăng ký|a formal request, often on a form|Send your application with a recent photo.|Hãy gửi đơn kèm một tấm ảnh mới chụp.
+reference|n|/ˈrefrəns/|thư giới thiệu, người giới thiệu|a letter about your character and ability|My old boss wrote me a reference.|Sếp cũ viết cho tôi thư giới thiệu.
+requirement|n|/rɪˈkwaɪəmənt/|yêu cầu, điều kiện|something that you must have or do|A driver’s license is a requirement.|Bằng lái xe là điều kiện bắt buộc.
+credentials|n|/krəˈdenʃlz/|bằng cấp, chứng chỉ năng lực|proof of your training or ability|Her teaching credentials are excellent.|Bằng cấp sư phạm của cô ấy rất tốt.
+proficient|adj|/prəˈfɪʃnt/|thành thạo|able to do something well|He is proficient in three languages.|Anh ấy thành thạo ba thứ tiếng.
+criteria|n|/kraɪˈtɪəriə/|tiêu chí|the standards used to judge something|Only two people met all the criteria.|Chỉ hai người đáp ứng mọi tiêu chí.
+guidance|n|/ˈɡaɪdns/|sự hướng dẫn, chỉ bảo|help and advice|New drivers work under the guidance of experts.|Tài xế mới làm việc dưới sự chỉ bảo của chuyên gia.
+enroll|v|/ɪnˈrəʊl/|ghi danh, đăng ký học|to join a course or school|She enrolled in a cooking course.|Cô ấy ghi danh một khoá nấu ăn.
+certificate|n|/səˈtɪfɪkət/|giấy chứng nhận|an official paper that proves something|You will receive a certificate at the end.|Bạn sẽ nhận giấy chứng nhận khi kết thúc.
+internship|n|/ˈɪntɜːnʃɪp/|kỳ thực tập|a period of work to gain experience|His internship at the zoo lasted all summer.|Kỳ thực tập ở sở thú của anh ấy kéo dài cả mùa hè.
+informative|adj|/ɪnˈfɔːmətɪv/|bổ ích, nhiều thông tin|giving useful information|The talk about bees was very informative.|Buổi nói chuyện về ong rất bổ ích.
+orientation|n|/ˌɔːriənˈteɪʃn/|buổi định hướng (cho người mới)|training or information for new people|New staff attend orientation on Monday.|Nhân viên mới dự buổi định hướng vào thứ Hai.
+manual|n, adj|/ˈmænjuəl/|sách hướng dẫn; bằng tay|a book that tells you how to use something|The manual explains how to change the ink.|Sách hướng dẫn chỉ cách thay mực.
+division|n|/dɪˈvɪʒn/|bộ phận, phòng ban|a large part of a company|She leads the travel division.|Cô ấy phụ trách bộ phận du lịch.
+confidential|adj|/ˌkɒnfɪˈdenʃl/|bảo mật, kín|secret; not to be shared|Keep these files confidential.|Hãy giữ kín những hồ sơ này.
+administrative|adj|/ədˈmɪnɪstrətɪv/|(thuộc) hành chính|connected with running an office|He handles administrative tasks for the clinic.|Anh ấy lo việc hành chính cho phòng khám.
+punctual|adj|/ˈpʌŋktʃuəl/|đúng giờ|arriving at the right time|Our new receptionist is always punctual.|Lễ tân mới của chúng tôi luôn đúng giờ.
+committee|n|/kəˈmɪti/|uỷ ban, ban|a small group chosen to do a job|The committee meets twice a month.|Uỷ ban họp hai lần mỗi tháng.
+adjourn|v|/əˈdʒɜːn/|tạm dừng, kết thúc (cuộc họp)|to stop a meeting|The meeting adjourned at noon.|Cuộc họp kết thúc lúc trưa.
+minutes|n|/ˈmɪnɪts/|biên bản cuộc họp|the written record of a meeting|Paula takes the minutes at every meeting.|Paula ghi biên bản ở mọi cuộc họp.
+consensus|n|/kənˈsensəs/|sự đồng thuận|agreement among a group|The board reached a consensus quickly.|Hội đồng nhanh chóng đạt đồng thuận.
+unanimous|adj|/juˈnænɪməs/|nhất trí hoàn toàn|agreed by everyone|The vote to build a library was unanimous.|Cuộc bỏ phiếu xây thư viện được nhất trí hoàn toàn.
+council|n|/ˈkaʊnsl/|hội đồng|a group elected to govern a town|The town council approved the new market.|Hội đồng thị trấn đã duyệt khu chợ mới.
+notification|n|/ˌnəʊtɪfɪˈkeɪʃn/|thông báo|an official message about something|You will get a notification by text.|Bạn sẽ nhận thông báo qua tin nhắn.
+confirmation|n|/ˌkɒnfəˈmeɪʃn/|sự xác nhận|a message saying that something is certain|Print the confirmation and bring it along.|Hãy in giấy xác nhận và mang theo.
+apology|n|/əˈpɒlədʒi/|lời xin lỗi|words saying that you are sorry|Please accept our sincere apologies.|Xin hãy nhận lời xin lỗi chân thành của chúng tôi.
+clarify|v|/ˈklærəfaɪ/|làm rõ|to make something easier to understand|Could you clarify the second question?|Bạn làm rõ câu hỏi thứ hai được không?
+enclose|v|/ɪnˈkləʊz/|gửi kèm (trong thư)|to put something in the same envelope|I have enclosed a map of the area.|Tôi có gửi kèm bản đồ khu vực.
+concise|adj|/kənˈsaɪs/|ngắn gọn, súc tích|short and clear|Keep your answers concise.|Hãy trả lời ngắn gọn.
+summarize|v|/ˈsʌməraɪz/|tóm tắt|to give only the main points|Can you summarize the letter for me?|Bạn tóm tắt lá thư giúp tôi được không?
+tentative|adj|/ˈtentətɪv/|dự kiến, chưa chắc chắn|not yet certain|June 4 is a tentative date for the move.|Ngày 4 tháng 6 là ngày dự kiến chuyển nhà.
+timely|adj|/ˈtaɪmli/|kịp thời, đúng lúc|happening at the right time|Thank you for your timely help.|Cảm ơn sự giúp đỡ kịp thời của bạn.
+expedite|v|/ˈekspədaɪt/|đẩy nhanh, xúc tiến|to make something happen faster|We paid extra to expedite the visa.|Chúng tôi trả thêm tiền để đẩy nhanh visa.
+impending|adj|/ɪmˈpendɪŋ/|sắp xảy ra|going to happen soon|Dark clouds warned of an impending storm.|Mây đen báo hiệu cơn bão sắp đến.
+completion|n|/kəmˈpliːʃn/|sự hoàn thành|the act of finishing something|The stadium is nearing completion.|Sân vận động sắp hoàn thành.
+consecutive|adj|/kənˈsekjətɪv/|liên tiếp|following one after another|It rained for nine consecutive days.|Trời mưa chín ngày liên tiếp.
+payroll|n|/ˈpeɪrəʊl/|bảng lương|the list of workers and their pay|The hotel has ninety people on its payroll.|Khách sạn có chín mươi người trong bảng lương.
+incentive|n|/ɪnˈsentɪv/|sự khích lệ, ưu đãi thúc đẩy|something that encourages you to do something|Free lunch is a nice incentive to come early.|Bữa trưa miễn phí là khích lệ tốt để đến sớm.
+allowance|n|/əˈlaʊəns/|tiền trợ cấp, phụ cấp|money given for a special purpose|Drivers get a daily meal allowance.|Tài xế được phụ cấp ăn hằng ngày.
+bonus|n|/ˈbəʊnəs/|tiền thưởng|extra money added to pay|Everyone received a bonus in December.|Mọi người đều được thưởng vào tháng Mười Hai.
+compensation|n|/ˌkɒmpenˈseɪʃn/|tiền bồi thường, thù lao|money paid for work or for damage|She received compensation for the broken window.|Cô ấy nhận tiền bồi thường cho ô cửa sổ vỡ.
+delegate|v, n|/ˈdelɪɡeɪt/|giao phó (việc); đại biểu|to give part of your work to someone else|A good manager knows how to delegate.|Một quản lý giỏi biết cách giao việc.
+subordinate|n, adj|/səˈbɔːdɪnət/|cấp dưới|a person with a lower position|He treats his subordinates with respect.|Anh ấy đối xử với cấp dưới bằng sự tôn trọng.
+implement|v|/ˈɪmplɪment/|triển khai, thực hiện|to start using a plan or system|The school implemented a new lunch system.|Trường đã triển khai hệ thống bữa trưa mới.
+resign|v|/rɪˈzaɪn/|từ chức, xin thôi việc|to leave your job by choice|The coach resigned after the final game.|Huấn luyện viên từ chức sau trận cuối.
+workforce|n|/ˈwɜːkfɔːs/|lực lượng lao động|all the people who work for a company|Women make up half of the workforce.|Phụ nữ chiếm một nửa lực lượng lao động.
+approval|n|/əˈpruːvl/|sự phê duyệt, chấp thuận|permission or agreement|You need approval to paint the walls.|Bạn cần được chấp thuận mới được sơn tường.
+prestigious|adj|/preˈstɪdʒəs/|danh giá, uy tín|respected and admired|The film won a prestigious award in Berlin.|Bộ phim giành một giải thưởng danh giá ở Berlin.
+nominate|v|/ˈnɒmɪneɪt/|đề cử|to suggest someone for a prize or job|Three teachers were nominated for the prize.|Ba giáo viên được đề cử giải thưởng.
+surpass|v|/səˈpɑːs/|vượt qua, vượt trội hơn|to be better or greater than|This year’s harvest surpassed the last one.|Vụ mùa năm nay vượt vụ trước.
+accomplish|v|/əˈkʌmplɪʃ/|hoàn thành, đạt được|to succeed in doing something|We accomplished a lot in one afternoon.|Chúng tôi làm được nhiều việc trong một buổi chiều.
+commitment|n|/kəˈmɪtmənt/|sự tận tâm, cam kết|a promise or strong effort to do something|Her commitment to the team is clear.|Sự tận tâm của cô ấy với đội rất rõ.
+eager|adj|/ˈiːɡə(r)/|háo hức, hăng hái|wanting very much to do something|The students are eager to meet the astronaut.|Học sinh háo hức được gặp phi hành gia.
+knowledgeable|adj|/ˈnɒlɪdʒəbl/|am hiểu|knowing a lot|The clerk is knowledgeable about wine.|Nhân viên bán hàng am hiểu về rượu vang.
+reluctant|adj|/rɪˈlʌktənt/|miễn cưỡng|not wanting to do something|My son is reluctant to try new food.|Con trai tôi miễn cưỡng thử món mới.
+dependable|adj|/dɪˈpendəbl/|đáng tin cậy|that you can trust to do what is needed|Our babysitter is kind and dependable.|Người trông trẻ của chúng tôi tốt bụng và đáng tin.
+ambitious|adj|/æmˈbɪʃəs/|đầy tham vọng|wanting to be successful|The ambitious cook opened three restaurants.|Người đầu bếp đầy tham vọng mở ba nhà hàng.
+endorse|v|/ɪnˈdɔːs/|ủng hộ, quảng bá (sản phẩm)|to say publicly that you support something|A famous runner endorses these shoes.|Một vận động viên chạy nổi tiếng quảng bá đôi giày này.
+slogan|n|/ˈsləʊɡən/|khẩu hiệu|a short phrase used in advertising|The new slogan is easy to remember.|Khẩu hiệu mới dễ nhớ.
+sponsor|n, v|/ˈspɒnsə(r)/|nhà tài trợ; tài trợ|a company that pays for an event|A bank sponsors the city marathon.|Một ngân hàng tài trợ giải marathon thành phố.
+unveil|v|/ˌʌnˈveɪl/|công bố, ra mắt|to show something new for the first time|The carmaker unveiled a tiny electric van.|Hãng xe ra mắt một chiếc xe van điện tí hon.
+enthusiasm|n|/ɪnˈθjuːziæzəm/|sự hào hứng, nhiệt tình|a strong feeling of interest|Shoppers showed little enthusiasm for the gadget.|Người mua ít hào hứng với món đồ này.
+inconvenient|adj|/ˌɪnkənˈviːniənt/|bất tiện|causing trouble or difficulty|The early closing time is inconvenient for workers.|Giờ đóng cửa sớm bất tiện cho người đi làm.
+courtesy|n, adj|/ˈkɜːtəsi/|sự lịch sự; (dịch vụ) miễn phí|polite behavior; provided free of charge|The clerks treat every shopper with courtesy.|Nhân viên đối xử lịch sự với mọi người mua.
+assistance|n|/əˈsɪstəns/|sự hỗ trợ|help|Call this number for technical assistance.|Hãy gọi số này để được hỗ trợ kỹ thuật.
+exceed|v|/ɪkˈsiːd/|vượt quá|to be more than|The hotel exceeded our expectations.|Khách sạn vượt quá mong đợi của chúng tôi.
+prompt|adj|/prɒmpt/|nhanh chóng, kịp thời|done without delay|Thank you for your prompt reply.|Cảm ơn bạn đã trả lời nhanh chóng.
+prototype|n|/ˈprəʊtətaɪp/|nguyên mẫu, mẫu thử|the first model of a new product|The prototype is made of cardboard.|Mẫu thử được làm bằng bìa cứng.
+component|n|/kəmˈpəʊnənt/|bộ phận, thành phần|one part of a larger thing|The clock has over a hundred components.|Chiếc đồng hồ có hơn một trăm bộ phận.
+specification|n|/ˌspesɪfɪˈkeɪʃn/|thông số kỹ thuật|a detailed description of how something is made|The door was built to our specifications.|Cánh cửa được làm theo thông số của chúng tôi.
+patent|n, v|/ˈpætnt/|bằng sáng chế; đăng ký sáng chế|a legal right to make and sell an invention|She holds a patent for a folding helmet.|Cô ấy giữ bằng sáng chế mũ bảo hiểm gấp.
+discontinue|v|/ˌdɪskənˈtɪnjuː/|ngừng (sản xuất, cung cấp)|to stop making or doing something|They discontinued my favorite pen.|Họ đã ngừng sản xuất cây bút tôi thích.
+assembly|n|/əˈsembli/|sự lắp ráp|the act of putting parts together|The desk requires some assembly.|Chiếc bàn cần lắp ráp một chút.
+freight|n|/freɪt/|hàng hoá vận chuyển, cước hàng|goods carried by truck, ship, or plane|Freight moves through this port day and night.|Hàng hoá qua cảng này ngày đêm.
+cargo|n|/ˈkɑːɡəʊ/|hàng hoá (trên tàu, máy bay)|goods carried by ship or plane|The ship carried a cargo of bananas.|Con tàu chở một chuyến hàng chuối.
+dispatch|v|/dɪˈspætʃ/|gửi đi, phái đi|to send someone or something|We dispatched your parcel this morning.|Chúng tôi đã gửi bưu kiện của bạn sáng nay.
+shortage|n|/ˈʃɔːtɪdʒ/|sự thiếu hụt|a situation in which there is not enough|A shortage of eggs raised prices.|Thiếu trứng khiến giá tăng.
+surplus|n, adj|/ˈsɜːpləs/|số dư, phần thừa|more than is needed|The farm sells its surplus apples as juice.|Nông trại bán táo dư dưới dạng nước ép.
+availability|n|/əˌveɪləˈbɪləti/|tình trạng có sẵn|the fact that you can get or use something|Call the shop to check availability.|Hãy gọi cửa hàng để hỏi còn hàng không.
+subsidiary|n|/səbˈsɪdiəri/|công ty con|a company owned by a larger company|The airline is a subsidiary of a bus company.|Hãng bay là công ty con của một hãng xe buýt.
+corporate|adj|/ˈkɔːpərət/|(thuộc) công ty, doanh nghiệp|connected with a large company|The corporate office is in Geneva.|Văn phòng công ty đặt ở Geneva.
+founder|n|/ˈfaʊndə(r)/|người sáng lập|a person who starts a company|The founder still visits the factory daily.|Người sáng lập vẫn đến nhà máy hằng ngày.
+merge|v|/mɜːdʒ/|sáp nhập, hợp nhất|to join together into one|The two clubs merged last spring.|Hai câu lạc bộ đã sáp nhập mùa xuân năm ngoái.
+outsource|v|/ˈaʊtsɔːs/|thuê ngoài|to pay another company to do some work|Many hotels outsource their laundry.|Nhiều khách sạn thuê ngoài việc giặt ủi.
+consultant|n|/kənˈsʌltənt/|chuyên gia tư vấn|a person paid to give expert advice|A consultant helped us choose the colors.|Một chuyên gia tư vấn giúp chúng tôi chọn màu.
+feasible|adj|/ˈfiːzəbl/|khả thi|possible to do|Is it feasible to finish by Friday?|Hoàn thành trước thứ Sáu có khả thi không?
+objective|n, adj|/əbˈdʒektɪv/|mục tiêu; khách quan|something you plan to achieve|The main objective is to save water.|Mục tiêu chính là tiết kiệm nước.
+initiate|v|/ɪˈnɪʃieɪt/|khởi xướng, bắt đầu|to make something begin|The mayor initiated a tree-planting project.|Thị trưởng khởi xướng dự án trồng cây.
+contingency|n|/kənˈtɪndʒənsi/|tình huống dự phòng|something that might happen in the future|We need a contingency plan for rain.|Chúng ta cần kế hoạch dự phòng khi trời mưa.
+setback|n|/ˈsetbæk/|trở ngại, bước lùi|a problem that slows progress|The fire was a serious setback for the farm.|Vụ cháy là trở ngại lớn cho nông trại.
+thrive|v|/θraɪv/|phát triển mạnh|to grow or do very well|Small shops thrive on this street.|Các cửa hàng nhỏ phát triển mạnh trên phố này.
+deposit|n, v|/dɪˈpɒzɪt/|tiền gửi, tiền đặt cọc; gửi tiền|money put in a bank or paid first|I deposited the check this morning.|Sáng nay tôi đã gửi tấm séc vào ngân hàng.
+withdraw|v|/wɪðˈdrɔː/|rút (tiền), rút lui|to take money out of a bank|You can withdraw cash at the airport.|Bạn có thể rút tiền mặt ở sân bay.
+overdue|adj|/ˌəʊvəˈdjuː/|quá hạn|not paid or done by the right time|The electricity bill is overdue.|Hoá đơn tiền điện đã quá hạn.
+waive|v|/weɪv/|miễn, bỏ (phí, quyền)|to choose not to ask for something|The bank waived the late fee.|Ngân hàng đã miễn phí trả chậm.
+installment|n|/ɪnˈstɔːlmənt/|khoản trả góp|one of several regular payments|He paid for the sofa in six installments.|Anh ấy trả góp chiếc sofa sáu lần.
+revenue|n|/ˈrevənjuː/|doanh thu|money that a company receives|Most of our revenue comes from tourists.|Phần lớn doanh thu của chúng tôi đến từ du khách.
+quarterly|adj, adv|/ˈkwɔːtəli/|hằng quý|happening every three months|The accountant prepares a quarterly report.|Kế toán làm báo cáo hằng quý.
+expenditure|n|/ɪkˈspendɪtʃə(r)/|khoản chi tiêu|the money that is spent|We must cut our expenditure on travel.|Chúng ta phải cắt giảm chi tiêu đi lại.
+itemize|v|/ˈaɪtəmaɪz/|liệt kê từng khoản|to list things one by one|Please itemize the costs on the bill.|Vui lòng liệt kê từng khoản phí trên hoá đơn.
+exempt|adj, v|/ɪɡˈzempt/|được miễn; miễn trừ|not having to do or pay something|Children’s books are exempt from tax.|Sách thiếu nhi được miễn thuế.
+lucrative|adj|/ˈluːkrətɪv/|sinh lợi, béo bở|making a lot of money|Selling ice cream is lucrative in July.|Bán kem rất sinh lợi vào tháng Bảy.
+stakeholder|n|/ˈsteɪkhəʊldə(r)/|bên liên quan, cổ đông|a person with an interest in a business|The plan was explained to all stakeholders.|Kế hoạch được giải thích cho mọi bên liên quan.
+shareholder|n|/ˈʃeəhəʊldə(r)/|cổ đông|a person who owns part of a company|Shareholders vote once a year.|Cổ đông bỏ phiếu mỗi năm một lần.
+decline|n, v|/dɪˈklaɪn/|sự suy giảm; giảm; từ chối|to become less; to say no politely|Oil prices declined for a third week.|Giá dầu giảm tuần thứ ba.
+dispute|n, v|/dɪˈspjuːt/|tranh chấp; tranh cãi|a serious disagreement|The dispute over the fence lasted years.|Tranh chấp về hàng rào kéo dài nhiều năm.
+terminate|v|/ˈtɜːmɪneɪt/|chấm dứt|to end something|Either side may terminate the deal.|Mỗi bên đều có thể chấm dứt thoả thuận.
+renewal|n|/rɪˈnjuːəl/|sự gia hạn|the act of making something continue|Your license is due for renewal.|Giấy phép của bạn đã đến hạn gia hạn.
+negotiation|n|/nɪˌɡəʊʃiˈeɪʃn/|sự đàm phán|formal talks to reach an agreement|Negotiations ended without a deal.|Cuộc đàm phán kết thúc mà không có thoả thuận.
+stipulate|v|/ˈstɪpjuleɪt/|quy định rõ|to state clearly what must be done|The rental form stipulates a two-week notice.|Giấy thuê nhà quy định phải báo trước hai tuần.
+residential|adj|/ˌrezɪˈdenʃl/|(thuộc) khu dân cư|used for homes, not businesses|Trucks may not enter residential streets.|Xe tải không được vào đường khu dân cư.
+premises|n|/ˈpremɪsɪz/|khuôn viên, cơ sở|a building and the land around it|No smoking is allowed on the premises.|Không được hút thuốc trong khuôn viên.
+contractor|n|/kənˈtræktə(r)/|nhà thầu|a person or company paid to build something|The contractor will tile the kitchen floor.|Nhà thầu sẽ lát sàn bếp.
+refurbish|v|/ˌriːˈfɜːbɪʃ/|tân trang, sửa sang|to make a room or building look new|They refurbished the lobby in blue and white.|Họ tân trang sảnh với màu xanh và trắng.
+landlord|n|/ˈlændlɔːd/|chủ nhà (cho thuê)|a person who rents a home to others|My landlord lives on the top floor.|Chủ nhà của tôi sống ở tầng trên cùng.
+adequate|adj|/ˈædɪkwət/|đủ, thoả đáng|enough or good enough|The hall has adequate parking for guests.|Hội trường có đủ chỗ đỗ xe cho khách.
+obsolete|adj|/ˈɒbsəliːt/|lỗi thời, không còn dùng|no longer used because something new exists|Phones like this became obsolete years ago.|Điện thoại kiểu này đã lỗi thời nhiều năm trước.
+outage|n|/ˈaʊtɪdʒ/|sự cố mất điện, gián đoạn dịch vụ|a time when power or a service stops|The outage lasted until midnight.|Sự cố mất điện kéo dài đến nửa đêm.
+malfunction|n, v|/ˌmælˈfʌŋkʃn/|sự trục trặc; bị trục trặc|a failure to work properly|A malfunction stopped the ski lift.|Một trục trặc làm cáp treo trượt tuyết dừng lại.
+installation|n|/ˌɪnstəˈleɪʃn/|sự lắp đặt|the act of putting equipment in place|Installation of the heater is free.|Lắp đặt máy sưởi miễn phí.
+properly|adv|/ˈprɒpəli/|đúng cách|in the correct way|The door does not close properly.|Cánh cửa không đóng đúng cách.
+transition|n|/trænˈzɪʃn/|sự chuyển đổi|a change from one state to another|The transition to online tickets was easy.|Việc chuyển sang vé trực tuyến rất dễ dàng.
+sophisticated|adj|/səˈfɪstɪkeɪtɪd/|tinh vi, phức tạp|advanced and complex|The lab uses sophisticated cameras.|Phòng thí nghiệm dùng máy quay tinh vi.
+analyze|v|/ˈænəlaɪz/|phân tích|to study something in detail|Experts analyzed the paint on the vase.|Các chuyên gia phân tích lớp sơn trên bình.
+laboratory|n|/ləˈbɒrətri/|phòng thí nghiệm|a room for scientific work|The laboratory is kept very cold.|Phòng thí nghiệm được giữ rất lạnh.
+breakthrough|n|/ˈbreɪkθruː/|bước đột phá|an important discovery|The new battery is a real breakthrough.|Loại pin mới là một bước đột phá thật sự.
+observe|v|/əbˈzɜːv/|quan sát; tuân thủ|to watch carefully; to obey|She observes birds from her kitchen window.|Cô ấy quan sát chim từ cửa sổ bếp.
+illustrate|v|/ˈɪləstreɪt/|minh hoạ|to explain with pictures or examples|The chart illustrates how bees find food.|Biểu đồ minh hoạ cách ong tìm thức ăn.
+comprise|v|/kəmˈpraɪz/|gồm có|to be made up of|The team comprises six doctors and a pilot.|Nhóm gồm sáu bác sĩ và một phi công.
+alleviate|v|/əˈliːvieɪt/|làm giảm bớt|to make a problem or pain less serious|A warm bath can alleviate back pain.|Tắm nước ấm có thể làm giảm đau lưng.
+arise|v|/əˈraɪz/|nảy sinh|to start to happen|Call me if any problems arise.|Hãy gọi tôi nếu có vấn đề nảy sinh.
+overlook|v|/ˌəʊvəˈlʊk/|bỏ sót; nhìn ra|to fail to notice; to have a view of|I overlooked a small hole in the tent.|Tôi bỏ sót một lỗ nhỏ trên lều.
+overcome|v|/ˌəʊvəˈkʌm/|vượt qua|to succeed in dealing with a problem|You can overcome your fear of flying.|Bạn có thể vượt qua nỗi sợ đi máy bay.
+critical|adj|/ˈkrɪtɪkl/|cực kỳ quan trọng; phê phán|very important|The next two hours are critical.|Hai giờ tới cực kỳ quan trọng.
+inevitable|adj|/ɪnˈevɪtəbl/|không thể tránh khỏi|certain to happen|With so much snow, delays are inevitable.|Tuyết nhiều như vậy, chậm trễ là không tránh khỏi.
+accordingly|adv|/əˈkɔːdɪŋli/|theo đó, cho phù hợp|in a way that suits the situation|Check the weather and dress accordingly.|Hãy xem thời tiết và ăn mặc cho phù hợp.
+ensure|v|/ɪnˈʃʊə(r)/|đảm bảo|to make certain|Ensure that every window is locked.|Hãy đảm bảo mọi cửa sổ đã khoá.
+regulation|n|/ˌreɡjuˈleɪʃn/|quy định|an official rule|Fire regulations require two exits.|Quy định phòng cháy yêu cầu hai lối thoát.
+precaution|n|/prɪˈkɔːʃn/|biện pháp phòng ngừa|something done to avoid danger|Wear gloves as a precaution.|Hãy đeo găng tay để phòng ngừa.
+hazardous|adj|/ˈhæzədəs/|nguy hiểm|dangerous|Icy steps are hazardous for older people.|Bậc thềm đóng băng nguy hiểm cho người già.
+evacuate|v|/ɪˈvækjueɪt/|sơ tán|to leave a dangerous place|Everyone evacuated the tower in ten minutes.|Mọi người sơ tán khỏi toà tháp trong mười phút.
+violate|v|/ˈvaɪəleɪt/|vi phạm|to break a rule or law|Parking here violates city rules.|Đỗ xe ở đây vi phạm quy định thành phố.
+controversial|adj|/ˌkɒntrəˈvɜːʃl/|gây tranh cãi|causing a lot of disagreement|The tall statue is controversial.|Bức tượng cao này gây tranh cãi.
+oppose|v|/əˈpəʊz/|phản đối|to disagree with something|Many residents oppose the new highway.|Nhiều cư dân phản đối đường cao tốc mới.
+assert|v|/əˈsɜːt/|khẳng định|to say something strongly|He asserts that the coin is real.|Anh ấy khẳng định đồng xu là thật.
+relevant|adj|/ˈreləvənt/|liên quan, thích hợp|connected with the subject|Bring all the relevant papers.|Hãy mang mọi giấy tờ liên quan.
+acknowledge|v|/əkˈnɒlɪdʒ/|thừa nhận, ghi nhận|to accept that something is true|She acknowledged her mistake at once.|Cô ấy thừa nhận lỗi ngay.
+conserve|v|/kənˈsɜːv/|bảo tồn, tiết kiệm|to protect or avoid wasting something|Short showers help conserve water.|Tắm nhanh giúp tiết kiệm nước.
+charity|n|/ˈtʃærəti/|tổ chức từ thiện, việc từ thiện|an organization that helps people in need|The charity gives coats to children.|Tổ chức từ thiện tặng áo ấm cho trẻ em.
+initially|adv|/ɪˈnɪʃəli/|ban đầu|at the beginning|The garden was initially a parking lot.|Khu vườn ban đầu là bãi đỗ xe.
+drought|n|/draʊt/|hạn hán|a long time without rain|The drought killed most of the corn.|Hạn hán làm chết phần lớn ngô.
+participation|n|/pɑːˌtɪsɪˈpeɪʃn/|sự tham gia|the act of taking part|Participation in the cleanup is free.|Tham gia buổi dọn dẹp là miễn phí.
+outreach|n|/ˈaʊtriːtʃ/|hoạt động tiếp cận cộng đồng|work to bring help to people who need it|The clinic runs an outreach program for farmers.|Phòng khám có chương trình tiếp cận nông dân.
+occasionally|adv|/əˈkeɪʒnəli/|thỉnh thoảng|sometimes, but not often|Deer occasionally visit our garden.|Hươu thỉnh thoảng ghé vườn nhà tôi.
+simultaneously|adv|/ˌsɪmlˈteɪniəsli/|đồng thời, cùng lúc|at the same time|Both phones rang simultaneously.|Cả hai điện thoại reo cùng lúc.
+gradually|adv|/ˈɡrædʒuəli/|dần dần|slowly, over a long time|The sky gradually turned pink.|Bầu trời dần chuyển sang màu hồng.
+subsequent|adj|/ˈsʌbsɪkwənt/|tiếp theo, sau đó|coming after something|Subsequent tests showed no problem.|Các xét nghiệm sau đó không cho thấy vấn đề gì.
+eventually|adv|/ɪˈventʃuəli/|cuối cùng, rốt cuộc|in the end, after some time|We eventually found the right house.|Cuối cùng chúng tôi cũng tìm đúng nhà.
+immediately|adv|/ɪˈmiːdiətli/|ngay lập tức|without waiting|Leave the building immediately.|Hãy rời toà nhà ngay lập tức.
+minimum|n, adj|/ˈmɪnɪməm/|mức tối thiểu; tối thiểu|the smallest amount possible or allowed|You need a minimum of three players.|Bạn cần tối thiểu ba người chơi.
+exclusively|adv|/ɪkˈskluːsɪvli/|dành riêng, độc quyền|only|This lounge is exclusively for members.|Phòng chờ này dành riêng cho hội viên.
+marginally|adv|/ˈmɑːdʒɪnəli/|một chút, không đáng kể|by a very small amount|The second route is marginally shorter.|Con đường thứ hai ngắn hơn một chút.
+virtually|adv|/ˈvɜːtʃuəli/|gần như|almost|The beach was virtually empty.|Bãi biển gần như vắng tanh.
+drastically|adv|/ˈdræstɪkli/|mạnh mẽ, triệt để|in a sudden and extreme way|The river has shrunk drastically.|Con sông đã thu hẹp mạnh.
+discard|v|/dɪˈskɑːd/|vứt bỏ|to throw away something you no longer need|Discard the old batteries in this box.|Hãy bỏ pin cũ vào hộp này.
+ample|adj|/ˈæmpl/|dồi dào, dư đủ|more than enough|There is ample soup for everyone.|Có dư súp cho mọi người.
+superb|adj|/suːˈpɜːb/|tuyệt hảo|extremely good|The grilled fish here is superb.|Món cá nướng ở đây tuyệt hảo.
+rebate|n|/ˈriːbeɪt/|tiền hoàn lại một phần|money returned to you after you pay|Mail this form to get a ten-dollar rebate.|Gửi mẫu này để được hoàn lại mười đô la.
+exclusive|adj|/ɪkˈskluːsɪv/|độc quyền, dành riêng|only for one person, group, or shop|These scarves are exclusive to our Paris shop.|Những chiếc khăn này chỉ có ở cửa hàng Paris.
+fatigue|n|/fəˈtiːɡ/|sự mệt mỏi, kiệt sức|great tiredness|Long flights often cause fatigue.|Các chuyến bay dài thường gây mệt mỏi.
+urgent|adj|/ˈɜːdʒənt/|khẩn cấp|needing attention right away|The nurse has an urgent message for you.|Y tá có tin nhắn khẩn cho bạn.
+unattended|adj|/ˌʌnəˈtendɪd/|không có người trông|left alone, without anyone watching|Never leave your bags unattended.|Đừng bao giờ để túi không người trông.
+disrupt|v|/dɪsˈrʌpt/|làm gián đoạn|to stop something from continuing normally|Heavy snow disrupted bus service.|Tuyết dày làm gián đoạn xe buýt.
+vacate|v|/vəˈkeɪt/|rời đi, trả (phòng)|to leave a room or building empty|Please vacate your room by eleven.|Vui lòng trả phòng trước mười một giờ.
+vacant|adj|/ˈveɪkənt/|trống, bỏ trống|empty and available|Is this seat vacant?|Ghế này còn trống không?
+worthwhile|adj|/ˌwɜːθˈwaɪl/|đáng công, bõ công|worth the time or effort|The long climb was worthwhile.|Chuyến leo dài thật đáng công.
+rehearsal|n|/rɪˈhɜːsl/|buổi diễn tập|a practice before a show|The final rehearsal starts at seven.|Buổi diễn tập cuối bắt đầu lúc bảy giờ.
+acclaim|n, v|/əˈkleɪm/|sự ca ngợi; ca ngợi|public praise|The play earned acclaim across Europe.|Vở kịch được ca ngợi khắp châu Âu.
+prominent|adj|/ˈprɒmɪnənt/|nổi bật, có tiếng|important or easy to see|She is a prominent food writer.|Cô ấy là cây bút ẩm thực có tiếng.
+remarkable|adj|/rɪˈmɑːkəbl/|đáng chú ý, phi thường|unusual in a way that people notice|The mask is in remarkable condition.|Chiếc mặt nạ còn nguyên vẹn đáng kinh ngạc.
+preliminary|adj|/prɪˈlɪmɪnəri/|sơ bộ|coming before the main part|Preliminary talks took place in May.|Các cuộc trao đổi sơ bộ diễn ra vào tháng Năm.
+proficiency|n|/prəˈfɪʃnsi/|sự thành thạo|the ability to do something well|The job calls for proficiency in Spanish.|Công việc cần thành thạo tiếng Tây Ban Nha.
+trainee|n|/ˌtreɪˈniː/|người đang được đào tạo|a person who is learning a job|Each trainee is paired with a senior chef.|Mỗi học viên được ghép với một bếp trưởng.
+correspondence|n|/ˌkɒrəˈspɒndəns/|thư từ (qua lại)|letters and e-mails|She answers all correspondence within a day.|Cô ấy trả lời mọi thư từ trong một ngày.
+proceedings|n|/prəˈsiːdɪŋz/|diễn biến cuộc họp, kỷ yếu|the events at a formal meeting|A reporter wrote down the proceedings.|Một phóng viên ghi lại diễn biến cuộc họp.
+recipient|n|/rɪˈsɪpiənt/|người nhận|a person who receives something|Write the recipient’s name in capital letters.|Hãy viết tên người nhận bằng chữ in hoa.
+convey|v|/kənˈveɪ/|truyền đạt|to communicate an idea or feeling|Please convey my thanks to your parents.|Xin chuyển lời cảm ơn của tôi tới bố mẹ bạn.
+resume|v|/rɪˈzjuːm/|tiếp tục lại|to start again after stopping|Classes resume on the fifth of January.|Các lớp học trở lại vào ngày 5 tháng 1.
+reimbursement|n|/ˌriːɪmˈbɜːsmənt/|khoản hoàn trả|money paid back to someone|Keep your taxi receipts for reimbursement.|Hãy giữ hoá đơn taxi để được hoàn tiền.
+authorization|n|/ˌɔːθəraɪˈzeɪʃn/|sự cho phép, uỷ quyền|official permission|No one enters without authorization.|Không ai được vào nếu chưa được phép.
+invaluable|adj|/ɪnˈvæljuəbl/|vô giá, cực kỳ quý|extremely useful|Your advice was invaluable to us.|Lời khuyên của bạn vô cùng quý với chúng tôi.
+considerate|adj|/kənˈsɪdərət/|ý tứ, chu đáo|thinking about other people’s feelings|Be considerate and lower your voice.|Hãy ý tứ và nói nhỏ lại.
+publicity|n|/pʌbˈlɪsəti/|sự quảng bá, sự chú ý của công chúng|attention from newspapers, TV, and so on|The rescue brought the zoo a lot of publicity.|Vụ giải cứu khiến sở thú được chú ý nhiều.
+defective|adj|/dɪˈfektɪv/|bị lỗi|having a fault|Return any defective toaster for a new one.|Hãy trả lò nướng bị lỗi để đổi cái mới.
+flaw|n|/flɔː/|khuyết điểm, vết lỗi|a mistake or weak point|The glass has a tiny flaw near the rim.|Chiếc ly có vết lỗi nhỏ gần miệng.
+consignment|n|/kənˈsaɪnmənt/|lô hàng gửi|goods sent to someone|A consignment of tiles arrived from Italy.|Một lô gạch đã đến từ Ý.
+takeover|n|/ˈteɪkəʊvə(r)/|sự tiếp quản, thâu tóm|the act of getting control of a company|The takeover surprised everyone in the industry.|Vụ thâu tóm làm cả ngành bất ngờ.
+streamline|v|/ˈstriːmlaɪn/|tinh gọn, tối ưu hoá|to make a process simpler and faster|One form will streamline the whole process.|Một mẫu đơn sẽ tinh gọn cả quy trình.
+drawback|n|/ˈdrɔːbæk/|điểm bất lợi, hạn chế|a disadvantage|The only drawback is the noise.|Hạn chế duy nhất là tiếng ồn.
+premium|n, adj|/ˈpriːmiəm/|phí bảo hiểm; cao cấp|money paid for insurance; of high quality|My car insurance premium went up again.|Phí bảo hiểm xe của tôi lại tăng.
+bankruptcy|n|/ˈbæŋkrʌptsi/|sự phá sản|the state of being unable to pay debts|Rising rents drove the café into bankruptcy.|Tiền thuê tăng đẩy quán cà phê đến phá sản.
+recession|n|/rɪˈseʃn/|suy thoái kinh tế|a time when the economy does badly|Few people buy boats during a recession.|Ít người mua thuyền trong lúc suy thoái.
+downturn|n|/ˈdaʊntɜːn/|sự sụt giảm, đi xuống|a fall in business activity|The downturn hurt small hotels the most.|Đợt sụt giảm ảnh hưởng nặng nhất đến khách sạn nhỏ.
+consent|n, v|/kənˈsent/|sự đồng ý; đồng ý|permission or agreement|Parents must give written consent.|Phụ huynh phải đồng ý bằng văn bản.
+omit|v|/əˈmɪt/|bỏ sót, lược bỏ|to leave something out|You omitted your middle name on page one.|Bạn bỏ sót tên đệm ở trang một.
+appraisal|n|/əˈpreɪzl/|sự định giá, đánh giá|an opinion about value or quality|The appraisal put the house at half a million.|Bản định giá đưa ngôi nhà ở mức nửa triệu.
+renovate|v|/ˈrenəveɪt/|cải tạo, nâng cấp|to repair and improve a building|They plan to renovate the old cinema.|Họ định cải tạo rạp phim cũ.
+retrieve|v|/rɪˈtriːv/|lấy lại, truy xuất|to find and get something back|The program can retrieve lost photos.|Chương trình có thể lấy lại ảnh đã mất.
+statistics|n|/stəˈtɪstɪks/|số liệu thống kê|facts shown as numbers|Statistics show that people walk less in winter.|Số liệu cho thấy mùa đông người ta đi bộ ít hơn.
+deteriorate|v|/dɪˈtɪəriəreɪt/|xấu đi, xuống cấp|to become worse|The weather deteriorated after lunch.|Thời tiết xấu đi sau bữa trưa.
+compliance|n|/kəmˈplaɪəns/|sự tuân thủ|the act of obeying a rule|Inspectors check compliance with safety laws.|Thanh tra kiểm tra việc tuân thủ luật an toàn.
+plausible|adj|/ˈplɔːzəbl/|hợp lý, có thể tin được|likely to be true|His excuse sounded plausible.|Lời giải thích của anh ấy nghe hợp lý.
+tremendous|adj|/trəˈmendəs/|to lớn, rất nhiều|very great|Volunteers made a tremendous difference.|Tình nguyện viên đã tạo khác biệt to lớn.
+likewise|adv|/ˈlaɪkwaɪz/|tương tự, cũng vậy|in the same way|Ana stayed home, and Leo did likewise.|Ana ở nhà, và Leo cũng vậy.
+seldom|adv|/ˈseldəm/|hiếm khi|almost never|It seldom rains here in August.|Ở đây hiếm khi mưa vào tháng Tám.
+sharply|adv|/ˈʃɑːpli/|đột ngột, mạnh|suddenly and by a large amount|Coffee prices rose sharply last month.|Giá cà phê tăng mạnh tháng trước.
