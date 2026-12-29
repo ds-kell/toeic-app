@@ -47,7 +47,8 @@ export default function Exam() {
 }
 
 function Runner({ test, initial }: { test: MockTest; initial: ExamSession }) {
-  useKeepAwake(); // màn hình tự khoá sẽ cắt ngang phần nghe
+  // Màn hình tự khoá sẽ cắt ngang phần nghe. Trình duyệt có thể từ chối giữ sáng, khi đó lúc thoát không có gì để nhả nên bỏ qua lỗi
+  useKeepAwake(undefined, { suppressDeactivateWarnings: true });
   const c = useColors();
   const { saveExam } = useStore();
   const [s, setS] = useState(initial);

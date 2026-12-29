@@ -5,6 +5,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { Glow, HoloFill } from '@/components/Holo';
 import { Icon, type IconName } from '@/components/Icon';
 import { Button, Card, IconTile, T } from '@/components/ui';
+import { GRAMMAR } from '@/data/grammar';
 import { WORDS } from '@/data/vocab';
 import { haptic } from '@/lib/feedback';
 import { applyReminder } from '@/lib/reminders';
@@ -42,8 +43,8 @@ export default function Onboarding() {
   };
 
   const features: { icon: IconName; color: string; title: string; desc: string }[] = [
-    { icon: 'cards', color: c.primary, title: `${WORDS.length} từ TOEIC`, desc: 'Có từ đề thi thật 2026, ôn lặp lại ngắt quãng như Anki' },
-    { icon: 'pencil', color: c.fire, title: 'Ngữ pháp Part 5', desc: '12 chủ điểm, giải thích tiếng Việt, thi thử bấm giờ' },
+    { icon: 'cards', color: c.primary, title: `${WORDS.length} từ TOEIC`, desc: 'Học theo chủ đề, ôn lặp lại ngắt quãng như Anki' },
+    { icon: 'pencil', color: c.fire, title: 'Ngữ pháp Part 5', desc: `${GRAMMAR.length} chủ điểm, giải thích tiếng Việt, thi thử bấm giờ` },
     { icon: 'search', color: c.good, title: 'Từ điển offline', desc: '106.000+ mục từ Anh – Việt, không cần mạng' },
     { icon: 'flame', color: c.purple, title: 'Streak & XP', desc: 'Mục tiêu mỗi ngày, huy hiệu, nhắc học' },
   ];
