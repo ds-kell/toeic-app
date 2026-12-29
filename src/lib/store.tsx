@@ -24,6 +24,8 @@ export type Settings = {
   meaningInput: 'type' | 'tiles';
   /** Bộ màu của app (sáng/tối theo máy) */
   theme: ThemeName;
+  /** Lộ trình 700+: điểm xuất phát tự chọn (null = theo bài thi thử gần nhất) và số phút học mỗi ngày */
+  plan: { start: number | null; minutes: number };
 };
 
 export type State = {
@@ -77,6 +79,7 @@ export const initialState: State = {
     lockWords: false,
     meaningInput: 'type',
     theme: DEFAULT_THEME,
+    plan: { start: null, minutes: 90 },
   },
 };
 

@@ -8,6 +8,7 @@ import { LESSON_NEW, LESSON_REVIEW, lessonTopics } from '@/lib/lesson';
 import { Button, Card, IconTile, Progress, Screen, SectionTitle, T } from '@/components/ui';
 import { dayKey } from '@/lib/srs';
 import { dueIds, newIds } from '@/lib/session';
+import { currentStage, scoreOf, stagesOf, TARGET } from '@/lib/roadmap';
 import { levelOf, streakOf, today, totalXpOf, useStore } from '@/lib/store';
 import { space, useColors } from '@/theme';
 
@@ -28,6 +29,8 @@ export default function Home() {
   const goal = state.settings.dailyGoal;
   const lv = levelOf(totalXpOf(state));
   const topics = lessonTopics(state);
+  const stages = stagesOf(state);
+  const stage = currentStage(stages, scoreOf(state));
 
   // Android: vuốt back ở trang chủ là đóng app, nên hỏi lại
   useFocusEffect(
@@ -157,6 +160,18 @@ export default function Home() {
             </Card>
           ))}
         </View>
+
+        <Card onPress={() => router.push('/home/roadmap')} style={{ gap: space.md }}>
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: space.md }}>
+            <IconTile icon="target" hue={2} color={c.primary} size={44} />
+            <View style={{ flex: 1 }}>
+              <T kind="h2">{`Lộ trình ${TARGET}+`}</T>
+              <T kind="sub">{`Chặng ${stage + 1}/${stages.length} · ${stages[stage].title}`}</T>
+            </View>
+            <Icon name="chevron" size={14} color={c.sub} />
+          </View>
+          <Progress value={stages[stage].progress} height={6} />
+        </Card>
 
         <Card onPress={() => router.push('/home/exam')} style={{ flexDirection: 'row', alignItems: 'center', gap: space.md }}>
           <IconTile icon="timer" hue={4} color={c.fire} size={44} />
